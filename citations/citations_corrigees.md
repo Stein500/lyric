@@ -1672,3 +1672,25 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **669. (LOT 2)** `LE TEMPS QUI NOUS EST DONNÉ` — Gandalf et sa lanterne face à Frodo pensif dans les salles de Moria — « Il faut décider quoi faire du temps qui nous est donné. » — LE SEIGNEUR DES ANNEAUX — Gandalf
 
 **670. (LOT 2 — FINALE)** `BELLE AVENTURE` — l'équipage salue le Going Merry au coucher de soleil doré, lanternes sur le sable — « Merci de m'avoir fait vivre une belle aventure. » — ONE PIECE — Luffy et son équipage
+
+## SAISON 2 — Série ART LXII (671 → 680) — « LE CHARISME DES CHEFS DE BANDE » (cinéma, séries, anime, comics : Scorsese, Le Parrain, Scarface, Peaky Blinders, Narcos, JoJo, Suicide Squad, Luke Cage, One Piece ; design poster LXI reconduit : citation aérée + crédit oeuvre-personnage, sans EN ni CTA ; QA anatomie OK ; PUBLICATION EN 2 LOTS DE 5 : lot 1 = 671-675, lot 2 = 676-680)
+
+**671. (LOT 1)** `GANGSTER` — trois mafiosi costumes années 70 devant voiture vintage, néon rouge de trattoria — « Depuis tout petit, j'ai toujours voulu être un gangster. » — LES AFFRANCHIS — Hommage à Scorsese
+
+**672. (LOT 1)** `L'OFFRE` — don âgé dans la pénombre, lumière tamisée des stores, chat sur le bureau — « Je vais lui faire une offre qu'il ne pourra pas refuser. » — LE PARRAIN — Vito Corleone
+
+**673. (LOT 1)** `DIS BONJOUR` — homme costume blanc arme ornementale levée, néon dollar rouge, billets qui volent — « Dis bonjour à mon petit ami. » — SCARFACE — Tony Montana
+
+**674. (LOT 1)** `PEAKY BLINDERS` — chef casquette plate costume tweed années 20, cheminées d'usines, fumée — « Au nom des Peaky Blinders. » — PEAKY BLINDERS — Thomas Shelby
+
+**675. (LOT 1)** `UN SEUL ROI` — homme moustachu chemise fleurie sur une terrasse surplombant la ville andine au couchant — « Il ne peut y avoir qu'un seul roi. » — NARCOS — Pablo Escobar
+
+**676. (LOT 2)** `LE PASSÉ` — boss aux cheveux roses main sur le visage, aura spectrale cramoisie, villa italienne — « Le passé... même quand on le brise en morceaux et qu'on l'ensevelit dans la pierre, il rampe comme un ver. » — JOJOS BIZARRE ADVENTURE — Diavolo
+
+**677. (LOT 2)** `RIEN VU` — homme tatouages maya, silhouette en brasiers ambrés, pyramides dans la nuit — « Tu n'as encore rien vu. » — SUICIDE SQUAD — El Diablo
+
+**678. (LOT 2)** `HARLEM'S PARADISE` — homme costume lavande salon de jazz, gramophone, basse en fond — « Mon héritage est juste ici : Harlem's Paradise. » — MARVEL — Shades, l'âme de Harlem
+
+**679. (LOT 2)** `MERCI DE M'AVOIR AIMÉ` — Ace en braises s'élevant dans le ciel, Luffy de dos au coucher de soleil — « Merci de m'avoir aimé. » — ONE PIECE — Portgas D. Ace
+
+**680. (LOT 2 — FINALE)** `LE TRÉSOR` — Roger bras écartés sur l'échafaud sous le rayon d'or dans la tempête — « Vous voulez mon trésor ? Je l'ai laissé quelque part dans ce monde. » — ONE PIECE — Gol D. Roger
