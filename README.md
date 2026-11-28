@@ -700,3 +700,13 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 658 | Charme 7 — Cosplay | Marin Kitagawa, My Dress-Up Darling 100% IA (lot 2) |
 | 659 | Charme 8 — Chizuru | Chizuru Mizuhara, Rent-A-Girlfriend 100% IA (lot 2) |
 | 660 | Charme 9 — Vivre | Nico Robin, One Piece 100% IA finale (lot 2) |
+| 661 | Vraie amitié — Rien ne s'est passé | Zoro et Kuma, One Piece — poster v3 sans EN/CTA (lot 1) |
+| 662 | Vraie amitié — Ordures | Obito, Naruto Shippuden — Vallée de la Fin (lot 1) |
+| 663 | Vraie amitié — Je vais te sauver | Ichigo et Rukia, Bleach — Sokyoku (lot 1) |
+| 664 | Vraie amitié — Content de t'avoir rencontré | Gon et Killua, Hunter x Hunter (lot 1) |
+| 665 | Vraie amitié — Mon corps a bougé tout seul | Deku et Bakugo, My Hero Academia (lot 1) |
+| 666 | Vraie amitié — Je peux te porter | Sam et Frodo, SDA — Montagne du Destin (lot 2) |
+| 667 | Vraie amitié — Du bien en ce monde | Samwise, SDA — espoir au Mordor (lot 2) |
+| 668 | Vraie amitié — Désolée | funérailles du Going Merry, One Piece (lot 2) |
+| 669 | Vraie amitié — Le temps qui nous est donné | Gandalf et Frodo, SDA — Moria (lot 2) |
+| 670 | Vraie amitié — Belle aventure | adieu au Merry au coucher de soleil, One Piece (lot 2) |

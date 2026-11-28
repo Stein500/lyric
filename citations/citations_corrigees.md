@@ -1650,3 +1650,25 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **659. (CHARME 8 — LOT 2)** `CHIZURU` — Chizuru Mizuhara robe rouge d'été planche au bord de mer crépuscule lanternes — « Je suis ta petite amie... pour la location. » / "Your girlfriend... for rent." — RENT-A-GIRLFRIEND — Chizuru Mizuhara. — CTA : Commente CHIZURU
 
 **660. (CHARME 9 — FINALE — LOT 2)** `VIVRE` — Nico Robin bras levés larmes de délivrance tour de la Justice rayon de lune Enies Lobby silhouettes équipage — « Je veux vivre ! » / "I want to live!" — ONE PIECE — Nico Robin. — CTA : Commente VIVRE
+
+## SAISON 2 — Série ART LXI (661 → 670) — « LA VRAIE AMITIÉ » (NOUVEAU DESIGN POSTER : grande citation aérée en haut, un seul point focal, plus de respiration ; répliques canoniques + crédit ANIME — PERSONNAGE gravé sous la citation ; ON RETIRE la traduction anglaise ET les CTA — le spectateur choisit lui-même ; signature DSKY WTBW bien visible ; QA anatomie 2 mains vérifiée — Gon régénéré sans 3e bras ; PUBLICATION EN 2 LOTS DE 5 : lot 1 = 661-665, lot 2 = 666-670)
+
+**661. (LOT 1)** `RIEN NE S'EST PASSÉ` — Zoro à genoux sous la pluie, bulle rose de la douleur de Luffy, silhouette de Kuma — « Rien ne s'est passé. » — ONE PIECE — Roronoa Zoro
+
+**662. (LOT 1)** `ORDURES` — Naruto et Sasuke agonisants Vallée de la Fin, sang relié, bandeau taillé — « Ceux qui abandonnent leurs amis sont pires que des ordures. » — NARUTO SHIPPUDEN — Obito Uchiwa
+
+**663. (LOT 1)** `JE VAIS TE SAUVER` — Ichigo atterrit sur la colline du Sokyoku, Rukia sur l'échafaud, oiseau osseux en poussière — « Je vais te sauver, Rukia. » — BLEACH — Ichigo Kurosaki
+
+**664. (LOT 1)** `CONTENT DE T'AVOIR RENCONTRÉ` — Gon salue, Killua et Alluka s'éloignent sous les lampadaires dorés — « C'est moi qui suis content de t'avoir rencontré. » — HUNTER X HUNTER — Gon et Killua
+
+**665. (LOT 1)** `MON CORPS A BOUGÉ TOUT SEUL` — Deku court à travers les flammes vers la vase qui a englouti Bakugo — « Mon corps a bougé tout seul. » — MY HERO ACADEMIA — Izuku Midoriya
+
+**666. (LOT 2)** `JE PEUX TE PORTER` — Sam porte Frodo sur les pentes de la Montagne du Destin, coulées de lave — « Je ne peux pas porter l'Anneau pour toi... mais je peux te porter ! » — LE SEIGNEUR DES ANNEAUX — Sam et Frodo
+
+**667. (LOT 2)** `DU BIEN EN CE MONDE` — les deux hobbits assis face aux terres cendrées, lueur d'or à l'horizon — « Qu'il y ait du bien en ce monde, monsieur Frodo... et ça vaut la peine de se battre. » — LE SEIGNEUR DES ANNEAUX — Samwise Gamgee
+
+**668. (LOT 2)** `DÉSOLÉE` — funérailles viking du Going Merry, équipage de dos, pétales dans la nuit étoilée — « Désolée de ne pas vous avoir emmenés plus loin. » — ONE PIECE — Le Going Merry
+
+**669. (LOT 2)** `LE TEMPS QUI NOUS EST DONNÉ` — Gandalf et sa lanterne face à Frodo pensif dans les salles de Moria — « Il faut décider quoi faire du temps qui nous est donné. » — LE SEIGNEUR DES ANNEAUX — Gandalf
+
+**670. (LOT 2 — FINALE)** `BELLE AVENTURE` — l'équipage salue le Going Merry au coucher de soleil doré, lanternes sur le sable — « Merci de m'avoir fait vivre une belle aventure. » — ONE PIECE — Luffy et son équipage
