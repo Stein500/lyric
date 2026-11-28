@@ -710,3 +710,13 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 668 | Vraie amitié — Désolée | funérailles du Going Merry, One Piece (lot 2) |
 | 669 | Vraie amitié — Le temps qui nous est donné | Gandalf et Frodo, SDA — Moria (lot 2) |
 | 670 | Vraie amitié — Belle aventure | adieu au Merry au coucher de soleil, One Piece (lot 2) |
+| 671 | Chefs de bande — Gangster | Les Affranchis, hommage Scorsese (lot 1) |
+| 672 | Chefs de bande — L'offre | Vito Corleone, Le Parrain (lot 1) |
+| 673 | Chefs de bande — Dis bonjour | Tony Montana, Scarface (lot 1) |
+| 674 | Chefs de bande — Peaky Blinders | Thomas Shelby, Peaky Blinders (lot 1) |
+| 675 | Chefs de bande — Un seul roi | Pablo Escobar, Narcos (lot 1) |
+| 676 | Chefs de bande — Le passé | Diavolo, JoJo Golden Wind (lot 2) |
+| 677 | Chefs de bande — Rien vu | El Diablo, Suicide Squad (lot 2) |
+| 678 | Chefs de bande — Harlem's Paradise | Shades, Luke Cage (lot 2) |
+| 679 | Chefs de bande — Merci de m'avoir aimé | Ace, One Piece (lot 2) |
+| 680 | Chefs de bande — Le trésor | Gol D. Roger, One Piece finale (lot 2) |
