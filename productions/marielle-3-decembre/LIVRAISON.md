@@ -85,7 +85,18 @@ Sert de miniature WhatsApp / TikTok / statut.
 - le film se poste **le jour même**, ou s'envoie en privé — c'est prévu pour ça ;
 - la couverture va en miniature si le film est mis sur TikTok ou YouTube.
 
-## 8. Régénérer
+## 8. Télécharger (Termux, reprenable)
+
+```bash
+pkg install -y curl
+curl -L -C - --retry 10 -o get-marielle.sh \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/get-marielle.sh
+sh get-marielle.sh
+```
+`-C -` reprend où le téléchargement s'est arrêté ; chaque fichier est vérifié par sa taille.
+Les 12 commandes individuelles sont dans `livrables/COMMANDES-TERMUX.txt`.
+
+## 9. Régénérer
 
 ```bash
 python3 build_bed.py --marielle     # → cache/bed_marielle.m4a (23,3 s)

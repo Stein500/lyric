@@ -1,16 +1,69 @@
-# MARIELLE · 3 DÉCEMBRE 2026 — commandes Termux (une ligne par fichier)
+# MARIELLE · 3 DÉCEMBRE 2026 — téléchargement reprenable (Termux)
 
-pkg install -y curl && mkdir -p ~/storage/shared/MARIELLE && cd ~/storage/shared/MARIELLE
+`-C -` reprend où ça s'est arrêté. Si la connexion coupe, relance la même ligne.
+Si un fichier reste bloqué, supprime-le (`rm fichier`) puis relance : le script vérifie la taille.
 
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/FILM-MARIELLE-9x16.mp4
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/COVER-MARIELLE-1080x1920.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-01-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-02-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-03-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-04-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-05-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-06-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-07-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-08-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-09-1080x1350.jpg
-curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-10-1080x1350.jpg
+```bash
+pkg install -y curl
+mkdir -p ~/storage/shared/MARIELLE && cd ~/storage/shared/MARIELLE
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o FILM-MARIELLE-9x16.mp4 \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/FILM-MARIELLE-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o COVER-MARIELLE-1080x1920.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/COVER-MARIELLE-1080x1920.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-01-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-01-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-02-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-02-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-03-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-03-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-04-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-04-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-05-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-05-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-06-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-06-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-07-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-07-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-08-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-08-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-09-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-09-1080x1350.jpg
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 --speed-limit 1024 --speed-time 30 -o MARIELLE-10-1080x1350.jpg \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-10-1080x1350.jpg
+```
