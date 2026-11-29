@@ -1,0 +1,16 @@
+# MARIELLE · 3 DÉCEMBRE 2026 — commandes Termux (une ligne par fichier)
+
+pkg install -y curl && mkdir -p ~/storage/shared/MARIELLE && cd ~/storage/shared/MARIELLE
+
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/FILM-MARIELLE-9x16.mp4
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/COVER-MARIELLE-1080x1920.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-01-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-02-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-03-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-04-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-05-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-06-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-07-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-08-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-09-1080x1350.jpg
+curl -L -O https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/marielle-3-decembre/livrables/visuels/MARIELLE-10-1080x1350.jpg
