@@ -30,12 +30,15 @@ bash get.sh
 cd ~/storage/shared/DSKY-WTBW && mkdir -p films brand pochettes affiches visuels variations
 ```
 
-### Films (9:16) — 9 fichiers
+### Films (9:16) — 12 fichiers
 
 ```bash
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-ANNIVERSAIRE-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-ANNIVERSAIRE-9x16.mp4    # 4.9 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-AUBE-9x16.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-AUBE-9x16.mp4    # 7.0 Mo
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-CATALOGUE-34-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-CATALOGUE-34-9x16.mp4    # 4.9 Mo
@@ -46,6 +49,9 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-EDUCATION-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-EDUCATION-9x16.mp4    # 5.9 Mo
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-FORCE-9x16.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-FORCE-9x16.mp4    # 8.9 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-MARIAGE-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-MARIAGE-9x16.mp4    # 5.8 Mo
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
@@ -54,6 +60,9 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-SERVICES-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-SERVICES-9x16.mp4    # 5.2 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-SOURIRE-9x16.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-SOURIRE-9x16.mp4    # 10.0 Mo
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "PUB-WTBW-BUMPER-5s-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/PUB-WTBW-BUMPER-5s-9x16.mp4    # 2.5 Mo
@@ -457,7 +466,7 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/variations/VAR-10-ANNONCE.jpg    # 195 ko
 ```
 
-Total des fichiers ci-dessus : **97.5 Mo**.
+Total des fichiers ci-dessus : **123.4 Mo**.
 
 ## 3. Vérifier après téléchargement
 

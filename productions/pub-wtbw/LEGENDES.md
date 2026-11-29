@@ -134,6 +134,57 @@ Dis-moi l'occasion, je te fais la chanson.
 
 ---
 
+## FILM-FORCE · « Je me relève toujours » (30,9 s, noir & blanc)
+
+**TikTok** (1re ligne = l'accroche)
+J'ai traversé l'enfer, j'ai dormi sur la route.
+Je me relève toujours. 🖤
+
+**Reels / Facebook**
+On a tenté de me briser. Je suis un phénix, je renais.
+Extrait de « Je me relève toujours » — DSKY WTBW.
+
+**Statut WhatsApp**
+Je tombe, je tombe, je me relève toujours.
+
+**Hashtags** `#dskywtbw #jimerelèvetoujours #benin #cotonou #rapconscient`
+
+---
+
+## FILM-SOURIRE · « Noukiko tché wê » (31,7 s, couleur chaude)
+
+**TikTok**
+Mon sourire est à moi, personne peut me l'prendre. 😄
+Noukiko tché wê.
+
+**Reels / Facebook**
+Ils ont voulu me voir pleurer, j'ai souri.
+Extrait de « Noukiko tché wê » — DSKY WTBW.
+
+**Statut WhatsApp**
+Noukiko tché wê. C'est mon sourire à moi.
+
+**Hashtags** `#dskywtbw #noukikotchewe #sourire #benin #cotonou`
+
+---
+
+## FILM-AUBE · « Le goût bon de la vie » (23,6 s, papier crème)
+
+**TikTok**
+Vivi oor. Le goût bon de la vie. 🌅
+Savoure chaque instant.
+
+**Reels / Facebook**
+Wadjaya, viens t'enjailler, la nuit est à nous.
+Extrait de « Le goût bon de la vie » — DSKY WTBW.
+
+**Statut WhatsApp**
+Vivi oor, vivi oor.
+
+**Hashtags** `#dskywtbw #viviior #legoutbondelavie #benin #cotonou`
+
+---
+
 ## Règles d'usage
 
 | Où | Quelle légende | Hashtags |
