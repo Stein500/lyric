@@ -1,0 +1,16 @@
+{
+  "salve": "v7.4",
+  "demandees": 10, "reussies": 9, "defectueuses": 1,
+  "images": [
+    {"fichier":"s4-18","concept":"visage 3/4, il regarde ses mains boueuses","controle":"conforme","defaut":null},
+    {"fichier":"s4-19","concept":"profil, pont de bois dans la brume, myope","controle":"conforme","defaut":null},
+    {"fichier":"s4-20","concept":"de dos, cratère inondé, ciel en spirale","controle":"conforme","defaut":null},
+    {"fichier":"s4-21","concept":"portrait serré émotionnel, larmes de pluie","controle":"conforme","defaut":null},
+    {"fichier":"s4-22","concept":"saut entre deux toits, cyan néon","controle":"conforme","defaut":null},
+    {"fichier":"s4-23","concept":"à genoux dans la boue, il se relève","controle":"conforme","defaut":null},
+    {"fichier":"s4-24","concept":"plan large, village, lune","controle":"conforme","defaut":null},
+    {"fichier":"s4-25","concept":"montée d'énergie, lueur interne","controle":"REJETEE","defaut":"dérive du personnage : bandeau frontal et cheveux blonds absents de l'ancre"},
+    {"fichier":"s4-26","concept":"rue de lanternes, regard par-dessus l'épaule, aube","controle":"conforme","defaut":null},
+    {"fichier":"s4-27","concept":"debout sur le portique au lever du soleil","controle":"conforme","defaut":null}
+  ]
+}
