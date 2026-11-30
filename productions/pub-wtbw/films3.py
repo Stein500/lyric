@@ -41,6 +41,8 @@ INK = (0x16, 0x12, 0x10)
 GOLD = (0xC8, 0xA1, 0x6B)
 TERRA = (0xC4, 0x79, 0x5C)
 WHITE = (0xFF, 0xFF, 0xFF)
+ACCENT = (0xD9, 0xA6, 0xA0)          # réglé par film (série « fleurs »)
+VEIL = (0x22, 0x14, 0x18)
 
 
 # ---------------------------------------------------------------- typographie
@@ -115,6 +117,15 @@ def grade(im, design):
         a[..., 1] = np.clip(a[..., 1] * 1.04, 0, 1)
         a[..., 2] = np.clip(a[..., 2] * 0.90, 0, 1)
         a = np.clip(a, 0, 1) ** 0.95
+    elif design == "fleur":
+        a = a * 0.93 + 0.055
+        a = (a - 0.5) * 1.07 + 0.5
+        g = a.mean(-1, keepdims=True)
+        a = a * 0.94 + g * 0.06
+        a[..., 0] = np.clip(a[..., 0] * 1.03, 0, 1)
+        a[..., 1] = np.clip(a[..., 1] * 0.99, 0, 1)
+        a[..., 2] = np.clip(a[..., 2] * 0.99, 0, 1)
+        a = np.clip(a, 0, 1) ** 0.97
     else:                                                          # aube
         a = np.clip(a * 1.05 + 0.035, 0, 1)
         a[..., 0] = np.clip(a[..., 0] * 1.03, 0, 1)
@@ -133,13 +144,17 @@ def bake(im, design):
     elif design == "sourire":
         veil = np.clip((y - 0.30) / 0.70, 0, 1) ** 1.3 * 0.62
         base = np.array([0.09, 0.06, 0.04], np.float32)
+    elif design == "fleur":
+        veil = np.clip((y - 0.26) / 0.74, 0, 1) ** 1.35 * 0.52
+        base = np.array(VEIL, np.float32) / 255.0
     else:
         veil = np.clip((y - 0.42) / 0.58, 0, 1) ** 1.4 * 0.80
         base = np.array([0.98, 0.96, 0.91], np.float32)
     a = np.asarray(im).astype(np.float32) / 255.0
     a = a * (1 - veil[..., None]) + base * veil[..., None]
     r = np.sqrt((x * 1.02) ** 2 + ((y - 0.46) * 1.28) ** 2)
-    vig = np.clip((r - 0.62) / 0.95, 0, 1) ** 1.5 * (0.55 if design != "aube" else 0.32)
+    vk = {"force": 0.55, "sourire": 0.55, "aube": 0.32, "fleur": 0.46}[design]
+    vig = np.clip((r - 0.62) / 0.95, 0, 1) ** 1.5 * vk
     a = a * (1 - vig[..., None])
     return Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
 
@@ -297,6 +312,12 @@ def text_scrim(bg, design):
         bot = np.clip((y - 0.90) / 0.10, 0, 1) * 0.72
         al = np.maximum(np.maximum(band, top), bot) * (0.34 + 0.52 * k)
         col = (12, 8, 4)
+    elif design == "fleur":
+        rise = np.clip((y - 0.24) / 0.26, 0, 1)
+        fall = np.clip((0.92 - y) / 0.20, 0, 1)
+        bot = np.clip((y - 0.90) / 0.10, 0, 1) * 0.68
+        al = np.maximum((rise * fall) ** 0.95 * (0.40 + 0.44 * k), bot)
+        col = VEIL
     else:                                        # aube : bande papier dessinée dans la carte
         al = np.zeros((H, W), np.float32)
         col = (252, 248, 239)

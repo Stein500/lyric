@@ -9,7 +9,7 @@ mkdir -p ~/storage/shared/DSKY-WTBW/{films,brand,brand-print,pochettes,affiches,
 cd ~/storage/shared/DSKY-WTBW
 ```
 
-## Films (9:16) (12)
+## Films (9:16) (16)
 
 ```bash
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
@@ -39,6 +39,30 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "films/FILM-EDUCATION-9x16.mp4" \
      https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-EDUCATION-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-FLEUR-BORDEAUX-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-FLEUR-BORDEAUX-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-FLEUR-IVOIRE-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-FLEUR-IVOIRE-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-FLEUR-LILAS-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-FLEUR-LILAS-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-FLEUR-ROSE-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-FLEUR-ROSE-9x16.mp4
 ```
 
 ```bash

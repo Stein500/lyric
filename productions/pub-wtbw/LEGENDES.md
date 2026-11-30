@@ -185,6 +185,36 @@ Vivi oor, vivi oor.
 
 ---
 
+## FILM-FLEUR-ROSE · « Tu es trop belle » (30,4 s)
+
+**TikTok** : T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou. 🌸
+**Reels** : Devant tes yeux, mes mots s'égouttent. Extrait de « Tu es trop belle ».
+**Statut WhatsApp** : J'ai l'âme en transe, le cœur en déroute.
+**Hashtags** `#dskywtbw #tuestropbelle #benin #cotonou #amour`
+
+## FILM-FLEUR-LILAS · « Nonvi konou » (24,0 s)
+
+**TikTok** : J'ai pas besoin de millions pour sourire. 💜
+**Reels** : Nonvi konou — la vie ne finit pas dans la misère. Extrait.
+**Statut WhatsApp** : Gbètché vivi, ma vie me plaît.
+**Hashtags** `#dskywtbw #nonvikonou #benin #cotonou #gratitude`
+
+## FILM-FLEUR-IVOIRE · « Entre tes mains » (30,1 s)
+
+**TikTok** : Merci pour la grâce de ce jour. 🤍
+**Reels** : Entre tes mains, Seigneur — prière du matin. Extrait.
+**Statut WhatsApp** : Que Ta volonté soit faite en moi.
+**Hashtags** `#dskywtbw #entretesmains #prière #benin #cotonou`
+
+## FILM-FLEUR-BORDEAUX · « Dès le début » (24,9 s)
+
+**TikTok** : Dès le début, Tu étais là. 🥀
+**Reels** : Tu ne m'as jamais abandonné, jamais laissé. Extrait de « Dès le début ».
+**Statut WhatsApp** : Chaque souffle que je prends est un don de Ta face.
+**Hashtags** `#dskywtbw #dèsledébut #JésusChrist #benin #cotonou`
+
+---
+
 ## Règles d'usage
 
 | Où | Quelle légende | Hashtags |

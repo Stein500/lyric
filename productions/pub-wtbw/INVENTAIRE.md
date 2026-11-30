@@ -15,6 +15,10 @@ Tout ce qui existe, où c'est, et à quoi ça sert. Dernière mise à jour : apr
 | `FILM-ANNIVERSAIRE-9x16.mp4` | 16,00 s | 1080×1920 | série laiton : bougies, enfants, salle, tous les âges, promesse |
 | `FILM-EDUCATION-9x16.mp4` | 20,00 s | 1080×1920 | série laiton : atelier, écriture, chaîne écriture→master, transmission, 4 métiers, CTA |
 | `FILM-FORCE-9x16.mp4` | 30,88 s | 1080×1920 | **noir & blanc** : « Je me relève toujours », 6 cartes, typo ancrée à gauche, signature DSKY WTBW sur chaque plan |
+| `FILM-FLEUR-ROSE-9x16.mp4` | 30,35 s | 1080×1920 | **fleurs** rose poudré : « Tu es trop belle » — pivoines, pétales, bougainvillier |
+| `FILM-FLEUR-LILAS-9x16.mp4` | 24,00 s | 1080×1920 | **fleurs** lilas : « Nonvi konou » — lilas, carafe, roses séchées |
+| `FILM-FLEUR-IVOIRE-9x16.mp4` | 30,08 s | 1080×1920 | **fleurs** ivoire : « Entre tes mains » — tulipes blanches, lin, pétales |
+| `FILM-FLEUR-BORDEAUX-9x16.mp4` | 24,90 s | 1080×1920 | **fleurs** bordeaux : « Dès le début » — dahlias sombres, eucalyptus, bougainvillier |
 | `FILM-CATALOGUE-34-9x16.mp4` | 28,83 s | 1080×1920 | les 34 pochettes une par une (0,76 s), cartons ouverture/fermeture, lit = montage des hooks |
 | `FILM-SOURIRE-9x16.mp4` | 31,74 s | 1080×1920 | **couleur chaude** : « Noukiko tché wê » — citrons, théière, rideau ; bloc ancré en bas, règle dorée |
 | `FILM-AUBE-9x16.mp4` | 23,61 s | 1080×1920 | **papier crème** : « Le goût bon de la vie » — photo en haut, bande papier en bas, typo encre |
@@ -61,6 +65,7 @@ Plans de contrôle : `PLANCHE-10.jpg` (universel, pochettes), `PLANCHE-10-FEED.j
 | `build_bed.py --education` | `cache/bed_education.m4a` (20,1 s) |
 | `film_service.py education` | `FILM-EDUCATION-9x16.mp4` (20 s) |
 | `films3.py` | `FILM-FORCE` / `FILM-SOURIRE` / `FILM-AUBE` — une chanson chacun, trois directions artistiques |
+| `films4.py` | `FILM-FLEUR-ROSE` / `LILAS` / `IVOIRE` / `BORDEAUX` — série fleurs, une chanson chacun |
 | `film_catalogue.py` / `--stills` | `FILM-CATALOGUE-34-9x16.mp4` (28,8 s) — 34 pochettes |
 | `logo_wtbw.py` | `livrables/brand/logo/` (27) + `livrables/brand/story/` (4) — logo WTBW seul, 250/1080/2000 |
 | `logo_svg.py` | 3 SVG vectoriels (contours de glyphes, aucune IA) |
