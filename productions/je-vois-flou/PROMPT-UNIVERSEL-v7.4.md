@@ -1,4 +1,4 @@
-# PROMPT UNIVERSEL DE PRODUCTION LYRICS — v7.4
+# PROMPT UNIVERSEL DE PRODUCTION LYRICS — v7.5
 ## « WTBW · VAGUES, ÉMOTION ET MOUVEMENT · CLIP, 1 TEASER, MP3 & COVERS »
 
 **Document autonome.** Ce prompt définit une méthode de création pour n'importe quelle chanson ;
@@ -123,6 +123,15 @@ Dans l'habillage, écrire uniquement **WTBW**, sans développer automatiquement 
 Les paroles sont **toujours défilantes**, sur un calque séparé. Les images sont générées
 **NO TEXT AT ALL** ; le texte vient du moteur, à l'exception de la signature WTBW convenue.
 
+### 7.0 Portes de mesure (à vérifier AVANT de lancer un rendu long)
+Ces trois contrôles prennent 30 secondes et évitent de perdre 20 minutes de rendu :
+1. **Largeur** : calculer la largeur réelle de chaque ligne, tracking compris, pour **tous** les
+   vers. Si un seul dépasse 740 px, corriger la taille avant de rendre.
+2. **Collision** : vérifier que deux glyphes voisins ne se recouvrent pas. Un rendu où « Je vois »
+   se lit « JEVOE » est un défaut, pas un style.
+3. **Encre** : rendre 3 frames témoins sur un fond sombre et un fond clair, et vérifier que
+   l'inversion de couleur se déclenche réellement — pas seulement que le code la prévoit.
+
 ### 7.1 Écriture chaotique (nouveau)
 - Police gestuelle (marqueur, manuscrite) — jamais une police droite.
 - Chaque glyphe reçoit une **rotation, une échelle et un décalage** pseudo-aléatoires mais
@@ -131,6 +140,12 @@ Les paroles sont **toujours défilantes**, sur un calque séparé. Les images so
   rester identifiable. Un chaos qui rend « Je vois » illisible n'est pas du style, c'est un défaut.
 - Le désordre suit l'énergie : plus marqué au refrain, plus sobre au couplet.
 - Tracking de sécurité obligatoire ; vérifier la largeur réelle **caractère par caractère**.
+- **Auto-ajustement** : si un vers ne tient pas en deux lignes à la taille de base, réduire la taille
+  par paliers (66 → 46 px) jusqu'à ce qu'il tienne. Ne jamais recoller deux lignes pour « faire
+  entrer » le texte : c'est ainsi qu'on dépasse la marge sans s'en rendre compte.
+- **Pièges connus** : la rotation d'un glyphe se fait **sans** `expand=True` (sinon la boîte grandit
+  et déborde) ; le cache de glyphes doit être indexé par (caractère, taille), pas seulement par
+  caractère, sinon les vers de tailles différentes partagent la mauvaise image.
 
 ### 7.2 Lisibilité adaptative pigmentaire (nouveau)
 - **Mesurer la luminance réelle du fond** sur la zone exacte qu'occuperont les glyphes.
@@ -138,6 +153,10 @@ Les paroles sont **toujours défilantes**, sur un calque séparé. Les images so
   fond moyen ⇒ encre dorée. Contour de contraste opposé dans tous les cas.
 - Ce n'est **pas** un voile ni une plaque sur les paroles : c'est la couleur des glyphes qui s'adapte.
 - Consigner la luminance mesurée et l'encre retenue, vers par vers, dans un journal vérifiable.
+- **Ordre obligatoire** : mesurer **après** avoir calculé la position exacte des glyphes (même
+  formule d'onde, même décalage), sinon on mesure une zone que le texte n'occupe pas et
+  l'inversion ne se déclenche jamais. C'est l'erreur la plus facile à commettre ici.
+- **Seuil utile** : fond < 92 ⇒ encre crème ; fond > 150 ⇒ encre noire ; entre les deux ⇒ dorée.
 
 ### 7.3 Animation, sans saccade
 - Ondulation verticale sinusoïdale lente ; dérive horizontale douce ; apparition et disparition
@@ -205,6 +224,17 @@ l'artiste le demande. Ne jamais inventer un push ou un SHA. Avant de donner des 
 `git ls-remote` et l'existence et la taille des fichiers via l'API GitHub. **Figer les liens sur le
 SHA publié**, jamais sur une branche mouvante. Les fichiers > 50 Mo ne vont pas dans un commit
 ordinaire sans le signaler ; au-delà des limites GitHub, utiliser une release ou un stockage adapté.
+
+**Leçons de production à retenir :**
+- L'environnement de travail peut être **réinitialisé entre deux messages**. Ce qui n'est pas poussé
+  est perdu. Pousser après chaque étape, pas à la fin.
+- Les scripts de build doivent être **versionnés**, sinon ils disparaissent avec le bac à sable.
+- Si un gros fichier entre par erreur dans un commit, `git reset --soft HEAD~1` puis re-commiter
+  **sans** ce fichier ; un `pre-receive hook declined` signifie qu'un blob > 100 Mo est dans
+  l'historique, même s'il n'est plus dans le dernier commit.
+- L'upload d'assets de Release peut être bloqué par l'environnement (`uploads.github.com` hors
+  liste d'hôtes). Dans ce cas, le repli est le lien `raw` figé sur le SHA — vérifier alors
+  l'existence et la taille via l'API, et **dire** que le téléchargement HTTP n'a pas été testé.
 
 À la livraison, dans cet ordre :
 
