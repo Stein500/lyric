@@ -729,3 +729,12 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 687 | Ascensions P3 — Qui a décidé que | Escanor, Seven Deadly Sins (pub 3) |
 | 688 | Ascensions P3 — Coeur brûlant | Rengoku, Demon Slayer (pub 3) |
 | 689 | Ascensions P3 — Prince | Vegeta, Dragon Ball Z finale (pub 3) |
+| 690 | Profite — Gaspillé | George Best (pub 1) |
+| 691 | Profite — La vie va vite | Ferris Bueller (pub 1) |
+| 692 | Profite — My Way | Frank Sinatra (pub 1) |
+| 693 | Profite — Pauvreté | Sénèque (pub 2) |
+| 694 | Profite — Le suffisant | Épicure (pub 2) |
+| 695 | Profite — Content | Socrate (pub 2) |
+| 696 | Profite — Le lion | Muhammad Ali (pub 3) |
+| 697 | Profite — Temps limité | Steve Jobs (pub 3) |
+| 698 | Profite — Carpe diem | Horace finale (pub 3) |
