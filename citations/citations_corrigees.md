@@ -1694,3 +1694,23 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **679. (LOT 2)** `MERCI DE M'AVOIR AIMÉ` — Ace en braises s'élevant dans le ciel, Luffy de dos au coucher de soleil — « Merci de m'avoir aimé. » — ONE PIECE — Portgas D. Ace
 
 **680. (LOT 2 — FINALE)** `LE TRÉSOR` — Roger bras écartés sur l'échafaud sous le rayon d'or dans la tempête — « Vous voulez mon trésor ? Je l'ai laissé quelque part dans ce monde. » — ONE PIECE — Gol D. Roger
+
+## SAISON 2 — Série ART LXIII (681 → 689) — « LES ASCENSIONS » (NOUVEAU FORMAT 3x3 : 9 images par salve = 3 publications de 3, chaque publication son propre thème : P1 L'EVEIL 681-683, P2 LES GRANDES PROMESSES 684-686, P3 LA FIERTÉ DU GUERRIER 687-689 ; packs curl en 3 lots de 3 ; design poster reconduit : citation aérée + crédit anime-personnage, sans EN ni CTA ; QA 9/9 zéro régénération ; PUBLICATION EN 3 LOTS DE 3)
+
+**681. (P1 — L'ÉVEIL)** `SUPER SAIYAN` — transformation dorée cratères de Namek, éclairs et rochers en lévitation — « Je suis l'espoir de l'univers... je suis le Super Saiyan, Son Goku. » — DRAGON BALL Z — Son Goku
+
+**682. (P1 — L'ÉVEIL)** `ENCORE` — Eren cap vert, éclair doré fissurant le ciel de bataille derrière lui — « Je continuerai d'avancer. Encore, et encore. » — L'ATTAQUE DES TITANS — Eren Jäger
+
+**683. (P1 — L'ÉVEIL)** `1000-7` — Kaneki cheveux blancs kakugan rouge, masque en main, kagune cramoisi en fleur — « Que devient 1000 moins 7 ? » — TOKYO GHOUL — Ken Kaneki
+
+**684. (P2 — LES GRANDES PROMESSES)** `ROI DES PIRATES` — Luffy poing levé sur la proue du Merry à l'aube dorée — « Je deviendrai le roi des pirates ! » — ONE PIECE — Monkey D. Luffy
+
+**685. (P2 — LES GRANDES PROMESSES)** `HOKAGE` — Naruto de dos face aux visages sculptés du Mont Hokage au soleil levant — « Un jour, je serai Hokage. » — NARUTO — Naruto Uzumaki
+
+**686. (P2 — LES GRANDES PROMESSES)** `JAMAIS ABANDONNER` — Asta épée anti-magie sur l'épaule, grimoire trèfle noir ouvert — « Ma magie, c'est de ne jamais abandonner. » — BLACK CLOVER — Asta
+
+**687. (P3 — LA FIERTÉ DU GUERRIER)** `QUI A DÉCIDÉ QUE` — Escanor au zénith, Rhitta sur l'épaule, soleil flottant au-dessus — « Qui a décidé que ? » — THE SEVEN DEADLY SINS — Escanor
+
+**688. (P3 — LA FIERTÉ DU GUERRIER)** `COEUR BRÛLANT` — Rengoku garde deux mains, torrent de flammes dorées, train en ruines — « Mets ton cœur en brûlant. » — DEMON SLAYER — Kyojuro Rengoku
+
+**689. (P3 — LA FIERTÉ DU GUERRIER — FINALE)** `PRINCE` — Vegeta bras croisés, aura royale bleu-blanc, plateau dévasté — « Je suis le prince des Saiyans. » — DRAGON BALL Z — Vegeta

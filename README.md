@@ -720,3 +720,12 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 678 | Chefs de bande — Harlem's Paradise | Shades, Luke Cage (lot 2) |
 | 679 | Chefs de bande — Merci de m'avoir aimé | Ace, One Piece (lot 2) |
 | 680 | Chefs de bande — Le trésor | Gol D. Roger, One Piece finale (lot 2) |
+| 681 | Ascensions P1 — Super Saiyan | Goku, Dragon Ball Z (pub 1) |
+| 682 | Ascensions P1 — Encore | Eren, L'Attaque des Titans (pub 1) |
+| 683 | Ascensions P1 — 1000-7 | Kaneki, Tokyo Ghoul (pub 1) |
+| 684 | Ascensions P2 — Roi des pirates | Luffy, One Piece (pub 2) |
+| 685 | Ascensions P2 — Hokage | Naruto, Naruto (pub 2) |
+| 686 | Ascensions P2 — Jamais abandonner | Asta, Black Clover (pub 2) |
+| 687 | Ascensions P3 — Qui a décidé que | Escanor, Seven Deadly Sins (pub 3) |
+| 688 | Ascensions P3 — Coeur brûlant | Rengoku, Demon Slayer (pub 3) |
+| 689 | Ascensions P3 — Prince | Vegeta, Dragon Ball Z finale (pub 3) |
