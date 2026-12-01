@@ -218,6 +218,10 @@ def main():
         buf = np.zeros((H,W,4), np.uint8)
         buf[...,:3] = img; buf[...,3] = 255
         out.write(buf.tobytes())
+        if fr % 150 == 0:
+            import time as _t
+            sys.stderr.write("PROG fr=%d t=%.1f/%.1f %s\n" % (fr, t, start+dur, _t.strftime("%H:%M:%S")))
+            sys.stderr.flush()
     out.flush(); logf.close()
 
 if __name__ == "__main__": main()
