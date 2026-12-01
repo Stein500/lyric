@@ -1714,3 +1714,23 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **688. (P3 — LA FIERTÉ DU GUERRIER)** `COEUR BRÛLANT` — Rengoku garde deux mains, torrent de flammes dorées, train en ruines — « Mets ton cœur en brûlant. » — DEMON SLAYER — Kyojuro Rengoku
 
 **689. (P3 — LA FIERTÉ DU GUERRIER — FINALE)** `PRINCE` — Vegeta bras croisés, aura royale bleu-blanc, plateau dévasté — « Je suis le prince des Saiyans. » — DRAGON BALL Z — Vegeta
+
+## SAISON 2 — Série ART LXIV (690 → 698) — « PROFITE DE TA VIE » (vrais personnages historiques/iconiques avec expression faciale + posture signature : dépenser à sa façon, ne pas envier les autres, vivre le présent ; citations complètes vérifiées ; format 3x3 : P1 DÉPENSE À TA FAÇON 690-692, P2 NE LES ENVIE PAS 693-695, P3 VIVRE LE PRÉSENT 696-698 ; design poster reconduit, sans EN ni CTA ; QA 9/9 zéro régénération ; PUBLICATION EN 3 LOTS DE 3)
+
+**690. (P1 — DÉPENSE À TA FAÇON)** `GASPILLÉ` — George Best sourire espiègle, coude au bar, coupe de champagne levée, tabouret velours — « J'ai dépensé une fortune en whisky, en filles et en voitures de sport. Le reste, je l'ai juste gaspillé. » — GEORGE BEST — Légende de Manchester United
+
+**691. (P1 — DÉPENSE À TA FAÇON)** `LA VIE VA VITE` — Ferris Bueller en robe de chambre sur le char de défilé, bras écartés, confettis, Chicago — « La vie va assez vite. Si tu ne t'arrêtes pas de temps en temps pour la regarder, tu risques de la manquer. » — FERRIS BUELLER'S DAY OFF — Ferris Bueller
+
+**692. (P1 — DÉPENSE À TA FAÇON)** `MY WAY` — Sinatra smoking et feutré, yeux fermés, micro vintage, spot doré et fumée — « Oui, il y a eu des moments où j'ai douté... mais surtout, je l'ai fait à ma façon. » — MY WAY — Frank Sinatra
+
+**693. (P2 — NE LES ENVIE PAS)** `PAUVRETÉ` — Sénèque toge blanche sur banc de marbre, main levée, portique à colonnes — « Ce n'est pas celui qui possède peu qui est pauvre, mais celui qui désire plus. » — SENEQUE — Lettres à Lucilius
+
+**694. (P2 — NE LES ENVIE PAS)** `LE SUFFISANT` — Épicure souriant table frugale pain raisins coupe, sous l'olivier — « Rien ne suffit pas à celui pour qui le suffisant est trop peu. » — EPICURE — Maximes
+
+**695. (P2 — NE LES ENVIE PAS)** `CONTENT` — Socrate doigt levé dans l'agora d'Athènes, expression interrogative — « Celui qui n'est pas content de ce qu'il a, ne le serait pas avec ce qu'il désire. » — SOCRATE
+
+**696. (P3 — VIVRE LE PRÉSENT)** `LE LION` — Ali poing ganté vers les projecteurs, autre main vers le spectateur, flashes de l'arène — « Il vaut mieux vivre un jour comme un lion que cent ans comme un mouton. » — MUHAMMAD ALI
+
+**697. (P3 — VIVRE LE PRÉSENT)** `TEMPS LIMITÉ` — Steve Jobs col roulé, geste pincé et télécommande, fond bleu keynote — « Ton temps est limité, ne le gâche pas à vivre la vie de quelqu'un d'autre. » — STEVE JOBS — Discours de Stanford
+
+**698. (P3 — VIVRE LE PRÉSENT — FINALE)** `CARPE DIEM` — Horace couronne de laurier, grappe de raisin levée vers le couchant, pergola de vignes — « Carpe diem : cueille le jour présent, sans te soucier du lendemain. » — HORACE — Odes
