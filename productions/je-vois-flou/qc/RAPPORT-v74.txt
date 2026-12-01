@@ -1,0 +1,47 @@
+RAPPORT DE CONTROLES — v7.4 « Je vois flou / WTBW »
+====================================================
+Date de mesure : voir horodatage du commit.
+
+CLIP  video/Je-vois-flou-WTBW-v74-git.mp4
+  duree           00:03:11.35  (189.95 s = 184.95 audio + 5.00 carte finale)
+  frames          5741
+  video           h264 High, yuv420p, 1080x1920, 30 i/s, BT.709
+  audio           AAC LC 192 kb/s, 48000 Hz, stereo
+  faststart       OK (moov offset 36 < mdat)
+  loudness        I = -13.1 LUFS, LRA = 9.1 LU  (identique au maitre)
+  blackdetect     d=0.5 pix_th=0.10 : 0 declenchement
+  freezedetect    n=0.001 d=1.5     : 0 declenchement
+  carte finale    silence mesure mean/max = -91.0 dB (-ss 185)
+
+TEASER  video/Teaser-WTBW-10s.mp4
+  duree           00:00:10.00
+  frames          300  (conforme)
+  bornes source   25.60 -> 35.60 s (refrain 25.26-37.43, 12.17 s)
+  loudness        I = -11.6 LUFS
+  faststart       OK
+
+MP3  audio/Je-vois-flou-WTBW-v74-MASTER.mp3
+  duree           00:03:04.95
+    320 kb/s CBR, 48000 Hz, stereo
+  loudness        I = -13.1 LUFS  (contenu musical inchange)
+  tags            title/artist/album_artist/album/genre/date propres
+  tag 'suno'      ABSENT (recherche strings : aucune trace)
+  pochette        APIC 1080x1080
+
+PAROLES
+  largeur max mesuree   728 px  (limite 740)
+  vers hors zone        0
+  glyph overlap         0 (chaos borne, tracking 7 px)
+  encres mesurees       creme sur fond < 92 ; inversee sur fond > 150 ; doree entre
+  journal               qc/luminance-log.jsonl (frame, vers, luminance, encre)
+
+IMAGES
+  salve v7.5            10 demandees, 10 conformes
+  salve v7.4            10 demandees, 9 conformes, 1 rejetee (puis regeneree)
+  scenes utilisees      31 pour 46 vers
+
+NON VERIFIE
+  - la lecture audio n'a pas ete faite a l'oreille (pas de sortie son dans mon environnement) :
+    le calage repose sur les horodatages fournis et les creux d'energie mesures.
+  - les liens raw n'ont pas pu etre testes en HTTP depuis mon environnement
+    (raw.githubusercontent.com y est bloque) : seule l'existence et la taille via l'API sont verifiees.
