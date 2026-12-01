@@ -5,7 +5,7 @@
 aucun ancien prompt, fichier de production ou résultat antérieur n'est nécessaire pour le comprendre.
 Les chiffres sont des consignes ou des objectifs, **pas des mesures prétendument obtenues**.
 
-> **CE QUI CHANGE EN v7.4** (demandes explicites de l'artiste, prioritaires sur tout le reste)
+> **CE QUI CHANGE EN v7.5** (demandes explicites de l'artiste, prioritaires sur tout le reste)
 > 1. **Un seul teaser de 10 secondes** (300 frames), au lieu de deux de 15 s.
 > 2. **Écriture chaotique** : les paroles ne sont plus en police droite mais en geste manuscrit,
 >    avec rotation, échelle et décalage irréguliers par lettre.
@@ -182,7 +182,7 @@ Ces trois contrôles prennent 30 secondes et évitent de perdre 20 minutes de re
 - **Filet** : progression proportionnelle, dans une zone sûre, sans toucher texte ni sticker.
 - **Clochette** : courte, vectorielle, sans bruitage ; jamais sur une syllabe ou un visage.
 
-## 10 — UN SEUL TEASER DE 10 SECONDES (v7.4)
+## 10 — UN SEUL TEASER DE 10 SECONDES
 
 - **Une seule vidéo teaser, 10,00 s exactes = 300 frames**, 1080 × 1920, 30 i/s.
 - Utiliser un **extrait réel du maître** qui reprend le **refrain**. Identifier le refrain depuis les
