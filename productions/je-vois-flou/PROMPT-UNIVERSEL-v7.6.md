@@ -1,11 +1,11 @@
-# PROMPT UNIVERSEL DE PRODUCTION LYRICS — v7.5
+# PROMPT UNIVERSEL DE PRODUCTION LYRICS — v7.6
 ## « WTBW · VAGUES, ÉMOTION ET MOUVEMENT · CLIP, 1 TEASER, MP3 & COVERS »
 
 **Document autonome.** Ce prompt définit une méthode de création pour n'importe quelle chanson ;
 aucun ancien prompt, fichier de production ou résultat antérieur n'est nécessaire pour le comprendre.
 Les chiffres sont des consignes ou des objectifs, **pas des mesures prétendument obtenues**.
 
-> **CE QUI CHANGE EN v7.5** (demandes explicites de l'artiste, prioritaires sur tout le reste)
+> **CE QUI CHANGE EN v7.6** (demandes explicites de l'artiste, prioritaires sur tout le reste)
 > 1. **Un seul teaser de 10 secondes** (300 frames), au lieu de deux de 15 s.
 > 2. **Écriture chaotique** : les paroles ne sont plus en police droite mais en geste manuscrit,
 >    avec rotation, échelle et décalage irréguliers par lettre.
@@ -14,6 +14,10 @@ Les chiffres sont des consignes ou des objectifs, **pas des mesures prétendumen
 >    mesurée du fond, parce que les images générées gênent parfois la lecture.
 > 5. **Innovation obligatoire** : le créateur doit apporter au moins une innovation de son choix
 >    et **l'annoncer explicitement AVANT de générer**, en la consignant dans le dossier.
+> 6. **Covers 100 % IA, texte compris** : les propositions de covers — y compris la cover carrée
+>    du MP3 — doivent être générées par l'IA **dans leur totalité**, écritures incluses. L'IA se
+>    charge de peindre le titre, l'artiste et « WTBW » dans l'image. Composer le lettrage par-dessus
+>    une image générée ne compte **pas** comme une cover 100 % IA.
 
 ## 0 — DEUX QUESTIONS UNIQUEMENT AVANT DE GÉNÉRER
 
@@ -77,7 +81,7 @@ STYLE ET PALETTE         : …
 PERSONNAGE / ANCRE       : …
 REFRAIN                  : début et fin source ; identifié / provisoire
 TEASER (1 seul, 10,00 s) : [début, fin] source ; concept ; statut
-COUVERTURES              : nombre, concepts, statut
+COUVERTURES              : nombre, concepts, statut — 100 % IA texte compris (vérifié)
 DOSSIER                  : productions/<slug>/
 ```
 
@@ -174,6 +178,34 @@ Ces trois contrôles prennent 30 secondes et évitent de perdre 20 minutes de re
 - Grain et vignette facultatifs, jamais sur les mots. Relever les gels mesurés, sans prétendre
   « zéro gel » avant mesure.
 
+## 8bis — COUVERTURES 100 % IA (règle absolue)
+
+**Toute cover est générée entièrement par l'IA, écritures comprises.** Cela vaut pour les covers
+verticales **et** pour la cover carrée intégrée au MP3. Le lettrage fait partie de l'image générée,
+il n'est jamais ajouté après coup par un moteur de texte.
+
+**Ce qui est exigé :**
+- Le prompt de génération **demande explicitement le texte** : titre exact, artiste exact et
+  « WTBW », avec l'orthographe, les accents et la casse voulus.
+- Le texte doit être **lisible, correctement orthographié et bien placé** dans l'image produite.
+  Un mot déformé, une lettre inventée ou un accent manquant rend la cover **non conforme**.
+- Vérifier chaque cover **à 1:1**, zoom sur le lettrage : orthographe exacte du titre et de
+  l'artiste, aucune lettre parasite, aucun mot inventé, aucun filigrane non demandé.
+- Le visage reste dégagé, le texte ne le traverse pas.
+
+**Régénération obligatoire :** si le texte généré est faux, incomplet ou illisible, **régénérer
+l'image**. Ne pas « réparer » en collant un texte propre par-dessus : ce serait une cover mixte,
+donc non conforme à cette règle. Ne pas non plus rogner ou masquer la partie fautive.
+
+**Si l'outil de génération refuse ou échoue à écrire le texte** après plusieurs tentatives :
+le dire clairement, présenter la cover comme **non conforme** et ne jamais la déclarer 100 % IA.
+Une cover dont le lettrage a dû être ajouté après coup doit être **signalée comme telle** dans la
+fiche de livraison, sans quoi la déclaration IA est fausse.
+
+**Exception à ne pas confondre :** les paroles du clip restent, elles, ajoutées par le moteur de
+texte sur des fonds générés **sans aucun mot** (§7). La règle 100 % IA porte sur les **covers**,
+pas sur les paroles défilantes.
+
 ## 9 — INTRO, OUTRO ET HABILLAGE WTBW
 
 - **Intro** : entre 0 et le premier vers seulement ; titre et artiste exacts, ouverture élégante.
@@ -244,6 +276,8 @@ ordinaire sans le signaler ; au-delà des limites GitHub, utiliser une release o
    entre les covers, et le choix éventuel de l'artiste ou le choix provisoire du créateur.
    Fournir aussi la **cover carrée intégrée au MP3**.
 4. **Innovation** : rappeler laquelle a été annoncée et comment elle a été vérifiée.
+4bis. **Covers** : confirmer pour **chaque** cover, y compris la carrée du MP3, que le lettrage
+   est **généré par l'IA dans l'image** — ou déclarer explicitement qu'il a été ajouté après coup.
 5. **Déclaration IA** : visuels oui/non, provenance audio, traitements réellement effectués.
 6. **Contrôles et limites réels** : durées, images, audio, noir, gel, faststart, typographie, zones
    sûres ; distinguer **non mesuré / défaut / conforme**.
