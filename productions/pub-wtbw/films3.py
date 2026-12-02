@@ -117,6 +117,10 @@ def grade(im, design):
         a[..., 1] = np.clip(a[..., 1] * 1.04, 0, 1)
         a[..., 2] = np.clip(a[..., 2] * 0.90, 0, 1)
         a = np.clip(a, 0, 1) ** 0.95
+    elif design in ("petales", "aurore"):
+        import importlib
+        mb = importlib.import_module("marielle_birthday")
+        return mb.grade_petales(im) if design == "petales" else mb.grade_aurore(im)
     elif design == "fleur":
         a = a * 0.93 + 0.055
         a = (a - 0.5) * 1.07 + 0.5
@@ -144,6 +148,12 @@ def bake(im, design):
     elif design == "sourire":
         veil = np.clip((y - 0.30) / 0.70, 0, 1) ** 1.3 * 0.62
         base = np.array([0.09, 0.06, 0.04], np.float32)
+    elif design == "petales":
+        veil = np.clip((y - 0.22) / 0.78, 0, 1) ** 1.3 * 0.62
+        base = np.array([0.05, 0.03, 0.02], np.float32)
+    elif design == "aurore":
+        veil = np.clip((y - 0.30) / 0.70, 0, 1) ** 1.25 * 0.74
+        base = np.array([0.98, 0.96, 0.92], np.float32)
     elif design == "fleur":
         veil = np.clip((y - 0.26) / 0.74, 0, 1) ** 1.35 * 0.52
         base = np.array(VEIL, np.float32) / 255.0
@@ -153,7 +163,8 @@ def bake(im, design):
     a = np.asarray(im).astype(np.float32) / 255.0
     a = a * (1 - veil[..., None]) + base * veil[..., None]
     r = np.sqrt((x * 1.02) ** 2 + ((y - 0.46) * 1.28) ** 2)
-    vk = {"force": 0.55, "sourire": 0.55, "aube": 0.32, "fleur": 0.46}[design]
+    vk = {"force": 0.55, "sourire": 0.55, "aube": 0.32, "fleur": 0.46,
+          "petales": 0.58, "aurore": 0.30}[design]
     vig = np.clip((r - 0.62) / 0.95, 0, 1) ** 1.5 * vk
     a = a * (1 - vig[..., None])
     return Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
@@ -312,6 +323,11 @@ def text_scrim(bg, design):
         bot = np.clip((y - 0.90) / 0.10, 0, 1) * 0.72
         al = np.maximum(np.maximum(band, top), bot) * (0.34 + 0.52 * k)
         col = (12, 8, 4)
+    elif design in ("petales", "aurore"):
+        rise = np.clip((y - 0.20) / 0.26, 0, 1)
+        fall = np.clip((0.94 - y) / 0.20, 0, 1)
+        al = (rise * fall) ** 0.95 * (0.34 + 0.40 * k)
+        col = (10, 6, 4) if design == "petales" else (250, 246, 238)
     elif design == "fleur":
         rise = np.clip((y - 0.24) / 0.26, 0, 1)
         fall = np.clip((0.92 - y) / 0.20, 0, 1)

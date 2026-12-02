@@ -9,7 +9,7 @@ mkdir -p ~/storage/shared/DSKY-WTBW/{films,brand,brand-print,pochettes,affiches,
 cd ~/storage/shared/DSKY-WTBW
 ```
 
-## Films (9:16) (16)
+## Films (9:16) (18)
 
 ```bash
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
@@ -75,6 +75,18 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "films/FILM-MARIAGE-9x16.mp4" \
      https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-MARIAGE-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-MARIELLE-AURORE-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-MARIELLE-AURORE-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-MARIELLE-PETALES-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-MARIELLE-PETALES-9x16.mp4
 ```
 
 ```bash

@@ -215,6 +215,20 @@ Vivi oor, vivi oor.
 
 ---
 
+## FILM-MARIELLE-PETALES · anniversaire (27,6 s, or & chandelle)
+
+**Statut WhatsApp** : Joyeux anniversaire Marielle. 🕯️ 3 décembre.
+**TikTok** : Il y a des femmes qui n'ont pas besoin de bruit pour éclairer.
+**Reels** : Une année de plus, et toujours la même lumière. — DSKY WTBW
+
+## FILM-MARIELLE-AURORE · anniversaire (27,2 s, crème & terracotta)
+
+**Statut WhatsApp** : Bon anniversaire Marielle. 🌸 Que cette année te rende tout ce que tu offres.
+**TikTok** : Certaines personnes arrivent comme le matin.
+**Reels** : Aujourd'hui, c'est ton jour. — DSKY WTBW
+
+---
+
 ## Règles d'usage
 
 | Où | Quelle légende | Hashtags |
