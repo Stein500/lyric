@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Contrat des vers et plan de 30 scenes pour Peu me chaud."""
+"""Contrat des vers et plan des 17 scènes récupérées pour Peu me chaud."""
 import json, re
 from pathlib import Path
 
@@ -49,12 +49,14 @@ scenes = [
  ("Plan large final, personnage seul sous le ciel de l'aube, petite silhouette mais visage visible, espace calme"),
 ]
 
-# Affectation narrative : 50 vers sur 30 scenes, repetitions intentionnelles du refrain.
+# Affectation héritée réduite aux 17 scènes récupérées ; répétitions intentionnelles.
 mapping = [
  0,1,2,3,4,5,6,7, 8,9,10,11,12,13,14,15,16,17,18,19,
  22,23,24,25,8,12,13,14,15,16,17,18,19,20,21,2,3,4,5,22,
  23,24,25,22,23,24,27,26,28,29,
 ]
+mapping = [scene % 17 for scene in mapping]
+scenes = scenes[:17]
 assert len(mapping) == len(raw), (len(mapping), len(raw))
 
 verses=[]
@@ -78,7 +80,7 @@ for i,(v,sc) in enumerate(zip(raw,mapping)):
     "titre": "Peu me chaud", "artiste": "Dsky", "signature_affichee": "WTBW",
     "audio_maitre": "master-source.mp3", "duree_source_indiquee": 144.0,
     "calage": "provisoire — bornes de fin non vérifiées à l'écoute",
-    "nombre_images_demande": 30, "ancre": "fonds/scene-00.png",
+    "nombre_images_demande": 25, "nombre_images_disponibles": 17, "ancre": "fonds/scene-00.png",
     "innovation": "Encre Contraste Vérifiée",
     "vers": verses
 }, ensure_ascii=False, indent=2), encoding="utf-8")
