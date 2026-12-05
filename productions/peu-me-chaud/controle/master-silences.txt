@@ -1,0 +1,2 @@
+[Parsed_silencedetect_0 @ 0x7f7824001c00] silence_start: 143.999875
+[Parsed_silencedetect_0 @ 0x7f7824001c00] silence_end: 144.8 | silence_duration: 0.800125

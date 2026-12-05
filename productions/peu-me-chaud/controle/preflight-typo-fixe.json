@@ -1,0 +1,750 @@
+{
+  "statut": "partiel ; animation et fonds manquants non contrôlés",
+  "vers": [
+    {
+      "vers": 0,
+      "texte": "WTBW",
+      "taille": 66,
+      "largeurs_px": [
+        178
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 36.8,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 1,
+      "texte": "Personne... y'a personne...",
+      "taille": 66,
+      "largeurs_px": [
+        732
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 49.25,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 2,
+      "texte": "Mais bon...",
+      "taille": 66,
+      "largeurs_px": [
+        303
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 31.44,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 3,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        654,
+        169
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 39.68,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 4,
+      "texte": "J'suis seul mais peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        704,
+        171
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 65.16,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 5,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        663,
+        180
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 68.53,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 6,
+      "texte": "J'pleure plus, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        634,
+        171
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 33.26,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 7,
+      "texte": "WTBW",
+      "taille": 66,
+      "largeurs_px": [
+        177
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 46.04,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 8,
+      "texte": "Trois heures du mat', j'parle à mon ombre",
+      "taille": 66,
+      "largeurs_px": [
+        629,
+        590
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 32.07,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 9,
+      "texte": "Elle répond pas, elle connaît mes décombres",
+      "taille": 66,
+      "largeurs_px": [
+        600,
+        699
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 36.1,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 10,
+      "texte": "J'ai bloqué tout le monde, j'ai coupé les ponts",
+      "taille": 66,
+      "largeurs_px": [
+        532,
+        631,
+        167
+      ],
+      "nombre_lignes": 3,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 35.98,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 11,
+      "texte": "Paraît que j'suis fort, paraît que j'suis bon",
+      "taille": 66,
+      "largeurs_px": [
+        656,
+        627
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 37.12,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 12,
+      "texte": "Mais la nuit quand j'suis seul, j'entends les échos",
+      "taille": 66,
+      "largeurs_px": [
+        557,
+        737,
+        163
+      ],
+      "nombre_lignes": 3,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 59.98,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 13,
+      "texte": "Des gens qui m'ont dit \"t'es rien, t'es zéro\"",
+      "taille": 66,
+      "largeurs_px": [
+        661,
+        577
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 57.58,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 14,
+      "texte": "Alors j'ai mis l'armure, j'ai mis le béton",
+      "taille": 66,
+      "largeurs_px": [
+        672,
+        493
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 91.96,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 15,
+      "texte": "Maintenant peu me chaud, j'avance sans raison",
+      "taille": 66,
+      "largeurs_px": [
+        576,
+        606,
+        176
+      ],
+      "nombre_lignes": 3,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 34.37,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 16,
+      "texte": "Tu dis qu'tu t'en fous",
+      "taille": 66,
+      "largeurs_px": [
+        639
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 62.05,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 17,
+      "texte": "Mais j'te vois trembler",
+      "taille": 66,
+      "largeurs_px": [
+        686
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 18,
+      "texte": "Tu dis qu'tu tiens debout",
+      "taille": 66,
+      "largeurs_px": [
+        529,
+        201
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 19,
+      "texte": "Mais t'es en train d'pleurer",
+      "taille": 66,
+      "largeurs_px": [
+        523,
+        251
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 20,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        660,
+        173
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 21,
+      "texte": "J'suis seul mais peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        706,
+        173
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 22,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        651,
+        173
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 23,
+      "texte": "J'pleure plus, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        622,
+        171
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 24,
+      "texte": "WTBW",
+      "taille": 66,
+      "largeurs_px": [
+        176
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 35.26,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 25,
+      "texte": "J'ai appris à sourire quand j'avais mal",
+      "taille": 66,
+      "largeurs_px": [
+        591,
+        515
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 47.58,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 26,
+      "texte": "À dire \"ça va\" quand c'était fatal",
+      "taille": 66,
+      "largeurs_px": [
+        584,
+        355
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 59.29,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 27,
+      "texte": "J'ai appris à danser sur mes ruines",
+      "taille": 66,
+      "largeurs_px": [
+        709,
+        320
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 96.59,
+      "encre_frame_fixe": "or"
+    },
+    {
+      "vers": 28,
+      "texte": "À faire semblant que tout va bien",
+      "taille": 66,
+      "largeurs_px": [
+        621,
+        362
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 36.7,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 29,
+      "texte": "Mais y'a des soirs où le masque se fissure",
+      "taille": 66,
+      "largeurs_px": [
+        685,
+        532
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 64.24,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 30,
+      "texte": "Où la solitude devient une armure",
+      "taille": 66,
+      "largeurs_px": [
+        646,
+        330
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 31,
+      "texte": "J'crie pas, j'pleure pas, j'attends",
+      "taille": 66,
+      "largeurs_px": [
+        693,
+        277
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 32,
+      "texte": "Peu me chaud... mais j'attends quand même",
+      "taille": 66,
+      "largeurs_px": [
+        603,
+        665
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 33,
+      "texte": "Tu crois que j'suis fort ?",
+      "taille": 66,
+      "largeurs_px": [
+        700,
+        29
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 34,
+      "texte": "Non... j'suis juste fatigué d'avoir mal.",
+      "taille": 66,
+      "largeurs_px": [
+        528,
+        575
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 35,
+      "texte": "Tu crois que j'm'en fous ?",
+      "taille": 66,
+      "largeurs_px": [
+        717,
+        29
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 37.43,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 36,
+      "texte": "Non... j'fais semblant, c'est tout.",
+      "taille": 66,
+      "largeurs_px": [
+        643,
+        295
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 35.38,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 37,
+      "texte": "Mais bon...",
+      "taille": 66,
+      "largeurs_px": [
+        306
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 31.85,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 38,
+      "texte": "Peu me chaud.",
+      "taille": 66,
+      "largeurs_px": [
+        423
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": true,
+      "controle_animation": "non effectué",
+      "luminance_frame_fixe": 65.81,
+      "encre_frame_fixe": "crème"
+    },
+    {
+      "vers": 39,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        668,
+        172
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 40,
+      "texte": "J'suis seul mais peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        702,
+        170
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 41,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        658,
+        174
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 42,
+      "texte": "J'pleure plus, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        635,
+        179
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 43,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        664,
+        175
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 44,
+      "texte": "J'suis seul mais peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        718,
+        177
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 45,
+      "texte": "Peu me chaud, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        660,
+        170
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 46,
+      "texte": "J'pleure plus, peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        629,
+        171
+      ],
+      "nombre_lignes": 2,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 47,
+      "texte": "WTBW",
+      "taille": 66,
+      "largeurs_px": [
+        177
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 48,
+      "texte": "WTBW",
+      "taille": 66,
+      "largeurs_px": [
+        180
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    },
+    {
+      "vers": 49,
+      "texte": "Peu me chaud",
+      "taille": 66,
+      "largeurs_px": [
+        404
+      ],
+      "nombre_lignes": 1,
+      "collision_encre_detectee": false,
+      "position": "frame fixe expérimentale",
+      "image_disponible": false,
+      "controle_animation": "non effectué"
+    }
+  ]
+}

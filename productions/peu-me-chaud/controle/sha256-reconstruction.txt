@@ -1,0 +1,5 @@
+ebc600b9ec3695f56b8491dbd4e458e12943e56ae4a0d50a7c252fc3efdbfdff  productions/peu-me-chaud/livrables/Peu-me-chaud-Dsky.mp3
+a9048a3bb3a148ee3ffdf9264bb8347b6ef8c178b0aa0e96db2a543eaab93f7b  productions/peu-me-chaud/livrables/Peu-me-chaud-clip.mp4
+79af5708f67b0d0251f7a24013ae0e9ffe240b75d6b4e7ecbed169893870d9ae  productions/peu-me-chaud/livrables/Peu-me-chaud-teaser.mp4
+b63471c564f3b4fdee6b3e0f1d75c02e220e06333a747476f20c829c975234c0  productions/peu-me-chaud/covers/cover-carree.png
+36ac6f4b338d1cc4d1289ee2f0e0cca2d92a30c18fd2fb2fa2008abe3aaead6b  productions/peu-me-chaud/covers/cover-verticale.png
