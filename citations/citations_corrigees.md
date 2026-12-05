@@ -1734,3 +1734,23 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **697. (P3 — VIVRE LE PRÉSENT)** `TEMPS LIMITÉ` — Steve Jobs col roulé, geste pincé et télécommande, fond bleu keynote — « Ton temps est limité, ne le gâche pas à vivre la vie de quelqu'un d'autre. » — STEVE JOBS — Discours de Stanford
 
 **698. (P3 — VIVRE LE PRÉSENT — FINALE)** `CARPE DIEM` — Horace couronne de laurier, grappe de raisin levée vers le couchant, pergola de vignes — « Carpe diem : cueille le jour présent, sans te soucier du lendemain. » — HORACE — Odes
+
+## SAISON 2 — Série ART LXV (699 → 707) — « LA MAÎTRISE DE SOI » (Raymond Reddington, La Liste Noire : citations complètes EN vérifiées traduites fidèlement en FR — pas de doublage FR officiel ; format 3x3 : P1 LE CALME 699-701, P2 LA SAGESSE DU CONTRÔLE 702-704, P3 APPRENDRE ET AVANCER 705-707 ; design poster reconduit, sans EN ni CTA ; 702 régénérée 1x après refus filtre, QA 9/9 ; PUBLICATION EN 3 LOTS DE 3)
+
+**699. (P1 — LE CALME)** `ENNEMI INTÉRIEUR` — Reddington assis sous l'ampoule de la salle d'interrogatoire, mains jointes sur la table, sourire calme — « Le plus grand ennemi d'un homme, ce sont les forces sombres qui sommeillent en lui. » — LA LISTE NOIRE — Raymond Reddington
+
+**700. (P1 — LE CALME)** `LA MALADIE` — Reddington debout geste patient main levée, silhouette de Berlin en contre-jour, fumée de cigare, whisky sur la table — « La vengeance n'est pas une passion. C'est une maladie qui dévore l'esprit et empoisonne l'âme. » — LA LISTE NOIRE — Raymond Reddington
+
+**701. (P1 — LE CALME)** `LE SENS PRÉCIEUX` — Reddington fedora et manteau sous la pluie nocturne, parapluie à la main, lampadaire et skyline — « J'ai toujours trouvé que la peur était mon sens le plus précieux. » — LA LISTE NOIRE — Raymond Reddington
+
+**702. (P2 — LA SAGESSE DU CONTRÔLE)** `LA VOIE DÉSIGNÉE` — Reddington au fauteuil de cuir dans son bureau feutré, livre ouvert sur les genoux, verre de bourbon — « La sagesse, c'est apprendre les limites de sa voie désignée. » — LA LISTE NOIRE — Raymond Reddington
+
+**703. (P2 — LA SAGESSE DU CONTRÔLE)** `CONNAÎTRE SES LIMITES` — Reddington jambes croisées sur un rooftop au crépuscule, cigare à la main, verre posé, skyline — « L'une des clés de mon succès est une compréhension claire de mes propres limites. » — LA LISTE NOIRE — Raymond Reddington
+
+**704. (P2 — LA SAGESSE DU CONTRÔLE)** `SE RETENIR` — Reddington à la table de dîner aux chandeliers, geste stop paume ouverte, convives estompés — « Diriger, ce n'est pas montrer sa force : c'est savoir quand se retenir. » — LA LISTE NOIRE — Raymond Reddington
+
+**705. (P3 — APPRENDRE ET AVANCER)** `LES CAUCHEMARS` — Reddington au diner nocturne sous la pluie, café fumant tenu à deux mains — « Il y aura des cauchemars. Ce sera la première chose à laquelle vous penserez... jusqu'au jour où ce sera la deuxième. » — LA LISTE NOIRE — Raymond Reddington
+
+**706. (P3 — APPRENDRE ET AVANCER)** `VIVRE AVEC` — Reddington de dos sur le ponton à l'aube, manteau au vent, soleil levant sur la mer, phare — « Rien ne peut effacer la douleur. Mais un jour, on finit par vivre avec. » — LA LISTE NOIRE — Raymond Reddington
+
+**707. (P3 — APPRENDRE ET AVANCER — FINALE)** `SES CHOIX` — Reddington au balcon au sunset, verre de whisky levé en toast, baie illuminée — « Il faut faire ses choix dans la vie... et être heureux avec eux. » — LA LISTE NOIRE — Raymond Reddington
