@@ -1,0 +1,266 @@
+{
+  "style": "personnage anime premium, fidele aux references, expressions adaptees",
+  "ancre": 0,
+  "images": [
+    {
+      "scene": 0,
+      "fichier": "fonds/scene-00.png",
+      "description": "Chambre nocturne, veilleuse chaude, personnage assis au bord du lit, regard camera, calme melancolique",
+      "vers": [
+        0
+      ]
+    },
+    {
+      "scene": 1,
+      "fichier": "fonds/scene-01.png",
+      "description": "Meme chambre, gros plan serre, visage fatigue mais digne, lumiere ambre douce",
+      "vers": [
+        1
+      ]
+    },
+    {
+      "scene": 2,
+      "fichier": "fonds/scene-02.png",
+      "description": "Couloir sombre d'appartement, personnage adosse au mur, solitude, lumiere bleue et ambre",
+      "vers": [
+        2,
+        35
+      ]
+    },
+    {
+      "scene": 3,
+      "fichier": "fonds/scene-03.png",
+      "description": "Toit de ville africaine la nuit, personnage debout de trois quarts, vent leger, expression retenue",
+      "vers": [
+        3,
+        36
+      ]
+    },
+    {
+      "scene": 4,
+      "fichier": "fonds/scene-04.png",
+      "description": "Rue nocturne apres la pluie, reflets dores, personnage qui marche lentement, visage visible",
+      "vers": [
+        4,
+        37
+      ]
+    },
+    {
+      "scene": 5,
+      "fichier": "fonds/scene-05.png",
+      "description": "Chambre avant l'aube, miroir sans reflet lisible, personnage de profil, masque emotionnel",
+      "vers": [
+        5,
+        38
+      ]
+    },
+    {
+      "scene": 6,
+      "fichier": "fonds/scene-06.png",
+      "description": "Gros plan visage, larme retenue, eclairage chaude lateral, fond sombre",
+      "vers": [
+        6
+      ]
+    },
+    {
+      "scene": 7,
+      "fichier": "fonds/scene-07.png",
+      "description": "Personnage pres d'une fenetre, pluie fine, lumiere neon douce, regard perdu",
+      "vers": [
+        7
+      ]
+    },
+    {
+      "scene": 8,
+      "fichier": "fonds/scene-08.png",
+      "description": "Salle de bain sombre, personnage devant le miroir, visage fatigue, lumiere blanche attenuee",
+      "vers": [
+        8,
+        24
+      ]
+    },
+    {
+      "scene": 9,
+      "fichier": "fonds/scene-09.png",
+      "description": "Cuisine nocturne, personnage assis seul a une table, lumiere suspendue chaude",
+      "vers": [
+        9
+      ]
+    },
+    {
+      "scene": 10,
+      "fichier": "fonds/scene-10.png",
+      "description": "Ruelle urbaine nocturne, personnage immobile, silhouettes floues tres loin, visage clair",
+      "vers": [
+        10
+      ]
+    },
+    {
+      "scene": 11,
+      "fichier": "fonds/scene-11.png",
+      "description": "Toit au petit matin, personnage assis, ciel bleu profond et premier liseré dore",
+      "vers": [
+        11
+      ]
+    },
+    {
+      "scene": 12,
+      "fichier": "fonds/scene-12.png",
+      "description": "Chambre, personnage qui esquisse un sourire malgre la tristesse, lumiere douce",
+      "vers": [
+        12,
+        25
+      ]
+    },
+    {
+      "scene": 13,
+      "fichier": "fonds/scene-13.png",
+      "description": "Piste de danse vide, personnage au centre, geste de danse retenu, projecteurs ambres",
+      "vers": [
+        13,
+        26
+      ]
+    },
+    {
+      "scene": 14,
+      "fichier": "fonds/scene-14.png",
+      "description": "Ruines poetiques d'une ancienne cour, personnage debout, poussiere doree, dignite",
+      "vers": [
+        14,
+        27
+      ]
+    },
+    {
+      "scene": 15,
+      "fichier": "fonds/scene-15.png",
+      "description": "Gros plan visage avec fine fissure de lumiere sur le cote, metaphore du masque, sans masque reel",
+      "vers": [
+        15,
+        28
+      ]
+    },
+    {
+      "scene": 16,
+      "fichier": "fonds/scene-16.png",
+      "description": "Armure symbolique d'ombre derriere le personnage, sans texte, visage humain visible",
+      "vers": [
+        16,
+        29
+      ]
+    },
+    {
+      "scene": 17,
+      "fichier": "fonds/scene-17.png",
+      "description": "Personnage sous un porche, pluie, attente silencieuse, lumiere chaude",
+      "vers": [
+        17,
+        30
+      ]
+    },
+    {
+      "scene": 18,
+      "fichier": "fonds/scene-18.png",
+      "description": "Face camera, expression interrogeante, fond nuit urbaine flou, gros plan",
+      "vers": [
+        18,
+        31
+      ]
+    },
+    {
+      "scene": 19,
+      "fichier": "fonds/scene-19.png",
+      "description": "Visage epuise, regard direct, lumiere rasante, emotion sincere",
+      "vers": [
+        19,
+        32
+      ]
+    },
+    {
+      "scene": 20,
+      "fichier": "fonds/scene-20.png",
+      "description": "Profil dans l'obscurite, un seul contour dore, retenue",
+      "vers": [
+        33
+      ]
+    },
+    {
+      "scene": 21,
+      "fichier": "fonds/scene-21.png",
+      "description": "Personnage qui hausse doucement les epaules, petit sourire triste, chambre",
+      "vers": [
+        34
+      ]
+    },
+    {
+      "scene": 22,
+      "fichier": "fonds/scene-22.png",
+      "description": "Retour au refrain, personnage de face, energie un peu plus forte, poing pres du coeur",
+      "vers": [
+        20,
+        39,
+        43
+      ]
+    },
+    {
+      "scene": 23,
+      "fichier": "fonds/scene-23.png",
+      "description": "Meme energie, plan rapproche, regard camera, lumiere chaude",
+      "vers": [
+        21,
+        40,
+        44
+      ]
+    },
+    {
+      "scene": 24,
+      "fichier": "fonds/scene-24.png",
+      "description": "Personnage qui essuie discretement une larme, sourire fragile",
+      "vers": [
+        22,
+        41,
+        45
+      ]
+    },
+    {
+      "scene": 25,
+      "fichier": "fonds/scene-25.png",
+      "description": "Personnage debout dans la lumiere d'une porte ouverte, solitude apaisee",
+      "vers": [
+        23,
+        42
+      ]
+    },
+    {
+      "scene": 26,
+      "fichier": "fonds/scene-26.png",
+      "description": "Marche dans la ville a l'aube, pas plus assurés, expression apaisee",
+      "vers": [
+        47
+      ]
+    },
+    {
+      "scene": 27,
+      "fichier": "fonds/scene-27.png",
+      "description": "Toit au lever du soleil, personnage de dos legerement tourne, visage de trois quarts visible",
+      "vers": [
+        46
+      ]
+    },
+    {
+      "scene": 28,
+      "fichier": "fonds/scene-28.png",
+      "description": "Portrait final serre, regard camera, lumiere doree, espoir discret",
+      "vers": [
+        48
+      ]
+    },
+    {
+      "scene": 29,
+      "fichier": "fonds/scene-29.png",
+      "description": "Plan large final, personnage seul sous le ciel de l'aube, petite silhouette mais visage visible, espace calme",
+      "vers": [
+        49
+      ]
+    }
+  ]
+}
