@@ -246,6 +246,17 @@ Entre Tes mains, je remets tout.
 
 ---
 
+## QUATRE FILMS, QUATRE FORMATS (paroles animées)
+
+**A · ENTRE TES MAINS (carré)** — Merci pour la grâce de ce jour. 🙏
+**B · DÈS LE DÉBUT (4:5)** — Dès le début, Tu étais là.
+**C · CALM IN OFF DOWN (9:16)** — Every war I ever fought, I fought it deep in the quiet.
+**D · GBÈTCHÉ VIVI (16:9)** — Gbètché vivi, je marche sans chaîne.
+
+**Hashtags** `#dskywtbw #paroles #prière #benin #cotonou`
+
+---
+
 ## Règles d'usage
 
 | Où | Quelle légende | Hashtags |

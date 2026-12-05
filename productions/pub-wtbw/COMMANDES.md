@@ -9,7 +9,7 @@ mkdir -p ~/storage/shared/DSKY-WTBW/{films,brand,brand-print,pochettes,affiches,
 cd ~/storage/shared/DSKY-WTBW
 ```
 
-## Films (9:16) (19)
+## Films (9:16) (23)
 
 ```bash
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
@@ -93,6 +93,30 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "films/FILM-MEMOIRE-9x16.mp4" \
      https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-MEMOIRE-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-PRIERE-A-1x1.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-A-1x1.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-PRIERE-B-4x5.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-B-4x5.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-PRIERE-C-9x16.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-C-9x16.mp4
+```
+
+```bash
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "films/FILM-PRIERE-D-16x9.mp4" \
+     https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-D-16x9.mp4
 ```
 
 ```bash

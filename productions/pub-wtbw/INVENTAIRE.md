@@ -15,6 +15,10 @@ Tout ce qui existe, où c'est, et à quoi ça sert. Dernière mise à jour : apr
 | `FILM-ANNIVERSAIRE-9x16.mp4` | 16,00 s | 1080×1920 | série laiton : bougies, enfants, salle, tous les âges, promesse |
 | `FILM-EDUCATION-9x16.mp4` | 20,00 s | 1080×1920 | série laiton : atelier, écriture, chaîne écriture→master, transmission, 4 métiers, CTA |
 | `FILM-FORCE-9x16.mp4` | 30,88 s | 1080×1920 | **noir & blanc** : « Je me relève toujours », 6 cartes, typo ancrée à gauche, signature DSKY WTBW sur chaque plan |
+| `FILM-PRIERE-A-1x1.mp4` | 45,5 s | 1080×1080 | **carré** · « Entre Tes mains » · la ligne entière monte puis s'efface |
+| `FILM-PRIERE-B-4x5.mp4` | 25,6 s | 1080×1350 | **4:5** · « Dès le début » · lettre par lettre |
+| `FILM-PRIERE-C-9x16.mp4` | 32,5 s | 1080×1920 | **9:16** · « Calm in off down » · mot par mot, étalonnage acier |
+| `FILM-PRIERE-D-16x9.mp4` | 35,3 s | 1920×1080 | **16:9** · « Gbètché vivi » · glissement horizontal, couleur chaude |
 | `FILM-PRIERE-ENTRE-TES-MAINS-9x16.mp4` | 98,90 s | 1080×1920 | **prière animée** : « Entre Tes mains » en entier, paroles mot à mot, 5 plans (bougies, vitrail, chapelet, fenêtre, aube) |
 | `FILM-MARIELLE-PETALES-9x16.mp4` | 27,60 s | 1080×1920 | **or & chandelle** : anniversaire de Marielle, 7 cartes, « Calm in off down », DSKY WTBW en bas de chaque plan |
 | `FILM-FLEUR-ROSE-9x16.mp4` | 30,35 s | 1080×1920 | **fleurs** rose poudré : « Tu es trop belle » — pivoines, pétales, bougainvillier |
@@ -72,6 +76,7 @@ Plans de contrôle : `PLANCHE-10.jpg` (universel, pochettes), `PLANCHE-10-FEED.j
 | `build_bed.py --education` | `cache/bed_education.m4a` (20,1 s) |
 | `film_service.py education` | `FILM-EDUCATION-9x16.mp4` (20 s) |
 | `films3.py` | `FILM-FORCE` / `FILM-SOURIRE` / `FILM-AUBE` — une chanson chacun, trois directions artistiques |
+| `priere4.py` | les 4 films ci-dessus : 4 formats, 4 mouvements |
 | `priere.py` | `FILM-PRIERE-ENTRE-TES-MAINS` — paroles animées mot à mot |
 | `marielle_birthday.py` | `FILM-MARIELLE-PETALES` / `AURORE` + 4 couvertures |
 | `films4.py` | `FILM-FLEUR-ROSE` / `LILAS` / `IVOIRE` / `BORDEAUX` — série fleurs, une chanson chacun |

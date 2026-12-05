@@ -30,7 +30,7 @@ bash get.sh
 cd ~/storage/shared/DSKY-WTBW && mkdir -p films brand pochettes affiches visuels variations
 ```
 
-### Films (9:16) — 19 fichiers
+### Films (9:16) — 23 fichiers
 
 ```bash
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
@@ -75,6 +75,18 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-MEMOIRE-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-MEMOIRE-9x16.mp4    # 7.2 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-PRIERE-A-1x1.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-A-1x1.mp4    # 5.4 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-PRIERE-B-4x5.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-B-4x5.mp4    # 4.1 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-PRIERE-C-9x16.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-C-9x16.mp4    # 5.1 Mo
+curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
+     --speed-limit 1024 --speed-time 30 -o "FILM-PRIERE-D-16x9.mp4" \
+  https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-D-16x9.mp4    # 6.4 Mo
 curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
      --speed-limit 1024 --speed-time 30 -o "FILM-PRIERE-ENTRE-TES-MAINS-9x16.mp4" \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/FILM-PRIERE-ENTRE-TES-MAINS-9x16.mp4    # 9.0 Mo
@@ -487,7 +499,7 @@ curl -L -C - --retry 10 --retry-all-errors --retry-delay 3 \
   https://raw.githubusercontent.com/Stein500/lyric/arena/9a0dd1bb-lyric/productions/pub-wtbw/livrables/variations/VAR-10-ANNONCE.jpg    # 195 ko
 ```
 
-Total des fichiers ci-dessus : **174.1 Mo**.
+Total des fichiers ci-dessus : **195.1 Mo**.
 
 ## 3. Vérifier après téléchargement
 
