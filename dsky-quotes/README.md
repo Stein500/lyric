@@ -738,3 +738,12 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 696 | Profite — Le lion | Muhammad Ali (pub 3) |
 | 697 | Profite — Temps limité | Steve Jobs (pub 3) |
 | 698 | Profite — Carpe diem | Horace finale (pub 3) |
+| 699 | Maîtrise — Ennemi intérieur | Raymond Reddington (pub 1) |
+| 700 | Maîtrise — Vengeance maladie | Raymond Reddington (pub 1) |
+| 701 | Maîtrise — Peur précieuse | Raymond Reddington (pub 1) |
+| 702 | Maîtrise — Limites de la voie | Raymond Reddington (pub 2) |
+| 703 | Maîtrise — Connaître ses limites | Raymond Reddington (pub 2) |
+| 704 | Maîtrise — Savoir se retenir | Raymond Reddington (pub 2) |
+| 705 | Maîtrise — Les cauchemars | Raymond Reddington (pub 3) |
+| 706 | Maîtrise — Vivre avec la douleur | Raymond Reddington (pub 3) |
+| 707 | Maîtrise — Assumer ses choix finale | Raymond Reddington (pub 3) |
