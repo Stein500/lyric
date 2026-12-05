@@ -27,7 +27,7 @@ def normal_bg(scene):
     p=TMP/f'fond-{scene:02d}.jpg'
     if not p.exists():
         im=Image.open(R/f'fonds/scene-{scene:02d}.png').convert('RGB')
-        ImageOps.fit(im,(1104,1944),method=Image.Resampling.LANCZOS).save(p,quality=94,subsampling=0)
+        ImageOps.fit(im,(1200,2040),method=Image.Resampling.LANCZOS).save(p,quality=94,subsampling=0)
     return p
 
 def make_ui(scene,n,phase):
@@ -49,7 +49,7 @@ def card(title):
 def render_intro_or_outro(path,frames,name):
     target=TMP/f'{name}.mp4'
     run([FF,'-hide_banner','-loglevel','error','-y','-loop','1','-framerate','30','-i',path,
-         '-frames:v',str(frames),'-vf','format=yuv420p,setsar=1','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2',target])
+         '-frames:v',str(frames),'-vf','scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2','-color_range','tv','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',target])
     return target
 
 def sprite_and_measure(v,bg):
@@ -63,13 +63,13 @@ def sprite_and_measure(v,bg):
     means=[]
     for frame in range(32):
         t=frame/30
-        # Same drift as the filter: offset starts at 12, then oscillates +/- 8.
-        bx=round(12+8*math.sin(t*.5));by=round(12+8*math.sin(t*.7))
+        # Same drift as the filter: offset starts at 60, then oscillates +/- 40.
+        bx=round(60+40*math.sin(t*.5));by=round(60+40*math.sin(t*.7))
         lum_sum=0; cnt=0
         for j,(mask,x,y) in enumerate(glyphs):
             yy=y+offsets[j]+round(amp*math.sin(2*math.pi*frame/32+j*.43))
             a=np.asarray(mask)>128
-            patch=rgb[yy+by:yy+by+mask.height,x+bx:x+bx+mask.width]
+            patch=rgb[yy+100+by:yy+100+by+mask.height,x+bx:x+bx+mask.width]
             px=patch[a].astype(np.float32)
             lum_sum+=float((px[:,0]*.2126+px[:,1]*.7152+px[:,2]*.0722).sum());cnt+=len(px)
         means.append(lum_sum/max(cnt,1))
@@ -100,18 +100,18 @@ def render_verse(v,start,end,record):
     ui0=TMP/f'badge0.png';ui1=TMP/f'badge1.png'
     if not ui0.exists():make_ui(0,0,0).save(ui0);make_ui(0,0,1).save(ui1)
     dur=n/30
-    endfade=max(0,dur-.13)
+    endfade=max(0,min(dur,5.0)-.13)
     p=TMP/f'part-{v["i"]:02d}.mp4'
-    f=("[0:v]crop=1080:1920:x='12+8*sin(t*0.5)':y='12+8*sin(t*0.7)',setsar=1[bg];"
+    f=("[0:v]crop=1080:1920:x='60+40*sin(t*0.5)':y='60+40*sin(t*0.7)',setsar=1[bg];"
        f"[1:v]format=rgba,fade=t=in:st=0:d=0.13:alpha=1,fade=t=out:st={endfade:.6f}:d=0.13:alpha=1[txt];"
-       "[bg][txt]overlay=140:810:shortest=1[v0];"
+       "[bg][txt]overlay=140:910:shortest=1[v0];"
        "[v0][2:v]overlay=0:0:shortest=1:enable='lt(mod(t,6),3)'[v1];"
        "[v1][3:v]overlay=0:0:shortest=1:enable='gte(mod(t,6),3)'[v2];"
-       f"[v2]drawbox=x=170:y=1492:w={max(1,round(740*(start/30)/144.8))}:h=4:color=0xf3c581@0.9:t=fill,format=yuv420p[v]")
+       f"[v2]drawbox=x=170:y=1492:w={max(1,round(740*(start/30)/144.8))}:h=4:color=0xf3c581@0.9:t=fill,scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p[v]")
     run([FF,'-hide_banner','-loglevel','error','-y','-loop','1','-framerate','30','-i',bg,
          '-stream_loop','-1','-framerate','30','-i',sprites/'%02d.png',
          '-loop','1','-framerate','30','-i',ui0,'-loop','1','-framerate','30','-i',ui1,
-         '-filter_complex',f,'-map','[v]','-frames:v',str(n),'-an','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2',p])
+         '-filter_complex',f,'-map','[v]','-frames:v',str(n),'-an','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2','-color_range','tv','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',p])
     shutil.rmtree(sprites)
     print(f"{v['i']+1}/50, scène {scene:02d}, {n} images",flush=True)
     return p
@@ -130,14 +130,14 @@ def main():
     # One musical master, padded with 5s of silence for the end card; no processing except AAC.
     clip=OUT/'Peu-me-chaud-clip.mp4'
     run([FF,'-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',lst,'-i',R/'master-source.mp3',
-         '-filter_complex','[1:a]aresample=48000,apad=pad_dur=5,atrim=duration=149.8,asetpts=PTS-STARTPTS[a]',
-         '-map','0:v:0','-map','[a]','-c:v','copy','-c:a','aac','-b:a','256k',
-         '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-movflags','+faststart',clip])
+         '-filter_complex','[0:v]setpts=N/(30*TB),fps=30,format=yuv420p,setsar=1[v];[1:a]aresample=48000,apad=pad_dur=5,atrim=duration=149.8,asetpts=PTS-STARTPTS[a]',
+         '-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2','-frames:v','4494','-color_range','tv','-c:a','aac','-b:a','256k',
+         '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-bsf:v','h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1','-movflags','+faststart',clip])
     # 84.6 is aligned with the 30 fps grid, close to the 84.61 text refrain marker.
     teaser=OUT/'Peu-me-chaud-teaser.mp4'
     run([FF,'-hide_banner','-loglevel','error','-y','-ss','84.6','-i',clip,'-ss','84.6','-i',R/'master-source.mp3',
          '-filter_complex','[0:v]fps=30,trim=end_frame=300,setpts=PTS-STARTPTS,setsar=1[v];[1:a]atrim=duration=10,asetpts=PTS-STARTPTS[a]',
-         '-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2','-pix_fmt','yuv420p',
-         '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','256k','-movflags','+faststart',teaser])
+         '-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','24','-threads','2','-pix_fmt','yuv420p','-color_range','tv',
+         '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','256k','-bsf:v','h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1','-movflags','+faststart',teaser])
     print('Rendus terminés.',flush=True)
 if __name__=='__main__':main()

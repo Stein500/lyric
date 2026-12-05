@@ -1,0 +1,893 @@
+[
+  {
+    "vers": 0,
+    "scene": 0,
+    "image": "fonds/scene-00.png",
+    "texte": "WTBW",
+    "largeurs_px": [
+      178
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 21.11,
+    "fourchette_32_positions": [
+      18.24,
+      24.41
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 1,
+    "scene": 1,
+    "image": "fonds/scene-01.png",
+    "texte": "Personne... y'a personne...",
+    "largeurs_px": [
+      732
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 37.98,
+    "fourchette_32_positions": [
+      36.05,
+      40.89
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 2,
+    "scene": 2,
+    "image": "fonds/scene-02.png",
+    "texte": "Mais bon...",
+    "largeurs_px": [
+      303
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 19.52,
+    "fourchette_32_positions": [
+      18.93,
+      20.62
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 3,
+    "scene": 3,
+    "image": "fonds/scene-03.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      654,
+      169
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 21.62,
+    "fourchette_32_positions": [
+      21.38,
+      21.89
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 4,
+    "scene": 4,
+    "image": "fonds/scene-04.png",
+    "texte": "J'suis seul mais peu me chaud",
+    "largeurs_px": [
+      704,
+      171
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 74.55,
+    "fourchette_32_positions": [
+      72.99,
+      77.53
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 5,
+    "scene": 5,
+    "image": "fonds/scene-05.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      663,
+      180
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 70.56,
+    "fourchette_32_positions": [
+      69.45,
+      72.28
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 6,
+    "scene": 6,
+    "image": "fonds/scene-06.png",
+    "texte": "J'pleure plus, peu me chaud",
+    "largeurs_px": [
+      634,
+      171
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 22.97,
+    "fourchette_32_positions": [
+      22.27,
+      25.43
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 7,
+    "scene": 7,
+    "image": "fonds/scene-07.png",
+    "texte": "WTBW",
+    "largeurs_px": [
+      177
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 37.05,
+    "fourchette_32_positions": [
+      34.5,
+      38.06
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 8,
+    "scene": 8,
+    "image": "fonds/scene-08.png",
+    "texte": "Trois heures du mat', j'parle à mon ombre",
+    "largeurs_px": [
+      629,
+      590
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 23.19,
+    "fourchette_32_positions": [
+      22.34,
+      24.66
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 9,
+    "scene": 9,
+    "image": "fonds/scene-09.png",
+    "texte": "Elle répond pas, elle connaît mes décombres",
+    "largeurs_px": [
+      600,
+      699
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 46.93,
+    "fourchette_32_positions": [
+      35.66,
+      58.74
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 10,
+    "scene": 10,
+    "image": "fonds/scene-10.png",
+    "texte": "J'ai bloqué tout le monde, j'ai coupé les ponts",
+    "largeurs_px": [
+      532,
+      631,
+      167
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 25.23,
+    "fourchette_32_positions": [
+      25.09,
+      25.34
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 11,
+    "scene": 11,
+    "image": "fonds/scene-11.png",
+    "texte": "Paraît que j'suis fort, paraît que j'suis bon",
+    "largeurs_px": [
+      656,
+      627
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 36.52,
+    "fourchette_32_positions": [
+      35.85,
+      37.15
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 12,
+    "scene": 12,
+    "image": "fonds/scene-12.png",
+    "texte": "Mais la nuit quand j'suis seul, j'entends les échos",
+    "largeurs_px": [
+      557,
+      737,
+      163
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 23.36,
+    "fourchette_32_positions": [
+      22.54,
+      25.86
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 13,
+    "scene": 13,
+    "image": "fonds/scene-13.png",
+    "texte": "Des gens qui m'ont dit \"t'es rien, t'es zéro\"",
+    "largeurs_px": [
+      661,
+      577
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 56.92,
+    "fourchette_32_positions": [
+      56.33,
+      57.33
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 14,
+    "scene": 14,
+    "image": "fonds/scene-14.png",
+    "texte": "Alors j'ai mis l'armure, j'ai mis le béton",
+    "largeurs_px": [
+      672,
+      493
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 78.17,
+    "fourchette_32_positions": [
+      76.83,
+      79.53
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 15,
+    "scene": 15,
+    "image": "fonds/scene-15.png",
+    "texte": "Maintenant peu me chaud, j'avance sans raison",
+    "largeurs_px": [
+      576,
+      606,
+      176
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 24.96,
+    "fourchette_32_positions": [
+      24.11,
+      26.15
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 16,
+    "scene": 16,
+    "image": "fonds/scene-16.png",
+    "texte": "Tu dis qu'tu t'en fous",
+    "largeurs_px": [
+      639
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 73.22,
+    "fourchette_32_positions": [
+      70.64,
+      76.17
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 17,
+    "scene": 0,
+    "image": "fonds/scene-00.png",
+    "texte": "Mais j'te vois trembler",
+    "largeurs_px": [
+      686
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 20.73,
+    "fourchette_32_positions": [
+      20.21,
+      21.57
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 18,
+    "scene": 1,
+    "image": "fonds/scene-01.png",
+    "texte": "Tu dis qu'tu tiens debout",
+    "largeurs_px": [
+      529,
+      201
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 42.75,
+    "fourchette_32_positions": [
+      39.39,
+      44.18
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 19,
+    "scene": 2,
+    "image": "fonds/scene-02.png",
+    "texte": "Mais t'es en train d'pleurer",
+    "largeurs_px": [
+      523,
+      251
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 23.23,
+    "fourchette_32_positions": [
+      22.68,
+      23.68
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 20,
+    "scene": 5,
+    "image": "fonds/scene-05.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      660,
+      173
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 70.84,
+    "fourchette_32_positions": [
+      69.66,
+      72.48
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 21,
+    "scene": 6,
+    "image": "fonds/scene-06.png",
+    "texte": "J'suis seul mais peu me chaud",
+    "largeurs_px": [
+      706,
+      173
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 23.48,
+    "fourchette_32_positions": [
+      22.08,
+      24.72
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 22,
+    "scene": 7,
+    "image": "fonds/scene-07.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      651,
+      173
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 46.69,
+    "fourchette_32_positions": [
+      45.49,
+      48.49
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 23,
+    "scene": 8,
+    "image": "fonds/scene-08.png",
+    "texte": "J'pleure plus, peu me chaud",
+    "largeurs_px": [
+      622,
+      171
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 24.06,
+    "fourchette_32_positions": [
+      23.47,
+      25.24
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 24,
+    "scene": 8,
+    "image": "fonds/scene-08.png",
+    "texte": "WTBW",
+    "largeurs_px": [
+      176
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 21.56,
+    "fourchette_32_positions": [
+      19.17,
+      24.54
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 25,
+    "scene": 12,
+    "image": "fonds/scene-12.png",
+    "texte": "J'ai appris à sourire quand j'avais mal",
+    "largeurs_px": [
+      591,
+      515
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 21.81,
+    "fourchette_32_positions": [
+      21.12,
+      22.66
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 26,
+    "scene": 13,
+    "image": "fonds/scene-13.png",
+    "texte": "À dire \"ça va\" quand c'était fatal",
+    "largeurs_px": [
+      584,
+      355
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 56.87,
+    "fourchette_32_positions": [
+      56.62,
+      57.01
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 27,
+    "scene": 14,
+    "image": "fonds/scene-14.png",
+    "texte": "J'ai appris à danser sur mes ruines",
+    "largeurs_px": [
+      709,
+      320
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 80.97,
+    "fourchette_32_positions": [
+      79.08,
+      84.95
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 28,
+    "scene": 15,
+    "image": "fonds/scene-15.png",
+    "texte": "À faire semblant que tout va bien",
+    "largeurs_px": [
+      621,
+      362
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 26.31,
+    "fourchette_32_positions": [
+      24.84,
+      28.24
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 29,
+    "scene": 16,
+    "image": "fonds/scene-16.png",
+    "texte": "Mais y'a des soirs où le masque se fissure",
+    "largeurs_px": [
+      685,
+      532
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 69.6,
+    "fourchette_32_positions": [
+      67.83,
+      71.05
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 30,
+    "scene": 0,
+    "image": "fonds/scene-00.png",
+    "texte": "Où la solitude devient une armure",
+    "largeurs_px": [
+      646,
+      330
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 24.11,
+    "fourchette_32_positions": [
+      23.59,
+      26.04
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 31,
+    "scene": 1,
+    "image": "fonds/scene-01.png",
+    "texte": "J'crie pas, j'pleure pas, j'attends",
+    "largeurs_px": [
+      693,
+      277
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 40.8,
+    "fourchette_32_positions": [
+      37.6,
+      42.33
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 32,
+    "scene": 2,
+    "image": "fonds/scene-02.png",
+    "texte": "Peu me chaud... mais j'attends quand même",
+    "largeurs_px": [
+      603,
+      665
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 22.69,
+    "fourchette_32_positions": [
+      22.07,
+      23.58
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 33,
+    "scene": 3,
+    "image": "fonds/scene-03.png",
+    "texte": "Tu crois que j'suis fort ?",
+    "largeurs_px": [
+      700,
+      29
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 22.95,
+    "fourchette_32_positions": [
+      22.05,
+      24.11
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 34,
+    "scene": 4,
+    "image": "fonds/scene-04.png",
+    "texte": "Non... j'suis juste fatigué d'avoir mal.",
+    "largeurs_px": [
+      528,
+      575
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 81.22,
+    "fourchette_32_positions": [
+      78.76,
+      83.61
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 35,
+    "scene": 2,
+    "image": "fonds/scene-02.png",
+    "texte": "Tu crois que j'm'en fous ?",
+    "largeurs_px": [
+      717,
+      29
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 26.15,
+    "fourchette_32_positions": [
+      23.05,
+      27.78
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 36,
+    "scene": 3,
+    "image": "fonds/scene-03.png",
+    "texte": "Non... j'fais semblant, c'est tout.",
+    "largeurs_px": [
+      643,
+      295
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 21.78,
+    "fourchette_32_positions": [
+      21.6,
+      21.93
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 37,
+    "scene": 4,
+    "image": "fonds/scene-04.png",
+    "texte": "Mais bon...",
+    "largeurs_px": [
+      306
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 35.18,
+    "fourchette_32_positions": [
+      33.45,
+      38.5
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 38,
+    "scene": 5,
+    "image": "fonds/scene-05.png",
+    "texte": "Peu me chaud.",
+    "largeurs_px": [
+      423
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 69.87,
+    "fourchette_32_positions": [
+      68.82,
+      71.69
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 39,
+    "scene": 5,
+    "image": "fonds/scene-05.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      668,
+      172
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 70.29,
+    "fourchette_32_positions": [
+      69.54,
+      71.17
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 40,
+    "scene": 6,
+    "image": "fonds/scene-06.png",
+    "texte": "J'suis seul mais peu me chaud",
+    "largeurs_px": [
+      702,
+      170
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 23.42,
+    "fourchette_32_positions": [
+      22.19,
+      25.01
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 41,
+    "scene": 7,
+    "image": "fonds/scene-07.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      658,
+      174
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 46.69,
+    "fourchette_32_positions": [
+      45.03,
+      48.25
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 42,
+    "scene": 8,
+    "image": "fonds/scene-08.png",
+    "texte": "J'pleure plus, peu me chaud",
+    "largeurs_px": [
+      635,
+      179
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 24.11,
+    "fourchette_32_positions": [
+      23.65,
+      25.94
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 43,
+    "scene": 5,
+    "image": "fonds/scene-05.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      664,
+      175
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 70.5,
+    "fourchette_32_positions": [
+      69.79,
+      71.43
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 44,
+    "scene": 6,
+    "image": "fonds/scene-06.png",
+    "texte": "J'suis seul mais peu me chaud",
+    "largeurs_px": [
+      718,
+      177
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 23.58,
+    "fourchette_32_positions": [
+      21.96,
+      25.03
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 45,
+    "scene": 7,
+    "image": "fonds/scene-07.png",
+    "texte": "Peu me chaud, peu me chaud",
+    "largeurs_px": [
+      660,
+      170
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 47.01,
+    "fourchette_32_positions": [
+      45.76,
+      48.28
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 46,
+    "scene": 10,
+    "image": "fonds/scene-10.png",
+    "texte": "J'pleure plus, peu me chaud",
+    "largeurs_px": [
+      629,
+      171
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 25.21,
+    "fourchette_32_positions": [
+      25.17,
+      25.26
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 47,
+    "scene": 9,
+    "image": "fonds/scene-09.png",
+    "texte": "WTBW",
+    "largeurs_px": [
+      177
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 50.42,
+    "fourchette_32_positions": [
+      45.08,
+      64.19
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 48,
+    "scene": 11,
+    "image": "fonds/scene-11.png",
+    "texte": "WTBW",
+    "largeurs_px": [
+      180
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 33.01,
+    "fourchette_32_positions": [
+      31.76,
+      34.17
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  },
+  {
+    "vers": 49,
+    "scene": 12,
+    "image": "fonds/scene-12.png",
+    "texte": "Peu me chaud",
+    "largeurs_px": [
+      404
+    ],
+    "taille_px": 66,
+    "luminance_moyenne": 19.03,
+    "fourchette_32_positions": [
+      18.36,
+      19.93
+    ],
+    "encre": "crème",
+    "mesure": "32 positions animées pour la première seconde, encre stable sur tout le vers; mouvement du fond pendant la suite non échantillonné"
+  }
+]

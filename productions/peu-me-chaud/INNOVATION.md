@@ -24,3 +24,7 @@ Le désordre est borné par une graine stable `(index du vers, index du glyphe)`
 **Statut au 2026-12-02 : annoncée, implémentation et mesures à produire. Aucune conformité n’est déclarée avant ces contrôles.**
 
 - Préflight fixe partiel effectué : `controle/preflight-typo-fixe.json`, 50 vers, 737 px max, 14 mesures sur images disponibles, toutes crème ; pas encore de preuve sur fond clair ni en animation.
+
+## Reconstruction
+
+Le moteur échantillonne les positions des glyphes pendant la première seconde de chaque vers (`controle/encre-reconstruction.json`). Il retient une seule couleur par vers selon la moyenne, afin d'éviter les clignotements. 32 positions animées sont mesurées par vers ; la suite des plans longs n'est pas échantillonnée et le recadrage FFmpeg peut arrondir à deux pixels. Le résultat ne démontre donc pas une adaptation continue parfaite ni une inversion sur fond réel. Témoins sombre et clair synthétiques : `controle/encre-temoin-sombre.jpg`, `controle/encre-temoin-clair.jpg`.

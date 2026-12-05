@@ -8,3 +8,5 @@ Ce dossier comprend les quatre photos de référence et une copie du master. Les
 
 ## Reprise
 Deux nouvelles covers ont été générées et inspectées depuis la restauration, dans `covers/` ; ce ne sont pas les images perdues. Le prompt v7.6 complet a été retrouvé sur la branche distante `arena/d75b1d6c-lyric` et copié dans ce dossier. Les vidéos sont en cours de reconstruction avec les 17 scènes retrouvées ; les huit autres restent perdues.
+
+La reconstruction s'appuie sur les 17 scènes réellement disponibles et réutilise chacune d'entre elles. Les nouveaux rendus, contrôles et réserves figurent dans `RAPPORT-RECONSTRUCTION.md` ; ils ne sont pas identiques aux médias perdus.
