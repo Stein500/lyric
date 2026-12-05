@@ -229,6 +229,23 @@ Vivi oor, vivi oor.
 
 ---
 
+## FILM-PRIERE-ENTRE-TES-MAINS · « Entre tes mains » (98,9 s)
+
+**TikTok / Reels** (version courte : couper à 0:30)
+Seigneur, en ce début de semaine, je viens à Toi.
+« Entre Tes mains » — la prière de Techstein. 🙏
+
+**YouTube (version longue)**
+Entre Tes mains — prière du matin. Les paroles s'écrivent au rythme du chant.
+DSKY WTBW · 2026
+
+**Statut WhatsApp**
+Entre Tes mains, je remets tout.
+
+**Hashtags** `#dskywtbw #entretesmains #prière #benin #cotonou`
+
+---
+
 ## Règles d'usage
 
 | Où | Quelle légende | Hashtags |
