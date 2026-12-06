@@ -25,6 +25,5 @@ Visuels : oui (20 scènes IA, aucun texte peint — paroles par moteur). Audio :
 ## 6. Contrôles et limites
 Voir CONTROLES.md (durées, frames, noir, gel, faststart, typo, zones sûres ; calage provisoire, écoute non mesurée).
 
-## 7. Commandes Termux (liens à figer sur SHA publié — à compléter après push)
-Installation : pkg install -y curl && termux-setup-storage
-# À compléter après push avec URLs raw figées sur le commit publié (ne pas fabriquer d'URL).
+## 7. Commandes Termux curl (liens figés)
+Les commandes prêtes à coller (reprise de téléchargement, fichiers `.part`, URLs sur le commit Git immuable `e69c1f677ebe16a99f8fd775107ee9f11297167f`) sont dans `TERMUX-CURL.md`. Elles seront vérifiées une fois ce commit publié sur GitHub.
