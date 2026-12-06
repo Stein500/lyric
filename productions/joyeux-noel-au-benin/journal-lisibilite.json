@@ -1,0 +1,178 @@
+[
+  {
+    "i": 1,
+    "texte": "Le soleil brille sur Cotonou",
+    "rms_db": -19.79,
+    "E": 0.27,
+    "taille": 46,
+    "largeur_max": 717.0,
+    "collisions": 0,
+    "luminance": 50.6,
+    "encre": "creme"
+  },
+  {
+    "i": 2,
+    "texte": "L'odeur du poulet au feu",
+    "rms_db": -19.17,
+    "E": 0.33,
+    "taille": 48,
+    "largeur_max": 703.0,
+    "collisions": 0,
+    "luminance": 57.9,
+    "encre": "creme"
+  },
+  {
+    "i": 3,
+    "texte": "La famille est réunie",
+    "rms_db": -20.2,
+    "E": 0.231,
+    "taille": 60,
+    "largeur_max": 734.0,
+    "collisions": 0,
+    "luminance": 92.8,
+    "encre": "doree"
+  },
+  {
+    "i": 4,
+    "texte": "On oublie les jours durs",
+    "rms_db": -19.63,
+    "E": 0.286,
+    "taille": 48,
+    "largeur_max": 707.0,
+    "collisions": 0,
+    "luminance": 38.6,
+    "encre": "creme"
+  },
+  {
+    "i": 5,
+    "texte": "Pas de place pour la haine",
+    "rms_db": -19.42,
+    "E": 0.306,
+    "taille": 46,
+    "largeur_max": 734.0,
+    "collisions": 0,
+    "luminance": 46.6,
+    "encre": "creme"
+  },
+  {
+    "i": 6,
+    "texte": "De l'amour dans nos cSurs",
+    "rms_db": -20.4,
+    "E": 0.212,
+    "taille": 46,
+    "largeur_max": 718.0,
+    "collisions": 0,
+    "luminance": 57.6,
+    "encre": "creme"
+  },
+  {
+    "i": 7,
+    "texte": "On partage les cadeaux",
+    "rms_db": -22.62,
+    "E": 0.0,
+    "taille": 54,
+    "largeur_max": 729.0,
+    "collisions": 0,
+    "luminance": 46.5,
+    "encre": "creme"
+  },
+  {
+    "i": 8,
+    "texte": "Et les rires des enfants",
+    "rms_db": -14.63,
+    "E": 0.763,
+    "taille": 54,
+    "largeur_max": 740.0,
+    "collisions": 0,
+    "luminance": 40.0,
+    "encre": "creme"
+  },
+  {
+    "i": 9,
+    "texte": "WTBW pour la fête",
+    "rms_db": -13.51,
+    "E": 0.87,
+    "taille": 66,
+    "largeur_max": 724.0,
+    "collisions": 0,
+    "luminance": 65.0,
+    "encre": "creme"
+  },
+  {
+    "i": 10,
+    "texte": "On danse jusqu'au matin",
+    "rms_db": -12.15,
+    "E": 1.0,
+    "taille": 48,
+    "largeur_max": 688.0,
+    "collisions": 0,
+    "luminance": 45.5,
+    "encre": "creme"
+  },
+  {
+    "i": 11,
+    "texte": "La paix dans nos esprits",
+    "rms_db": -12.25,
+    "E": 0.99,
+    "taille": 48,
+    "largeur_max": 675.0,
+    "collisions": 0,
+    "luminance": 55.0,
+    "encre": "creme"
+  },
+  {
+    "i": 12,
+    "texte": "Le bonheur sur le chemin",
+    "rms_db": -15.78,
+    "E": 0.653,
+    "taille": 48,
+    "largeur_max": 720.0,
+    "collisions": 0,
+    "luminance": 103.6,
+    "encre": "doree"
+  },
+  {
+    "i": 13,
+    "texte": "Même sans gros budget",
+    "rms_db": -13.85,
+    "E": 0.838,
+    "taille": 54,
+    "largeur_max": 726.0,
+    "collisions": 0,
+    "luminance": 67.3,
+    "encre": "creme"
+  },
+  {
+    "i": 14,
+    "texte": "On a le cSur en or",
+    "rms_db": -12.19,
+    "E": 0.996,
+    "taille": 66,
+    "largeur_max": 694.0,
+    "collisions": 0,
+    "luminance": 91.5,
+    "encre": "creme"
+  },
+  {
+    "i": 15,
+    "texte": "Joyeux Noël au Bénin",
+    "rms_db": -12.31,
+    "E": 0.985,
+    "taille": 60,
+    "largeur_max": 730.0,
+    "collisions": 0,
+    "luminance": 140.5,
+    "encre": "doree"
+  },
+  {
+    "i": 16,
+    "texte": "On célèbre la vie encore",
+    "rms_db": -14.54,
+    "E": 0.772,
+    "taille": 48,
+    "largeur_max": 705.0,
+    "collisions": 0,
+    "luminance": 81.1,
+    "encre": "creme"
+  }
+]

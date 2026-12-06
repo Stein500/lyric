@@ -1,0 +1,3 @@
+# Python bytecode is reproducible and is not a deliverable.
+scripts/__pycache__/
+*.pyc

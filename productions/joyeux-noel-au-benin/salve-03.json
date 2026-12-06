@@ -1,0 +1,11 @@
+{
+  "salve": "03",
+  "date": "2026-12-06",
+  "ancre": "fonds/scene-01.jpg",
+  "demandees": ["fonds/scene-10.jpg","fonds/scene-12.jpg","fonds/scene-13.jpg","fonds/scene-14.jpg","fonds/scene-15.jpg","fonds/scene-16.jpg","fonds/scene-17.jpg","fonds/scene-18.jpg","fonds/scene-19.jpg","fonds/scene-20.jpg"],
+  "reussies": ["fonds/scene-10.jpg","fonds/scene-12.jpg","fonds/scene-13.jpg","fonds/scene-14.jpg","fonds/scene-15.jpg","fonds/scene-16.jpg","fonds/scene-17.jpg","fonds/scene-18.jpg","fonds/scene-19.jpg","fonds/scene-20.jpg"],
+  "echouees": [],
+  "defectueuses": [],
+  "format": "4:5 portrait (928x1152, ratio 0.81) — choix artiste « pas trop portrait pas trop paysage » ; scènes 01-09+11 restent en 16:9 (1376x768), composition centrale compatible 9:16",
+  "controle": "cohérence personnage OK, visage dégagé, anatomie OK, aucun texte parasite, zones sûres OK. Total 20/20 scènes générées."
+}

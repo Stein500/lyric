@@ -1,0 +1,10 @@
+{
+  "salve": "01",
+  "date": "2026-12-06",
+  "ancre": "fonds/scene-01.jpg",
+  "demandees": ["fonds/scene-02.jpg","fonds/scene-03.jpg","fonds/scene-04.jpg","fonds/scene-05.jpg","fonds/scene-06.jpg","fonds/scene-07.jpg","fonds/scene-08.jpg","fonds/scene-09.jpg"],
+  "reussies": ["fonds/scene-02.jpg","fonds/scene-03.jpg","fonds/scene-04.jpg","fonds/scene-05.jpg","fonds/scene-06.jpg","fonds/scene-07.jpg","fonds/scene-08.jpg","fonds/scene-09.jpg"],
+  "echouees": [],
+  "defectueuses": [],
+  "controle": "cohérence personnage OK, visage dégagé, anatomie OK, aucun texte parasite, zones sûres OK (composition centrale 16:9 pour recadrage 9:16)"
+}

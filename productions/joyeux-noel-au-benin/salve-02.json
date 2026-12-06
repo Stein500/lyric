@@ -1,0 +1,11 @@
+{
+  "salve": "02",
+  "date": "2026-12-06",
+  "ancre": "fonds/scene-01.jpg",
+  "demandees": ["fonds/scene-10.jpg","fonds/scene-11.jpg","fonds/scene-12.jpg","fonds/scene-13.jpg","fonds/scene-14.jpg","fonds/scene-15.jpg","fonds/scene-16.jpg","fonds/scene-17.jpg"],
+  "reussies": ["fonds/scene-11.jpg"],
+  "echouees": ["fonds/scene-10.jpg","fonds/scene-12.jpg","fonds/scene-13.jpg","fonds/scene-14.jpg","fonds/scene-15.jpg","fonds/scene-16.jpg","fonds/scene-17.jpg"],
+  "raison_echec": "limite de génération de 10 images par tour atteinte (10/10 générées : scene-01 + scene-02..09 + scene-11) ; échecs = non tentés, pas défectueux",
+  "defectueuses": [],
+  "controle": "scene-11 OK (danse, confettis, aucun texte, visage dégagé). Scènes 10,12-17 reportées au prochain tour ; réutilisation temporaire prévue (voir verses_map)."
+}
