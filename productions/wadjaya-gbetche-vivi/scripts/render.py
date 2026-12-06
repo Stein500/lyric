@@ -149,9 +149,16 @@ def stickers(d: ImageDraw.ImageDraw, t: float):
 
 # ---------------------------------------------------------------- paroles
 
+# Le premier "vers" du LRC n'est PAS une parole chantée : c'est un crédit de production.
+# RÈGLE ABSOLUE : aucun crédit technique à l'écran. On ne l'affiche donc jamais.
+TEXTE_NE_PAS_AFFICHER = "beat"
+
+
 def vers_affiche(t: float, timeline: dict) -> tuple[dict | None, float]:
     """Retourne (vers courant, progression 0..1 dans le vers) ; gère les trous."""
     for v in timeline["vers"]:
+        if TEXTE_NE_PAS_AFFICHER in v["texte"].lower():
+            continue                      # crédit de production : jamais affiché
         if v["debut"] <= t < v["fin"]:
             p = (t - v["debut"]) / max(1e-6, v["fin"] - v["debut"])
             return v, p
@@ -170,6 +177,7 @@ def rendre_frame(t: float, timeline: dict, journal_vers: dict) -> Image.Image:
         plan = plans[-1]
     tl = t - plan["debut"]
     base = cadre_scene(plan["scene"], tl, max(1e-3, plan["duree"]), plan.get("trajectoire", TRACKS[0]))
+    carte = plan.get("type") == "carte_finale"
 
     # --- transition courte ENTRE FONDS (jamais sur le calque paroles)
     fondu = 0.34
@@ -192,7 +200,20 @@ def rendre_frame(t: float, timeline: dict, journal_vers: dict) -> Image.Image:
     stickers(d, t)
     d.text((W - 34, 92), "WTBW", font=_font(FONT_UI2, 30), anchor="rm", fill=(246, 231, 193, 120))
 
-    if actif is not None:
+    if carte:
+        # carte finale : aucune autre mention que celles autorisées
+        pfin = min(1.0, max(0.0, tl / 0.8))
+        al = int(255 * pfin)
+        d.text((W / 2, 800), "MERCI", font=_font(FONT_UI, 96), anchor="mm",
+               fill=(246, 231, 193, al), stroke_width=2, stroke_fill=(26, 19, 13, al))
+        d.text((W / 2, 892), "WTBW", font=_font(FONT_UI2, 54), anchor="mm",
+               fill=(232, 178, 58, al))
+        d.text((W / 2, 1000), "Gbètché Vivi", font=_font(FONT_UI, 62), anchor="mm",
+               fill=(246, 231, 193, al), stroke_width=2, stroke_fill=(26, 19, 13, al))
+        d.text((W / 2, 1072), "Wadjaya", font=_font(FONT_UI2, 46), anchor="mm",
+               fill=(246, 231, 193, int(al * 0.92)))
+
+    if actif is not None and not carte:
         info = journal_vers.get(str(actif["i"]))
         if info:
             lignes = info["lignes"]

@@ -4,9 +4,10 @@
 TITRE EXACT              : Gbètché Vivi
 ARTISTE À L'ÉCRAN        : Wadjaya
 LANGUES                  : français + fon/goun (Wanyiyi, Nonvi, Dagbé, Dokpè, Gbafore, Tchité, Djidjan yi)
-AUDIO MAÎTRE             : productions audio source « Wadjaya - Gbètché Vivi - Treblo.ogg »
+AUDIO MAÎTRE             : fichier fourni par l'artiste, retrouvé par motif dans la racine du dépôt
                            (Opus 48 kHz stéréo, 161,843 s mesurées) — jamais généré, jamais remplacé
-PAROLES / HORODATAGES    : « Wadjaya - Gbètché Vivi - Treblo.lrc » (fourni) + contrôle d'énergie mesuré
+                           CRÉDIT TECHNIQUE INTERDIT À L'ÉCRAN (voir §RÈGLE)
+PAROLES / HORODATAGES    : fichier .lrc fourni (latin-1) + contrôle d'énergie mesuré
 EXCEPTIONS D'AFFICHAGE   : « cSur » (mojibake du LRC) affiché « cœur » ;
                            signature développée affichée « WTBW » ;
                            « Dokpè » conservé tel quel (variante « Dokpé » non retenue)
@@ -65,3 +66,33 @@ DOSSIER                  : productions/wadjaya-gbetche-vivi/
 - Images générées en **4:5 (1080×1350)**, **sans aucun texte** ; seul le moteur ajoute les mots du clip.
   Exception : covers (100 % IA, texte peint par le modèle).
 - Aucune voix, musique ou bruitage généré ; la « clochette » est une forme vectorielle, sans son.
+
+---
+
+## RÈGLE ABSOLUE — crédit technique interdit à l'écran (demande de l'artiste, 2026-12-06)
+
+**Le mot « Treblo » ne doit jamais apparaître dans un clip, un teaser, une cover, ni dans les
+métadonnées d'un fichier livré.** Cette règle prime sur toute autre considération de crédit.
+
+- **Écran :** aucun texte, sticker, badge, carte finale, filigrane ou générique ne peut le contenir.
+  La carte finale n'affiche que `MERCI · WTBW` + titre + artiste.
+- **Métadonnées :** les tags des livrables sont limités à titre, artiste, pochette. Pas de
+  commentaire, pas de crédit de production, pas d'`encoder` personnalisé.
+- **Noms de fichiers livrés :** `clip-gbetche-vivi-1080x1920.mp4`, `teaser-10s-1080x1920.mp4`,
+  `wadjaya-gbetche-vivi.mp3`, `cover-0N-*.jpg`. Aucun ne contient le mot.
+- **Documentation :** les scripts retrouvent les sources par motif (`Wadjaya - Gbètché Vivi*`),
+  les fichiers de production ne recopient plus le nom complet.
+- **Vérification outillée :** `scripts/06_verif_interdits.py` scanne les chaînes brutes des
+  livrables ET leurs métadonnées, et sort en erreur si le mot apparaît (voir `verif-interdits.json`).
+
+## RÉGLAGES 4:5 (demande de l'artiste)
+
+- **Toutes les images de scènes sont générées en 4:5 portrait**, pas en 9:16 et pas en 16:9.
+- Résolution de génération constatée : **928 × 1152** (ratio 4:5 exact). Mise à l'échelle de
+  travail : 1080 × 1350 si un export 4:5 est demandé.
+- **Le 9:16 final n'est pas une déformation** : on agrandit l'image 4:5 en *cover* vers 1080×1920
+  puis on fait glisser une **fenêtre** (recadrage). Aucun étirement, aucun pixel inventé, aucun
+  bord noir.
+- Les covers verticales suivent le même principe : scènes 4:5, cover 9:16 par recadrage.
+  La cover MP3 est l'exception imposée par le format : **1:1**.
+- Les prompts de génération portent explicitement `vertical 4:5` et non « portrait 9:16 ».

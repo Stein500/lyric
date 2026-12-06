@@ -70,7 +70,7 @@ Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
 - **Visuels :** 20 images + 3 covers générées par IA. **Aucune photo réelle**, aucun visage réel.
   Les 10 images photo d'une première tentative (personnage photoréaliste) sont archivées dans
   `images/_style-photo-non-retenu/` et **ne sont pas utilisées**.
-- **Audio :** maître fourni par l'artiste (`Wadjaya - Gbètché Vivi - Treblo.ogg`, Opus 48 kHz).
+- **Audio :** maître fourni par l'artiste (Opus 48 kHz stéréo, 161,843 s).
   **Aucune voix, musique ou bruitage généré.** La « clochette » est une forme vectorielle, sans son.
 - **Traitements réellement effectués :** décodage du maître en WAV (cache de travail, non livré),
   réencodage AAC 256 kb/s pour les clips, MP3 CBR 320 kb/s pour la livraison, suppression des

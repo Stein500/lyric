@@ -91,7 +91,7 @@ def main():
         row["rms_plein_vers"] = round(rms_db(x, sr, row["t"], min(end, dur)), 1)
 
     mesures = {
-        "fichier": str(LRC.parent.name and Path("Wadjaya - Gbètché Vivi - Treblo.ogg")),
+        "source": "maître fourni par l'artiste (Opus 48 kHz stéréo)",
         "duree_decodee_s": round(dur, 3),
         "echantillons": len(x),
         "sr": sr,

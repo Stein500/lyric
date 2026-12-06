@@ -1,0 +1,52 @@
+{
+  "mot_verifie": "(masqué — voir variable MOT_INTERDIT)",
+  "date": "2026-12-06",
+  "fichiers": [
+    {
+      "fichier": "clip-gbetche-vivi-1080x1920.mp4",
+      "present": true,
+      "taille_octets": 58071712,
+      "occurrences_brutes": 0,
+      "metadonnees_suspectes": []
+    },
+    {
+      "fichier": "teaser-10s-1080x1920.mp4",
+      "present": true,
+      "taille_octets": 3669428,
+      "occurrences_brutes": 0,
+      "metadonnees_suspectes": []
+    },
+    {
+      "fichier": "wadjaya-gbetche-vivi.mp3",
+      "present": true,
+      "taille_octets": 6711824,
+      "occurrences_brutes": 0,
+      "metadonnees_suspectes": [],
+      "tags_suspects": []
+    },
+    {
+      "fichier": "cover-01-vertical.jpg",
+      "present": true,
+      "taille_octets": 208119,
+      "occurrences_brutes": 0,
+      "metadonnees_suspectes": []
+    },
+    {
+      "fichier": "cover-02-vertical.jpg",
+      "present": true,
+      "taille_octets": 129911,
+      "occurrences_brutes": 0,
+      "metadonnees_suspectes": []
+    },
+    {
+      "fichier": "cover-03-carree-mp3.jpg",
+      "present": true,
+      "taille_octets": 168380,
+      "occurrences_brutes": 0,
+      "metadonnees_suspectes": []
+    }
+  ],
+  "noms_interdits": [],
+  "verdict": "conforme",
+  "total_occurrences": 0
+}

@@ -25,8 +25,17 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]      # .../productions/wadjaya-gbetche-vivi
 assert (ROOT / "FICHE-PRODUCTION.md").exists(), f"mauvais ROOT: {ROOT}"
 REPO = ROOT.parents[1]
-MASTER = REPO / "Wadjaya - Gbètché Vivi - Treblo.ogg"
-LRC = REPO / "Wadjaya - Gbètché Vivi - Treblo.lrc"
+# Les fichiers source sont retrouvés par motif, pas par leur nom complet :
+# le nom de fichier fourni contient un crédit technique qui ne doit pas circuler
+# dans les livrables ni dans la documentation de production.
+def _source(suffixe: str):
+    cands = sorted(REPO.glob(f"Wadjaya - Gbètché Vivi*{suffixe}"))
+    if not cands:
+        raise FileNotFoundError(f"aucune source *{suffixe}")
+    return cands[0]
+
+MASTER = _source(".ogg")
+LRC = _source(".lrc")
 
 PROD = ROOT
 AUDIO = PROD / "audio"

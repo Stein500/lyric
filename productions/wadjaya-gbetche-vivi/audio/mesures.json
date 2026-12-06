@@ -1,5 +1,4 @@
 {
-  "fichier": "Wadjaya - Gbètché Vivi - Treblo.ogg",
   "duree_decodee_s": 161.843,
   "echantillons": 7768469,
   "sr": 48000,
@@ -16,5 +15,7 @@
   "lufs_integrated": -14.2,
   "lra": 4.0,
   "true_peak_dbfs": -1.0,
-  "nb_vers": 43
+  "nb_vers": 43,
+  "source": "maître fourni par l'artiste (Opus 48 kHz stéréo)",
+  "source_empreinte_sha256_12": "5253dae74803"
 }

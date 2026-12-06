@@ -1,43 +1,39 @@
 {
-  "date_mesure": "2026-12-06",
+  "date_mesure": "2026-12-06 (régénération après règle crédit interdit)",
   "clip": {
     "fichier": "renders/clip-gbetche-vivi-1080x1920.mp4",
-    "duree_ffprobe_s": 166.83,
-    "duree_theorique_s": 166.843,
-    "frames": 5005,
-    "fps": 30,
-    "resolution": "1080x1920",
+    "duree_ffprobe_s": 166.83, "duree_theorique_s": 166.843, "frames": 5005,
+    "fps": 30, "resolution": "1080x1920",
     "video": "h264 High, yuv420p(tv, bt709), progressive",
-    "audio": "aac LC 48000 Hz stereo 262 kb/s",
-    "lufs_integre": -14.3,
-    "lra_lu": 4.0,
-    "creme_vraie_dbfs": -1.1,
-    "moov_avant_mdat": true,
-    "faststart_verifie": true,
+    "audio": "aac LC 48000 Hz stereo",
+    "lufs_integre": -14.3, "lra_lu": 4.0, "creme_vraie_dbfs": -1.1,
+    "moov_avant_mdat": true, "faststart_verifie": true,
     "blackdetect_0.10": 0,
-    "blackdetect_0.98": 5,
-    "freezedetect_defaut_-33dB_2.5s": ["163.8 → fin (carte finale, mouvement lent)"],
-    "freezedetect_reserve_-70dB_1.0s": [],
-    "note_freeze": "le gel signalé au seuil -33 dB par défaut est un faux positif : à -70 dB aucun gel, et la différence moyenne entre deux frames consécutives à 163 s est de 0,57/255 (zoom lent actif)."
+    "freezedetect_defaut_-33dB_2.5s": ["163.6 → fin (carte finale, mouvement lent)"],
+    "freezedetect_-70dB_1.0s": [],
+    "note_freeze": "faux positif au seuil par défaut : aucun gel à -70 dB."
   },
   "teaser": {
     "fichier": "renders/teaser-10s-1080x1920.mp4",
-    "duree_s": 10.0,
-    "frames": 300,
-    "fps": 30,
-    "resolution": "1080x1920",
+    "duree_s": 10.0, "frames": 300, "fps": 30, "resolution": "1080x1920",
     "source_audio": "[71.30 ; 81.30] s du maître",
     "creme_vraie_dbfs": -1.9,
-    "note_coupe": "10,00 s strictes ; la coupe à 81,30 s tombe au milieu de « Dokpè nou mahou, je reste focus » — compromis signalé, pas de coupe parfaite prétendue."
+    "note_coupe": "coupe à 81,30 s au milieu de « Dokpè nou mahou, je reste focus » — compromis signalé."
   },
   "mp3": {
     "fichier": "renders/wadjaya-gbetche-vivi.mp3",
-    "duree_s": 161.88,
-    "debit": "320 kb/s CBR",
-    "sr": 48000,
-    "canaux": 2,
-    "tags": ["TIT2=Gbètché Vivi", "TPE1=Wadjaya", "TALB=Gbètché Vivi", "APIC 1000x1000 (cover 100% IA)"],
-    "metadonnees_source_supprimees": "-map_metadata -1",
-    "encodage": "dérivé du maître, aucun contenu musical modifié"
+    "duree_s": 161.88, "debit": "320 kb/s CBR", "sr": 48000, "canaux": 2,
+    "lufs_integre": -14.2, "creme_vraie_dbfs": -1.0,
+    "tags": ["TIT2=Gbètché Vivi", "TPE1=Wadjaya", "TALB=Gbètché Vivi", "APIC 1000x1000"],
+    "tags_supprimes": "tags.delete() puis écriture propre — aucun TSSE/TCOM/COMM",
+    "source": "maître fourni, désigné par motif (nom complet non recopié)"
+  },
+  "credits_interdits": {
+    "scanner": "scripts/06_verif_interdits.py",
+    "rapport": "verif-interdits.json",
+    "verdict": "conforme",
+    "occurrences_mot_interdit": 0,
+    "test_a_l_envers": "sur le nom de l'artiste : 9 occurrences détectées (le scanner fonctionne)",
+    "endroits_controles": ["octets bruts", "métadonnées conteneur", "tags ID3 + APIC", "noms de fichiers"]
   }
 }
