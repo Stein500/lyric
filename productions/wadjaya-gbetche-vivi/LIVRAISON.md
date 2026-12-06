@@ -1,6 +1,6 @@
 # LIVRAISON — « Gbètché Vivi » · Wadjaya
 
-**Branche :** `arena/d926e489-lyric` · **commit publié :** `29266fa7758e343977485ed9bebbc291882680a2`
+**Branche :** `arena/d926e489-lyric` · **commit publié :** `a44c96c1153a3cf4f65c8b929755f4105e11b2e6`
 **Dossier :** `productions/wadjaya-gbetche-vivi/`
 
 ---
@@ -20,16 +20,16 @@
 
 *(13 hashtags — limite respectée.)*
 
-## 3 — Fichiers livrés (liens figés sur le commit `29266fa`)
+## 3 — Fichiers livrés (liens figés sur le commit `a44c96c`)
 
 | Fichier | Taille vérifiée | Lien |
 |---|---|---|
-| Clip 1080×1920, 166,843 s | 58 211 163 o | [clip-gbetche-vivi-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/renders/clip-gbetche-vivi-1080x1920.mp4) |
-| Teaser 10,00 s (300 frames) | 3 669 428 o | [teaser-10s-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/renders/teaser-10s-1080x1920.mp4) |
-| MP3 320 kb/s + pochette | 6 711 863 o | [wadjaya-gbetche-vivi.mp3](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/renders/wadjaya-gbetche-vivi.mp3) |
-| Cover verticale « rue » | 208 119 o | [cover-01-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/covers/cover-01-vertical.jpg) |
-| Cover verticale « lagune » | 129 911 o | [cover-02-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/covers/cover-02-vertical.jpg) |
-| Cover carrée MP3 (1:1) | 168 380 o | [cover-03-carree-mp3.jpg](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/covers/cover-03-carree-mp3.jpg) |
+| Clip 1080×1920, 166,843 s (55,4 Mo — signalé : > 50 Mo) | 58 071 712 o | [clip-gbetche-vivi-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi/renders/clip-gbetche-vivi-1080x1920.mp4) |
+| Teaser 10,00 s (300 frames) | 3 669 428 o | [teaser-10s-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi/renders/teaser-10s-1080x1920.mp4) |
+| MP3 320 kb/s + pochette | 6 711 824 o | [wadjaya-gbetche-vivi.mp3](https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi/renders/wadjaya-gbetche-vivi.mp3) |
+| Cover verticale « rue » | 208 119 o | [cover-01-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi/covers/cover-01-vertical.jpg) |
+| Cover verticale « lagune » | 129 911 o | [cover-02-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi/covers/cover-02-vertical.jpg) |
+| Cover carrée MP3 (1:1) | 168 380 o | [cover-03-carree-mp3.jpg](https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi/covers/cover-03-carree-mp3.jpg) |
 
 > **Téléchargement HTTP non testé** : l'accès sortant de l'environnement ne couvre pas
 > `raw.githubusercontent.com`. Existence et taille vérifiées via l'API GitHub (HTTP 200).
@@ -140,7 +140,7 @@ Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
 ```bash
 pkg install -y curl && termux-setup-storage
 mkdir -p /storage/emulated/0/Download/gbetche-vivi
-B=https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi
+B=https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi
 curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
 ```
 
