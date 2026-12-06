@@ -22,7 +22,21 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ENCRE_OPTS = {"creme": (246, 231, 193), "noir": (18, 16, 13), "dore": (232, 178, 58)}
-HALO = {"creme": (26, 19, 13), "noir": (250, 244, 226), "dore": (24, 19, 14)}
+# Halo = trait de contraste OPPOSÉ au fond. On choisit le halo contre le fond,
+# puis l'encre contre le halo (le glyphe doit se lire à sa frontière).
+HALO_CLAIR = (250, 244, 226)   # halo clair  -> se lit sur un fond SOMBRE
+HALO_SOMBRE = (16, 12, 9)      # halo sombre -> se lit sur un fond CLAIR
+# une encre = un remplissage + son halo opposé (le contour est toujours l'inverse de l'encre)
+HALO_DE = {"creme": HALO_SOMBRE, "dore": HALO_SOMBRE, "noir": HALO_CLAIR}
+PAIRES = [("creme", "sombre"), ("dore", "sombre"), ("noir", "clair")]
+
+def couleur_halo(nom: str):
+    return HALO_CLAIR if nom == "clair" else HALO_SOMBRE
+
+
+def halo_oppose(encre: str) -> str:
+    """Le halo d'une encre est toujours l'opposé de sa valeur."""
+    return "clair" if encre == "noir" else "sombre"
 
 # ---------------------------------------------------------------- utilitaires couleur
 
@@ -78,6 +92,7 @@ class Glyphe:
     w: float
     ligne: int
     encre: str = "creme"
+    halo: str = "sombre"
     halo_px: int = 4
     cr_fill: float = 0.0
     cr_ring: float = 0.0
@@ -164,7 +179,7 @@ def ajuster(texte: str, cache: Cache, tracking: float, max_w: float, energie: fl
 
 def sprite(g: Glyphe, cache: Cache, taille: float) -> tuple[np.ndarray, int, int]:
     """RGBA numpy (h,w,4) du glyphe : remplissage encre + anneau de halo (dilatation)."""
-    cle = (g.ch, round(taille), g.encre, g.halo_px, round(g.angle, 2), round(g.scale, 3))
+    cle = (g.ch, round(taille), g.encre, g.halo, g.halo_px, round(g.angle, 2), round(g.scale, 3))
     if cle in g._sprite:
         return g._sprite[cle]
     font = cache.font(taille)
@@ -190,12 +205,14 @@ def sprite(g: Glyphe, cache: Cache, taille: float) -> tuple[np.ndarray, int, int
         dil = np.maximum.reduce([
             np.roll(dil, s, axis=0), np.roll(dil, -s, axis=0),
             np.roll(dil, s, axis=1), np.roll(dil, -s, axis=1), dil])
-    halo_a = (dil.astype(np.float32) / 255.0)[..., None]
+    halo_a = (dil > 0).astype(np.float32)[..., None]   # halo OPAQUE : il isole vraiment le glyphe
     fill_rgb = np.array(ENCRE_OPTS[g.encre], dtype=np.float32) / 255.0
-    halo_rgb = np.array(HALO[g.encre], dtype=np.float32) / 255.0
-    rgb = halo_rgb * halo_a + fill_rgb * soft
-    a = np.clip(halo_a + soft, 0, 1)
-    rgb = np.where(a > 0, rgb / np.maximum(a, 1e-6), 0)
+    halo_rgb = np.array(couleur_halo(g.halo), dtype=np.float32) / 255.0
+    # composition correcte : le REMPLISSAGE est posé SUR le halo (alpha-over),
+    # pas une addition (sinon le centre du glyphe s'éclaircit et devient blanc).
+    a = np.clip(np.maximum(halo_a, soft), 0, 1)
+    rgb = fill_rgb * soft + halo_rgb * halo_a * (1.0 - soft)
+    rgb = np.where(a > 1e-6, rgb / np.maximum(a, 1e-6), 0.0)
     out = np.concatenate([rgb, a], axis=2).astype(np.float32)
     g._sprite[cle] = (out, w, h)
     return out, w, h
@@ -205,7 +222,7 @@ def sprite(g: Glyphe, cache: Cache, taille: float) -> tuple[np.ndarray, int, int
 
 def _masque_et_anneau(g: Glyphe, cache: Cache, taille: float):
     font = cache.font(taille)
-    pad = 12
+    pad = 16
     w = int(math.ceil(font.getlength(g.ch))) + 2 * pad + 2
     h = int(math.ceil(taille * 1.55)) + 2 * pad
     m = Image.new("L", (w, h), 0)
@@ -218,10 +235,16 @@ def _masque_et_anneau(g: Glyphe, cache: Cache, taille: float):
         w, h = nw, nh
     a = np.asarray(m) > 127
     k = max(1, int(g.halo_px))
-    dil = a.copy()
+    # anneau = halo dessiné (k px) MOINS le cœur intérieur (k-2 px) : on ignore le bord
+    # immédiat où la dilatation laisse fuiter les pixels de bord du glyphe.
+    dil_k = a.copy()
     for s in range(1, k + 1):
-        dil = (np.roll(dil, s, 0) | np.roll(dil, -s, 0) | np.roll(dil, s, 1) | np.roll(dil, -s, 1) | dil)
-    ring = dil & ~a
+        dil_k = (np.roll(dil_k, s, 0) | np.roll(dil_k, -s, 0) | np.roll(dil_k, s, 1) | np.roll(dil_k, -s, 1) | dil_k)
+    k2 = max(0, k - 2)
+    inner = a.copy()
+    for s in range(1, k2 + 1):
+        inner = (np.roll(inner, s, 0) | np.roll(inner, -s, 0) | np.roll(inner, s, 1) | np.roll(inner, -s, 1) | inner)
+    ring = dil_k & ~inner
     return a, ring, w, h
 
 
@@ -233,52 +256,95 @@ def position_glyphe(g: Glyphe, cx: float, cy: float, taille: float, n_lignes: in
     return ox, oy
 
 
+def _lum255_de(lum_rel: float) -> float:
+    """Convertit une luminance relative WCAG en luminance perceptuelle 0-255."""
+    lin = lum_rel
+    srgb = np.where(lin <= 0.0031308, lin * 12.92, 1.055 * lin ** (1 / 2.4) - 0.055)
+    return float(srgb * 255.0)
+
+
 def mesurer_encre(frame_rgb: np.ndarray, lignes, cx, cy, taille, instants, onde_amp, derive_amp,
-                  interligne=1.12, plancher=4.5, journal=None, vers_index=None):
-    """Choisit l'encre de chaque glyphe en prenant le PIRE cas sur les instants fournis."""
+                  interligne=1.12, plancher=4.5, journal=None, vers_index=None, is_refrain=False):
+    """Encre adaptative — UNE encre par vers (jamais deux), halo toujours opposé.
+
+    Choix : luminance mesurée du fond réellement sous les glyphes (position exacte, onde
+    comprise, pire cas sur les instants) -> règle §7.2 :  < 92 crème · > 150 noir · sinon doré.
+    On vérifie ensuite que la couleur du glyphe se détache du fond au percentile 25 ; si ce
+    n'est pas le cas, on prend l'encre qui maximise ce contraste (et on le consigne).
+    Le halo est TOUJOURS l'opposé de l'encre : le contour est donc garanti ≥ 4,5:1.
+    """
     H, W = frame_rgb.shape[:2]
     L = lum_img(frame_rgb)
     n = len(lignes)
-    sous_plancher = 0
+    fonds = []
     for li, lgs in enumerate(lignes):
         for g in lgs:
-            best = None
-            # le masque ne dépend pas de t (seule la position bouge) : calculé une fois
             a, ring, gw, gh = _masque_et_anneau(g, _CACHE_MESURE, taille)
             for t in instants:
                 ox, oy = position_glyphe(g, cx, cy, taille, n, t, onde_amp, derive_amp, interligne)
                 x0, y0 = int(round(ox - gw / 2)), int(round(oy - gh / 2))
-                x1, y1 = x0 + gw, y0 + gh
                 sx0, sy0 = max(0, x0), max(0, y0)
-                sx1, sy1 = min(W, x1), min(H, y1)
-                if sx1 - sx0 < 4 or sy1 - sy0 < 4:
+                sx1, sy1 = min(W, x0 + gw), min(H, y0 + gh)
+                if sx1 - sx0 < 6 or sy1 - sy0 < 6:
                     continue
                 sub = L[sy0:sy1, sx0:sx1]
                 aa = a[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0]
-                rr = ring[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0]
-                if aa.sum() < 6:
+                if aa.sum() < 8:
                     continue
-                pref = _pref(sub, aa)
-                for nom, coul in ENCRE_OPTS.items():
-                    cf = float(np.percentile(contraste(sub[aa], coul), 15))
-                    cr = float(np.percentile(contraste(sub[rr], HALO[nom]), 10)) if rr.sum() > 4 else 99.0
-                    lien = contraste_plein(coul, HALO[nom])
-                    eff = max(cf, min(cr, lien))
-                    score = eff + (0.25 if nom == pref else 0.0)
-                    if best is None or score > best[0]:
-                        best = (score, nom, cf, cr, eff)
-            if best is None:
-                continue
-            _, nom, cf, cr, eff = best
-            g.encre = nom
-            g.cr_fill, g.cr_ring, g.cr_apres = cf, cr, eff
-            if eff < plancher:
-                sous_plancher += 1
-            if journal is not None:
-                journal.append({"vers": vers_index, "ligne": li, "glyphe": g.ch, "taille": round(taille, 1),
-                                "encre": nom, "halo_px": g.halo_px,
-                                "cr_fill": round(cf, 2), "cr_ring": round(cr, 2), "cr_apres": round(eff, 2)})
-    return sous_plancher
+                fonds.append(float(np.mean(sub[aa])))
+    if not fonds:
+        return {"erreur": "aucune mesure"}
+    fond_moy_rel = float(np.mean(fonds))
+    fond_255 = _lum255_de(fond_moy_rel)
+    if fond_255 < 92:
+        pref = "creme"
+    elif fond_255 > 150:
+        pref = "noir"
+    else:
+        pref = "dore"
+    # vérification : le glyphe se détache-t-il du fond ?
+    def pire(e):
+        vals = []
+        for li, lgs in enumerate(lignes):
+            for g in lgs:
+                a, ring, gw, gh = _masque_et_anneau(g, _CACHE_MESURE, taille)
+                for t in instants:
+                    ox, oy = position_glyphe(g, cx, cy, taille, n, t, onde_amp, derive_amp, interligne)
+                    x0, y0 = int(round(ox - gw / 2)), int(round(oy - gh / 2))
+                    sx0, sy0 = max(0, x0), max(0, y0)
+                    sx1, sy1 = min(W, x0 + gw), min(H, y0 + gh)
+                    if sx1 - sx0 < 6 or sy1 - sy0 < 6:
+                        continue
+                    sub = L[sy0:sy1, sx0:sx1]
+                    aa = a[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0]
+                    if aa.sum() < 8:
+                        continue
+                    vals.append(float(np.percentile(contraste(sub[aa], ENCRE_OPTS[e]), 25)))
+        return min(vals) if vals else 0.0
+    cr_pref = pire(pref)
+    encre = pref
+    if cr_pref < 3.0:                       # la règle seule ne suffit pas : on bascule
+        autres = {e: pire(e) for e in ENCRE_OPTS if e != pref}
+        meilleur = max(autres, key=autres.get)
+        if autres[meilleur] > cr_pref + 0.5:
+            encre = meilleur
+    halo = halo_oppose(encre)
+    cr_final = pire(encre)
+    ce = contraste_plein(ENCRE_OPTS[encre], couleur_halo(halo))
+    for li, lgs in enumerate(lignes):
+        for g in lgs:
+            g.encre, g.halo, g.halo_px = encre, halo, 3
+            g.cr_fill, g.cr_ring, g.cr_apres = cr_final, ce, min(cr_final, ce)
+    if journal is not None:
+        journal.append({"vers": vers_index, "encre": encre, "halo": halo,
+                        "fond_lum_255": round(fond_255, 1), "fond_rel": round(fond_moy_rel, 4),
+                        "regle_7_2": pref, "regle_suivie": encre == pref,
+                        "cr_glyphe_fond_p25": round(cr_final, 2),
+                        "cr_glyphe_halo": round(ce, 2),
+                        "plancher_glyphe_halo_tenu": ce >= plancher,
+                        "is_refrain": bool(is_refrain)})
+    return {"encre": encre, "halo": halo, "fond_255": round(fond_255, 1),
+            "cr_glyphe_fond": round(cr_final, 2), "regle_suivie": encre == pref}
 
 
 _CACHE_MESURE = None

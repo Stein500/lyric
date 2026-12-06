@@ -1,0 +1,169 @@
+{
+  "ancre-01": {
+    "methode": "cascade_alt2",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.335,
+        "y": 0.172,
+        "w": 0.245,
+        "h": 0.197,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-02": {
+    "methode": "cascade_alt2",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.46,
+        "y": 0.214,
+        "w": 0.083,
+        "h": 0.067,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-03": {
+    "methode": "repli_peau",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.0,
+        "y": 0.167,
+        "w": 0.069,
+        "h": 0.056,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-04": {
+    "methode": "repli_peau",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.069,
+        "h": 0.056,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-05": {
+    "methode": "repli_peau",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.379,
+        "y": 0.0,
+        "w": 0.069,
+        "h": 0.056,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-06": {
+    "methode": "cascade_alt2",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.466,
+        "y": 0.259,
+        "w": 0.092,
+        "h": 0.074,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-07": {
+    "methode": "repli_peau",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.069,
+        "h": 0.056,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-08": {
+    "methode": "repli_peau",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.379,
+        "y": 0.0,
+        "w": 0.069,
+        "h": 0.056,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-09": {
+    "methode": "cascade_alt2",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.416,
+        "y": 0.296,
+        "w": 0.213,
+        "h": 0.172,
+        "score": 1.0
+      },
+      {
+        "x": 0.545,
+        "y": 0.493,
+        "w": 0.086,
+        "h": 0.069,
+        "score": 1.0
+      }
+    ]
+  },
+  "scene-10": {
+    "methode": "repli_peau",
+    "taille": [
+      928,
+      1152
+    ],
+    "visages": [
+      {
+        "x": 0.207,
+        "y": 0.0,
+        "w": 0.069,
+        "h": 0.056,
+        "score": 1.0
+      }
+    ]
+  }
+}
