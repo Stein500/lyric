@@ -1,0 +1,111 @@
+{
+  "salve": "B",
+  "style": "animé (film d'animation peint)",
+  "format": "4:5 (928x1152)",
+  "reference": "images/ancre/ancre-01.jpg",
+  "demandees": 10,
+  "reussies": 19,
+  "defectueuses": 0,
+  "scenes": [
+    {
+      "id": "scene-11",
+      "fichier": "images/scenes/scene-11.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-12",
+      "fichier": "images/scenes/scene-12.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-13",
+      "fichier": "images/scenes/scene-13.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-14",
+      "fichier": "images/scenes/scene-14.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-15",
+      "fichier": "images/scenes/scene-15.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-16",
+      "fichier": "images/scenes/scene-16.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-17",
+      "fichier": "images/scenes/scene-17.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-18",
+      "fichier": "images/scenes/scene-18.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-19",
+      "fichier": "images/scenes/scene-19.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-20",
+      "fichier": "images/scenes/scene-20.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    }
+  ]
+}
