@@ -1,0 +1,101 @@
+{
+  "salve": "A",
+  "style": "animé (film d'animation peint)",
+  "format": "4:5 (928x1152 → 1080x1350)",
+  "reference": "images/ancre/ancre-01.jpg",
+  "demandees": 10,
+  "reussies": 9,
+  "defectueuses": 0,
+  "scenes": [
+    {
+      "id": "scene-02",
+      "fichier": "images/scenes/scene-02.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-03",
+      "fichier": "images/scenes/scene-03.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-04",
+      "fichier": "images/scenes/scene-04.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-05",
+      "fichier": "images/scenes/scene-05.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-06",
+      "fichier": "images/scenes/scene-06.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-07",
+      "fichier": "images/scenes/scene-07.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-08",
+      "fichier": "images/scenes/scene-08.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-09",
+      "fichier": "images/scenes/scene-09.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    },
+    {
+      "id": "scene-10",
+      "fichier": "images/scenes/scene-10.jpg",
+      "taille": [
+        928,
+        1152
+      ],
+      "statut": "controle_visuel_ok",
+      "raison": null
+    }
+  ]
+}

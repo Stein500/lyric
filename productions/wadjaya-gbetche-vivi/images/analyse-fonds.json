@@ -1,0 +1,262 @@
+[
+  {
+    "scene": "ancre-01",
+    "source": "images/ancre/ancre-01.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 4.8,
+      "moy": 162.3,
+      "p90": 216.4,
+      "max": 254.7
+    }
+  },
+  {
+    "scene": "scene-02",
+    "source": "images/scenes/scene-02.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 1.3,
+      "moy": 139.3,
+      "p90": 194.4,
+      "max": 241.0
+    }
+  },
+  {
+    "scene": "scene-03",
+    "source": "images/scenes/scene-03.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 0.0,
+      "moy": 134.0,
+      "p90": 220.1,
+      "max": 254.9
+    }
+  },
+  {
+    "scene": "scene-04",
+    "source": "images/scenes/scene-04.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 2.4,
+      "moy": 181.3,
+      "p90": 227.8,
+      "max": 237.4
+    }
+  },
+  {
+    "scene": "scene-05",
+    "source": "images/scenes/scene-05.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 8.2,
+      "moy": 159.4,
+      "p90": 206.4,
+      "max": 253.6
+    }
+  },
+  {
+    "scene": "scene-06",
+    "source": "images/scenes/scene-06.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 0.4,
+      "moy": 147.1,
+      "p90": 209.8,
+      "max": 253.7
+    }
+  },
+  {
+    "scene": "scene-07",
+    "source": "images/scenes/scene-07.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 0.5,
+      "moy": 127.1,
+      "p90": 196.4,
+      "max": 245.3
+    }
+  },
+  {
+    "scene": "scene-08",
+    "source": "images/scenes/scene-08.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 0.0,
+      "moy": 137.2,
+      "p90": 212.7,
+      "max": 255.0
+    }
+  },
+  {
+    "scene": "scene-09",
+    "source": "images/scenes/scene-09.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 0.0,
+      "moy": 137.8,
+      "p90": 217.3,
+      "max": 253.6
+    }
+  },
+  {
+    "scene": "scene-10",
+    "source": "images/scenes/scene-10.jpg",
+    "source_size": [
+      928,
+      1152
+    ],
+    "upscaled": [
+      1620,
+      2011
+    ],
+    "glissement_max_px": [
+      270,
+      45
+    ],
+    "crop_xy": [
+      270,
+      31
+    ],
+    "bande_paroles_lum": {
+      "min": 0.3,
+      "moy": 147.3,
+      "p90": 242.4,
+      "max": 250.9
+    }
+  }
+]

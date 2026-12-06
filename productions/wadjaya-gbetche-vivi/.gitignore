@@ -1,0 +1,9 @@
+# Dérivés de travail : jamais versionnés
+audio/*.wav
+audio/master-48k*.wav
+scripts/__pycache__/
+__pycache__/
+*.pyc
+renders/frames/
+renders/tmp/
+*.onnx

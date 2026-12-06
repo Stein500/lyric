@@ -1,0 +1,20 @@
+{
+  "fichier": "Wadjaya - Gbètché Vivi - Treblo.ogg",
+  "duree_decodee_s": 161.843,
+  "echantillons": 7768469,
+  "sr": 48000,
+  "wav_cache": "audio/master-48k-s16.wav",
+  "lrc_fourni_length": "02:41",
+  "lrc_dernier_horodatage_s": 157.35,
+  "silences_-45dB_0.7s": [
+    {
+      "debut": 160.584,
+      "fin": 161.843104,
+      "duree": 1.259104
+    }
+  ],
+  "lufs_integrated": -14.2,
+  "lra": 4.0,
+  "true_peak_dbfs": -1.0,
+  "nb_vers": 43
+}
