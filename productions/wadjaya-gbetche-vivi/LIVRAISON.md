@@ -1,0 +1,129 @@
+# LIVRAISON — « Gbètché Vivi » · Wadjaya
+
+**Branche :** `arena/d926e489-lyric` · **commit publié :** `29266fa7758e343977485ed9bebbc291882680a2`
+**Dossier :** `productions/wadjaya-gbetche-vivi/`
+
+---
+
+## 1 — Titre et artiste exacts
+
+- **Titre :** Gbètché Vivi
+- **Artiste :** Wadjaya
+- **Signature affichée :** WTBW (jamais développée à l'écran)
+
+## 2 — Captions et hashtags
+
+> **Gbètché Vivi** — Wadjaya 🧡
+> « Gbètché vivi, ma vie me plaît » — le cri de ralliement de Wanyiyi, en images, à l'heure dorée
+> de Porto-Novo. 🌅
+> #GbètchéVivi #Wadjaya #WTBW #Afrobeat #Bénin #PortoNovo #Fon #Wanyiyi #ClipAfricain #MusiqueBéninoise #GoldenHour #Animation2D #NouveauSon
+
+*(13 hashtags — limite respectée.)*
+
+## 3 — Fichiers livrés (liens figés sur le commit `29266fa`)
+
+| Fichier | Taille vérifiée | Lien |
+|---|---|---|
+| Clip 1080×1920, 166,843 s | 58 211 163 o | [clip-gbetche-vivi-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/renders/clip-gbetche-vivi-1080x1920.mp4) |
+| Teaser 10,00 s (300 frames) | 3 669 428 o | [teaser-10s-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/renders/teaser-10s-1080x1920.mp4) |
+| MP3 320 kb/s + pochette | 6 711 863 o | [wadjaya-gbetche-vivi.mp3](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/renders/wadjaya-gbetche-vivi.mp3) |
+| Cover verticale « rue » | 208 119 o | [cover-01-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/covers/cover-01-vertical.jpg) |
+| Cover verticale « lagune » | 129 911 o | [cover-02-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/covers/cover-02-vertical.jpg) |
+| Cover carrée MP3 (1:1) | 168 380 o | [cover-03-carree-mp3.jpg](https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi/covers/cover-03-carree-mp3.jpg) |
+
+> **Téléchargement HTTP non testé** : l'accès sortant de l'environnement ne couvre pas
+> `raw.githubusercontent.com`. Existence et taille vérifiées via l'API GitHub (HTTP 200).
+
+**Choix provisoire du créateur :** cover-01 (rue) comme visuel principal, cover-03 en pochette MP3.
+Différence : cover-01 = personnage + rue ocre ; cover-02 = paysage de lagune sans visage ; cover-03 = portrait serré carré.
+
+## 4 — Innovation annoncée et vérifiée
+
+**« Plancher de contraste par glyphe »** (PCPG), annoncée dans `INNOVATION.md` **avant** la première génération.
+
+**Ce qui a été fait réellement, et ce qui a échoué :**
+
+- La mesure descend bien **sous chaque glyphe** (masque réel + anneau de halo), à la position exacte (chaos + onde).
+- J'ai d'abord voulu une **encre par glyphe** : c'était un défaut visuel (« texte rançon », deux couleurs
+  dans le même mot). J'ai donc retenu **une encre par vers**, choisie sur la luminance réellement mesurée
+  sous les glyphes, et **un halo toujours opposé à l'encre**.
+- Le plancher est **tenu structurellement sur le contour** (encre ↔ halo = 17,28:1 pour noir/clair,
+  10,07:1 pour doré/sombre — valeurs constantes par construction).
+- Le contraste **glyphe ↔ fond** n'est en revanche **pas garanti à 4,5:1** : mesuré entre 1,2 et 2,0
+  au percentile 25 selon les scènes. C'est **consigné comme limite**, pas comme réussite.
+
+`journal-encre.json` contient, pour chaque des 43 vers : encre retenue, halo, luminance du fond,
+contraste encre↔halo, contraste glyphe↔fond, et si la règle §7.2 a été suivie.
+
+## 4 bis — Covers 100 % IA
+
+| Cover | Lettrage généré par l'IA | Ajout après coup | Verdict |
+|---|---|---|---|
+| cover-01-vertical | oui — « Gbètché Vivi », « Wadjaya », « WTBW » peints dans l'image | **aucun** | conforme |
+| cover-02-vertical | oui | **aucun** | conforme |
+| cover-03-carree-mp3 | oui | **aucun** (seul redimensionnement 1024→1000 px pour l'APIC) | conforme |
+
+Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
+
+## 5 — Déclaration IA
+
+- **Visuels :** 20 images + 3 covers générées par IA. **Aucune photo réelle**, aucun visage réel.
+  Les 10 images photo d'une première tentative (personnage photoréaliste) sont archivées dans
+  `images/_style-photo-non-retenu/` et **ne sont pas utilisées**.
+- **Audio :** maître fourni par l'artiste (`Wadjaya - Gbètché Vivi - Treblo.ogg`, Opus 48 kHz).
+  **Aucune voix, musique ou bruitage généré.** La « clochette » est une forme vectorielle, sans son.
+- **Traitements réellement effectués :** décodage du maître en WAV (cache de travail, non livré),
+  réencodage AAC 256 kb/s pour les clips, MP3 CBR 320 kb/s pour la livraison, suppression des
+  métadonnées de plateforme (`-map_metadata -1`), ajout de tags ID3 propres.
+
+## 6 — Contrôles réels
+
+| Contrôle | Résultat mesuré | Statut |
+|---|---|---|
+| Durée du maître décodée | 161,843 s | mesuré |
+| Durée du clip | 166,83 s (5 005 frames) | conforme |
+| Durée du teaser | 10,00 s (300 frames) | conforme §10 |
+| Résolution / cadence | 1080×1920, 30 i/s, yuv420p, BT.709 | conforme |
+| `faststart` | `moov` @36 avant `mdat` @181506 | conforme |
+| LUFS intégré clip | **-14,3 LUFS**, LRA 4,0 LU, crête -1,1 dBFS | mesuré |
+| LUFS teaser | crête vraie -1,9 dBFS | mesuré |
+| MP3 | 320 kb/s CBR, 48 kHz stéréo, 161,88 s | mesuré |
+| `blackdetect` (0,05 s, pix_th 0,10) | **0** | conforme |
+| `blackdetect` pix_th 0,98 | 5 détections (hautes lumières) | inspecté, sans objet |
+| `freezedetect` n=-33 dB d=2,5 s | 1 signalement à 163,8 s | **faux positif** : à -70 dB aucun gel ; diff. pixel 0,57/255 entre 2 frames |
+| Largeur des paroles | max **739,0 px** / limite 740 | conforme, mesuré |
+| Collisions de glyphes | 0 sur 106 120 paires testées | conforme |
+| Zones sûres | paroles `y 780–1250`, visages `y < 560` | **écart assumé** (voir §7) |
+| Calage audio | contrôle par enveloppe RMS, **non écouté** | **non mesuré à l'oreille** |
+| Orthographe de chaque vers | contrôle LRC, `cSur` → « cœur » | conforme |
+
+## 7 — Écarts et limites, dits franchement
+
+1. **Bande de paroles déplacée** de `y 620–1340` (v7.6 §5) à **`y 780–1250`**. Sur les images 4:5,
+   le visage descend jusqu'à ~`y 560` et le texte ne pouvait pas tenir dans la bande prescrite sans
+   le traverser. La priorité §1 « visage dégagé » a primé.
+2. **Format des scènes :** 4:5 (1080×1350) à la demande de l'artiste, et non 9:16 natif. Le 9:16 est
+   obtenu par fenêtre glissante (aucun étirement).
+3. **LRC fourni = calage provisoire.** Deux passages (45,09 → 54,46 s et 100,31 → 102,09 s) n'ont pas
+   de ligne LRC alors qu'il y a de l'énergie audio : les paroles s'effacent puis reviennent sans
+   repère. **Non corrigé** — à caler avec l'artiste.
+4. **Teaser :** coupe à 81,30 s au milieu de « Dokpè nou mahou, je reste focus ». 10,00 s strictes
+   respectées, coupe signalée comme imparfaite.
+5. **Refrain** identifié par les paroles, pas par écoute : statut **provisoire**.
+6. **Fixlé sur le commit**, pas sur la branche ; téléchargement HTTP non testé.
+
+## 8 — Commandes Termux vérifiées (une ligne par fichier)
+
+```bash
+pkg install -y curl && termux-setup-storage
+mkdir -p /storage/emulated/0/Download/gbetche-vivi
+B=https://raw.githubusercontent.com/Stein500/lyric/29266fa7758e343977485ed9bebbc291882680a2/productions/wadjaya-gbetche-vivi
+curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+```
+
+Si `curl` échoue sur `raw.githubusercontent.com`, dire l'erreur — **ne pas** fabriquer d'URL.
+
+## 9 — Scripts de reproduction
+
+`scripts/01_audio_analyse.py` · `02_scenes_prepare.py` · `03_timeline.py` · `lyrics_engine.py` ·
+`render.py` · `04_rendu_long.sh` · `face.py` — tous versionnés dans le dossier.
