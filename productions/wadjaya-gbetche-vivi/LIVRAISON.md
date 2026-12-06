@@ -55,6 +55,29 @@ Différence : cover-01 = personnage + rue ocre ; cover-02 = paysage de lagune sa
 `journal-encre.json` contient, pour chaque des 43 vers : encre retenue, halo, luminance du fond,
 contraste encre↔halo, contraste glyphe↔fond, et si la règle §7.2 a été suivie.
 
+## 3 bis — CRÉDITS INTERDITS : rapport outillé (demande de l'artiste)
+
+**Aucun crédit technique ne sort dans un livrable.** Vérifié par script, pas déclaré.
+
+| Fichier | Occurrences brutes | Métadonnées | Tags | Verdict |
+|---|---|---|---|---|
+| clip-gbetche-vivi-1080x1920.mp4 | 0 | 0 | — | conforme |
+| teaser-10s-1080x1920.mp4 | 0 | 0 | — | conforme |
+| wadjaya-gbetche-vivi.mp3 | 0 | 0 | 0 | conforme |
+| cover-01 / 02 / 03 | 0 | 0 | — | conforme |
+
+**Test à l'envers (le scanner sait-il détecter ?)** — lancé sur le nom de l'artiste, réellement
+présent : **9 occurrences trouvées** dans les octets/tags/métadonnées. Le détecteur fonctionne donc
+réellement ; le zéro ci-dessus est un vrai zéro, pas un silence d'outil.
+
+**Ce qui a été corrigé, et qui était un vrai défaut :**
+- La première version affichait à l'écran, de 8,3 à 16,3 s, le premier « vers » du LRC — qui est en
+  réalité **un crédit de production**, pas une parole chantée. Il est désormais **filtré au rendu**.
+- Le nom complet du maître n'est plus recopié : les scripts le retrouvent par motif.
+- Les tags MP3 sont écrits après `tags.delete()` : **aucun `TSSE`, `TCOM` ou `COMM`**.
+
+**Test à l'envers sur invitation** — `MOT_INTERDIT="<mot>" python3 scripts/06_verif_interdits.py`.
+
 ## 4 bis — Covers 100 % IA
 
 | Cover | Lettrage généré par l'IA | Ajout après coup | Verdict |
