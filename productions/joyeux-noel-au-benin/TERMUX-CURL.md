@@ -4,6 +4,9 @@ Les URLs ci-dessous sont figées sur le commit Git **`e69c1f677ebe16a99f8fd77510
 
 Prévoir environ 105 Mo à télécharger et au moins 250 Mo libres pour l'enregistrement et la lecture du clip.
 
+
+> **Important V2 anime :** les commandes ci-dessous pointent sur le SHA pré-anime et des clips antérieurs où l’ancien habillage pouvait afficher « Treblo ». Elles sont retirées de la livraison courante. Ne les utilisez pas. Les nouvelles commandes seront publiées après le rerendu final V2, dont la signature visible est exclusivement `WTBW`.
+
 ## Préparer Termux
 
 ```sh

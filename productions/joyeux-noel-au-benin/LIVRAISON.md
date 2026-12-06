@@ -27,3 +27,6 @@ Voir CONTROLES.md (durées, frames, noir, gel, faststart, typo, zones sûres ; c
 
 ## 7. Commandes Termux curl (liens figés)
 Les commandes prêtes à coller (reprise de téléchargement, fichiers `.part`, URLs sur le commit Git immuable `e69c1f677ebe16a99f8fd775107ee9f11297167f`) sont dans `TERMUX-CURL.md`. Elles seront vérifiées une fois ce commit publié sur GitHub.
+
+
+> **Correctif de diffusion :** les livrables vidéo associés au SHA pré-anime ne sont plus la référence et ne doivent pas être repartagés : « Treblo » y apparaissait dans l’ancien habillage. La version V2 finale sera rerendue avec `WTBW` comme seule signature visible.
