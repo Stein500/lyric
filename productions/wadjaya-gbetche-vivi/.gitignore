@@ -7,3 +7,5 @@ __pycache__/
 renders/frames/
 renders/tmp/
 *.onnx
+renders/test-*.mp4
+renders/tmp/
