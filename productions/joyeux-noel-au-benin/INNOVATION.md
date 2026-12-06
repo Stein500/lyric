@@ -43,3 +43,25 @@ garde-fous automatiques.**
 ## Portée
 S'applique au clip complet **et** au teaser 10 s (même graine, même énergie du
 refrain) pour garantir la continuité.
+
+---
+
+## V2 — régénération anime Noël béninois (annoncée avant génération)
+
+**Décision artiste du 2026-12-06 :** les 20 scènes sont régénérées en anime Noël
+béninois, très festif et riche en couleurs, et toutes passent au 4:5 portrait. La
+continuité V2 repose sur trois plans : action festive et visage dans le haut, zone médiane
+calme réservée aux paroles, puis Cotonou illuminé au fond (palmiers, lanternes, rouge,
+or, vert émeraude, bleu nuit et violet). La scène 01 est l'ancre : elle fixe l'héroïne
+béninoise fictive, ses tresses noires et sa tenue rouge et or.
+
+Les 20 fonds restent sans texte, lettres, chiffres, logos, drapeaux, QR code ni signature.
+Le visage est dégagé au tiers supérieur et la bande future de paroles y≈620→1340 reste
+libre. Les paroles et le seul habillage `WTBW` seront appliqués uniquement au rendu.
+
+## V2 — covers anime 100 % IA (annoncées avant génération)
+
+Les covers verticale et carrée APIC prolongent cette palette. Leur texte est peint
+directement par l'IA, jamais ajouté après : « JOYEUX NOËL AU BÉNIN », « LE CŒUR EN OR »
+et « WTBW ». **« Treblo » est interdit dans tous les visuels de clip et teaser ;** il
+reste uniquement la métadonnée audio de l'artiste dans le MP3.

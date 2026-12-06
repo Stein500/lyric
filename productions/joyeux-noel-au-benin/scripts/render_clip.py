@@ -134,7 +134,7 @@ def draw_centered(draw, y, text, font, fill, stroke_fill=(25,22,18)):
 
 def draw_badge(frame_rgba, t):
     # Alternance Treblo ↔ WTBW toutes les 4s, y=170, opacité ≤0.72
-    txt = "Treblo" if int(t//4)%2==0 else "WTBW"
+    txt = "WTBW"  # seule signature visible, jamais Treblo
     # Opacité 0.72 max, avec léger pulse ? Fixe 0.72 pour simplicité
     alpha = int(255*0.72)
     overlay = Image.new("RGBA", (W,H), (0,0,0,0))
@@ -211,7 +211,7 @@ def draw_intro(frame_rgba, t):
     stroke = (255,252,240,alpha)
     draw_centered(d, 780, "Joyeux Noël au Bénin", f_title1, fill, stroke)
     draw_centered(d, 880, "Le Cœur en Or", f_title2, fill, stroke)
-    draw_centered(d, 960, "Treblo · WTBW", f_title3, fill, stroke)
+    draw_centered(d, 960, "WTBW", f_title3, fill, stroke)
     frame_rgba.alpha_composite(overlay)
 
 def draw_outro(frame_rgba, t):
@@ -226,7 +226,7 @@ def draw_outro(frame_rgba, t):
     stroke = (25,22,18,alpha)
     draw_centered(d, 760, "MERCI · WTBW", f_title1, fill, stroke)
     draw_centered(d, 870, "Joyeux Noël au Bénin", f_title2, fill, stroke)
-    draw_centered(d, 950, "Le Cœur en Or — Treblo", f_title3, fill, stroke)
+    draw_centered(d, 950, "Le Cœur en Or · WTBW", f_title3, fill, stroke)
     frame_rgba.alpha_composite(overlay)
 
 # Lance ffmpeg pipe

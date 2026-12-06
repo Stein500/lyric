@@ -77,7 +77,7 @@ f_sticker = ImageFont.truetype(CAVEAT, 40)
 GOLD = (212,162,76)
 
 def draw_badge(frame_rgba, t):
-    txt = "Treblo" if int(t//4)%2==0 else "WTBW"
+    txt = "WTBW"  # seule signature visible, jamais Treblo
     alpha = int(255*0.72)
     overlay = Image.new("RGBA", (W,H), (0,0,0,0))
     d = ImageDraw.Draw(overlay)

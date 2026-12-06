@@ -13,7 +13,7 @@ Refrain provisoire : vers 13–16 (70,91–77,49 s) — « Même sans gros budge
 | 3 | 42.00 | 44.26 | La famille est réunie | non | — | non | provisoire |
 | 4 | 44.41 | 46.31 | On oublie les jours durs | non | — | non | provisoire |
 | 5 | 46.46 | 48.27 | Pas de place pour la haine | non | — | non | provisoire |
-| 6 | 48.42 | 50.93 | De l'amour dans nos cSurs | non | — | non | provisoire |
+| 6 | 48.42 | 50.93 | De l'amour dans nos cœurs | non | — | non | provisoire |
 | 7 | 51.08 | 52.59 | On partage les cadeaux | non | — | non | provisoire |
 | 8 | 52.74 | 55.74 | Et les rires des enfants | non | — | non | provisoire |
 | 9 | 56.86 | 59.86 | WTBW pour la fête | non | — | non | provisoire |
@@ -21,7 +21,7 @@ Refrain provisoire : vers 13–16 (70,91–77,49 s) — « Même sans gros budge
 | 11 | 66.23 | 68.65 | La paix dans nos esprits | non | — | non | provisoire |
 | 12 | 68.80 | 70.76 | Le bonheur sur le chemin | non | — | non | provisoire |
 | 13 | 70.91 | 73.10 | Même sans gros budget | oui | — | non | provisoire |
-| 14 | 73.25 | 75.08 | On a le cSur en or | non | — | non | provisoire |
+| 14 | 73.25 | 75.08 | On a le cœur en or | non | — | non | provisoire |
 | 15 | 75.23 | 77.34 | Joyeux Noël au Bénin | oui | — | non | provisoire |
 | 16 | 77.49 | 80.49 | On célèbre la vie encore | oui | — | non | provisoire |
 
