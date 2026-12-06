@@ -1,0 +1,63 @@
+--- productions/peu-me-chaud/livrables/Peu-me-chaud-Dsky.mp3
+[Parsed_ebur128_0 @ 0x7fb380001b80] t: 144.499979 TARGET:-23 LUFS    M: -65.8 S: -22.4     I: -14.4 LUFS       LRA:  11.1 LU  FTPK: -72.2 -72.5 dBFS  TPK:  -0.1   0.1 dBFS
+[Parsed_ebur128_0 @ 0x7fb380001b80] t: 144.599979 TARGET:-23 LUFS    M: -76.8 S: -22.9     I: -14.4 LUFS       LRA:  11.1 LU  FTPK: -69.7 -70.2 dBFS  TPK:  -0.1   0.1 dBFS
+[Parsed_ebur128_0 @ 0x7fb380001b80] t: 144.699979 TARGET:-23 LUFS    M: -79.5 S: -23.4     I: -14.4 LUFS       LRA:  11.1 LU  FTPK: -70.6 -70.9 dBFS  TPK:  -0.1   0.1 dBFS
+[Parsed_ebur128_0 @ 0x7fb380001b80] t: 144.799979 TARGET:-23 LUFS    M: -71.6 S: -23.9     I: -14.4 LUFS       LRA:  11.1 LU  FTPK: -55.6 -54.6 dBFS  TPK:  -0.1   0.1 dBFS
+[Parsed_ebur128_0 @ 0x7fb380001b80] Summary:
+
+  Integrated loudness:
+    I:         -14.4 LUFS
+    Threshold: -24.9 LUFS
+
+  Loudness range:
+    LRA:        11.1 LU
+    Threshold: -34.8 LUFS
+    LRA low:   -23.1 LUFS
+    LRA high:  -12.0 LUFS
+
+  True peak:
+    Peak:        0.1 dBFS
+[out#0/null @ 0x55996b506f40] video:0KiB audio:27150KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:02:24.80 bitrate=N/A speed= 103x elapsed=0:00:01.40    
+--- productions/peu-me-chaud/livrables/Peu-me-chaud-clip.mp4
+[Parsed_ebur128_0 @ 0x7f4234001b80] t: 149.499979 TARGET:-23 LUFS    M:   nan S:-146.9     I: -14.4 LUFS       LRA:  11.2 LU  FTPK:  -inf  -inf dBFS  TPK:  -0.7  -0.6 dBFS
+[Parsed_ebur128_0 @ 0x7f4234001b80] t: 149.599979 TARGET:-23 LUFS    M:   nan S:-146.9     I: -14.4 LUFS       LRA:  11.2 LU  FTPK:  -inf  -inf dBFS  TPK:  -0.7  -0.6 dBFS
+[Parsed_ebur128_0 @ 0x7f4234001b80] t: 149.699979 TARGET:-23 LUFS    M:   nan S:-146.9     I: -14.4 LUFS       LRA:  11.2 LU  FTPK:  -inf  -inf dBFS  TPK:  -0.7  -0.6 dBFS
+[Parsed_ebur128_0 @ 0x7f4234001b80] t: 149.799979 TARGET:-23 LUFS    M:   nan S:-146.9     I: -14.4 LUFS       LRA:  11.2 LU  FTPK:  -inf  -inf dBFS  TPK:  -0.7  -0.6 dBFS
+[Parsed_ebur128_0 @ 0x7f4234001b80] Summary:
+
+  Integrated loudness:
+    I:         -14.4 LUFS
+    Threshold: -24.9 LUFS
+
+  Loudness range:
+    LRA:        11.2 LU
+    Threshold: -34.9 LUFS
+    LRA low:   -23.3 LUFS
+    LRA high:  -12.1 LUFS
+
+  True peak:
+    Peak:       -0.6 dBFS
+[out#0/null @ 0x5616dd8a87c0] video:0KiB audio:28088KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:02:29.80 bitrate=N/A speed=  75x elapsed=0:00:01.99    
+--- productions/peu-me-chaud/livrables/Peu-me-chaud-teaser.mp4
+[Parsed_ebur128_0 @ 0x7fe0dc001b80] t: 9.699979   TARGET:-23 LUFS    M: -13.6 S: -13.0     I: -13.1 LUFS       LRA:   1.7 LU  FTPK:  -9.9  -8.1 dBFS  TPK:  -1.1  -1.5 dBFS
+[Parsed_ebur128_0 @ 0x7fe0dc001b80] t: 9.799979   TARGET:-23 LUFS    M: -15.0 S: -13.4     I: -13.1 LUFS       LRA:   1.7 LU  FTPK:  -8.1  -8.4 dBFS  TPK:  -1.1  -1.5 dBFS
+[Parsed_ebur128_0 @ 0x7fe0dc001b80] t: 9.899979   TARGET:-23 LUFS    M: -15.6 S: -13.6     I: -13.2 LUFS       LRA:   1.7 LU  FTPK:  -8.0  -5.6 dBFS  TPK:  -1.1  -1.5 dBFS
+[Parsed_ebur128_0 @ 0x7fe0dc001b80] t: 9.999979   TARGET:-23 LUFS    M: -16.2 S: -13.8     I: -13.2 LUFS       LRA:   1.7 LU  FTPK:  -9.0  -7.2 dBFS  TPK:  -1.1  -1.5 dBFS
+[Parsed_ebur128_0 @ 0x7fe0dc001b80] Summary:
+
+  Integrated loudness:
+    I:         -13.2 LUFS
+    Threshold: -23.2 LUFS
+
+  Loudness range:
+    LRA:         1.7 LU
+    Threshold: -32.9 LUFS
+    LRA low:   -13.7 LUFS
+    LRA high:  -12.0 LUFS
+
+  True peak:
+    Peak:       -1.1 dBFS
+[out#0/null @ 0x55bd351f8840] video:0KiB audio:1875KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:10.00 bitrate=N/A speed=63.4x elapsed=0:00:00.15    

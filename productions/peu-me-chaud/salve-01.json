@@ -1,0 +1,17 @@
+{
+  "ancre": "fonds/scene-00.png",
+  "salve": 1,
+  "scenes": [
+    "fonds/scene-01.png",
+    "fonds/scene-02.png",
+    "fonds/scene-03.png",
+    "fonds/scene-04.png",
+    "fonds/scene-05.png",
+    "fonds/scene-06.png",
+    "fonds/scene-07.png",
+    "fonds/scene-08.png"
+  ],
+  "inspectees": true,
+  "resultat": "8 images inspectées ; cohérence globale et absence de texte visible. Miroirs aux scènes 05 et 08, reflet interprété visuellement comme tel ; poses parfois plus statiques que demandé. Ressemblance exacte à la personne non garantie.",
+  "regenerations": []
+}

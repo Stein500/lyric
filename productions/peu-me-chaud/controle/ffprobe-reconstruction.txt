@@ -1,0 +1,76 @@
+--- productions/peu-me-chaud/livrables/Peu-me-chaud-clip.mp4
+{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "sample_aspect_ratio": "1:1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "r_frame_rate": "30/1",
+            "duration": "149.800000",
+            "nb_frames": "4494",
+            "nb_read_frames": "4494"
+        },
+        {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "duration": "149.800000",
+            "nb_frames": "7023",
+            "nb_read_frames": "7022"
+        }
+    ],
+    "format": {
+        "duration": "149.800000",
+        "size": "19158061"
+    }
+}
+--- productions/peu-me-chaud/livrables/Peu-me-chaud-teaser.mp4
+{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "sample_aspect_ratio": "1:1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "r_frame_rate": "30/1",
+            "duration": "10.000000",
+            "nb_frames": "300",
+            "nb_read_frames": "300"
+        },
+        {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "duration": "10.000000",
+            "nb_frames": "470",
+            "nb_read_frames": "469"
+        }
+    ],
+    "format": {
+        "duration": "10.000000",
+        "size": "1551440"
+    }
+}

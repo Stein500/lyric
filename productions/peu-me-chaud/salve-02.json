@@ -1,0 +1,22 @@
+{
+  "salve": 2,
+  "ancre_reference": "fonds/scene-00.png",
+  "scenes": [
+    "fonds/scene-09.png",
+    "fonds/scene-10.png",
+    "fonds/scene-11.png",
+    "fonds/scene-12.png",
+    "fonds/scene-13.png",
+    "fonds/scene-14.png",
+    "fonds/scene-15.png",
+    "fonds/scene-16.png"
+  ],
+  "inspection": "Les huit images ont été ouvertes et examinées individuellement après génération ; aucune inscription évidente sur les fonds. La ressemblance est une interprétation dessinée, pas une identité photographique garantie.",
+  "inclusion": "Dans les scènes 10 et 13, des personnes adultes diverses apparaissent au second plan sans remplacer le personnage principal.",
+  "regenerations": [
+    {"scene": 10, "raison": "personnage initial partiellement fondu dans la chaussée", "resultat": "corps continu après régénération ; mains croisées à examiner en gros plan pour l'anatomie"},
+    {"scene": 12, "raison": "grand rectangle horizontal parasite dans la moitié inférieure", "resultat": "rectangle supprimé après régénération"}
+  ],
+  "limites": ["Scène 16 : mains jointes potentiellement ambiguës ; examen rapproché nécessaire avant validation finale.", "Scène 14 : visage assez petit dans le plan large ; contrôle final après cadrage.", "Qualité et zones sûres non encore vérifiées dans le montage final."],
+  "etat": "générées et inspectées ; validation finale après montage encore nécessaire"
+}
