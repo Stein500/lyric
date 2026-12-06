@@ -1,0 +1,733 @@
+{
+ "0": {
+  "taille": 66,
+  "largeur": 577.0,
+  "encre": {
+   "vers": 0,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 204.0,
+   "fond_rel": 0.604,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.14,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "1": {
+  "taille": 66,
+  "largeur": 687.5,
+  "encre": {
+   "vers": 1,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 126.0,
+   "fond_rel": 0.2086,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.02,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "2": {
+  "taille": 66,
+  "largeur": 680.0,
+  "encre": {
+   "vers": 2,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 139.7,
+   "fond_rel": 0.2609,
+   "regle_7_2": "dore",
+   "regle_suivie": false,
+   "cr_glyphe_fond_p25": 1.56,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "3": {
+  "taille": 66,
+  "largeur": 730.0,
+  "encre": {
+   "vers": 3,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 180.4,
+   "fond_rel": 0.4588,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.9,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "4": {
+  "taille": 66,
+  "largeur": 672.0,
+  "encre": {
+   "vers": 4,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 150.7,
+   "fond_rel": 0.308,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 2.68,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "5": {
+  "taille": 66,
+  "largeur": 733.5,
+  "encre": {
+   "vers": 5,
+   "encre": "creme",
+   "halo": "sombre",
+   "fond_lum_255": 113.2,
+   "fond_rel": 0.1658,
+   "regle_7_2": "dore",
+   "regle_suivie": false,
+   "cr_glyphe_fond_p25": 1.6,
+   "cr_glyphe_halo": 15.87,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "6": {
+  "taille": 58,
+  "largeur": 721.0,
+  "encre": {
+   "vers": 6,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 151.4,
+   "fond_rel": 0.3111,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.14,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "7": {
+  "taille": 66,
+  "largeur": 540.0,
+  "encre": {
+   "vers": 7,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 142.0,
+   "fond_rel": 0.2704,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.07,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "8": {
+  "taille": 66,
+  "largeur": 435.5,
+  "encre": {
+   "vers": 8,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 167.1,
+   "fond_rel": 0.3871,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.05,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "9": {
+  "taille": 66,
+  "largeur": 716.0,
+  "encre": {
+   "vers": 9,
+   "encre": "creme",
+   "halo": "sombre",
+   "fond_lum_255": 76.4,
+   "fond_rel": 0.073,
+   "regle_7_2": "creme",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 3.61,
+   "cr_glyphe_halo": 15.87,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "10": {
+  "taille": 66,
+  "largeur": 653.5,
+  "encre": {
+   "vers": 10,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 147.6,
+   "fond_rel": 0.2942,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.01,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "11": {
+  "taille": 62,
+  "largeur": 722.0,
+  "encre": {
+   "vers": 11,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 146.4,
+   "fond_rel": 0.289,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.08,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "12": {
+  "taille": 54,
+  "largeur": 729.5,
+  "encre": {
+   "vers": 12,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 105.9,
+   "fond_rel": 0.1438,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.09,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "13": {
+  "taille": 66,
+  "largeur": 681.0,
+  "encre": {
+   "vers": 13,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 143.1,
+   "fond_rel": 0.2752,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.02,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "14": {
+  "taille": 62,
+  "largeur": 702.5,
+  "encre": {
+   "vers": 14,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 160.3,
+   "fond_rel": 0.3528,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.07,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "15": {
+  "taille": 50,
+  "largeur": 704.0,
+  "encre": {
+   "vers": 15,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 145.3,
+   "fond_rel": 0.2844,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.04,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "16": {
+  "taille": 62,
+  "largeur": 731.0,
+  "encre": {
+   "vers": 16,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 128.0,
+   "fond_rel": 0.2159,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.1,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "17": {
+  "taille": 66,
+  "largeur": 687.5,
+  "encre": {
+   "vers": 17,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 173.0,
+   "fond_rel": 0.4177,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.04,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "18": {
+  "taille": 66,
+  "largeur": 680.0,
+  "encre": {
+   "vers": 18,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 153.0,
+   "fond_rel": 0.3184,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.15,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "19": {
+  "taille": 66,
+  "largeur": 730.0,
+  "encre": {
+   "vers": 19,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 159.1,
+   "fond_rel": 0.3473,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.31,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "20": {
+  "taille": 66,
+  "largeur": 672.0,
+  "encre": {
+   "vers": 20,
+   "encre": "creme",
+   "halo": "sombre",
+   "fond_lum_255": 136.5,
+   "fond_rel": 0.2482,
+   "regle_7_2": "dore",
+   "regle_suivie": false,
+   "cr_glyphe_fond_p25": 2.44,
+   "cr_glyphe_halo": 15.87,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "21": {
+  "taille": 66,
+  "largeur": 733.5,
+  "encre": {
+   "vers": 21,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 196.7,
+   "fond_rel": 0.5564,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.34,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "22": {
+  "taille": 58,
+  "largeur": 721.0,
+  "encre": {
+   "vers": 22,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 126.3,
+   "fond_rel": 0.2096,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.01,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "23": {
+  "taille": 66,
+  "largeur": 540.0,
+  "encre": {
+   "vers": 23,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 141.4,
+   "fond_rel": 0.2678,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.06,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "24": {
+  "taille": 66,
+  "largeur": 435.5,
+  "encre": {
+   "vers": 24,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 179.4,
+   "fond_rel": 0.4531,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 3.22,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "25": {
+  "taille": 66,
+  "largeur": 668.0,
+  "encre": {
+   "vers": 25,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 154.7,
+   "fond_rel": 0.3264,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 2.43,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "26": {
+  "taille": 66,
+  "largeur": 697.0,
+  "encre": {
+   "vers": 26,
+   "encre": "creme",
+   "halo": "sombre",
+   "fond_lum_255": 117.4,
+   "fond_rel": 0.1792,
+   "regle_7_2": "dore",
+   "regle_suivie": false,
+   "cr_glyphe_fond_p25": 1.61,
+   "cr_glyphe_halo": 15.87,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "27": {
+  "taille": 66,
+  "largeur": 719.5,
+  "encre": {
+   "vers": 27,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 155.8,
+   "fond_rel": 0.3315,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.35,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "28": {
+  "taille": 58,
+  "largeur": 707.0,
+  "encre": {
+   "vers": 28,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 141.6,
+   "fond_rel": 0.2689,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.04,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "29": {
+  "taille": 66,
+  "largeur": 739.0,
+  "encre": {
+   "vers": 29,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 149.6,
+   "fond_rel": 0.3031,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.23,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "30": {
+  "taille": 66,
+  "largeur": 637.5,
+  "encre": {
+   "vers": 30,
+   "encre": "creme",
+   "halo": "sombre",
+   "fond_lum_255": 75.3,
+   "fond_rel": 0.071,
+   "regle_7_2": "creme",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 4.72,
+   "cr_glyphe_halo": 15.87,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "31": {
+  "taille": 46,
+  "largeur": 693.0,
+  "encre": {
+   "vers": 31,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 146.7,
+   "fond_rel": 0.2905,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.0,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "32": {
+  "taille": 66,
+  "largeur": 631.0,
+  "encre": {
+   "vers": 32,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 133.2,
+   "fond_rel": 0.2353,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.08,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "33": {
+  "taille": 66,
+  "largeur": 687.5,
+  "encre": {
+   "vers": 33,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 102.1,
+   "fond_rel": 0.1332,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.13,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "34": {
+  "taille": 66,
+  "largeur": 680.0,
+  "encre": {
+   "vers": 34,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 147.0,
+   "fond_rel": 0.2919,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.01,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "35": {
+  "taille": 66,
+  "largeur": 730.0,
+  "encre": {
+   "vers": 35,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 163.0,
+   "fond_rel": 0.3663,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.24,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "36": {
+  "taille": 66,
+  "largeur": 672.0,
+  "encre": {
+   "vers": 36,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 141.4,
+   "fond_rel": 0.2682,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.03,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "37": {
+  "taille": 66,
+  "largeur": 733.5,
+  "encre": {
+   "vers": 37,
+   "encre": "dore",
+   "halo": "sombre",
+   "fond_lum_255": 124.3,
+   "fond_rel": 0.2026,
+   "regle_7_2": "dore",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.09,
+   "cr_glyphe_halo": 10.07,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "38": {
+  "taille": 58,
+  "largeur": 721.0,
+  "encre": {
+   "vers": 38,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 164.2,
+   "fond_rel": 0.3723,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.04,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "39": {
+  "taille": 66,
+  "largeur": 540.0,
+  "encre": {
+   "vers": 39,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 154.8,
+   "fond_rel": 0.3267,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.91,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "40": {
+  "taille": 66,
+  "largeur": 646.5,
+  "encre": {
+   "vers": 40,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 173.0,
+   "fond_rel": 0.4181,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.04,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "41": {
+  "taille": 66,
+  "largeur": 540.0,
+  "encre": {
+   "vers": 41,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 137.6,
+   "fond_rel": 0.2526,
+   "regle_7_2": "dore",
+   "regle_suivie": false,
+   "cr_glyphe_fond_p25": 5.06,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ },
+ "42": {
+  "taille": 66,
+  "largeur": 646.5,
+  "encre": {
+   "vers": 42,
+   "encre": "noir",
+   "halo": "clair",
+   "fond_lum_255": 202.1,
+   "fond_rel": 0.5913,
+   "regle_7_2": "noir",
+   "regle_suivie": true,
+   "cr_glyphe_fond_p25": 1.19,
+   "cr_glyphe_halo": 17.28,
+   "plancher_glyphe_halo_tenu": true,
+   "is_refrain": false
+  }
+ }
+}

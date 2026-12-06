@@ -1,0 +1,758 @@
+{
+  "duree_master": 161.843,
+  "duree_carte": 5.0,
+  "duree_clip": 166.843,
+  "fps": 30,
+  "images_total": 20,
+  "vers": [
+    {
+      "i": 0,
+      "debut": 8.26,
+      "fin": 16.31,
+      "texte": "Wolof TechStein beat wê...",
+      "rms": -20.4,
+      "scene": "ancre-01",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 1,
+      "debut": 16.31,
+      "fin": 20.28,
+      "texte": "Gbètché vivi, ma vie me plaît",
+      "rms": -16.7,
+      "scene": "scene-02",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 2,
+      "debut": 20.28,
+      "fin": 24.25,
+      "texte": "Je remercie le ciel pour ce que j'ai",
+      "rms": -16.8,
+      "scene": "scene-16",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 3,
+      "debut": 24.25,
+      "fin": 28.1,
+      "texte": "Dokpè nou mahou, je reste focus",
+      "rms": -18.3,
+      "scene": "scene-04",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 4,
+      "debut": 28.1,
+      "fin": 31.92,
+      "texte": "Le bonheur est là, pas besoin de trucs",
+      "rms": -17.2,
+      "scene": "scene-05",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 5,
+      "debut": 31.92,
+      "fin": 35.9,
+      "texte": "Wanyiyi dans mon cœur, c'est ma force",
+      "rms": -14.5,
+      "scene": "scene-11",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 6,
+      "debut": 35.9,
+      "fin": 40.96,
+      "texte": "Je vole vers mes rêves, je prends de l'essor",
+      "rms": -17.3,
+      "scene": "scene-08",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 7,
+      "debut": 40.96,
+      "fin": 45.09,
+      "texte": "Wanyiyi Wanyi....",
+      "rms": -18.3,
+      "scene": "scene-17",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 8,
+      "debut": 45.09,
+      "fin": 54.46,
+      "texte": "Gbètché vivi vivi.....ooohh..",
+      "rms": -18.4,
+      "scene": "scene-09",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 9,
+      "debut": 54.46,
+      "fin": 56.59,
+      "texte": "J'avance dans la vie, le cœur léger",
+      "rms": -14.6,
+      "scene": "scene-10",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 10,
+      "debut": 56.59,
+      "fin": 58.25,
+      "texte": "Je regarde demain, sans me retourner",
+      "rms": -14.2,
+      "scene": "scene-12",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 11,
+      "debut": 58.25,
+      "fin": 60.21,
+      "texte": "On m'a dit \"Wadjaya\", viens te réjouir",
+      "rms": -13.9,
+      "scene": "scene-06",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 12,
+      "debut": 60.21,
+      "fin": 62.3,
+      "texte": "Laisser les mauvaises ondes, laisser les soupirs",
+      "rms": -14.4,
+      "scene": "scene-07",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 13,
+      "debut": 62.3,
+      "fin": 64.4,
+      "texte": "Gbafore nouyé, j'ignore les jaloux",
+      "rms": -14.1,
+      "scene": "scene-13",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 14,
+      "debut": 64.4,
+      "fin": 66.52,
+      "texte": "Je trace mon chemin, je reste debout",
+      "rms": -13.9,
+      "scene": "scene-14",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 15,
+      "debut": 66.52,
+      "fin": 68.55,
+      "texte": "Chaque jour est un don, chaque pas est une chance",
+      "rms": -14.1,
+      "scene": "scene-19",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 16,
+      "debut": 68.55,
+      "fin": 71.3,
+      "texte": "Je garde mon sourire, j'avance en silence",
+      "rms": -19.2,
+      "scene": "scene-18",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 17,
+      "debut": 71.3,
+      "fin": 75.36,
+      "texte": "Gbètché vivi, ma vie me plaît",
+      "rms": -15.9,
+      "scene": "scene-03",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 18,
+      "debut": 75.36,
+      "fin": 79.15,
+      "texte": "Je remercie le ciel pour ce que j'ai",
+      "rms": -16.4,
+      "scene": "scene-08",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 19,
+      "debut": 79.15,
+      "fin": 83.02,
+      "texte": "Dokpè nou mahou, je reste focus",
+      "rms": -16.6,
+      "scene": "scene-15",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 20,
+      "debut": 83.02,
+      "fin": 86.9,
+      "texte": "Le bonheur est là, pas besoin de trucs",
+      "rms": -16.0,
+      "scene": "scene-20",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 21,
+      "debut": 86.9,
+      "fin": 90.96,
+      "texte": "Wanyiyi dans mon cœur, c'est ma force",
+      "rms": -13.9,
+      "scene": "ancre-01",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 22,
+      "debut": 90.96,
+      "fin": 96.21,
+      "texte": "Je vole vers mes rêves, je prends de l'essor",
+      "rms": -16.6,
+      "scene": "scene-02",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 23,
+      "debut": 96.21,
+      "fin": 100.31,
+      "texte": "Wanyiyi Wanyi....",
+      "rms": -17.4,
+      "scene": "scene-16",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 24,
+      "debut": 100.31,
+      "fin": 102.09,
+      "texte": "Gbètché vivi vivi.....ooohh..",
+      "rms": -18.5,
+      "scene": "scene-04",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 25,
+      "debut": 102.09,
+      "fin": 104.07,
+      "texte": "Tchité, tchité, si tu tombes, relève-toi",
+      "rms": -15.8,
+      "scene": "scene-05",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 26,
+      "debut": 104.07,
+      "fin": 105.94,
+      "texte": "Djayi man Roumindé, la chute ne tue pas",
+      "rms": -15.7,
+      "scene": "scene-11",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 27,
+      "debut": 105.94,
+      "fin": 107.73,
+      "texte": "Garde la tête haute, garde la foi",
+      "rms": -16.2,
+      "scene": "scene-08",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 28,
+      "debut": 107.73,
+      "fin": 109.79,
+      "texte": "La victoire t'attend, elle est faite pour toi",
+      "rms": -17.5,
+      "scene": "scene-17",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 29,
+      "debut": 109.79,
+      "fin": 111.65,
+      "texte": "Djidjan yi, assois-toi, écoute le son",
+      "rms": -16.6,
+      "scene": "scene-09",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 30,
+      "debut": 111.65,
+      "fin": 113.57,
+      "texte": "Le rap est propre, voici la leçon",
+      "rms": -16.2,
+      "scene": "scene-10",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 31,
+      "debut": 113.57,
+      "fin": 116.62,
+      "texte": "Coeur léger, coeur léger..... je ne me retourne pas....",
+      "rms": -17.5,
+      "scene": "scene-12",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 32,
+      "debut": 116.62,
+      "fin": 120.27,
+      "texte": "Wanyiyi me porte.. Wanyiyi me guide...",
+      "rms": -18.3,
+      "scene": "scene-06",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 33,
+      "debut": 120.27,
+      "fin": 124.33,
+      "texte": "Gbètché vivi, ma vie me plaît",
+      "rms": -15.7,
+      "scene": "scene-07",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 34,
+      "debut": 124.33,
+      "fin": 128.34,
+      "texte": "Je remercie le ciel pour ce que j'ai",
+      "rms": -16.7,
+      "scene": "scene-13",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 35,
+      "debut": 128.34,
+      "fin": 132.11,
+      "texte": "Dokpè nou mahou, je reste focus",
+      "rms": -16.6,
+      "scene": "scene-14",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 36,
+      "debut": 132.11,
+      "fin": 136.15,
+      "texte": "Le bonheur est là, pas besoin de trucs",
+      "rms": -15.5,
+      "scene": "scene-19",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 37,
+      "debut": 136.15,
+      "fin": 140.32,
+      "texte": "Wanyiyi dans mon cœur, c'est ma force",
+      "rms": -13.4,
+      "scene": "scene-18",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 38,
+      "debut": 140.32,
+      "fin": 145.49,
+      "texte": "Je vole vers mes rêves, je prends de l'essor",
+      "rms": -16.7,
+      "scene": "scene-03",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 39,
+      "debut": 145.49,
+      "fin": 149.53,
+      "texte": "Wanyiyi Wanyi....",
+      "rms": -16.8,
+      "scene": "scene-08",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 40,
+      "debut": 149.53,
+      "fin": 153.07,
+      "texte": "Gbètché vivi vivi.....",
+      "rms": -18.0,
+      "scene": "scene-15",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 41,
+      "debut": 153.07,
+      "fin": 157.35,
+      "texte": "Wanyiyi Wanyi....",
+      "rms": -18.0,
+      "scene": "scene-20",
+      "statut_calage": "provisoire"
+    },
+    {
+      "i": 42,
+      "debut": 157.35,
+      "fin": 161.843,
+      "texte": "Gbètché vivi vivi.....",
+      "rms": -23.6,
+      "scene": "ancre-01",
+      "statut_calage": "provisoire"
+    }
+  ],
+  "plans": [
+    {
+      "scene": "ancre-01",
+      "debut": 0.0,
+      "fin": 8.26,
+      "type": "intro",
+      "trajectoire": "x_gauche_droite",
+      "duree": 8.26
+    },
+    {
+      "scene": "ancre-01",
+      "debut": 8.26,
+      "fin": 16.31,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 8.05
+    },
+    {
+      "scene": "scene-02",
+      "debut": 16.31,
+      "fin": 20.28,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 3.97
+    },
+    {
+      "scene": "scene-16",
+      "debut": 20.28,
+      "fin": 24.25,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 3.97
+    },
+    {
+      "scene": "scene-04",
+      "debut": 24.25,
+      "fin": 28.1,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 3.85
+    },
+    {
+      "scene": "scene-05",
+      "debut": 28.1,
+      "fin": 31.92,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 3.82
+    },
+    {
+      "scene": "scene-11",
+      "debut": 31.92,
+      "fin": 35.9,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 3.98
+    },
+    {
+      "scene": "scene-08",
+      "debut": 35.9,
+      "fin": 40.96,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 5.06
+    },
+    {
+      "scene": "scene-17",
+      "debut": 40.96,
+      "fin": 45.09,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 4.13
+    },
+    {
+      "scene": "scene-09",
+      "debut": 45.09,
+      "fin": 54.46,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 9.37
+    },
+    {
+      "scene": "scene-10",
+      "debut": 54.46,
+      "fin": 56.59,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 2.13
+    },
+    {
+      "scene": "scene-12",
+      "debut": 56.59,
+      "fin": 58.25,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 1.66
+    },
+    {
+      "scene": "scene-06",
+      "debut": 58.25,
+      "fin": 60.21,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 1.96
+    },
+    {
+      "scene": "scene-07",
+      "debut": 60.21,
+      "fin": 62.3,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 2.09
+    },
+    {
+      "scene": "scene-13",
+      "debut": 62.3,
+      "fin": 64.4,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 2.1
+    },
+    {
+      "scene": "scene-14",
+      "debut": 64.4,
+      "fin": 66.52,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 2.12
+    },
+    {
+      "scene": "scene-19",
+      "debut": 66.52,
+      "fin": 68.55,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 2.03
+    },
+    {
+      "scene": "scene-18",
+      "debut": 68.55,
+      "fin": 71.3,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 2.75
+    },
+    {
+      "scene": "scene-03",
+      "debut": 71.3,
+      "fin": 75.36,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 4.06
+    },
+    {
+      "scene": "scene-08",
+      "debut": 75.36,
+      "fin": 79.15,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 3.79
+    },
+    {
+      "scene": "scene-15",
+      "debut": 79.15,
+      "fin": 83.02,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 3.87
+    },
+    {
+      "scene": "scene-20",
+      "debut": 83.02,
+      "fin": 86.9,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 3.88
+    },
+    {
+      "scene": "ancre-01",
+      "debut": 86.9,
+      "fin": 90.96,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 4.06
+    },
+    {
+      "scene": "scene-02",
+      "debut": 90.96,
+      "fin": 96.21,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 5.25
+    },
+    {
+      "scene": "scene-16",
+      "debut": 96.21,
+      "fin": 100.31,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 4.1
+    },
+    {
+      "scene": "scene-04",
+      "debut": 100.31,
+      "fin": 102.09,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 1.78
+    },
+    {
+      "scene": "scene-05",
+      "debut": 102.09,
+      "fin": 104.07,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 1.98
+    },
+    {
+      "scene": "scene-11",
+      "debut": 104.07,
+      "fin": 105.94,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 1.87
+    },
+    {
+      "scene": "scene-08",
+      "debut": 105.94,
+      "fin": 107.73,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 1.79
+    },
+    {
+      "scene": "scene-17",
+      "debut": 107.73,
+      "fin": 109.79,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 2.06
+    },
+    {
+      "scene": "scene-09",
+      "debut": 109.79,
+      "fin": 111.65,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 1.86
+    },
+    {
+      "scene": "scene-10",
+      "debut": 111.65,
+      "fin": 113.57,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 1.92
+    },
+    {
+      "scene": "scene-12",
+      "debut": 113.57,
+      "fin": 116.62,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 3.05
+    },
+    {
+      "scene": "scene-06",
+      "debut": 116.62,
+      "fin": 120.27,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 3.65
+    },
+    {
+      "scene": "scene-07",
+      "debut": 120.27,
+      "fin": 124.33,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 4.06
+    },
+    {
+      "scene": "scene-13",
+      "debut": 124.33,
+      "fin": 128.34,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 4.01
+    },
+    {
+      "scene": "scene-14",
+      "debut": 128.34,
+      "fin": 132.11,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 3.77
+    },
+    {
+      "scene": "scene-19",
+      "debut": 132.11,
+      "fin": 136.15,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 4.04
+    },
+    {
+      "scene": "scene-18",
+      "debut": 136.15,
+      "fin": 140.32,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 4.17
+    },
+    {
+      "scene": "scene-03",
+      "debut": 140.32,
+      "fin": 145.49,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 5.17
+    },
+    {
+      "scene": "scene-08",
+      "debut": 145.49,
+      "fin": 149.53,
+      "type": "plan",
+      "trajectoire": "x_gauche_droite",
+      "duree": 4.04
+    },
+    {
+      "scene": "scene-15",
+      "debut": 149.53,
+      "fin": 153.07,
+      "type": "plan",
+      "trajectoire": "x_droite_gauche",
+      "duree": 3.54
+    },
+    {
+      "scene": "scene-20",
+      "debut": 153.07,
+      "fin": 157.35,
+      "type": "plan",
+      "trajectoire": "diag_montant",
+      "duree": 4.28
+    },
+    {
+      "scene": "ancre-01",
+      "debut": 157.35,
+      "fin": 161.843,
+      "type": "plan",
+      "trajectoire": "diag_descendant",
+      "duree": 4.493
+    },
+    {
+      "scene": "scene-20",
+      "debut": 161.843,
+      "fin": 166.843,
+      "type": "carte_finale",
+      "trajectoire": "x_gauche_droite",
+      "duree": 5.0
+    }
+  ]
+}

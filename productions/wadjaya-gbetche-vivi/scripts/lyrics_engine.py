@@ -179,6 +179,8 @@ def ajuster(texte: str, cache: Cache, tracking: float, max_w: float, energie: fl
 
 def sprite(g: Glyphe, cache: Cache, taille: float) -> tuple[np.ndarray, int, int]:
     """RGBA numpy (h,w,4) du glyphe : remplissage encre + anneau de halo (dilatation)."""
+    # clé indexée par (caractère, taille, encre, halo, épaisseur) : sinon deux vers de tailles
+    # ou d'encres différentes partagent le mauvais sprite (piège §7.1).
     cle = (g.ch, round(taille), g.encre, g.halo, g.halo_px, round(g.angle, 2), round(g.scale, 3))
     if cle in g._sprite:
         return g._sprite[cle]
