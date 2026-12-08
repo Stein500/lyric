@@ -1,13 +1,13 @@
 # ---------------------------------------------------------------------
-#  Le SHA du commit est écrit 27556647d86242f80c7d802f63361b3df32517a8 : un fichier ne peut pas
-#  contenir le SHA du commit qui le contient (il changerait à chaque
-#  fois). Le SHA publié est celui donné dans le message de livraison ;
-#  le vérifier avec :  git ls-remote origin arena/d926e489-lyric
+#  Les URL ci-dessous portent le SHA publié, injecté APRÈS le commit.
+#  Un fichier ne peut pas contenir le SHA du commit qui le contient :
+#  il changerait à chaque écriture. Le SHA de référence est celui du
+#  message de livraison ; contrôle :  git ls-remote origin arena/d926e489-lyric
 # ---------------------------------------------------------------------
 
 # =====================================================================
 #  GBÈTCHÉ VIVI — WADJAYA — téléchargement Termux
-#  commit figé : 27556647d86242f80c7d802f63361b3df32517a8
+#  commit figé : <SHA_PUBLIE>
 #  6 fichiers vérifiés (taille + SHA-256) côté serveur
 # =====================================================================
 
@@ -41,7 +41,7 @@ termux-open "$D/clip-gbetche-vivi-1080x1920.mp4"; termux-open "$D/teaser-10s-108
 
 # =====================================================================
 #  PROMPT UNIVERSEL v7.7 — à récupérer aussi (il fait partie de la livraison)
-#  commit figé : 27556647d86242f80c7d802f63361b3df32517a8
+#  commit figé : <SHA_PUBLIE>
 # =====================================================================
 D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/PROMPT_UNIVERSEL_v7.7.md"
 
