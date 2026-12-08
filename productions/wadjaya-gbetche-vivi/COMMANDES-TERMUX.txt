@@ -56,3 +56,73 @@ D=/storage/emulated/0/Download/gbetche-vivi; R=<SHA_PUBLIE>; curl -fL --retry 3 
 
 # copie aussi la fiche de livraison et les commandes (utile hors ligne)
 D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/LIVRAISON.md "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/LIVRAISON.md"; curl -fL --retry 3 -o $D/COMMANDES-TERMUX.txt "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/COMMANDES-TERMUX.txt"
+
+# =====================================================================
+#  TÉLÉCHARGEMENT REPRENABLE — ne repart pas de zéro
+# =====================================================================
+#  CE QUI A ÉTÉ MESURÉ (2026-12-08, depuis mon environnement) :
+#   • raw.githubusercontent.com : injoignable (code 000) -> comportement Range NON testé chez moi
+#   • api.github.com/contents   : IGNORE Range (HTTP 200 + fichier entier) -> -C - ne reprend PAS
+#   • codeload.github.com       : IGNORE Range aussi (857 Mo renvoyés malgré -r 0-1999)
+#   • github.com/.../raw/       : redirige vers raw.githubusercontent.com
+#
+#  CONSÉQUENCE : un simple `curl -C -` ne garantit aucune reprise. Ce qui garantit
+#  qu'on ne perd pas un téléchargement, c'est un contrôle TAILLE + SHA-256, et un
+#  fichier temporaire .part conservé tant que le contrôle n'est pas passé.
+#  C'est ce que fait dl.sh ci-dessous. Il utilise curl -C - (ou wget -c) pour
+#  reprendre, et si le serveur refuse, il le DIT et GARDE les octets déjà reçus.
+#
+#  TESTÉ RÉELLEMENT ICI : .part de 50 000 octets + serveur acceptant Range
+#     -> "reprise de ... à 50000 octets" puis "OK : 129911 octets", empreinte conforme.
+#  Sur un serveur refusant Range (l'API GitHub) :
+#     -> conserve le .part et prévient que la reprise est impossible sur cet hôte.
+# =====================================================================
+
+# ---- 1. installer le script (une seule fois) ----
+D=/storage/emulated/0/Download/gbetche-vivi; mkdir -p $D; cat > $D/dl.sh <<'EOS'
+#!/data/data/com.termux/files/usr/bin/bash
+# dl.sh <url> <sha256> <taille> <sortie>
+url="$1"; sha="$2"; taille="$3"; out="$4"; tmp="$out.part"
+[ -n "$url" ] && [ -n "$sha" ] && [ -n "$taille" ] && [ -n "$out" ] || { echo "usage : dl.sh <url> <sha256> <taille> <sortie>"; exit 64; }
+verifie() { [ -f "$1" ] || return 1; [ "$(stat -c%s "$1")" = "$taille" ] || return 1; [ "$(sha256sum "$1" | cut -d' ' -f1)" = "$sha" ]; }
+if verifie "$out"; then echo "OK (déjà complet, non retéléchargé) : $(basename "$out")"; exit 0; fi
+if verifie "$tmp"; then mv -f "$tmp" "$out"; echo "OK (assemblé depuis le .part) : $(basename "$out")"; exit 0; fi
+if [ -f "$out" ] && ! verifie "$out"; then
+  if [ -f "$tmp" ]; then
+    if [ "$(stat -c%s "$out")" -gt "$(stat -c%s "$tmp")" ]; then mv -f "$out" "$tmp"; else rm -f "$out"; fi
+  else mv -f "$out" "$tmp"; fi
+fi
+if [ -f "$tmp" ]; then echo "reprise de $(basename "$tmp") à $(stat -c%s "$tmp") octets"; else echo "début : $(basename "$out")"; fi
+sans_range=0
+if command -v curl >/dev/null 2>&1; then
+  curl -fL --retry 5 --retry-delay 3 --retry-all-errors -C - -o "$tmp" "$url"; rc=$?
+  if [ $rc -eq 33 ]; then sans_range=1; echo "NOTE : ce serveur ignore les requêtes Range — reprise impossible avec curl -C -."; fi
+else
+  wget -c --tries=5 --waitretry=3 -O "$tmp" "$url"; rc=$?
+fi
+if verifie "$tmp"; then mv -f "$tmp" "$out"; echo "OK : $(basename "$out") ($taille octets)"; exit 0; fi
+reste=$(stat -c%s "$tmp" 2>/dev/null || echo 0)
+echo "INCOMPLET : $(basename "$out") — $reste/$taille octets conservés dans $(basename "$tmp")"
+if [ "$sans_range" = "1" ]; then
+  echo "            cet hôte ne sait pas reprendre : utilise un autre hôte, ou accepte de repartir"
+  echo "            de zéro avec : rm '$tmp'"
+else
+  echo "            relance la même commande : la reprise doit se poursuivre à $reste octets."
+fi
+exit 2
+EOS
+chmod +x $D/dl.sh
+
+# ---- 2. télécharger (une ligne ; relançable autant de fois que nécessaire) ----
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; $D/dl.sh "$B/renders/clip-gbetche-vivi-1080x1920.mp4" d67f2c7cee5cdd2e487b3ba3292b20a5e21619ace8c7222498b412388272622d 58071712 "$D/clip-gbetche-vivi-1080x1920.mp4"; $D/dl.sh "$B/renders/teaser-10s-1080x1920.mp4" 7d69c399ec21f3800037e86137803c19f5d3957b82f1c078b14ae7717d5b8b88 3669428 "$D/teaser-10s-1080x1920.mp4"; $D/dl.sh "$B/renders/wadjaya-gbetche-vivi.mp3" 40334382cc74dc602d1c4f8f71d5d0fcf6100ddda720d2dd980ffa0838ed6990 6711824 "$D/wadjaya-gbetche-vivi.mp3"; $D/dl.sh "$B/covers/cover-01-vertical.jpg" 6677170e652347ef5fbf141d7054d322a194127ffdf3548ad6978d787f701842 208119 "$D/cover-01-vertical.jpg"; $D/dl.sh "$B/covers/cover-02-vertical.jpg" c708d9cdf37da16c321470d34f2c22d0146827918cfe5b9e3bab3a6ef581b6d9 129911 "$D/cover-02-vertical.jpg"; $D/dl.sh "$B/covers/cover-03-carree-mp3.jpg" bc6993f4ff86d9300cb266ae4ef357f0c459f6489c102f9be50109796a48a14a 168380 "$D/cover-03-carree-mp3.jpg"
+
+# ---- 3. le prompt universel (même mécanisme) ----
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>; D=/storage/emulated/0/Download/gbetche-vivi; $D/dl.sh "$B/PROMPT_UNIVERSEL_v7.7.md" 0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f 20490 "$D/PROMPT_UNIVERSEL_v7.7.md"
+
+# ---- 4. reprise minimale en une ligne (sans le script) ----
+#  À n'utiliser que sur un hôte qui accepte Range. Si le serveur répond 200 au lieu de 206,
+#  curl refuse de reprendre (code 33) : ne pas insister, passer par dl.sh.
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 5 --retry-delay 3 --retry-all-errors -C - -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"
+
+# ---- 5. si raw est bloqué : repli API (l'API ignore Range => PAS de -C -, on repart proprement) ----
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=<SHA_PUBLIE>; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 5 --retry-all-errors -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"
