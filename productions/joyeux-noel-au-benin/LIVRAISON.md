@@ -38,6 +38,7 @@ visuel de l'absence de « Treblo » sur les visuels. Calage à l'écoute : non m
 
 ## Termux curl
 
-Les commandes prêtes à coller, avec reprise (`-C -`), fichiers `.part`, SHA256 et URLs
-Git immuables sur le commit publié `f5529fc26930c56eb35c18d3973b4abbf3a489b9`, sont dans
-`TERMUX-CURL.md`. Les six fichiers ont été vérifiés comme publiés par l'API GitHub.
+Le bloc unique à copier dans `TERMUX-CURL.md` reprend automatiquement après une coupure
+réseau, ou après un redémarrage de Termux, grâce à `.part` + `curl -C -`. Il reste actif
+et réessaie toutes les 10 secondes, puis vérifie SHA256 avant chaque renommage final.
+Les URLs sont figées sur `f5529fc26930c56eb35c18d3973b4abbf3a489b9`.
