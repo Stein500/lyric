@@ -1754,3 +1754,23 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **706. (P3 — APPRENDRE ET AVANCER)** `VIVRE AVEC` — Reddington de dos sur le ponton à l'aube, manteau au vent, soleil levant sur la mer, phare — « Rien ne peut effacer la douleur. Mais un jour, on finit par vivre avec. » — LA LISTE NOIRE — Raymond Reddington
 
 **707. (P3 — APPRENDRE ET AVANCER — FINALE)** `SES CHOIX` — Reddington au balcon au sunset, verre de whisky levé en toast, baie illuminée — « Il faut faire ses choix dans la vie... et être heureux avec eux. » — LA LISTE NOIRE — Raymond Reddington
+
+## SAISON 2 — Série ART LXVI (708 → 716) — « ILS NE PEUVENT PAS T'ARRÊTER » (trop grand pour eux, ils essaieront mais échoueront ; personnes réelles/iconiques, citations EN vérifiées traduites fidèlement en FR ; format 3x3 : P1 TROP GRAND POUR EUX 708-710, P2 ILS ÉCHOUERONT 711-713, P3 L'INARRÊTABLE 714-716 ; design poster reconduit, sans EN ni CTA ; PUBLICATION EN 3 LOTS DE 3)
+
+**708. (P1 — TROP GRAND POUR EUX)** `ESPRITS GRANDS` — Einstein cheveux fous devant son ardoise aux gribouillis de craie, sourire malicieux — « Les grands esprits ont toujours rencontré une opposition farouche de la part des esprits médiocres. » — ALBERT EINSTEIN
+
+**709. (P1 — TROP GRAND POUR EUX)** `DICTIONNAIRE DES FOUS` — Napoléon bicorne et redingote grise à cheval, main au gilet, crépuscule fumant — « Impossible n'est qu'un mot qui ne se trouve que dans le dictionnaire des fous. » — NAPOLÉON BONAPARTE
+
+**710. (P1 — TROP GRAND POUR EUX)** `VENI VIDI VICI` — César couronne de laurier, bras levé vers le ciel, aigle légionnaire et légions estompées — « Je suis venu, j'ai vu, j'ai vaincu. » — JULES CÉSAR
+
+**711. (P2 — ILS ÉCHOUERONT)** `LE PLAN` — Tyson garde peek-a-boo gants rouges sous le projecteur du ring — « Tout le monde a un plan jusqu'à ce qu'il prenne un coup dans la bouche. » — MIKE TYSON
+
+**712. (P2 — ILS ÉCHOUERONT)** `9000 TIRS` — Jordan en plein dunk, jambes fendues, maillot rouge, projecteurs d'arène — « J'ai raté plus de 9 000 tirs dans ma carrière. J'ai échoué encore et encore et encore dans ma vie. Et c'est pour cela que je réussis. » — MICHAEL JORDAN
+
+**713. (P2 — ILS ÉCHOUERONT)** `SE RELEVER` — Serena Williams poing serré sur le cœur, raquette basse, yeux clos, projecteurs nocturnes — « Un champion ne se définit pas par ses victoires, mais par sa capacité à se relever quand il tombe. » — SERENA WILLIAMS
+
+**714. (P3 — L'INARRÊTABLE)** `ENCAISSER` — Rocky de dos au sommet des marches de Philadelphie, bras levés à l'aube, statue visible — « Ce n'est pas une question de frapper fort. C'est une question d'encaisser les coups et de continuer d'avancer. C'est comme ça qu'on gagne. » — ROCKY — Rocky Balboa
+
+**715. (P3 — L'INARRÊTABLE)** `IMPOSSIBLE JUSQU'À FAIT` — Mandela poing levé dans la porte dorée, chemise Madiba colorée — « Cela semble toujours impossible jusqu'à ce que ce soit fait. » — NELSON MANDELA
+
+**716. (P3 — L'INARRÊTABLE — FINALE)** `JE REVIENDRAI` — T-800 veste de cuir et lunettes noires avançant calmement dans la rue nocturne et la brume — « Je reviendrai. » — THE TERMINATOR — T-800 (finale actée après 4 refus filtre sur la première candidate, cf. règle 674)
