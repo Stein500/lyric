@@ -170,6 +170,19 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
   **pas** pu exécuter le bloc `curl` ci-dessus tel quel : il n'est pas « testé depuis un téléphone ».
   Le repli par l'API (`COMMANDES-TERMUX.txt`, section 5) utilise l'hôte que j'ai réellement testé.
 
+
+### Le prompt universel fait partie de la livraison
+
+```bash
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/c8c00888cc7b153e95d0b69d085c3ca304879082/PROMPT_UNIVERSEL_v7.7.md"
+```
+
+| Fichier | Octets | SHA-256 |
+|---|---|---|
+| PROMPT_UNIVERSEL_v7.7.md | 20 490 | `0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f` |
+
+Contenu servi vérifié identique au local via l'API GitHub (même empreinte).
+
 Si l'un des `curl` échoue, **copie-moi l'erreur** : ne fabrique pas d'URL, je n'en fabrique pas.
 
 ## 9 — Scripts de reproduction

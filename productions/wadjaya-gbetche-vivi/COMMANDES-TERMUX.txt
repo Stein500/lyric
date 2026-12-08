@@ -1,6 +1,6 @@
 # =====================================================================
 #  GBÈTCHÉ VIVI — WADJAYA — téléchargement Termux
-#  commit figé : ec596dc45f130bdcc3dcf4b7919b91d4ece756bf
+#  commit figé : c8c00888cc7b153e95d0b69d085c3ca304879082
 #  6 fichiers vérifiés (taille + SHA-256) côté serveur
 # =====================================================================
 
@@ -12,7 +12,7 @@ termux-setup-storage
 mkdir -p /storage/emulated/0/Download/gbetche-vivi
 
 # 3) téléchargement — une ligne, séparateur ;
-B=https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+B=https://raw.githubusercontent.com/Stein500/lyric/c8c00888cc7b153e95d0b69d085c3ca304879082/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
 
 # 4) contrôle taille + empreinte (doit afficher 6 lignes "OK")
 D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-1080x1920.mp4" "$D/teaser-10s-1080x1920.mp4" "$D/wadjaya-gbetche-vivi.mp3" "$D/cover-01-vertical.jpg" "$D/cover-02-vertical.jpg" "$D/cover-03-carree-mp3.jpg"
@@ -27,7 +27,25 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
 
 # 5) si raw.githubusercontent.com est bloqué sur ton réseau : repli par l'API GitHub
 #    (même commit, mêmes octets ; l'API renvoie le contenu brut avec l'en-tête Accept)
-A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=ec596dc45f130bdcc3dcf4b7919b91d4ece756bf; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-10s-1080x1920.mp4 "$A/renders/teaser-10s-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/wadjaya-gbetche-vivi.mp3 "$A/renders/wadjaya-gbetche-vivi.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-01-vertical.jpg "$A/covers/cover-01-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-02-vertical.jpg "$A/covers/cover-02-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-03-carree-mp3.jpg "$A/covers/cover-03-carree-mp3.jpg?ref=$R"
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=c8c00888cc7b153e95d0b69d085c3ca304879082; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-10s-1080x1920.mp4 "$A/renders/teaser-10s-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/wadjaya-gbetche-vivi.mp3 "$A/renders/wadjaya-gbetche-vivi.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-01-vertical.jpg "$A/covers/cover-01-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-02-vertical.jpg "$A/covers/cover-02-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-03-carree-mp3.jpg "$A/covers/cover-03-carree-mp3.jpg?ref=$R"
 
 # 6) lecture
 termux-open "$D/clip-gbetche-vivi-1080x1920.mp4"; termux-open "$D/teaser-10s-1080x1920.mp4"; termux-open "$D/wadjaya-gbetche-vivi.mp3"
+
+# =====================================================================
+#  PROMPT UNIVERSEL v7.7 — à récupérer aussi (il fait partie de la livraison)
+#  commit figé : c8c00888cc7b153e95d0b69d085c3ca304879082
+# =====================================================================
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/c8c00888cc7b153e95d0b69d085c3ca304879082/PROMPT_UNIVERSEL_v7.7.md"
+
+# contrôle : sha256 attendu ci-dessous
+# 0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f  PROMPT_UNIVERSEL_v7.7.md   (20 490 o)
+
+# lecture directe dans Termux
+less "$D/PROMPT_UNIVERSEL_v7.7.md"
+
+# si raw.githubusercontent.com est bloqué : même repli par l'API
+D=/storage/emulated/0/Download/gbetche-vivi; R=c8c00888cc7b153e95d0b69d085c3ca304879082; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/PROMPT_UNIVERSEL_v7.7.md "https://api.github.com/repos/Stein500/lyric/contents/PROMPT_UNIVERSEL_v7.7.md?ref=$R"
+
+# copie aussi la fiche de livraison et les commandes (utile hors ligne)
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/LIVRAISON.md "https://raw.githubusercontent.com/Stein500/lyric/c8c00888cc7b153e95d0b69d085c3ca304879082/productions/wadjaya-gbetche-vivi/LIVRAISON.md"; curl -fL --retry 3 -o $D/COMMANDES-TERMUX.txt "https://raw.githubusercontent.com/Stein500/lyric/c8c00888cc7b153e95d0b69d085c3ca304879082/productions/wadjaya-gbetche-vivi/COMMANDES-TERMUX.txt"
