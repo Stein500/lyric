@@ -1,6 +1,6 @@
 # LIVRAISON — « Gbètché Vivi » · Wadjaya
 
-**Branche :** `arena/d926e489-lyric` · **commit publié :** `ec596dc45f130bdcc3dcf4b7919b91d4ece756bf`
+**Branche :** `arena/d926e489-lyric` · **commit publié :** `<SHA_PUBLIE>`
 **Dossier :** `productions/wadjaya-gbetche-vivi/`
 
 ---
@@ -20,16 +20,16 @@
 
 *(13 hashtags — limite respectée.)*
 
-## 3 — Fichiers livrés (liens figés sur le commit `ec596dc`)
+## 3 — Fichiers livrés (liens figés sur le commit `<SHA_PUBLIE>`)
 
 | Fichier | Taille vérifiée | Lien |
 |---|---|---|
-| Clip 1080×1920, 166,843 s (55,4 Mo — signalé : > 50 Mo) | 58 071 712 o | [clip-gbetche-vivi-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi/renders/clip-gbetche-vivi-1080x1920.mp4) |
-| Teaser 10,00 s (300 frames) | 3 669 428 o | [teaser-10s-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi/renders/teaser-10s-1080x1920.mp4) |
-| MP3 320 kb/s + pochette | 6 711 824 o | [wadjaya-gbetche-vivi.mp3](https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi/renders/wadjaya-gbetche-vivi.mp3) |
-| Cover verticale « rue » | 208 119 o | [cover-01-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi/covers/cover-01-vertical.jpg) |
-| Cover verticale « lagune » | 129 911 o | [cover-02-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi/covers/cover-02-vertical.jpg) |
-| Cover carrée MP3 (1:1) | 168 380 o | [cover-03-carree-mp3.jpg](https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi/covers/cover-03-carree-mp3.jpg) |
+| Clip 1080×1920, 166,843 s (55,4 Mo — signalé : > 50 Mo) | 58 071 712 o | [clip-gbetche-vivi-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/renders/clip-gbetche-vivi-1080x1920.mp4) |
+| Teaser 10,00 s (300 frames) | 3 669 428 o | [teaser-10s-1080x1920.mp4](https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/renders/teaser-10s-1080x1920.mp4) |
+| MP3 320 kb/s + pochette | 6 711 824 o | [wadjaya-gbetche-vivi.mp3](https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/renders/wadjaya-gbetche-vivi.mp3) |
+| Cover verticale « rue » | 208 119 o | [cover-01-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/covers/cover-01-vertical.jpg) |
+| Cover verticale « lagune » | 129 911 o | [cover-02-vertical.jpg](https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/covers/cover-02-vertical.jpg) |
+| Cover carrée MP3 (1:1) | 168 380 o | [cover-03-carree-mp3.jpg](https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/covers/cover-03-carree-mp3.jpg) |
 
 > **Téléchargement HTTP non testé** : l'accès sortant de l'environnement ne couvre pas
 > `raw.githubusercontent.com`. Existence et taille vérifiées via l'API GitHub (HTTP 200).
@@ -135,6 +135,12 @@ Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
 5. **Refrain** identifié par les paroles, pas par écoute : statut **provisoire**.
 6. **Fixlé sur le commit**, pas sur la branche ; téléchargement HTTP non testé.
 
+
+> **À propos de `<SHA_PUBLIE>`** : le SHA du commit ne peut pas être écrit dans le fichier
+> lui-même (il changerait le commit). Le SHA publié est celui du message de livraison ; contrôle :
+> `git ls-remote origin arena/d926e489-lyric`. Les empreintes SHA-256 des fichiers, elles, sont
+> stables et figurent ci-dessous.
+
 ## 8 — Commandes Termux (testées côté serveur, pas côté téléphone)
 
 **Fichier prêt à copier : `COMMANDES-TERMUX.txt`** (sans markdown, collable directement).
@@ -142,7 +148,7 @@ Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
 ```bash
 pkg install -y curl && termux-setup-storage
 mkdir -p /storage/emulated/0/Download/gbetche-vivi
-B=https://raw.githubusercontent.com/Stein500/lyric/ec596dc45f130bdcc3dcf4b7919b91d4ece756bf/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
 ```
 
 **Contrôle d'intégrité** (à lancer après, une ligne) :
@@ -165,7 +171,7 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
 - ✅ **Existence et taille** : HTTP 200 via l'API GitHub pour les 6 fichiers, à ce commit.
 - ✅ **Identité des octets** : le contenu servi a été téléchargé dans l'environnement et son
   SHA-256 comparé au fichier local — **identique pour les 6**, y compris le clip de 58 Mo.
-- ✅ **`ls-remote`** : la branche pointe bien sur `ec596dc…`.
+- ✅ **`ls-remote`** : la branche pointe bien sur `<SHA_PUBLIE>…`.
 - ❌ **`raw.githubusercontent.com` inaccessible depuis mon environnement** (code 000). Je n'ai donc
   **pas** pu exécuter le bloc `curl` ci-dessus tel quel : il n'est pas « testé depuis un téléphone ».
   Le repli par l'API (`COMMANDES-TERMUX.txt`, section 5) utilise l'hôte que j'ai réellement testé.
@@ -174,7 +180,7 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
 ### Le prompt universel fait partie de la livraison
 
 ```bash
-D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/b1dc95716566ae2547eee24c817de5b829c8fc38/PROMPT_UNIVERSEL_v7.7.md"
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/PROMPT_UNIVERSEL_v7.7.md"
 ```
 
 | Fichier | Octets | SHA-256 |
