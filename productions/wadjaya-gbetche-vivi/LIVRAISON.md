@@ -141,21 +141,55 @@ Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
 > `git ls-remote origin arena/d926e489-lyric`. Les empreintes SHA-256 des fichiers, elles, sont
 > stables et figurent ci-dessous.
 
-## 8 — Commandes Termux (testées côté serveur, pas côté téléphone)
+## 8 — Commandes Termux (reprenables, testées côté serveur, pas côté téléphone)
 
 **Fichier prêt à copier : `COMMANDES-TERMUX.txt`** (sans markdown, collable directement).
 
+### 8.1 — Le point qui compte : la reprise
+
+`curl -fL --retry 3` ne reprend pas : si le téléphone perd le réseau à 45 Mo sur 58, il repart de
+zéro. `curl -C -` **seul** ne suffit pas non plus — voici ce que j'ai mesuré sur les hôtes GitHub
+depuis mon environnement (2026-12-08) :
+
+| Hôte | `Range` demandé | Réponse | Reprise possible ? |
+|---|---|---|---|
+| `api.github.com/.../contents` | `-r 0-999` | HTTP **200**, 129 911 o (fichier entier) | **non** |
+| `codeload.github.com` (tarball) | `-r 0-1999` | **857 107 197 o** envoyés | **non** |
+| `raw.githubusercontent.com` | — | code **000**, injoignable d'ici | **non testé** |
+
+Donc la reprise ne peut pas être *garantie* par `curl` : elle dépend de l'hôte. Ce qui est garanti,
+c'est qu'**aucun octet déjà reçu n'est perdu**, grâce à `scripts/dl.sh` :
+fichier de travail `$out.part`, sonde `Range` (206 ?) **avant** de reprendre, contrôle
+**taille + SHA-256**, renommage seulement si conforme. Si l'hôte refuse de reprendre, le partiel est
+**conservé intact** et le script le dit — il n'annonce jamais une reprise qui n'a pas eu lieu.
+
+### 8.2 — Résultats des tests réels sur ce script
+
+| Test | Situation | Résultat mesuré |
+|---|---|---|
+| T1 | fichier déjà complet | `OK (déjà complet…)`, **0 octet réseau**, exit 0 |
+| T2 | `.part` de 40 000 o + serveur acceptant `Range` | reprise à 40 000 → **129 911 o**, SHA-256 conforme, exit 0 |
+| T3 | relance après succès | `OK (déjà complet…)`, 0 octet, exit 0 |
+| T4 | `.part` de taille complète mais SHA faux | purgé, retéléchargé, SHA conforme, exit 0 |
+| T5 | `.part` de 30 000 o + hôte sans `Range` (API GitHub) | partiel **conservé** (30 000 o), exit 2, message explicite |
+
+Le serveur de test T2/T3/T4 était un serveur `Range` local (206 + `Content-Range`) servant un vrai
+`cover-02-vertical.jpg` ; T5 tapait sur l'API GitHub réelle. Les tests T1–T5 portent sur le script
+**tel qu'il est publié** dans `COMMANDES-TERMUX.txt` et `scripts/dl.sh` (identiques).
+
+### 8.3 — Usage
+
 ```bash
-pkg install -y curl && termux-setup-storage
-mkdir -p /storage/emulated/0/Download/gbetche-vivi
-B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+# 1. installer le script une fois (bloc 1 de COMMANDES-TERMUX.txt)
+# 2. télécharger les 6 fichiers + le prompt (blocs 2 et 3), relançables tels quels
+D=/storage/emulated/0/Download/gbetche-vivi
+$D/dl.sh "$URL" "$SHA256" "$TAILLE" "$D/fichier"   # relancer = reprendre
 ```
 
-**Contrôle d'intégrité** (à lancer après, une ligne) :
+Si la reprise est impossible sur l'hôte, le script s'arrête avec **exit 2** et laisse
+`fichier.part` en place ; pour repartir volontairement de zéro : `rm "$D/fichier.part"`.
 
-```bash
-D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-1080x1920.mp4" "$D/teaser-10s-1080x1920.mp4" "$D/wadjaya-gbetche-vivi.mp3" "$D/cover-01-vertical.jpg" "$D/cover-02-vertical.jpg" "$D/cover-03-carree-mp3.jpg"
-```
+### 8.4 — Empreintes à contrôler
 
 | Fichier | Octets | SHA-256 |
 |---|---|---|
@@ -165,33 +199,30 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
 | cover-01-vertical.jpg | 208 119 | `6677170e652347ef5fbf141d7054d322a194127ffdf3548ad6978d787f701842` |
 | cover-02-vertical.jpg | 129 911 | `c708d9cdf37da16c321470d34f2c22d0146827918cfe5b9e3bab3a6ef581b6d9` |
 | cover-03-carree-mp3.jpg | 168 380 | `bc6993f4ff86d9300cb266ae4ef357f0c459f6489c102f9be50109796a48a14a` |
-
-### Ce qui est testé, et ce qui ne l'est pas — précisément
-
-- ✅ **Existence et taille** : HTTP 200 via l'API GitHub pour les 6 fichiers, à ce commit.
-- ✅ **Identité des octets** : le contenu servi a été téléchargé dans l'environnement et son
-  SHA-256 comparé au fichier local — **identique pour les 6**, y compris le clip de 58 Mo.
-- ✅ **`ls-remote`** : la branche pointe bien sur `<SHA_PUBLIE>…`.
-- ❌ **`raw.githubusercontent.com` inaccessible depuis mon environnement** (code 000). Je n'ai donc
-  **pas** pu exécuter le bloc `curl` ci-dessus tel quel : il n'est pas « testé depuis un téléphone ».
-  Le repli par l'API (`COMMANDES-TERMUX.txt`, section 5) utilise l'hôte que j'ai réellement testé.
-
-
-### Le prompt universel fait partie de la livraison
-
-```bash
-D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/PROMPT_UNIVERSEL_v7.7.md"
-```
-
-| Fichier | Octets | SHA-256 |
-|---|---|---|
 | PROMPT_UNIVERSEL_v7.7.md | 20 490 | `0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f` |
 
-Contenu servi vérifié identique au local via l'API GitHub (même empreinte).
+Contenu servi vérifié identique au local via l'API GitHub (mêmes empreintes) pour les 6 fichiers
+livrables et le prompt.
 
-Si l'un des `curl` échoue, **copie-moi l'erreur** : ne fabrique pas d'URL, je n'en fabrique pas.
+### 8.5 — Ce qui est testé, et ce qui ne l'est pas
+
+- ✅ **Existence et taille** : HTTP 200 via l'API GitHub pour chaque fichier, à ce commit.
+- ✅ **Identité des octets** : contenu servi téléchargé ici, SHA-256 comparé au local — **identique**,
+  y compris le clip de 58 Mo.
+- ✅ **Reprise** : testée sur un serveur `Range` local (T2, 40 000 → 129 911 o) et sur un échec de
+  reprise (T5, partiel conservé). `ls-remote` confirme le commit épinglé.
+- ❌ **`raw.githubusercontent.com` reste injoignable depuis mon environnement (code 000)** : je n'ai
+  pas pu dérouler les blocs 2/3 tels quels. Le comportement `Range` de cet hôte est **non testé** —
+  c'est précisément pourquoi `dl.sh` sonde avant de reprendre, et pourquoi le repli API (bloc 6)
+  n'utilise jamais `-C -`.
+- ❌ **Aucun test sur un téléphone réel** : je n'ai pas de Termux ici. Les chemins
+  `/storage/emulated/0/...` et `termux-setup-storage` sont la convention Android standard, non éprouvés
+  par moi.
+
+Si un `curl` échoue, **copie-moi l'erreur** : ne fabrique pas d'URL, je n'en fabrique pas.
 
 ## 9 — Scripts de reproduction
 
 `scripts/01_audio_analyse.py` · `02_scenes_prepare.py` · `03_timeline.py` · `lyrics_engine.py` ·
-`render.py` · `04_rendu_long.sh` · `face.py` — tous versionnés dans le dossier.
+`render.py` · `04_rendu_long.sh` · `05_regenerer_tout.sh` · `06_verif_interdits.py` ·
+`07_tags_mp3.py` · `dl.sh` — tous versionnés dans le dossier.
