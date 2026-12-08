@@ -135,16 +135,42 @@ Orthographe et accents vérifiés à 1:1 (è et é présents sur les trois).
 5. **Refrain** identifié par les paroles, pas par écoute : statut **provisoire**.
 6. **Fixlé sur le commit**, pas sur la branche ; téléchargement HTTP non testé.
 
-## 8 — Commandes Termux vérifiées (une ligne par fichier)
+## 8 — Commandes Termux (testées côté serveur, pas côté téléphone)
+
+**Fichier prêt à copier : `COMMANDES-TERMUX.txt`** (sans markdown, collable directement).
 
 ```bash
 pkg install -y curl && termux-setup-storage
 mkdir -p /storage/emulated/0/Download/gbetche-vivi
-B=https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi
-curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o /storage/emulated/0/Download/gbetche-vivi/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+B=https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
 ```
 
-Si `curl` échoue sur `raw.githubusercontent.com`, dire l'erreur — **ne pas** fabriquer d'URL.
+**Contrôle d'intégrité** (à lancer après, une ligne) :
+
+```bash
+D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-1080x1920.mp4" "$D/teaser-10s-1080x1920.mp4" "$D/wadjaya-gbetche-vivi.mp3" "$D/cover-01-vertical.jpg" "$D/cover-02-vertical.jpg" "$D/cover-03-carree-mp3.jpg"
+```
+
+| Fichier | Octets | SHA-256 |
+|---|---|---|
+| clip-gbetche-vivi-1080x1920.mp4 | 58 071 712 | `d67f2c7cee5cdd2e487b3ba3292b20a5e21619ace8c7222498b412388272622d` |
+| teaser-10s-1080x1920.mp4 | 3 669 428 | `7d69c399ec21f3800037e86137803c19f5d3957b82f1c078b14ae7717d5b8b88` |
+| wadjaya-gbetche-vivi.mp3 | 6 711 824 | `40334382cc74dc602d1c4f8f71d5d0fcf6100ddda720d2dd980ffa0838ed6990` |
+| cover-01-vertical.jpg | 208 119 | `6677170e652347ef5fbf141d7054d322a194127ffdf3548ad6978d787f701842` |
+| cover-02-vertical.jpg | 129 911 | `c708d9cdf37da16c321470d34f2c22d0146827918cfe5b9e3bab3a6ef581b6d9` |
+| cover-03-carree-mp3.jpg | 168 380 | `bc6993f4ff86d9300cb266ae4ef357f0c459f6489c102f9be50109796a48a14a` |
+
+### Ce qui est testé, et ce qui ne l'est pas — précisément
+
+- ✅ **Existence et taille** : HTTP 200 via l'API GitHub pour les 6 fichiers, à ce commit.
+- ✅ **Identité des octets** : le contenu servi a été téléchargé dans l'environnement et son
+  SHA-256 comparé au fichier local — **identique pour les 6**, y compris le clip de 58 Mo.
+- ✅ **`ls-remote`** : la branche pointe bien sur `a44c96c…`.
+- ❌ **`raw.githubusercontent.com` inaccessible depuis mon environnement** (code 000). Je n'ai donc
+  **pas** pu exécuter le bloc `curl` ci-dessus tel quel : il n'est pas « testé depuis un téléphone ».
+  Le repli par l'API (`COMMANDES-TERMUX.txt`, section 5) utilise l'hôte que j'ai réellement testé.
+
+Si l'un des `curl` échoue, **copie-moi l'erreur** : ne fabrique pas d'URL, je n'en fabrique pas.
 
 ## 9 — Scripts de reproduction
 

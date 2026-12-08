@@ -1,0 +1,33 @@
+# =====================================================================
+#  GBÈTCHÉ VIVI — WADJAYA — téléchargement Termux
+#  commit figé : a44c96c1153a3cf4f65c8b929755f4105e11b2e6
+#  6 fichiers vérifiés (taille + SHA-256) côté serveur
+# =====================================================================
+
+# 1) installation (une seule fois)
+pkg install -y curl
+termux-setup-storage
+
+# 2) dossier de destination
+mkdir -p /storage/emulated/0/Download/gbetche-vivi
+
+# 3) téléchargement — une ligne, séparateur ;
+B=https://raw.githubusercontent.com/Stein500/lyric/a44c96c1153a3cf4f65c8b929755f4105e11b2e6/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+
+# 4) contrôle taille + empreinte (doit afficher 6 lignes "OK")
+D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-1080x1920.mp4" "$D/teaser-10s-1080x1920.mp4" "$D/wadjaya-gbetche-vivi.mp3" "$D/cover-01-vertical.jpg" "$D/cover-02-vertical.jpg" "$D/cover-03-carree-mp3.jpg"
+
+# Empreintes attendues :
+# d67f2c7cee5cdd2e487b3ba3292b20a5e21619ace8c7222498b412388272622d  clip-gbetche-vivi-1080x1920.mp4   (58 071 712 o)
+# 7d69c399ec21f3800037e86137803c19f5d3957b82f1c078b14ae7717d5b8b88  teaser-10s-1080x1920.mp4          (3 669 428 o)
+# 40334382cc74dc602d1c4f8f71d5d0fcf6100ddda720d2dd980ffa0838ed6990  wadjaya-gbetche-vivi.mp3          (6 711 824 o)
+# 6677170e652347ef5fbf141d7054d322a194127ffdf3548ad6978d787f701842  cover-01-vertical.jpg             (208 119 o)
+# c708d9cdf37da16c321470d34f2c22d0146827918cfe5b9e3bab3a6ef581b6d9  cover-02-vertical.jpg             (129 911 o)
+# bc6993f4ff86d9300cb266ae4ef357f0c459f6489c102f9be50109796a48a14a  cover-03-carree-mp3.jpg           (168 380 o)
+
+# 5) si raw.githubusercontent.com est bloqué sur ton réseau : repli par l'API GitHub
+#    (même commit, mêmes octets ; l'API renvoie le contenu brut avec l'en-tête Accept)
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=a44c96c1153a3cf4f65c8b929755f4105e11b2e6; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-10s-1080x1920.mp4 "$A/renders/teaser-10s-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/wadjaya-gbetche-vivi.mp3 "$A/renders/wadjaya-gbetche-vivi.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-01-vertical.jpg "$A/covers/cover-01-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-02-vertical.jpg "$A/covers/cover-02-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-03-carree-mp3.jpg "$A/covers/cover-03-carree-mp3.jpg?ref=$R"
+
+# 6) lecture
+termux-open "$D/clip-gbetche-vivi-1080x1920.mp4"; termux-open "$D/teaser-10s-1080x1920.mp4"; termux-open "$D/wadjaya-gbetche-vivi.mp3"
