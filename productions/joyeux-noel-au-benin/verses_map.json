@@ -10,7 +10,7 @@
     "scene": "scène 03",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-03.jpg",
     "rms_db": -19.79,
     "energie_E": 0.27
@@ -26,7 +26,7 @@
     "scene": "scène 04",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-04.jpg",
     "rms_db": -19.17,
     "energie_E": 0.33
@@ -42,7 +42,7 @@
     "scene": "scène 05",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-05.jpg",
     "rms_db": -20.2,
     "energie_E": 0.231
@@ -58,7 +58,7 @@
     "scene": "scène 06",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-06.jpg",
     "rms_db": -19.63,
     "energie_E": 0.286
@@ -74,7 +74,7 @@
     "scene": "scène 07",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-07.jpg",
     "rms_db": -19.42,
     "energie_E": 0.306
@@ -90,7 +90,7 @@
     "scene": "scène 08",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-08.jpg",
     "rms_db": -20.4,
     "energie_E": 0.212
@@ -106,7 +106,7 @@
     "scene": "scène 09",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-09.jpg",
     "rms_db": -22.62,
     "energie_E": 0.0
@@ -122,7 +122,7 @@
     "scene": "scène 10",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-10.jpg",
     "rms_db": -14.63,
     "energie_E": 0.763
@@ -138,7 +138,7 @@
     "scene": "scène 11",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-11.jpg",
     "rms_db": -13.51,
     "energie_E": 0.87
@@ -154,7 +154,7 @@
     "scene": "scène 13",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-13.jpg",
     "rms_db": -12.15,
     "energie_E": 1.0
@@ -170,7 +170,7 @@
     "scene": "scène 14",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-14.jpg",
     "rms_db": -12.25,
     "energie_E": 0.99
@@ -186,7 +186,7 @@
     "scene": "scène 15",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-15.jpg",
     "rms_db": -15.78,
     "energie_E": 0.653
@@ -202,7 +202,7 @@
     "scene": "scène 16",
     "disponible": true,
     "reprise": true,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-16.jpg",
     "rms_db": -13.85,
     "energie_E": 0.838
@@ -218,7 +218,7 @@
     "scene": "scène 17",
     "disponible": true,
     "reprise": false,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-17.jpg",
     "rms_db": -12.19,
     "energie_E": 0.996
@@ -234,7 +234,7 @@
     "scene": "scène 18",
     "disponible": true,
     "reprise": true,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-18.jpg",
     "rms_db": -12.31,
     "energie_E": 0.985
@@ -250,7 +250,7 @@
     "scene": "scène 19",
     "disponible": true,
     "reprise": true,
-    "statut_controle": "provisoire",
+    "statut_controle": "provisoire — fonds anime V2 contrôlé, rendu à refaire",
     "image_rendu": "fonds/scene-19.jpg",
     "rms_db": -14.54,
     "energie_E": 0.772

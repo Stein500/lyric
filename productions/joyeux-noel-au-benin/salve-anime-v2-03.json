@@ -1,0 +1,12 @@
+{
+  "iteration": "V2 anime Noël béninois",
+  "date": "2026-12-06",
+  "decision_artiste": "Régénérer les 20 scènes en anime festif riche en couleurs ; WTBW est l'unique signature visuelle, Treblo interdit à l'écran.",
+  "scenes": [19, 20],
+  "demandées": 2,
+  "réussies": 2,
+  "échecs": 0,
+  "formats": "928x1152, ratio 4:5 effectif",
+  "contrôle_visuel": "Scènes inspectées : aucun texte, logo, drapeau, QR code ou watermark visible ; scène 19 conserve une zone de paroles lumineuse ; scène 20 réserve une large zone basse dégagée pour la carte finale.",
+  "statut": "généré et contrôlé — 20/20 sources anime V2 disponibles."
+}

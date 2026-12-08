@@ -133,7 +133,7 @@ def draw_centered(draw, y, text, font, fill, stroke_fill=(25,22,18)):
     return w
 
 def draw_badge(frame_rgba, t):
-    # Alternance Treblo ↔ WTBW toutes les 4s, y=170, opacité ≤0.72
+    # Signature écran unique WTBW, y=170, opacité ≤0.72
     txt = "WTBW"  # seule signature visible, jamais Treblo
     # Opacité 0.72 max, avec léger pulse ? Fixe 0.72 pour simplicité
     alpha = int(255*0.72)

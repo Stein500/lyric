@@ -22,4 +22,4 @@ DOSSIER                  : productions/joyeux-noel-au-benin/
 Habillage : uniquement **WTBW** (sans développer le sigle). Badge WTBW fixe en haut, opacité ≤ 0,72, sans couvrir le visage.
 Format clip : 1080 × 1920, 9:16, 30 i/s. Zones sûres §5. Clip = durée décodée mesurée (108,68 s) + 5,00 s carte finale = 113,68 s (3410 frames).
 
-**Régénération V2 anime** : 20 fonds 4:5 portrait homogènes à générer, contrôler, puis utiliser pour rerendre clip et teaser. Visage au tiers supérieur, bande y 620→1340 dégagée, aucun texte ; recadrage central 9:16 sans étirement.
+**Régénération V2 anime** : 20/20 fonds 4:5 portrait homogènes sont générés et contrôlés dans `fonds-anime-v2/`, puis remplacent les fonds canoniques dans `fonds/`. Visage au tiers supérieur, bande y 620→1340 dégagée, aucun texte ; recadrage central 9:16 sans étirement. Le clip, le teaser et la planche sont à rerendre avec cette V2.

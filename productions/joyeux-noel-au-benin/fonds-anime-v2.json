@@ -1,0 +1,187 @@
+{
+  "style": "Anime Noël béninois festif riche en couleurs",
+  "format": "4:5 portrait",
+  "total": 20,
+  "scenes": [
+    {
+      "scene": 1,
+      "fichier": "fonds/scene-01.jpg",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 2,
+      "fichier": "fonds/scene-02.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 3,
+      "fichier": "fonds/scene-03.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 4,
+      "fichier": "fonds/scene-04.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 5,
+      "fichier": "fonds/scene-05.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 6,
+      "fichier": "fonds/scene-06.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 7,
+      "fichier": "fonds/scene-07.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 8,
+      "fichier": "fonds/scene-08.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 9,
+      "fichier": "fonds/scene-09.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 10,
+      "fichier": "fonds/scene-10.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 11,
+      "fichier": "fonds/scene-11.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 12,
+      "fichier": "fonds/scene-12.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 13,
+      "fichier": "fonds/scene-13.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 14,
+      "fichier": "fonds/scene-14.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 15,
+      "fichier": "fonds/scene-15.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 16,
+      "fichier": "fonds/scene-16.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 17,
+      "fichier": "fonds/scene-17.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 18,
+      "fichier": "fonds/scene-18.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 19,
+      "fichier": "fonds/scene-19.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    },
+    {
+      "scene": 20,
+      "fichier": "fonds/scene-20.jpg",
+      "dimensions": [
+        928,
+        1152
+      ],
+      "statut": "anime_V2_generee_et_controlee"
+    }
+  ]
+}
