@@ -19,7 +19,7 @@ termux-setup-storage
 mkdir -p /storage/emulated/0/Download/gbetche-vivi
 
 # 3) téléchargement — une ligne, séparateur ;
-B=https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"; curl -fL --retry 3 -o $D/teaser-10s-1080x1920.mp4 "$B/renders/teaser-10s-1080x1920.mp4"; curl -fL --retry 3 -o $D/wadjaya-gbetche-vivi.mp3 "$B/renders/wadjaya-gbetche-vivi.mp3"; curl -fL --retry 3 -o $D/cover-01-vertical.jpg "$B/covers/cover-01-vertical.jpg"; curl -fL --retry 3 -o $D/cover-02-vertical.jpg "$B/covers/cover-02-vertical.jpg"; curl -fL --retry 3 -o $D/cover-03-carree-mp3.jpg "$B/covers/cover-03-carree-mp3.jpg"
 
 # 4) contrôle taille + empreinte (doit afficher 6 lignes "OK")
 D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-1080x1920.mp4" "$D/teaser-10s-1080x1920.mp4" "$D/wadjaya-gbetche-vivi.mp3" "$D/cover-01-vertical.jpg" "$D/cover-02-vertical.jpg" "$D/cover-03-carree-mp3.jpg"
@@ -34,7 +34,7 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
 
 # 5) si raw.githubusercontent.com est bloqué sur ton réseau : repli par l'API GitHub
 #    (même commit, mêmes octets ; l'API renvoie le contenu brut avec l'en-tête Accept)
-A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=27556647d86242f80c7d802f63361b3df32517a8; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-10s-1080x1920.mp4 "$A/renders/teaser-10s-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/wadjaya-gbetche-vivi.mp3 "$A/renders/wadjaya-gbetche-vivi.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-01-vertical.jpg "$A/covers/cover-01-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-02-vertical.jpg "$A/covers/cover-02-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-03-carree-mp3.jpg "$A/covers/cover-03-carree-mp3.jpg?ref=$R"
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=<SHA_PUBLIE>; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-10s-1080x1920.mp4 "$A/renders/teaser-10s-1080x1920.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/wadjaya-gbetche-vivi.mp3 "$A/renders/wadjaya-gbetche-vivi.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-01-vertical.jpg "$A/covers/cover-01-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-02-vertical.jpg "$A/covers/cover-02-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-03-carree-mp3.jpg "$A/covers/cover-03-carree-mp3.jpg?ref=$R"
 
 # 6) lecture
 termux-open "$D/clip-gbetche-vivi-1080x1920.mp4"; termux-open "$D/teaser-10s-1080x1920.mp4"; termux-open "$D/wadjaya-gbetche-vivi.mp3"
@@ -43,7 +43,7 @@ termux-open "$D/clip-gbetche-vivi-1080x1920.mp4"; termux-open "$D/teaser-10s-108
 #  PROMPT UNIVERSEL v7.7 — à récupérer aussi (il fait partie de la livraison)
 #  commit figé : 27556647d86242f80c7d802f63361b3df32517a8
 # =====================================================================
-D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8/PROMPT_UNIVERSEL_v7.7.md"
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/PROMPT_UNIVERSEL_v7.7.md"
 
 # contrôle : sha256 attendu ci-dessous
 # 0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f  PROMPT_UNIVERSEL_v7.7.md   (20 490 o)
@@ -52,10 +52,10 @@ D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNI
 less "$D/PROMPT_UNIVERSEL_v7.7.md"
 
 # si raw.githubusercontent.com est bloqué : même repli par l'API
-D=/storage/emulated/0/Download/gbetche-vivi; R=27556647d86242f80c7d802f63361b3df32517a8; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/PROMPT_UNIVERSEL_v7.7.md "https://api.github.com/repos/Stein500/lyric/contents/PROMPT_UNIVERSEL_v7.7.md?ref=$R"
+D=/storage/emulated/0/Download/gbetche-vivi; R=<SHA_PUBLIE>; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/PROMPT_UNIVERSEL_v7.7.md "https://api.github.com/repos/Stein500/lyric/contents/PROMPT_UNIVERSEL_v7.7.md?ref=$R"
 
 # copie aussi la fiche de livraison et les commandes (utile hors ligne)
-D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/LIVRAISON.md "https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8/productions/wadjaya-gbetche-vivi/LIVRAISON.md"; curl -fL --retry 3 -o $D/COMMANDES-TERMUX.txt "https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8/productions/wadjaya-gbetche-vivi/COMMANDES-TERMUX.txt"
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/LIVRAISON.md "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/LIVRAISON.md"; curl -fL --retry 3 -o $D/COMMANDES-TERMUX.txt "https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi/COMMANDES-TERMUX.txt"
 
 # =====================================================================
 #  TÉLÉCHARGEMENT REPRENABLE — ne repart pas de zéro
@@ -114,15 +114,15 @@ EOS
 chmod +x $D/dl.sh
 
 # ---- 2. télécharger (une ligne ; relançable autant de fois que nécessaire) ----
-B=https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; $D/dl.sh "$B/renders/clip-gbetche-vivi-1080x1920.mp4" d67f2c7cee5cdd2e487b3ba3292b20a5e21619ace8c7222498b412388272622d 58071712 "$D/clip-gbetche-vivi-1080x1920.mp4"; $D/dl.sh "$B/renders/teaser-10s-1080x1920.mp4" 7d69c399ec21f3800037e86137803c19f5d3957b82f1c078b14ae7717d5b8b88 3669428 "$D/teaser-10s-1080x1920.mp4"; $D/dl.sh "$B/renders/wadjaya-gbetche-vivi.mp3" 40334382cc74dc602d1c4f8f71d5d0fcf6100ddda720d2dd980ffa0838ed6990 6711824 "$D/wadjaya-gbetche-vivi.mp3"; $D/dl.sh "$B/covers/cover-01-vertical.jpg" 6677170e652347ef5fbf141d7054d322a194127ffdf3548ad6978d787f701842 208119 "$D/cover-01-vertical.jpg"; $D/dl.sh "$B/covers/cover-02-vertical.jpg" c708d9cdf37da16c321470d34f2c22d0146827918cfe5b9e3bab3a6ef581b6d9 129911 "$D/cover-02-vertical.jpg"; $D/dl.sh "$B/covers/cover-03-carree-mp3.jpg" bc6993f4ff86d9300cb266ae4ef357f0c459f6489c102f9be50109796a48a14a 168380 "$D/cover-03-carree-mp3.jpg"
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; $D/dl.sh "$B/renders/clip-gbetche-vivi-1080x1920.mp4" d67f2c7cee5cdd2e487b3ba3292b20a5e21619ace8c7222498b412388272622d 58071712 "$D/clip-gbetche-vivi-1080x1920.mp4"; $D/dl.sh "$B/renders/teaser-10s-1080x1920.mp4" 7d69c399ec21f3800037e86137803c19f5d3957b82f1c078b14ae7717d5b8b88 3669428 "$D/teaser-10s-1080x1920.mp4"; $D/dl.sh "$B/renders/wadjaya-gbetche-vivi.mp3" 40334382cc74dc602d1c4f8f71d5d0fcf6100ddda720d2dd980ffa0838ed6990 6711824 "$D/wadjaya-gbetche-vivi.mp3"; $D/dl.sh "$B/covers/cover-01-vertical.jpg" 6677170e652347ef5fbf141d7054d322a194127ffdf3548ad6978d787f701842 208119 "$D/cover-01-vertical.jpg"; $D/dl.sh "$B/covers/cover-02-vertical.jpg" c708d9cdf37da16c321470d34f2c22d0146827918cfe5b9e3bab3a6ef581b6d9 129911 "$D/cover-02-vertical.jpg"; $D/dl.sh "$B/covers/cover-03-carree-mp3.jpg" bc6993f4ff86d9300cb266ae4ef357f0c459f6489c102f9be50109796a48a14a 168380 "$D/cover-03-carree-mp3.jpg"
 
 # ---- 3. le prompt universel (même mécanisme) ----
-B=https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8; D=/storage/emulated/0/Download/gbetche-vivi; $D/dl.sh "$B/PROMPT_UNIVERSEL_v7.7.md" 0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f 20490 "$D/PROMPT_UNIVERSEL_v7.7.md"
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>; D=/storage/emulated/0/Download/gbetche-vivi; $D/dl.sh "$B/PROMPT_UNIVERSEL_v7.7.md" 0e1b62bd498bb39e5a95b72c6a2432b434dc18583b7ca9f149b9b3a7de0d6f7f 20490 "$D/PROMPT_UNIVERSEL_v7.7.md"
 
 # ---- 4. reprise minimale en une ligne (sans le script) ----
 #  À n'utiliser que sur un hôte qui accepte Range. Si le serveur répond 200 au lieu de 206,
 #  curl refuse de reprendre (code 33) : ne pas insister, passer par dl.sh.
-B=https://raw.githubusercontent.com/Stein500/lyric/27556647d86242f80c7d802f63361b3df32517a8/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 5 --retry-delay 3 --retry-all-errors -C - -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"
+B=https://raw.githubusercontent.com/Stein500/lyric/<SHA_PUBLIE>/productions/wadjaya-gbetche-vivi; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 5 --retry-delay 3 --retry-all-errors -C - -o $D/clip-gbetche-vivi-1080x1920.mp4 "$B/renders/clip-gbetche-vivi-1080x1920.mp4"
 
 # ---- 5. si raw est bloqué : repli API (l'API ignore Range => PAS de -C -, on repart proprement) ----
-A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=27556647d86242f80c7d802f63361b3df32517a8; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 5 --retry-all-errors -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/wadjaya-gbetche-vivi; R=<SHA_PUBLIE>; D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 5 --retry-all-errors -H "Accept: application/vnd.github.raw" -o $D/clip-gbetche-vivi-1080x1920.mp4 "$A/renders/clip-gbetche-vivi-1080x1920.mp4?ref=$R"
