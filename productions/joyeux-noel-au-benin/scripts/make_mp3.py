@@ -1,26 +1,29 @@
 # -*- coding: utf-8 -*-
-"""MP3 48kHz stéréo CBR 320k depuis maître, tags propres, -map_metadata -1.
-Cover carrée APIC : en attente (limite 10 images/tour) — MP3 livré SANS APIC, déclaré non-conforme §8bis en attendant."""
-import subprocess, os
+"""MP3 48 kHz stéréo CBR 320k depuis le maître conservé.
+Tags propres, héritage de métadonnées supprimé et cover anime carrée intégrée en APIC.
+Aucun son n'est généré : il s'agit uniquement d'un réencodage déclaré du maître.
+"""
+import subprocess
+import os
 import imageio_ffmpeg
+
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 ROOT = "productions/joyeux-noel-au-benin"
 MASTER = "Joyeux Noël au Bénin - Le Cœur en Or - Treblo.ogg"
+COVER = f"{ROOT}/covers/cover-carree-anime.jpg"
 OUT = f"{ROOT}/livrables/joyeux-noel-au-benin-le-coeur-en-or-treblo.mp3"
 os.makedirs(f"{ROOT}/livrables", exist_ok=True)
-# Tags confirmés uniquement : titre, artiste. Pas de cover (pending).
+
+# -map_metadata -1 empêche toute métadonnée héritée du maître ; l'image est attachée APIC.
 cmd = [FF, "-y", "-hide_banner", "-loglevel", "error",
-       "-i", MASTER,
-       "-map_metadata", "-1",
-       "-vn",
+       "-i", MASTER, "-i", COVER,
+       "-map", "0:a:0", "-map", "1:v:0", "-map_metadata", "-1",
        "-c:a", "libmp3lame", "-b:a", "320k", "-ar", "48000", "-ac", "2",
+       "-c:v", "mjpeg", "-disposition:v:0", "attached_pic", "-id3v2_version", "3",
        "-metadata", "title=Joyeux Noël au Bénin — Le Cœur en Or",
        "-metadata", "artist=Treblo",
-       OUT]
+       "-metadata:s:v:0", "title=Front cover",
+       "-metadata:s:v:0", "comment=Cover (front)", OUT]
 print(" ".join(cmd))
 subprocess.run(cmd, check=True)
-print(f"MP3 écrit : {OUT}")
-# Relit tags via ffmpeg -i
-import subprocess as sp
-out = sp.run([FF, "-hide_banner", "-i", OUT], capture_output=True, text=True).stderr
-print(out)
+print(f"MP3 écrit avec APIC : {OUT}")

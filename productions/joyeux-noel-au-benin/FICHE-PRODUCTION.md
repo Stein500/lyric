@@ -1,25 +1,34 @@
-# FICHE DE PRODUCTION — Joyeux Noël au Bénin (v7.6 §3)
+# FICHE DE PRODUCTION — Joyeux Noël au Bénin, V2 anime (v7.6 §3)
 
 ```text
 TITRE EXACT              : Joyeux Noël au Bénin — Le Cœur en Or
-ARTISTE À L'ÉCRAN        : WTBW uniquement (Treblo interdit à l'écran dans le clip et le teaser)
+SIGNATURE À L'ÉCRAN      : WTBW uniquement — « Treblo » interdit dans le clip et le teaser
 LANGUES                  : français
-AUDIO MAÎTRE             : Joyeux Noël au Bénin - Le Cœur en Or - Treblo.ogg (Opus 48 kHz stéréo, 108,68 s, source conservée, jamais généré)
-PAROLES / HORODATAGES    : Joyeux Noël au Bénin - Le Cœur en Or - Treblo.lrc (CP1252, 16 vers chantés 37,32–77,49 s + 2 signatures 4,88/97,54 s ; fins null, calage provisoire)
-EXCEPTIONS D'AFFICHAGE   : signature développée affichée « WTBW »
-MODE                     : PAROLES DÉFILANTES ANIMÉES, ÉCRITURE CHAOTIQUE
-IMAGES DE SCÈNES         : 20 (ancre comprise ; covers non comptées) — choix artiste
-INNOVATION               : Chaos déterministe piloté par l'énergie RMS mesurée + garde-fous collision/largeur (annoncée dans INNOVATION.md AVANT génération)
-ANIMATIONS DES PAROLES   : ondulation sinusoïdale lente + dérive horizontale douce + apparition/disparition progressives, smooth, sans saccade
-STYLE ET PALETTE         : Anime Noël béninois très festif, riche en rouge, or, vert émeraude, bleu nuit et violet — décision artiste 2026-12-06
-PERSONNAGE / ANCRE       : Jeune femme béninoise fictive, tresses courtes noires, sourire chaleureux, tenue élégante fermée rouge et or ; ancre = scène 01
-REFRAIN                  : 70,91–77,49 s provisoire (« Même sans gros budget / On a le cœur en or / Joyeux Noël au Bénin / On célèbre la vie encore ») ; identifié provisoire, bornes teaser à confirmer à l'écoute
-TEASER (1 seul, 10,00 s) : [70,91, 80,91] source provisoire ; concept : extrait refrain, même chaos/encre que clip ; statut : proposé, non généré
-COUVERTURES              : ≥2 dont 1 carrée MP3, 100 % IA texte compris (titre, artiste, WTBW peints par l'IA) — statut : proposé, non généré
+AUDIO MAÎTRE             : Joyeux Noël au Bénin - Le Cœur en Or - Treblo.ogg (Opus 48 kHz stéréo, 108,68 s, conservé, jamais généré)
+PAROLES / HORODATAGES    : LRC CP1252, 16 vers chantés 37,32–77,49 s ; fins null, calage provisoire
+MODE                     : paroles défilantes animées, écriture chaotique
+IMAGES DE SCÈNES         : 20/20 anime, 4:5 portrait, ancre comprise ; générées et contrôlées
+INNOVATION               : chaos RMS déterministe + continuité chromatique anime à trois plans, annoncés avant génération
+ANIMATIONS DES PAROLES   : onde lente, dérive douce, apparition/disparition progressives, sans saccade
+STYLE ET PALETTE         : Noël béninois anime très festif ; Cotonou, palmiers, lanternes, rouge, or, vert émeraude, bleu nuit, violet
+PERSONNAGE / ANCRE       : jeune Béninoise fictive, tresses noires, sourire chaleureux, tenue rouge et or ; scène 01
+REFRAIN / TEASER         : [70,91 ; 80,91] provisoire, 10,00 s strictes ; vers 13–16
+COUVERTURES              : verticale 4:5 et carrée 1:1 APIC, texte peint nativement par IA, contrôlées
 DOSSIER                  : productions/joyeux-noel-au-benin/
 ```
 
-Habillage : uniquement **WTBW** (sans développer le sigle). Badge WTBW fixe en haut, opacité ≤ 0,72, sans couvrir le visage.
-Format clip : 1080 × 1920, 9:16, 30 i/s. Zones sûres §5. Clip = durée décodée mesurée (108,68 s) + 5,00 s carte finale = 113,68 s (3410 frames).
+## Habillage et zones sûres
 
-**Régénération V2 anime** : 20/20 fonds 4:5 portrait homogènes sont générés et contrôlés dans `fonds-anime-v2/`, puis remplacent les fonds canoniques dans `fonds/`. Visage au tiers supérieur, bande y 620→1340 dégagée, aucun texte ; recadrage central 9:16 sans étirement. Le clip, le teaser et la planche sont à rerendre avec cette V2.
+- Écran : **WTBW** est l'unique signature visible. Le nom « Treblo » n'est jamais
+  donné au moteur de dessin du clip ou du teaser.
+- Badge WTBW haut-gauche, opacité ≤0,72 ; visage dégagé dans le tiers supérieur.
+- Texte dans la bande y≈620→1340, largeur réelle ≤740 px ; filet à y=1480.
+- Les fonds source ne comportent aucun texte ; les paroles et WTBW sont des calques de rendu.
+
+## État V2
+
+Les 20 fonds `fonds/scene-01.jpg` à `scene-20.jpg` sont maintenant les sources anime
+V2 canoniques (recadrage 9:16 central sans étirement). Le clip 1080×1920 30 i/s,
+le teaser unique 10,00 s et la planche de contrôle ont été rerendus avec ces fonds.
+Le MP3 est réencodé depuis le maître et inclut la cover carrée APIC ; aucun audio n'a
+été généré. Voir `CONTROLES.md` et `LIVRAISON.md`.

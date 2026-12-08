@@ -7,8 +7,8 @@
     "taille": 46,
     "largeur_max": 717.0,
     "collisions": 0,
-    "luminance": 50.6,
-    "encre": "creme"
+    "luminance": 157.1,
+    "encre": "noire"
   },
   {
     "i": 2,
@@ -18,7 +18,7 @@
     "taille": 48,
     "largeur_max": 703.0,
     "collisions": 0,
-    "luminance": 57.9,
+    "luminance": 80.5,
     "encre": "creme"
   },
   {
@@ -29,8 +29,8 @@
     "taille": 60,
     "largeur_max": 734.0,
     "collisions": 0,
-    "luminance": 92.8,
-    "encre": "doree"
+    "luminance": 43.9,
+    "encre": "creme"
   },
   {
     "i": 4,
@@ -40,7 +40,7 @@
     "taille": 48,
     "largeur_max": 707.0,
     "collisions": 0,
-    "luminance": 38.6,
+    "luminance": 76.6,
     "encre": "creme"
   },
   {
@@ -51,19 +51,19 @@
     "taille": 46,
     "largeur_max": 734.0,
     "collisions": 0,
-    "luminance": 46.6,
+    "luminance": 91.4,
     "encre": "creme"
   },
   {
     "i": 6,
-    "texte": "De l'amour dans nos cSurs",
+    "texte": "De l'amour dans nos cœurs",
     "rms_db": -20.4,
     "E": 0.212,
     "taille": 46,
-    "largeur_max": 718.0,
+    "largeur_max": 738.0,
     "collisions": 0,
-    "luminance": 57.6,
-    "encre": "creme"
+    "luminance": 108.0,
+    "encre": "doree"
   },
   {
     "i": 7,
@@ -73,8 +73,8 @@
     "taille": 54,
     "largeur_max": 729.0,
     "collisions": 0,
-    "luminance": 46.5,
-    "encre": "creme"
+    "luminance": 140.4,
+    "encre": "doree"
   },
   {
     "i": 8,
@@ -84,8 +84,8 @@
     "taille": 54,
     "largeur_max": 740.0,
     "collisions": 0,
-    "luminance": 40.0,
-    "encre": "creme"
+    "luminance": 147.9,
+    "encre": "doree"
   },
   {
     "i": 9,
@@ -95,7 +95,7 @@
     "taille": 66,
     "largeur_max": 724.0,
     "collisions": 0,
-    "luminance": 65.0,
+    "luminance": 91.5,
     "encre": "creme"
   },
   {
@@ -106,8 +106,8 @@
     "taille": 48,
     "largeur_max": 688.0,
     "collisions": 0,
-    "luminance": 45.5,
-    "encre": "creme"
+    "luminance": 157.1,
+    "encre": "noire"
   },
   {
     "i": 11,
@@ -117,7 +117,7 @@
     "taille": 48,
     "largeur_max": 675.0,
     "collisions": 0,
-    "luminance": 55.0,
+    "luminance": 89.7,
     "encre": "creme"
   },
   {
@@ -128,8 +128,8 @@
     "taille": 48,
     "largeur_max": 720.0,
     "collisions": 0,
-    "luminance": 103.6,
-    "encre": "doree"
+    "luminance": 187.8,
+    "encre": "noire"
   },
   {
     "i": 13,
@@ -139,19 +139,19 @@
     "taille": 54,
     "largeur_max": 726.0,
     "collisions": 0,
-    "luminance": 67.3,
-    "encre": "creme"
+    "luminance": 135.1,
+    "encre": "doree"
   },
   {
     "i": 14,
-    "texte": "On a le cSur en or",
+    "texte": "On a le cœur en or",
     "rms_db": -12.19,
     "E": 0.996,
     "taille": 66,
-    "largeur_max": 694.0,
+    "largeur_max": 723.0,
     "collisions": 0,
-    "luminance": 91.5,
-    "encre": "creme"
+    "luminance": 164.5,
+    "encre": "noire"
   },
   {
     "i": 15,
@@ -161,7 +161,7 @@
     "taille": 60,
     "largeur_max": 730.0,
     "collisions": 0,
-    "luminance": 140.5,
+    "luminance": 107.3,
     "encre": "doree"
   },
   {
@@ -172,7 +172,7 @@
     "taille": 48,
     "largeur_max": 705.0,
     "collisions": 0,
-    "luminance": 81.1,
-    "encre": "creme"
+    "luminance": 157.7,
+    "encre": "noire"
   }
 ]

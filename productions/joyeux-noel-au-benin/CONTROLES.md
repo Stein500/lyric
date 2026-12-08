@@ -1,50 +1,64 @@
-# CONTRÔLES RÉELS — Joyeux Noël au Bénin (v7.6 §11)
+# CONTRÔLES RÉELS — Joyeux Noël au Bénin, V2 anime (v7.6 §11)
 
-Mesurés le 2026-12-06 via ffmpeg (imageio-ffmpeg n9.0.2). Distinguer non mesuré / défaut / conforme.
+Mesures exécutées le 2026-12-06 avec ffmpeg imageio-ffmpeg n9.0.2. Les états mesuré,
+visuellement contrôlé et non mesuré sont explicitement distingués.
 
-## Audio maître
-- Durée décodée : 108,68 s (header) / 108,66 s (décodage) — Opus 48 kHz stéréo, 104 kb/s
-- ebur128 : I −14,1 LUFS, LRA 6,0 LU, crête vraie −0,8 dBFS — conforme (mesuré)
-- Silences : aucun silence >0,5 s à −50 dB (musique continue) — conforme
+## Sources anime V2
 
-## Clip (livrable Git 6M, master local 8M)
-- Fichier : livrables/clip-joyeux-noel-au-benin.mp4 (84 Mo à 6M ; master 8M = 110 Mo local /tmp, non poussé >100 Mo)
-- Durée : 113,67 s (108,68 + 5,00 outro, écart 0,01 s d'arrondi) — conforme
-- Dimensions : 1080×1920, 30 i/s, H.264 High yuv420p, pixels carrés, BT.709 — conforme
-- Frames : 3410 (comptées via -f null) — conforme
-- Audio : AAC 192k 48 kHz stéréo (réencodage du maître Opus, déclaré) — conforme
-- ebur128 clip : I −14,1 LUFS, LRA 6,0 LU, crête −0,9 dBFS (identique maître, aucun changement musical) — conforme
-- blackdetect d=0.05:pix_th=0.10 : 0 intervalle noir — conforme
-- blackdetect pix_th=0.98 : signale 0–68,8 s et 69,1–113,6 s (seuil non informatif, tout est « noir ») — inspecté : aucune frame noire visuelle, non significatif
-- freezedetect n=−33dB:d=2.5 : 0 gel (Ken Burns + onde + étincelles) — conforme
-- faststart : moov@36 avant mdat@122799 — conforme
-- Planche : livrables/planche-contact.jpg (18 tuiles 540×960 ≥480 px) — orthographe/accents relus vers par vers : conforme (16/16 lisibles, accents é/è/ô/ë/ç présents, aucune lettre parasite)
-- Largeur max mesurée : 740 px (vers 8, journal-lisibilite.json) — conforme (≤740)
-- Zones sûres : visage y<560 dégagé (texte y≈900), rien y<144 (badge y=160), rien y>1574 (filet y=1480), x≥910 évité (badge/sticker à gauche) — conforme
-- Écoute/calage : non mesuré à l'oreille (calages LRC provisoires, fins null) — à confirmer à l'écoute
+- **20/20** fonds générés en anime Noël béninois festif, tous au format 4:5 portrait :
+  scène 01 = 1122×1402 (ratio 0,8003) ; scènes 02–20 = 928×1152 (ratio 0,8056).
+- Inspection visuelle des planches `fonds-anime-v2/controle-*.jpg` : aucun texte,
+  lettre, chiffre, logo, watermark, drapeau ou QR code visible ; héroïne fictive
+  cohérente ; visages/action en haut et bande centrale-basse réservée aux paroles.
+- Les 20 fichiers V2 ont remplacé `fonds/scene-01.jpg` à `fonds/scene-20.jpg`.
+  Détails : `fonds-anime-v2/CONTROLE-V2.md`, `fonds-anime-v2.json`.
 
-## Teaser (1 seul, 10,00 s)
-- Fichier : livrables/teaser-joyeux-noel-au-benin.mp4 (9,8 Mo)
-- Durée : 10,00 s exactes, 300 frames comptées — conforme
-- Source : [70,91, 80,91] (refrain provisoire vers 13–16) — bornes incertaines, compromis signalé (coupe à 10,00 s strictes, queue 0,42 s sans paroles)
-- Audio : extrait maître réencodé AAC 192k (déclaré) — conforme
-- ebur128 teaser : LRA 1,9 LU, crête −0,9 dBFS — conforme
-- black/freez : 0/0 — conforme ; faststart OK ; 1080×1920 30 fps — conforme
+## Clip V2 anime
 
-## MP3
-- Fichier : livrables/joyeux-noel-au-benin-le-coeur-en-or-treblo.mp3 (4,2 Mo, 48 kHz stéréo CBR 320 kb/s, -vn, -map_metadata -1)
-- Tags relus : title « Joyeux Noël au Bénin — Le Cœur en Or », artist « Treblo » — conforme
-- ebur128 MP3 : I −14,1 LUFS, LRA 6,0 LU, crête −0,8 dBFS (identique maître) — conforme
-- APIC cover carrée : NON CONFORME / EN ATTENTE (limite 10 images/tour, covers reportées au prochain tour) — MP3 livré SANS pochette, à compléter
+- Fichier : `livrables/clip-joyeux-noel-au-benin.mp4` — **81 Mo**.
+- Durée : **113,67 s** affichée (maître 108,68 s + carte finale 5,00 s, arrondi conteneur).
+- Vidéo : H.264 High, yuv420p progressif, **1080×1920**, 30 i/s, **3410 frames** décodées.
+- Audio : AAC 48 kHz stéréo, 199 kb/s ; réencodage déclaré du maître conservé.
+- Réencodage livraison : vidéo H.264 6M pour rester sous 100 Mo Git ; AAC préservé.
+- Loudness ebur128 : I **−14,1 LUFS**, LRA **6,0 LU**, true peak **−0,9 dBFS**.
+- `blackdetect=d=0.05:pix_th=0.10` : aucun intervalle noir.
+- `freezedetect=n=−33dB:d=2.5` : aucun gel détecté.
+- Faststart : `moov@36` avant `mdat@122855`.
+- Planche : `livrables/planche-contact.jpg`, 3240×2880, 18 tuiles de 540×960
+  (intro, vers 01–16, outro) — inspection visuelle : orthographe et accents relus,
+  visages dégagés, encre adaptative lisible, direction anime cohérente.
+- Journal : `journal-lisibilite.json`, 16/16 à 0 collision, largeurs **675–740 px**
+  (limite respectée). Encre mesurée : crème, dorée ou noire selon luminance.
+- Signature visible : inspection de la planche V2 et audit des appels de dessin
+  (`d.text` / `draw_centered`) : **WTBW uniquement ; aucun « Treblo » rendu à l'écran**.
 
-## Covers 100 % IA (§8bis)
-- Statut : NON GÉNÉRÉES (limite 10/tour atteinte par les 20 scènes) — à générer au prochain tour (verticale + carrée MP3, texte peint par IA, vérif 1:1)
-- Ne pas déclarer 100 % IA tant que non vérifiées
+## Teaser V2 anime — unique
 
-## Innovation (§2)
-- Chaos déterministe piloté par RMS mesurée + garde-fous collision/largeur : journal-lisibilite.json (RMS, E, taille, largeur, collisions=0, luminance, encre) — vérifié : 16/16 largeur ≤740, 0 collision, 3 frames témoins sombre/clair/moyen (crème/noire/dorée) — conforme
-- Encre clip : 13 crème + 3 dorée (vers 3,12,15), 0 noire (zones texte sur robe rouge sombre, lum 38–140) — conforme ; noire prouvée en synthétique (gate 3)
+- Fichier : `livrables/teaser-joyeux-noel-au-benin.mp4` — **8,8 Mo**.
+- **10,00 s**, **300 frames**, 1080×1920, H.264 High yuv420p, 30 i/s.
+- Source : [70,91 ; 80,91], vers 13–16 ; audio AAC 48 kHz stéréo 196 kb/s, réencodage déclaré.
+- `blackdetect` : aucun noir ; `freezedetect` : aucun gel.
+- Faststart : `moov@36` avant `mdat@12379`.
+- Compromis documenté : 0,42 s de queue sans paroles pour respecter la durée stricte.
 
-## Non mesuré / limites
-- Écoute humaine du calage (fins estimées, provisoire) — non mesuré
-- Téléchargement HTTP des liens GitHub — non testé (à vérifier après push via API)
+## MP3 + APIC
+
+- Fichier : `livrables/joyeux-noel-au-benin-le-coeur-en-or-treblo.mp3` — **4,4 Mo**.
+- 48 kHz, stéréo, CBR 320 kb/s, durée lue 108,70 s.
+- Tags vérifiés : titre « Joyeux Noël au Bénin — Le Cœur en Or », artiste « Treblo ».
+  Cette métadonnée audio n'est pas un élément visuel du clip ni du teaser.
+- APIC vérifié avec Mutagen : **1** front cover JPEG, type 3, `Front cover`, 165 361 octets.
+- Loudness ebur128 : I −14,1 LUFS, LRA 6,0 LU, true peak −0,8 dBFS.
+
+## Covers IA
+
+- `covers/cover-verticale-anime.jpg` : 928×1152, 4:5.
+- `covers/cover-carree-anime.jpg` : 1024×1024, 1:1 ; intégrée en APIC.
+- Inspection visuelle : texte peint par IA, lisible et exact : « JOYEUX NOËL »,
+  « AU BÉNIN », « LE CŒUR EN OR », « WTBW » ; aucun « Treblo » visible.
+- Aucun lettrage n'a été ajouté après génération. Voir `covers-anime-v2.json`.
+
+## Limite connue
+
+L'écoute humaine du calage n'a pas été mesurée. Les fins de vers demeurent `null` dans
+le LRC et les fins de rendu sont provisoires ; c'est à confirmer à l'écoute.

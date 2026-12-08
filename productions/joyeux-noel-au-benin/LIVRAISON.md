@@ -1,32 +1,42 @@
-# LIVRAISON — Joyeux Noël au Bénin (v7.6 §12)
+# LIVRAISON — Joyeux Noël au Bénin, V2 anime (v7.6 §12)
 
-## 1. Titre et artiste exacts
-Joyeux Noël au Bénin — Le Cœur en Or · Treblo
+## Identité écran
 
-## 2. Captions et hashtags (≤13)
-Joyeux Noël au Bénin 🎄 Le soleil brille sur Cotonou, la famille est réunie, on a le cœur en or ✨ On danse jusqu'au matin, on célèbre la vie encore ! #JoyeuxNoel #Benin #Cotonou #Noel #WTBW #Treblo #LeCoeurEnOr #AfroNoel #Famille #Bonheur #Paix #Celebration
+**Joyeux Noël au Bénin — Le Cœur en Or**
 
-## 3. Fichiers (propositions à comparer, pas validations)
-- Clip 9:16 (113,67 s, 3410 frames) : livrables/clip-joyeux-noel-au-benin.mp4 (84 Mo, 6M Git ; master 8M 110 Mo local)
-- Teaser 10 s (300 frames) : livrables/teaser-joyeux-noel-au-benin.mp4 (9,8 Mo)
-- MP3 (108,67 s, 320k) : livrables/joyeux-noel-au-benin-le-coeur-en-or-treblo.mp3 (4,2 Mo, SANS APIC — cover carrée en attente)
-- Covers : EN ATTENTE (limite 10/tour) — verticale + carrée MP3 100 % IA à générer au prochain tour
-- Planche : livrables/planche-contact.jpg (18 tuiles)
+Signature visuelle : **WTBW** uniquement. « Treblo » ne figure pas à l'écran dans le
+clip, le teaser ni les covers ; il demeure seulement la métadonnée artiste du MP3.
 
-## 4. Innovation
-Chaos déterministe piloté par l'énergie RMS mesurée (voir INNOVATION.md + journal-lisibilite.json) : 16/16 ≤740 px, 0 collision, encre adaptative vérifiée (13 crème + 3 dorée, noire prouvée en synthétique).
+## Caption + 12 hashtags
 
-## 4bis. Covers
-NON CONFORMES / NON GÉNÉRÉES à ce stade (limite génération). Aucune cover déclarée 100 % IA. À générer et vérifier 1:1 au prochain tour.
+Joyeux Noël au Bénin 🎄 Sous les lanternes de Cotonou, la famille danse, partage et
+célèbre la vie. Même sans gros budget, on a le cœur en or ✨
+#JoyeuxNoel #Benin #Cotonou #Noel #WTBW #LeCoeurEnOr #Anime #AfroNoel #Famille #Paix #Bonheur #Celebration
 
-## 5. Déclaration IA
-Visuels : oui (20 scènes IA, aucun texte peint — paroles par moteur). Audio : maître artiste conservé, jamais généré ; réencodages AAC/MP3 déclarés. Traitements : recadrage 16:9/4:5→9:16 sans étirement, Ken Burns, xfade fonds, lettrage chaotique moteur.
+## Livrables V2 rendus et contrôlés
 
-## 6. Contrôles et limites
-Voir CONTROLES.md (durées, frames, noir, gel, faststart, typo, zones sûres ; calage provisoire, écoute non mesurée).
+| Livrable | Spécification | Chemin |
+|---|---|---|
+| Clip anime | 1080×1920 · 30 i/s · 113,67 s · 3410 frames · 81 Mo | `livrables/clip-joyeux-noel-au-benin.mp4` |
+| Teaser unique | 1080×1920 · 30 i/s · 10,00 s · 300 frames · 8,8 Mo | `livrables/teaser-joyeux-noel-au-benin.mp4` |
+| MP3 + cover | 48 kHz stéréo · CBR 320k · APIC carrée | `livrables/joyeux-noel-au-benin-le-coeur-en-or-treblo.mp3` |
+| Cover verticale | 928×1152, texte IA natif | `covers/cover-verticale-anime.jpg` |
+| Cover carrée | 1024×1024, APIC, texte IA natif | `covers/cover-carree-anime.jpg` |
+| Planche de contrôle | 18 tuiles, 3240×2880 | `livrables/planche-contact.jpg` |
 
-## 7. Commandes Termux curl (liens figés)
-Les commandes prêtes à coller (reprise de téléchargement, fichiers `.part`, URLs sur le commit Git immuable `e69c1f677ebe16a99f8fd775107ee9f11297167f`) sont dans `TERMUX-CURL.md`. Elles seront vérifiées une fois ce commit publié sur GitHub.
+## Innovation et IA
 
+La continuité chromatique anime à trois plans et le chaos déterministe piloté par RMS
+ont été annoncés avant génération dans `INNOVATION.md`. Les 20 fonds anime sont IA,
+sans texte ; paroles et WTBW sont composités par le moteur. Le maître musical est
+conservé et n'a jamais été généré ; les réencodages AAC/MP3 sont déclarés.
 
-> **Correctif de diffusion :** les livrables vidéo associés au SHA pré-anime ne sont plus la référence et ne doivent pas être repartagés : « Treblo » y apparaissait dans l’ancien habillage. La version V2 finale sera rerendue avec `WTBW` comme seule signature visible.
+## Contrôles
+
+Voir `CONTROLES.md` : durée, frames, encres, noir, gel, faststart, APIC et contrôle
+visuel de l'absence de « Treblo » sur les visuels. Calage à l'écoute : non mesuré.
+
+## Termux curl
+
+Les commandes avec URLs Git immuables seront ajoutées dans `TERMUX-CURL.md` après la
+publication du commit final des livrables V2 et la vérification de téléchargement.
