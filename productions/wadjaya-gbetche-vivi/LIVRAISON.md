@@ -174,7 +174,7 @@ D=/storage/emulated/0/Download/gbetche-vivi; sha256sum "$D/clip-gbetche-vivi-108
 ### Le prompt universel fait partie de la livraison
 
 ```bash
-D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/c8c00888cc7b153e95d0b69d085c3ca304879082/PROMPT_UNIVERSEL_v7.7.md"
+D=/storage/emulated/0/Download/gbetche-vivi; curl -fL --retry 3 -o $D/PROMPT_UNIVERSEL_v7.7.md "https://raw.githubusercontent.com/Stein500/lyric/bf70802727fb1f69ab4224cbafd3d2869a8a78b7/PROMPT_UNIVERSEL_v7.7.md"
 ```
 
 | Fichier | Octets | SHA-256 |
