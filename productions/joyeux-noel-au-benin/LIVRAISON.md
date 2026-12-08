@@ -38,5 +38,6 @@ visuel de l'absence de « Treblo » sur les visuels. Calage à l'écoute : non m
 
 ## Termux curl
 
-Les commandes avec URLs Git immuables seront ajoutées dans `TERMUX-CURL.md` après la
-publication du commit final des livrables V2 et la vérification de téléchargement.
+Les commandes prêtes à coller, avec reprise (`-C -`), fichiers `.part`, SHA256 et URLs
+Git immuables sur le commit publié `f5529fc26930c56eb35c18d3973b4abbf3a489b9`, sont dans
+`TERMUX-CURL.md`. Les six fichiers ont été vérifiés comme publiés par l'API GitHub.
