@@ -747,3 +747,12 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 705 | Maîtrise — Les cauchemars | Raymond Reddington (pub 3) |
 | 706 | Maîtrise — Vivre avec la douleur | Raymond Reddington (pub 3) |
 | 707 | Maîtrise — Assumer ses choix finale | Raymond Reddington (pub 3) |
+| 708 | Inarrêtable — Grands esprits | Albert Einstein (pub 1) |
+| 709 | Inarrêtable — Dictionnaire des fous | Napoléon Bonaparte (pub 1) |
+| 710 | Inarrêtable — Veni vidi vici | Jules César (pub 1) |
+| 711 | Inarrêtable — Le plan | Mike Tyson (pub 2) |
+| 712 | Inarrêtable — 9000 tirs | Michael Jordan (pub 2) |
+| 713 | Inarrêtable — Se relever | Serena Williams (pub 2) |
+| 714 | Inarrêtable — Encaisser | Rocky Balboa (pub 3) |
+| 715 | Inarrêtable — Impossible jusqu'à fait | Nelson Mandela (pub 3) |
+| 716 | Inarrêtable — Je reviendrai finale | T-800, The Terminator (pub 3) |
