@@ -1,0 +1,12 @@
+{
+  "iteration": "V2 anime Noël béninois",
+  "date": "2026-12-06",
+  "decision_artiste": "Continuer la régénération des 20 scènes 4:5 anime riches en couleurs ; ne jamais afficher Treblo dans les clips.",
+  "scenes": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+  "demandees": 10,
+  "reussies": 10,
+  "echecs": 0,
+  "formats": "928x1152, ratio 4:5 effectif",
+  "controle_visuel": "Planche scenes 01-18 inspectée : aucune lettre, logo, drapeau, QR code ou watermark visible ; héroïne cohérente ; visages et action dans la moitié haute ; zone centrale-basse disponible pour paroles.",
+  "statut": "généré et contrôlé ; scènes 19-20 restent à générer au prochain tour (limite de 10 images atteinte)."
+}
