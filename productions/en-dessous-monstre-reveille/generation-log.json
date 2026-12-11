@@ -3,31 +3,42 @@
   "requested_scene_count": 20,
   "requested_salves": [10, 10],
   "image_generation_limit_per_turn": 10,
-  "generation_attempts_in_turn": 10,
-  "successful_files": 9,
-  "failed_files": 1,
-  "retry_call": "not executed; image-generation turn limit reached",
+  "turn_1": {
+    "attempts": 10,
+    "successful_files": 9,
+    "blocked_files": 1,
+    "retry_in_turn": "not possible after the 10-image limit was reached"
+  },
+  "turn_2": {
+    "attempts": 3,
+    "successful_replacements": 3,
+    "scene_01": "regenerated full-bleed; white side bands removed by regeneration",
+    "scene_02": "first attempt blocked; revised prompt succeeded",
+    "scene_10": "regenerated full-bleed; white side bands removed by regeneration"
+  },
   "salve_a": {
     "expected": 10,
-    "files_created": 9,
-    "scene_01": "generated; visible white side bands in contact-sheet review; regenerate",
-    "scene_02": "blocked by moderation; no file saved; regenerate with a revised prompt",
-    "scene_03": "generated; contact-sheet review only; not final QA",
-    "scene_04": "generated; contact-sheet review only; not final QA",
-    "scene_05": "generated; contact-sheet review only; not final QA",
-    "scene_06": "generated; contact-sheet review only; not final QA",
-    "scene_07": "generated; contact-sheet review only; not final QA",
-    "scene_08": "generated; contact-sheet review only; not final QA",
-    "scene_09": "generated; contact-sheet review only; not final QA",
-    "scene_10": "generated; visible white side bands in contact-sheet review; regenerate"
+    "current_scene_files": 10,
+    "status": "generated and normalized; contact-sheet review complete; detailed 1:1/OCR remains pending",
+    "scene_01": "replacement generated; exact 1080x1350 after uniform normalization",
+    "scene_02": "replacement generated after first attempt was blocked; exact 1080x1350 after uniform normalization",
+    "scene_03": "generated; contact-sheet review only",
+    "scene_04": "generated; contact-sheet review only",
+    "scene_05": "generated; contact-sheet review only",
+    "scene_06": "generated; contact-sheet review only",
+    "scene_07": "generated; contact-sheet review only",
+    "scene_08": "generated; contact-sheet review only",
+    "scene_09": "generated; contact-sheet review only",
+    "scene_10": "replacement generated; exact 1080x1350 after uniform normalization"
   },
   "quality_checks": {
-    "normalized_existing_files": "9 files resized uniformly/cropped to exact 1080x1350 (4:5); no stretching or outpainting",
-    "contact_sheet": "previews/salve-a-9-sur-10.jpg",
-    "contact_sheet_review": "7 appear usable at thumbnail scale; 2 visibly have white vertical side bands",
-    "full_resolution_visual_review": false,
+    "dimensions": "all 10 scene files checked as 1080x1350 (4:5); normalization used uniform fit/crop, no stretching or outpainting",
+    "contact_sheet": "previews/salve-a-10-scenes.jpg",
+    "contact_sheet_review": "all 10 visible; regenerated scenes 01, 02 and 10 have no white side bands",
+    "full_resolution_visual_review": "scenes 01, 02 and 10 inspected individually; scenes 03-09 reviewed on contact sheet only",
     "ocr_or_binary_image_text_check": false,
     "final_scene_approval": false
   },
-  "next_step": "Regenerate scenes 01, 02 and 10 to finish salve A; then generate salve B as its own set of 10."
+  "salve_b": "not started",
+  "next_step": "Generate the second salve as a separate set of 10 scenes in the next image-generation turn."
 }

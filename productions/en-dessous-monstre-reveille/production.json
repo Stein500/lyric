@@ -54,9 +54,9 @@
   },
   "status": {
     "scene_plan": "proposé",
-    "salve_a": "incomplète: 9 fichiers générés; 3 scènes à régénérer (01, 02, 10)",
-    "salve_b": "non commencée; après correction de la salve A",
-    "clip": "non rendu; attente de 20 scènes contrôlées",
+    "salve_a": "10/10 fichiers présents et normalisés; revue planche faite, contrôle 1:1/OCR restant",
+    "salve_b": "non commencée; prochaine étape, 10 scènes séparées",
+    "clip": "non rendu; attente de la salve B et des contrôles",
     "teaser": "non rendu; attente de la salve B",
     "mp3": "non rendu; attente de la cover carrée",
     "covers": "non générées"

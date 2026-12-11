@@ -23,7 +23,7 @@
     "image": "scenes/salve-a/scene-02-soupcon.jpg",
     "scene": "scene-02",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },

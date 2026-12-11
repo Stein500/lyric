@@ -9,7 +9,7 @@
 - **Crédit technique :** une ligne d'intro du LRC est détectée à partir du motif générique « beat »; elle est disponible dans le source mais omise de `texte_source` livré, `texte_affiche: null`, `masque: credit_technique`. Aucune écriture de ce crédit à l'écran.
 - **Format scènes :** 4:5 natif, 1080×1350 après normalisation non-déformante.
 - **Mode :** paroles défilantes animées; encre décidée par vers; texte séparé des fonds.
-- **Images :** 20 prévues, ancre comprise, deux salves de 10. Style heavy metal / anime seinen original. Après 10 appels d'image, 9 fichiers ont été créés; la planche révèle 7 scènes exploitables à première vue, 2 à régénérer (bandes blanches latérales) et 1 manquante (génération bloquée). Salve A non complète; OCR et inspection 1:1 non faits. La correction de ces 3 scènes précède la salve B.
+- **Images :** 20 prévues, ancre comprise, deux salves de 10. Style heavy metal / anime seinen original. Salve A maintenant **10/10 fichiers présents**, tous normalisés en 1080×1350 sans étirement. Trois reprises ont remplacé deux images aux bandes latérales et une génération bloquée. La planche des 10 est contrôlée; contrôle 1:1 et OCR de toutes les scènes restent à faire. Salve B non commencée.
 - **Innovation :** voir `INNOVATION.md` (annoncée avant génération).
 - **Refrain :** provisoire, 50,02→64,43 s puis reprise 92,85→107,47 s.
 - **Teaser unique :** 10,00 s / 300 frames visés; source 55,05→65,05 s. Cette borne mord sur le début de la ligne suivante; compromis à signaler.

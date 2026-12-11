@@ -20,7 +20,7 @@
     },
     {
       "file": "FICHE-PRODUCTION.md",
-      "size_bytes": 2740,
+      "size_bytes": 2737,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -40,7 +40,7 @@
     },
     {
       "file": "README.md",
-      "size_bytes": 1668,
+      "size_bytes": 1641,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -70,7 +70,7 @@
     },
     {
       "file": "generation-log.json",
-      "size_bytes": 1658,
+      "size_bytes": 2126,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -79,8 +79,8 @@
       "metadata_status": "not_applicable"
     },
     {
-      "file": "previews/salve-a-9-sur-10.jpg",
-      "size_bytes": 349490,
+      "file": "previews/salve-a-10-scenes.jpg",
+      "size_bytes": 274802,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -90,7 +90,7 @@
     },
     {
       "file": "production.json",
-      "size_bytes": 2448,
+      "size_bytes": 2474,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -110,7 +110,7 @@
     },
     {
       "file": "scene_plan.json",
-      "size_bytes": 8341,
+      "size_bytes": 8550,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -120,7 +120,17 @@
     },
     {
       "file": "scenes/salve-a/scene-01-ancre.jpg",
-      "size_bytes": 486055,
+      "size_bytes": 521689,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-02-soupcon.jpg",
+      "size_bytes": 423267,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -200,7 +210,7 @@
     },
     {
       "file": "scenes/salve-a/scene-10-armure.jpg",
-      "size_bytes": 569876,
+      "size_bytes": 601542,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -250,7 +260,7 @@
     },
     {
       "file": "verses_map.json",
-      "size_bytes": 12525,
+      "size_bytes": 12524,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
