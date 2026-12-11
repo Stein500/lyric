@@ -9,6 +9,7 @@ import argparse
 import json
 import math
 import re
+import shutil
 import subprocess
 import sys
 import zlib
@@ -42,6 +43,9 @@ def only_match(pattern: str) -> Path:
 
 
 def ffmpeg_path() -> str:
+    system_ffmpeg = shutil.which("ffmpeg")
+    if system_ffmpeg:
+        return system_ffmpeg
     import imageio_ffmpeg
     return imageio_ffmpeg.get_ffmpeg_exe()
 
@@ -155,21 +159,23 @@ def make_full_mask(text: str, t: float, start: float, end: float, index: int):
     height = sum(m.height for m in line_masks) + gap * (len(line_masks) - 1) + 2 * pad_y
     mask = Image.new("L", (W, H), 0)
     total_y = height - 2 * pad_y
-    base_y = int(1170 - total_y / 2)
     sway_y = int(5 * math.sin((t - start) * 2 * math.pi / 3.4 + index))
     sway_x = int(8 * math.sin((t - start) * 2 * math.pi / 4.5 + index * 0.7))
-    cursor_y = base_y + sway_y
+    duration = max(0.01, end - start)
+    progress = min(1.0, max(0.0, (t - start) / duration))
+    scroll_px = int(240 * progress)
+    base_y = int(1320 - total_y / 2 - scroll_px + sway_y)
+    cursor_y = base_y
     for line_mask in line_masks:
         x = (W - line_mask.width) // 2 + sway_x
         mask.paste(line_mask, (x, cursor_y), line_mask)
         cursor_y += line_mask.height + gap
-    duration = max(0.01, end - start)
     fade_in = 0.12 * duration
     fade_out = 0.10 * duration
     opacity = min(1.0, max(0.0, (t - start) / max(0.01, fade_in)), max(0.0, (end - t) / max(0.01, fade_out)))
     if opacity < 1.0:
         mask = mask.point([int(v * opacity) for v in range(256)])
-    return mask, {"font_px": size, "lines": lines, "width_px": width, "x_center": W // 2, "y_center": 1170 + sway_y, "opacity": round(opacity, 4)}
+    return mask, {"font_px": size, "lines": lines, "width_px": width, "x_center": W // 2, "y_center": 1320 - scroll_px + sway_y, "scroll_px": scroll_px, "opacity": round(opacity, 4)}
 
 
 def color_luminance(rgb):
@@ -230,6 +236,12 @@ def composite_text(frame: Image.Image, mask: Image.Image, metrics_sink: dict, ve
 
 
 def credit_window(t: float, verses: list[dict], duration: float) -> bool:
+    # A technical credit at the beginning mutes the entire visual intro, including the
+    # short lead-in before its LRC timestamp; do not show even the artist/WTBW badge there.
+    first_lyric = next((float(row["debut_source"]) for row in verses if not row.get("masque") and row.get("texte_affiche")), None)
+    first_credit = next((float(row["debut_source"]) for row in verses if row.get("masque") == "credit_technique"), None)
+    if first_credit is not None and first_lyric is not None and first_credit <= first_lyric and 0 <= t < first_lyric:
+        return True
     for i, row in enumerate(verses):
         if row.get("masque") != "credit_technique":
             continue
@@ -263,58 +275,77 @@ def active_lyric(t: float, verses: list[dict]):
 
 def render_background(scene, t: float, cache: dict) -> Image.Image:
     sid = int(scene["id"])
+    # Each 4:5 background is uniformly scaled once to 1536x1920 before the render loop.
+    # Only the horizontal window moves per frame; no per-frame resize, stretching or black edge.
     image = cache[sid]
     start, end = float(scene["from"]), float(scene["to"])
     progress = min(1.0, max(0.0, (t - start) / max(0.01, end - start)))
     smooth = progress * progress * (3 - 2 * progress)
     trajectory = sid % 4
     if trajectory == 0:
-        pan = 0.22 + 0.56 * smooth
+        pan = 0.38 + 0.24 * smooth
     elif trajectory == 1:
-        pan = 0.78 - 0.56 * smooth
+        pan = 0.62 - 0.24 * smooth
     elif trajectory == 2:
-        pan = 0.34 + 0.32 * smooth
+        pan = 0.45 + 0.10 * smooth
     else:
-        pan = 0.66 - 0.32 * smooth
-    zoom = 1.0 + 0.04 * smooth
-    big_w = int(round(1536 * zoom))
-    big_h = int(round(1920 * zoom))
-    big = ImageOps.fit(image, (big_w, big_h), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
-    max_x = max(0, big_w - W)
+        pan = 0.55 - 0.10 * smooth
+    max_x = max(0, image.width - W)
     left = int(max_x * pan)
-    top = max(0, (big_h - H) // 2)
-    return big.crop((left, top, left + W, top + H))
+    return image.crop((left, 0, left + W, H))
 
 
 def add_badge(frame: Image.Image, t: float, hidden: bool):
+    # Artist attribution is intentionally omitted until confirmed; only the authorized WTBW signature remains.
     if hidden:
         return frame
     font_path = PROD / "assets" / "fonts" / "PermanentMarker-Regular.woff"
     font = ImageFont.truetype(str(font_path), 32)
-    label = "Treblo" if int(t / 3.0) % 2 == 0 else "WTBW"
+    label = "WTBW"
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    box = draw.textbbox((0, 0), label, font=font, stroke_width=0)
-    x = (W - (box[2] - box[0])) // 2
-    y = 178
+    # Top-left safe zone keeps the signature clear of the centered face/locs.
+    x = 88
+    y = 158
     alpha = int(255 * 0.70)
     draw.text((x, y), label, font=font, fill=(255, 237, 204, alpha), stroke_width=1, stroke_fill=(4, 4, 8, alpha))
     return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
 
 
+def add_progress(frame: Image.Image, progress: float):
+    """A slim, text-free ember progress rule in the bottom safe zone."""
+    progress = min(1.0, max(0.0, progress))
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    x0, x1, y = 92, W - 92, H - 76
+    draw.rounded_rectangle((x0 - 8, y - 10, x1 + 8, y + 10), radius=8, fill=(5, 4, 8, 150))
+    draw.line((x0, y, x1, y), fill=(115, 76, 38, 220), width=4)
+    x = x0 + int((x1 - x0) * progress)
+    if x > x0:
+        draw.line((x0, y, x, y), fill=(*INK_GOLD, 255), width=4)
+    draw.ellipse((x - 5, y - 5, x + 5, y + 5), fill=(*INK_CREAM, 255), outline=(*INK_GOLD, 255), width=2)
+    return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
+
+
 def final_card(frame: Image.Image, cfg: dict):
-    # A restrained static overlay; the only visible strings are those authorized by the spec.
+    # Artist attribution is omitted until confirmed. Keep the WTBW sign-off and exact title only.
     base = frame.convert("RGBA")
     scrim = Image.new("RGBA", (W, H), (4, 4, 8, 0))
     draw = ImageDraw.Draw(scrim)
     draw.rectangle((0, 0, W, H), fill=(4, 4, 8, 92))
     base = Image.alpha_composite(base, scrim)
+    draw = ImageDraw.Draw(base)
+    # Silent visual notification bell: deliberately no sound effect is added to the master.
+    bell = (*INK_GOLD, 255)
+    cx, top = W // 2, 922
+    draw.arc((cx - 20, top, cx + 20, top + 40), 180, 360, fill=bell, width=4)
+    draw.line((cx - 20, top + 20, cx - 27, top + 46, cx + 27, top + 46, cx + 20, top + 20), fill=bell, width=4, joint="curve")
+    draw.line((cx - 27, top + 46, cx + 27, top + 46), fill=bell, width=4)
+    draw.ellipse((cx - 5, top + 49, cx + 5, top + 59), fill=bell)
     font_path = PROD / "assets" / "fonts" / "PermanentMarker-Regular.woff"
     title_font = ImageFont.truetype(str(font_path), 54)
-    artist_font = ImageFont.truetype(str(font_path), 42)
     card_font = ImageFont.truetype(str(font_path), 58)
-    draw = ImageDraw.Draw(base)
-    for text, y, font in (("MERCI · WTBW", 980, card_font), (cfg["title"], 1100, title_font), (cfg["artist"], 1210, artist_font)):
+    for text, y, font in (("MERCI · WTBW", 1010, card_font), (cfg["title"], 1140, title_font)):
         box = draw.textbbox((0, 0), text, font=font, stroke_width=1)
         x = (W - (box[2] - box[0])) // 2
         draw.text((x, y), text, font=font, fill=(*INK_CREAM, 255), stroke_width=2, stroke_fill=(*HALO_DARK, 255))
@@ -356,11 +387,13 @@ def export_mp3(cfg: dict, source: Path):
            "-ar", "48000", "-ac", "2", "-c:a", "libmp3lame", "-b:a", "320k", "-id3v2_version", "4", "-write_id3v1", "0", str(temp)]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
     from mutagen.mp3 import MP3
-    from mutagen.id3 import ID3, TIT2, TPE1, TALB, APIC
+    from mutagen.id3 import ID3, TIT2, TALB, APIC
     MP3(temp).delete()  # remove every muxer-created tag before writing the allowlist
     tags = ID3()
     tags.add(TIT2(encoding=3, text=[cfg["title"]]))
-    tags.add(TPE1(encoding=3, text=[cfg["artist"]]))
+    if cfg.get("artist") and cfg.get("artist_status") == "confirmed":
+        from mutagen.id3 import TPE1
+        tags.add(TPE1(encoding=3, text=[cfg["artist"]]))
     tags.add(TALB(encoding=3, text=[cfg["title"]]))
     tags.add(APIC(encoding=3, mime="image/jpeg", type=3, desc="Cover", data=cover.read_bytes()))
     tags.save(temp, v2_version=4)
@@ -390,7 +423,7 @@ def render(mode: str, output: Path | None):
         with Image.open(p) as im:
             if im.width * 5 != im.height * 4:
                 raise SystemExit(f"Scene is not exact 4:5: {scene['image']} ({im.width}x{im.height})")
-            cache[int(scene["id"])] = im.convert("RGB").copy()
+            cache[int(scene["id"])] = ImageOps.fit(im.convert("RGB"), (1536, 1920), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
     work = PROD / "work"
     work.mkdir(parents=True, exist_ok=True)
     temp_video = work / f"{mode}-video-only.mp4"
@@ -409,8 +442,11 @@ def render(mode: str, output: Path | None):
         local_t = frame_no / FPS
         src_t = local_t + time_offset
         if mode == "clip" and src_t >= duration:
-            scene = plan["scenes"][-1]
-            frame = render_background(scene, duration - 0.01, cache)
+            scene = dict(plan["scenes"][-1])
+            # Keep the final text card fixed while its background continues a slow horizontal pan.
+            scene["from"] = duration
+            scene["to"] = duration + 5.0
+            frame = render_background(scene, src_t, cache)
             frame = final_card(frame, cfg)
         else:
             scene = source_scene(src_t, scene_list)
@@ -427,6 +463,7 @@ def render(mode: str, output: Path | None):
                 mask, layout_meta = make_full_mask(row["texte_affiche"], src_t, start, end, idx)
                 frame = composite_text(frame, mask, metrics, idx + 1, layout_meta)
             prev_scene = scene
+        frame = add_progress(frame, local_t / local_duration)
         if proc.stdin is None:
             raise RuntimeError("FFmpeg stdin was not created")
         proc.stdin.write(frame.convert("RGB").tobytes())

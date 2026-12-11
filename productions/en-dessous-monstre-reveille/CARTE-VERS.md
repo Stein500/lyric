@@ -1,4 +1,4 @@
-# Carte des vers — En Dessous - Le Monstre Réveillé
+# Carte des vers — En Dessous — Le Monstre Réveillé
 
 Les débuts reproduisent le LRC source. Les fins restent `null` : aucune écoute humaine n'a contrôlé les syllabes tenues ou respirations. Le calage et l'affichage sont provisoires.
 

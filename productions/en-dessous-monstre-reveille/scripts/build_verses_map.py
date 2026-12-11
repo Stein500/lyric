@@ -67,7 +67,7 @@ def main() -> None:
         if right["debut_source"] - left["debut_source"] >= 8:
             gaps.append((left["debut_source"], right["debut_source"]))
     lines = [
-        "# Carte des vers — En Dessous - Le Monstre Réveillé",
+        f"# Carte des vers — {config['title']}",
         "",
         "Les débuts reproduisent le LRC source. Les fins restent `null` : aucune écoute humaine n'a contrôlé les syllabes tenues ou respirations. Le calage et l'affichage sont provisoires.",
         "",

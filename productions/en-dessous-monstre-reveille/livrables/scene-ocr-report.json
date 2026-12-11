@@ -1,0 +1,110 @@
+{
+  "engine": "RapidOCR ONNX Runtime 1.4.4",
+  "scope": "20 normalized 1080x1350 scene stills",
+  "scene_count": 20,
+  "scenes_with_detected_text": 0,
+  "results": [
+    {
+      "file": "scenes/salve-a/scene-01-ancre.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-02-soupcon.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-03-miroir.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-04-regard.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-05-ange.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-06-vitrines.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-07-realite.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-08-meprise.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-09-construit.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-a/scene-10-armure.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-11-dessous.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-12-refrain.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-13-monstre.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-14-controle.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-15-silence.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-16-ficelles.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-17-lumiere.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-18-fosse.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-19-tempete.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    },
+    {
+      "file": "scenes/salve-b/scene-20-aube.jpg",
+      "ocr_text_detected": false,
+      "hits": []
+    }
+  ],
+  "manual_full_resolution_review": "completed for all 20 files; no unintended lettering, logo, face obstruction, or open clothing observed",
+  "interpretation": "OCR can miss stylized marks; results are paired with individual visual inspection, not treated as a standalone guarantee"
+}

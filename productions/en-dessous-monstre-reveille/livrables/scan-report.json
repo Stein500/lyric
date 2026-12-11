@@ -1,16 +1,27 @@
 {
   "scan_scope": "all production-folder files except this generated report and work caches",
   "forbidden_rule_id": "technical_credit_name_from_source",
+  "scanned_file_count": 48,
   "forbidden_total_occurrences": 0,
-  "control_test": {
-    "term_label": "artist_name_present_in_deliverables",
-    "file_occurrences": 3,
+  "metadata_check_errors": 0,
+  "synthetic_reverse_test": {
+    "method": "synthetic in-memory insertion through the same byte/filename/metadata counters; nothing persisted",
+    "detected_occurrences": {
+      "bytes": 1,
+      "filename": 1,
+      "metadata": 1
+    },
+    "each_detector_passed": {
+      "bytes": true,
+      "filename": true,
+      "metadata": true
+    },
     "passed": true
   },
   "files": [
     {
       "file": "CARTE-VERS.md",
-      "size_bytes": 4337,
+      "size_bytes": 4339,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -20,7 +31,7 @@
     },
     {
       "file": "FICHE-PRODUCTION.md",
-      "size_bytes": 2737,
+      "size_bytes": 4455,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -30,7 +41,7 @@
     },
     {
       "file": "INNOVATION.md",
-      "size_bytes": 1617,
+      "size_bytes": 2072,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -40,7 +51,7 @@
     },
     {
       "file": "README.md",
-      "size_bytes": 1641,
+      "size_bytes": 3060,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -69,8 +80,98 @@
       "metadata_status": "not_applicable"
     },
     {
+      "file": "covers/cover-square.jpg",
+      "size_bytes": 450916,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "covers/cover-vertical.jpg",
+      "size_bytes": 534306,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
       "file": "generation-log.json",
-      "size_bytes": 2126,
+      "size_bytes": 4095,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/clip-en-dessous-monstre-reveille.mp4",
+      "size_bytes": 24410473,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "livrables/cover-qa.json",
+      "size_bytes": 1577,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/en-dessous-monstre-reveille.mp3",
+      "size_bytes": 5924742,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_mutagen"
+    },
+    {
+      "file": "livrables/media-qa.json",
+      "size_bytes": 3994,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/scene-ocr-report.json",
+      "size_bytes": 2788,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/teaser-en-dessous-monstre-reveille.mp4",
+      "size_bytes": 2321607,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "livrables/typography-contrast.json",
+      "size_bytes": 13166,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -89,8 +190,18 @@
       "metadata_status": "checked_image_info_exif"
     },
     {
+      "file": "previews/salve-b-10-scenes.jpg",
+      "size_bytes": 250774,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
       "file": "production.json",
-      "size_bytes": 2474,
+      "size_bytes": 3246,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -110,7 +221,7 @@
     },
     {
       "file": "scene_plan.json",
-      "size_bytes": 8550,
+      "size_bytes": 9951,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -219,8 +330,118 @@
       "metadata_status": "checked_image_info_exif"
     },
     {
+      "file": "scenes/salve-b/scene-11-dessous.jpg",
+      "size_bytes": 550563,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-12-refrain.jpg",
+      "size_bytes": 499597,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-13-monstre.jpg",
+      "size_bytes": 493919,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-14-controle.jpg",
+      "size_bytes": 464670,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-15-silence.jpg",
+      "size_bytes": 290745,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-16-ficelles.jpg",
+      "size_bytes": 576187,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-17-lumiere.jpg",
+      "size_bytes": 288996,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-18-fosse.jpg",
+      "size_bytes": 515286,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-19-tempete.jpg",
+      "size_bytes": 470860,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-20-aube.jpg",
+      "size_bytes": 478984,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scripts/build_covers.py",
+      "size_bytes": 3749,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
       "file": "scripts/build_verses_map.py",
-      "size_bytes": 4411,
+      "size_bytes": 4395,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -230,7 +451,7 @@
     },
     {
       "file": "scripts/normalize_scenes.py",
-      "size_bytes": 1005,
+      "size_bytes": 1287,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -240,7 +461,7 @@
     },
     {
       "file": "scripts/render_video.py",
-      "size_bytes": 20402,
+      "size_bytes": 22797,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -250,7 +471,17 @@
     },
     {
       "file": "scripts/scan_deliverables.py",
-      "size_bytes": 7355,
+      "size_bytes": 8262,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/verify_media.py",
+      "size_bytes": 7875,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -260,7 +491,7 @@
     },
     {
       "file": "verses_map.json",
-      "size_bytes": 12524,
+      "size_bytes": 12503,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,

@@ -149,7 +149,7 @@
     "image": "scenes/salve-b/scene-11-dessous.jpg",
     "scene": "scene-11",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -163,7 +163,7 @@
     "image": "scenes/salve-b/scene-12-refrain.jpg",
     "scene": "scene-12",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -177,7 +177,7 @@
     "image": "scenes/salve-b/scene-13-monstre.jpg",
     "scene": "scene-13",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -191,7 +191,7 @@
     "image": "scenes/salve-b/scene-14-controle.jpg",
     "scene": "scene-14",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": true,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -205,7 +205,7 @@
     "image": "scenes/salve-b/scene-14-controle.jpg",
     "scene": "scene-14",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -219,7 +219,7 @@
     "image": "scenes/salve-b/scene-15-silence.jpg",
     "scene": "scene-15",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "credit_masque"
   },
@@ -233,7 +233,7 @@
     "image": "scenes/salve-b/scene-16-ficelles.jpg",
     "scene": "scene-16",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -247,7 +247,7 @@
     "image": "scenes/salve-b/scene-16-ficelles.jpg",
     "scene": "scene-16",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -261,7 +261,7 @@
     "image": "scenes/salve-b/scene-17-lumiere.jpg",
     "scene": "scene-17",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -275,7 +275,7 @@
     "image": "scenes/salve-b/scene-18-fosse.jpg",
     "scene": "scene-18",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -289,7 +289,7 @@
     "image": "scenes/salve-b/scene-18-fosse.jpg",
     "scene": "scene-18",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -303,7 +303,7 @@
     "image": "scenes/salve-b/scene-18-fosse.jpg",
     "scene": "scene-18",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -317,7 +317,7 @@
     "image": "scenes/salve-b/scene-19-tempete.jpg",
     "scene": "scene-19",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -331,7 +331,7 @@
     "image": "scenes/salve-b/scene-19-tempete.jpg",
     "scene": "scene-19",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -345,7 +345,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": true,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -359,7 +359,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": true,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -373,7 +373,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": true,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -387,7 +387,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": true,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -401,7 +401,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "credit_masque"
   },
@@ -415,7 +415,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -429,7 +429,7 @@
     "image": "scenes/salve-b/scene-20-aube.jpg",
     "scene": "scene-20",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   }

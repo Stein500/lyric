@@ -1,8 +1,8 @@
 {
   "slug": "en-dessous-monstre-reveille",
-  "title": "En Dessous - Le Monstre Réveillé",
-  "artist": "Treblo",
-  "artist_source": "suffixe du nom du fichier maître; tags source title/artist absents",
+  "title": "En Dessous — Le Monstre Réveillé",
+  "artist": null,
+  "artist_status": "non confirmé; aucun nom nominatif affiché ni écrit en métadonnées",
   "language": "français; quelques expressions de langue béninoise non validées à l'écoute",
   "source_audio_pattern": "En Dessous - Le Monstre Réveillé*.ogg",
   "source_lrc_pattern": "En Dessous - Le Monstre Réveillé*.lrc",
@@ -44,21 +44,22 @@
     "source_end": 65.05,
     "duration_seconds": 10.0,
     "frames": 300,
-    "status": "proposé, non rendu",
+    "status": "rendu et validé: 10.00 s / 300 images; compromis LRC documenté",
     "note": "la borne exacte traverse le début de la ligne suivante; compromis à signaler"
   },
   "covers": {
     "minimum": 2,
-    "vertical": "à générer, texte généré dans l'image puis contrôle à 1:1",
-    "square_mp3": "à générer, texte généré dans l'image puis contrôle à 1:1"
+    "vertical": "composée depuis l'illustration IA de la scène 20, 1080x1350; titre exact posé par build_covers.py et vérifié à 1:1",
+    "square_mp3": "composée depuis l'illustration IA de la scène 13, 1080x1080; titre exact posé par build_covers.py et vérifié à 1:1; intégrée au MP3",
+    "generation_method": "illustrations IA existantes réutilisées; aucune nouvelle génération image-modèle de couverture ce tour; aucun nom d'artiste ajouté"
   },
   "status": {
-    "scene_plan": "proposé",
-    "salve_a": "10/10 fichiers présents et normalisés; revue planche faite, contrôle 1:1/OCR restant",
-    "salve_b": "non commencée; prochaine étape, 10 scènes séparées",
-    "clip": "non rendu; attente de la salve B et des contrôles",
-    "teaser": "non rendu; attente de la salve B",
-    "mp3": "non rendu; attente de la cover carrée",
-    "covers": "non générées"
+    "scene_plan": "20 scènes livrées en deux salves de 10, ancre incluse",
+    "salve_a": "10/10 en 1080x1350; planche et revue individuelle 1:1 terminées; OCR: 0 texte détecté",
+    "salve_b": "10/10 en 1080x1350; planche et revue individuelle 1:1 terminées; OCR: 0 texte détecté",
+    "clip": "rendu et validé: 4249 images, 1080x1920, 30 fps, H.264/AAC; décodage, blackdetect, freezedetect et faststart réussis",
+    "teaser": "rendu et validé: 10.00 s, 300 images, 1080x1920, 30 fps, H.264/AAC; compromis de début de ligne LRC signalé",
+    "mp3": "rendu: 320 kb/s, 48 kHz stéréo, titre/album et cover carrée; aucune frame artiste/crédit technique",
+    "covers": "2 compositions livrées (4:5 et 1:1); présence du titre confirmée par OCR, accents et tiret cadratin contrôlés visuellement et dans la chaîne source"
   }
 }

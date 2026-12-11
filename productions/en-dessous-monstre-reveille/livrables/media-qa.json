@@ -1,0 +1,139 @@
+{
+  "source_audio_duration_seconds": 136.626229167,
+  "target_clip_duration_seconds": 141.626229167,
+  "reencoding_declaration": "Source OGG/Opus was retained; video deliverables encode picture as H.264 and audio as AAC; MP3 is a 320 kb/s re-encode. No new audio was generated.",
+  "videos": {
+    "clip": {
+      "decode_exit_code": 0,
+      "decoded_frames": 4249,
+      "container_duration_seconds": 141.63,
+      "video_stream_summary": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 1115 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "resolution_px": [
+        1080,
+        1920
+      ],
+      "fps": 30.0,
+      "audio_measurements": {
+        "decode_exit_code": 0,
+        "audio_stream_summary": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 263 kb/s (default)",
+        "integrated_lufs": -14.2,
+        "lra_lu": 4.0,
+        "true_peak_dbfs": -1.0
+      },
+      "visual_artifact_checks": {
+        "blackdetect": {
+          "filter": "blackdetect=d=0.05:pix_th=0.10",
+          "exit_code": 0,
+          "events": []
+        },
+        "freezedetect": {
+          "filter": "freezedetect=n=-70dB",
+          "exit_code": 0,
+          "events": []
+        }
+      },
+      "faststart": {
+        "top_level_atom_offsets": {
+          "ftyp": 0,
+          "moov": 32,
+          "free": 151714,
+          "mdat": 151722
+        },
+        "moov_before_mdat": true
+      },
+      "expected_frames": 4249,
+      "frame_count_matches": true
+    },
+    "teaser": {
+      "decode_exit_code": 0,
+      "decoded_frames": 300,
+      "container_duration_seconds": 10.0,
+      "video_stream_summary": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 1583 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "resolution_px": [
+        1080,
+        1920
+      ],
+      "fps": 30.0,
+      "audio_measurements": {
+        "decode_exit_code": 0,
+        "audio_stream_summary": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 263 kb/s (default)",
+        "integrated_lufs": -14.5,
+        "lra_lu": 0.3,
+        "true_peak_dbfs": -1.9
+      },
+      "visual_artifact_checks": {
+        "blackdetect": {
+          "filter": "blackdetect=d=0.05:pix_th=0.10",
+          "exit_code": 0,
+          "events": []
+        },
+        "freezedetect": {
+          "filter": "freezedetect=n=-70dB",
+          "exit_code": 0,
+          "events": []
+        }
+      },
+      "faststart": {
+        "top_level_atom_offsets": {
+          "ftyp": 0,
+          "moov": 32,
+          "free": 12198,
+          "mdat": 12206
+        },
+        "moov_before_mdat": true
+      },
+      "expected_frames": 300,
+      "frame_count_matches": true
+    }
+  },
+  "mp3": {
+    "duration_seconds": 136.656,
+    "bitrate_bps": 320000,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "id3_frames": [
+      "APIC:Cover",
+      "TALB",
+      "TIT2"
+    ],
+    "title": "En Dessous — Le Monstre Réveillé",
+    "album": "En Dessous — Le Monstre Réveillé",
+    "artist_or_technical_credit_frames_present": false,
+    "audio_measurements": {
+      "decode_exit_code": 0,
+      "audio_stream_summary": "Stream #0:0: Audio: mp3 (mp3float), 48000 Hz, stereo, fltp, 320 kb/s, start 0.023021",
+      "integrated_lufs": -14.2,
+      "lra_lu": 4.0,
+      "true_peak_dbfs": -0.8
+    }
+  },
+  "covers": {
+    "cover-vertical.jpg": {
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "metadata_keys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exif_entries": 0
+    },
+    "cover-square.jpg": {
+      "dimensions_px": [
+        1080,
+        1080
+      ],
+      "metadata_keys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exif_entries": 0
+    }
+  },
+  "passed": true
+}

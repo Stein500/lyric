@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Byte, filename, image, audio-tag and container-metadata scan.
+"""Scan production files for the source LRC's technical-credit name.
 
-The restricted name is derived at runtime from the source LRC's technical-credit
-line; its literal value is never embedded in this script or written to the report.
+Checks raw bytes, filenames, and readable media metadata. A synthetic reverse test
+exercises the same counters in memory; the test term is never written to disk/report.
 """
 from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -22,6 +23,9 @@ REPORT_REL = Path("livrables/scan-report.json")
 
 def get_ffmpeg() -> str:
     try:
+        system_ffmpeg = shutil.which("ffmpeg")
+        if system_ffmpeg:
+            return system_ffmpeg
         import imageio_ffmpeg
         return imageio_ffmpeg.get_ffmpeg_exe()
     except Exception as exc:
@@ -32,7 +36,7 @@ def get_source_credit_term() -> str:
     cfg = json.loads((PROD / "production.json").read_text(encoding="utf-8"))
     matches = list(REPO.glob(cfg["source_lrc_pattern"]))
     if len(matches) != 1:
-        raise RuntimeError("Could not uniquely locate the source LRC using its motif")
+        raise RuntimeError("Could not uniquely locate the source LRC using its configured motif")
     for line in matches[0].read_bytes().decode("cp1252").splitlines():
         match = STAMP.match(line.strip())
         if not match:
@@ -50,8 +54,35 @@ def count_bytes(haystack: bytes, needle: bytes) -> int:
     return haystack.lower().count(needle.lower()) if needle else 0
 
 
+def occurrence_counts(file_name: str, raw: bytes, meta_values: list[str], forbidden: bytes) -> dict[str, int]:
+    """Shared detector path used by both the real scan and the in-memory reverse test."""
+    return {
+        "bytes": count_bytes(raw, forbidden),
+        "filename": count_bytes(file_name.encode("utf-8", errors="ignore"), forbidden),
+        "metadata": sum(count_bytes(value.encode("utf-8", errors="ignore"), forbidden) for value in meta_values),
+    }
+
+
+def reverse_test(forbidden: bytes) -> dict:
+    """Inject one synthetic hit into each detector input, without persisting any test data."""
+    token = forbidden.decode("utf-8")
+    counts = occurrence_counts(
+        f"reverse-test-{token}.bin",
+        f"synthetic-byte-marker:{token}:end".encode("utf-8"),
+        [f"synthetic-metadata-marker:{token}:end"],
+        forbidden,
+    )
+    checks = {key: value == 1 for key, value in counts.items()}
+    return {
+        "method": "synthetic in-memory insertion through the same byte/filename/metadata counters; nothing persisted",
+        "detected_occurrences": counts,
+        "each_detector_passed": checks,
+        "passed": all(checks.values()),
+    }
+
+
 def metadata_strings(path: Path) -> tuple[list[str], str]:
-    """Return metadata text plus a check status for audio, image, or container."""
+    """Return readable metadata text plus the check status for audio, image, or video."""
     values: list[str] = []
     status = "not_applicable"
     suffix = path.suffix.lower()
@@ -70,11 +101,10 @@ def metadata_strings(path: Path) -> tuple[list[str], str]:
                         values.extend(str(item) for item in value)
                     else:
                         values.append(str(value))
-                    # Explicitly include text ID3 frames; APIC image bytes are handled by raw scan.
                     if hasattr(value, "text"):
                         values.extend(str(item) for item in value.text)
-                    for attr in ("desc", "mime", "data"):
-                        if hasattr(value, attr) and attr != "data":
+                    for attr in ("desc", "mime"):
+                        if hasattr(value, attr):
                             values.append(str(getattr(value, attr)))
         elif suffix in {".jpg", ".jpeg", ".png", ".webp"}:
             from PIL import Image
@@ -112,7 +142,7 @@ def all_files() -> list[Path]:
             continue
         if any(part in EXCLUDED_DIRS for part in path.relative_to(PROD).parts):
             continue
-        if path.name == REPORT_REL.name:
+        if path == PROD / REPORT_REL:
             continue
         files.append(path)
     return sorted(files)
@@ -124,52 +154,47 @@ def main() -> int:
     args = parser.parse_args()
     cfg = json.loads((PROD / "production.json").read_text(encoding="utf-8"))
     forbidden = get_source_credit_term().encode("utf-8")
-    control = cfg["artist"].encode("utf-8")
+    reverse = reverse_test(forbidden)
     files = all_files()
     rows = []
     forbidden_total = 0
-    control_total = 0
+    metadata_errors = 0
 
     for path in files:
         rel = path.relative_to(PROD).as_posix()
         raw = path.read_bytes()
-        byte_hits = count_bytes(raw, forbidden)
-        name_hits = count_bytes(path.name.encode("utf-8"), forbidden)
         meta_values, meta_status = metadata_strings(path)
-        metadata_hits = sum(count_bytes(value.encode("utf-8", errors="ignore"), forbidden) for value in meta_values)
-        control_bytes = count_bytes(raw, control)
-        control_name = count_bytes(path.name.encode("utf-8"), control)
-        control_meta = sum(count_bytes(value.encode("utf-8", errors="ignore"), control) for value in meta_values)
-        hits = byte_hits + name_hits + metadata_hits
+        counts = occurrence_counts(path.name, raw, meta_values, forbidden)
+        hits = sum(counts.values())
         forbidden_total += hits
-        control_total += control_bytes + control_name + control_meta
+        if meta_status.startswith(("mutagen_unreadable", "ffmpeg_probe_failed", "metadata_check_error")):
+            metadata_errors += 1
         rows.append({
             "file": rel,
             "size_bytes": len(raw),
             "forbidden_rule": "technical_credit_name_from_source",
-            "byte_occurrences": byte_hits,
-            "metadata_occurrences": metadata_hits,
-            "filename_occurrences": name_hits,
+            "byte_occurrences": counts["bytes"],
+            "metadata_occurrences": counts["metadata"],
+            "filename_occurrences": counts["filename"],
             "total_occurrences": hits,
             "metadata_status": meta_status,
         })
 
+    passed = forbidden_total == 0 and reverse["passed"] and metadata_errors == 0
     report = {
         "scan_scope": "all production-folder files except this generated report and work caches",
         "forbidden_rule_id": "technical_credit_name_from_source",
+        "scanned_file_count": len(files),
         "forbidden_total_occurrences": forbidden_total,
-        "control_test": {
-            "term_label": "artist_name_present_in_deliverables",
-            "file_occurrences": control_total,
-            "passed": control_total > 0,
-        },
+        "metadata_check_errors": metadata_errors,
+        "synthetic_reverse_test": reverse,
         "files": rows,
-        "passed": forbidden_total == 0 and control_total > 0,
+        "passed": passed,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("forbidden_total_occurrences", "control_test", "passed")}, ensure_ascii=False))
-    return 0 if report["passed"] else 1
+    print(json.dumps({k: report[k] for k in ("scanned_file_count", "forbidden_total_occurrences", "metadata_check_errors", "synthetic_reverse_test", "passed")}, ensure_ascii=False))
+    return 0 if passed else 1
 
 
 if __name__ == "__main__":

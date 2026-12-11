@@ -1,7 +1,10 @@
 {
   "date": "2026-12-11",
   "requested_scene_count": 20,
-  "requested_salves": [10, 10],
+  "requested_salves": [
+    10,
+    10
+  ],
   "image_generation_limit_per_turn": 10,
   "turn_1": {
     "attempts": 10,
@@ -19,26 +22,55 @@
   "salve_a": {
     "expected": 10,
     "current_scene_files": 10,
-    "status": "generated and normalized; contact-sheet review complete; detailed 1:1/OCR remains pending",
-    "scene_01": "replacement generated; exact 1080x1350 after uniform normalization",
-    "scene_02": "replacement generated after first attempt was blocked; exact 1080x1350 after uniform normalization",
-    "scene_03": "generated; contact-sheet review only",
-    "scene_04": "generated; contact-sheet review only",
-    "scene_05": "generated; contact-sheet review only",
-    "scene_06": "generated; contact-sheet review only",
-    "scene_07": "generated; contact-sheet review only",
-    "scene_08": "generated; contact-sheet review only",
-    "scene_09": "generated; contact-sheet review only",
-    "scene_10": "replacement generated; exact 1080x1350 after uniform normalization"
+    "status": "10/10; normalized, full-resolution review complete; OCR found no text",
+    "scene_01": "replacement generated; 1080x1350; full-resolution review passed; OCR found no text",
+    "scene_02": "replacement generated; 1080x1350; full-resolution review passed; OCR found no text",
+    "scene_03": "generated; full-resolution review passed; OCR found no text",
+    "scene_04": "generated; full-resolution review passed; OCR found no text",
+    "scene_05": "generated; full-resolution review passed; OCR found no text",
+    "scene_06": "generated; full-resolution review passed; OCR found no text",
+    "scene_07": "generated; full-resolution review passed; OCR found no text",
+    "scene_08": "generated; full-resolution review passed; OCR found no text",
+    "scene_09": "generated; full-resolution review passed; OCR found no text",
+    "scene_10": "replacement generated; 1080x1350; full-resolution review passed; OCR found no text"
   },
   "quality_checks": {
-    "dimensions": "all 10 scene files checked as 1080x1350 (4:5); normalization used uniform fit/crop, no stretching or outpainting",
-    "contact_sheet": "previews/salve-a-10-scenes.jpg",
-    "contact_sheet_review": "all 10 visible; regenerated scenes 01, 02 and 10 have no white side bands",
-    "full_resolution_visual_review": "scenes 01, 02 and 10 inspected individually; scenes 03-09 reviewed on contact sheet only",
-    "ocr_or_binary_image_text_check": false,
-    "final_scene_approval": false
+    "dimensions": "all 20 scene files checked as exactly 1080x1350 (4:5); uniform fit/crop only, no stretching or outpainting",
+    "contact_sheet_review": "both 10-image sheets reviewed; regenerated scenes 01, 02 and 10 have no side bands",
+    "full_resolution_visual_review": "all 20 source scenes individually inspected at full resolution; no face obstruction, open clothing, unwanted logo, flag, QR, URL, or legible text seen",
+    "ocr_engine": "RapidOCR ONNX Runtime 1.4.4",
+    "ocr_result": "0 text regions detected across 20/20 scene stills; report at livrables/scene-ocr-report.json",
+    "final_user_approval": "not claimed; internal visual review passed"
   },
-  "salve_b": "not started",
-  "next_step": "Generate the second salve as a separate set of 10 scenes in the next image-generation turn."
+  "salve_b": "10/10 generated and normalized; all full-resolution reviews complete; OCR found no text",
+  "next_step": "No publication. Await human confirmation of the artist and human listening review of lyric endings; if desired, request new image-model cover options after the image-generation quota resets. Current covers are clearly documented as script compositions from existing AI scene art.",
+  "turn_3": {
+    "attempts": 10,
+    "successful_files": 10,
+    "blocked_files": 0,
+    "scene_ids": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "status": "salve B generated and normalized; all 10 individually reviewed at full resolution; OCR found no text"
+  },
+  "turn_4": {
+    "date": "2026-12-11",
+    "artist_attribution": "left blank until human confirmation; no nominative badge or artist tag",
+    "video_render": "full clip rerendered with upward lyric scroll, progress line, WTBW signature, silent visual bell and final card; media QA passed",
+    "teaser_render": "10.00 s / 300 frames; final badge omitted any unconfirmed name; visual and technical QA passed",
+    "covers": "two deterministic compositions from existing AI scene art; exact title drawn by script and reviewed; new image-model generation unavailable after per-turn image quota was reached",
+    "mp3": "320 kb/s, 48 kHz stereo; only title, album and cover ID3 frames; no artist attribution",
+    "scene_qa": "20/20 full-resolution visual reviews; OCR found zero text",
+    "scanner": "48 production files; zero forbidden technical-credit occurrences; synthetic reverse test detected the injected term once in bytes, filename and metadata",
+    "human_audio_review": "not performed; lyric endings remain provisional"
+  }
 }

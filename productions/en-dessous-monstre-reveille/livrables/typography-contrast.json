@@ -1,0 +1,502 @@
+{
+  "timing_status": "provisional; source ends not listened to",
+  "entries": {
+    "2": {
+      "background_luminance_mean_under_glyphs": 20.15,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 66,
+      "lines": [
+        "Tu croyais m'avoir..."
+      ],
+      "width_px": 728,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 1,
+      "opacity": 0.0505
+    },
+    "3": {
+      "background_luminance_mean_under_glyphs": 21.26,
+      "background_luminance_p25_under_glyphs": 13,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 9.45,
+      "font_px": 66,
+      "lines": [
+        "Tu croyais me",
+        "connaître..."
+      ],
+      "width_px": 510,
+      "x_center": 540,
+      "y_center": 1322,
+      "scroll_px": 2,
+      "opacity": 0.0884
+    },
+    "4": {
+      "background_luminance_mean_under_glyphs": 21.75,
+      "background_luminance_p25_under_glyphs": 5,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 13.71,
+      "font_px": 46,
+      "lines": [
+        "J'regarde tes yeux, j'vois",
+        "la déception"
+      ],
+      "width_px": 714,
+      "x_center": 540,
+      "y_center": 1318,
+      "scroll_px": 2,
+      "opacity": 0.0884
+    },
+    "5": {
+      "background_luminance_mean_under_glyphs": 31.62,
+      "background_luminance_p25_under_glyphs": 4,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 14.53,
+      "font_px": 66,
+      "lines": [
+        "Tu voulais un ange,",
+        "t'as eu l'exception"
+      ],
+      "width_px": 729,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 2,
+      "opacity": 0.101
+    },
+    "6": {
+      "background_luminance_mean_under_glyphs": 19.6,
+      "background_luminance_p25_under_glyphs": 4,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 14.53,
+      "font_px": 46,
+      "lines": [
+        "J'suis pas c'qui brille",
+        "dans tes magazines"
+      ],
+      "width_px": 598,
+      "x_center": 540,
+      "y_center": 1314,
+      "scroll_px": 2,
+      "opacity": 0.0884
+    },
+    "7": {
+      "background_luminance_mean_under_glyphs": 32.28,
+      "background_luminance_p25_under_glyphs": 16,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 8.46,
+      "font_px": 46,
+      "lines": [
+        "J'suis la réalité derrière",
+        "tes vitrines"
+      ],
+      "width_px": 705,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 2,
+      "opacity": 0.101
+    },
+    "8": {
+      "background_luminance_mean_under_glyphs": 69.18,
+      "background_luminance_p25_under_glyphs": 42,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 4.44,
+      "font_px": 46,
+      "lines": [
+        "Tu m'as sous-estimé, tu",
+        "m'as mis de côté"
+      ],
+      "width_px": 662,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 0,
+      "opacity": 0.0116
+    },
+    "9": {
+      "background_luminance_mean_under_glyphs": 30.96,
+      "background_luminance_p25_under_glyphs": 9,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 11.19,
+      "font_px": 46,
+      "lines": [
+        "Maintenant tu regardes",
+        "ce que j'ai monté"
+      ],
+      "width_px": 674,
+      "x_center": 540,
+      "y_center": 1322,
+      "scroll_px": 2,
+      "opacity": 0.101
+    },
+    "10": {
+      "background_luminance_mean_under_glyphs": 77.31,
+      "background_luminance_p25_under_glyphs": 27,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.12,
+      "font_px": 46,
+      "lines": [
+        "Chaque coup bas m'a forgé",
+        "une armure"
+      ],
+      "width_px": 726,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 2,
+      "opacity": 0.0884
+    },
+    "11": {
+      "background_luminance_mean_under_glyphs": 53.04,
+      "background_luminance_p25_under_glyphs": 10,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 10.7,
+      "font_px": 46,
+      "lines": [
+        "J'suis en dessous de ce",
+        "que tu voulais, c'est dur"
+      ],
+      "width_px": 665,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 1,
+      "opacity": 0.037
+    },
+    "12": {
+      "background_luminance_mean_under_glyphs": 18.93,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 66,
+      "lines": [
+        "En dessous de ce",
+        "que tu voulais"
+      ],
+      "width_px": 605,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "13": {
+      "background_luminance_mean_under_glyphs": 35.2,
+      "background_luminance_p25_under_glyphs": 5,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 13.71,
+      "font_px": 66,
+      "lines": [
+        "J'suis le monstre",
+        "que tu as réveillé"
+      ],
+      "width_px": 674,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "14": {
+      "background_luminance_mean_under_glyphs": 22.32,
+      "background_luminance_p25_under_glyphs": 4,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 14.53,
+      "font_px": 66,
+      "lines": [
+        "En dessous de ce",
+        "que tu voulais"
+      ],
+      "width_px": 605,
+      "x_center": 540,
+      "y_center": 1321,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "15": {
+      "background_luminance_mean_under_glyphs": 20.87,
+      "background_luminance_p25_under_glyphs": 4,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 14.53,
+      "font_px": 46,
+      "lines": [
+        "Maintenant c'est moi qui",
+        "dicte la réalité"
+      ],
+      "width_px": 687,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0126
+    },
+    "17": {
+      "font_px": 46,
+      "lines": [
+        "T'voulais un pantin, j'ai",
+        "coupé les ficelles"
+      ],
+      "width_px": 664,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "18": {
+      "background_luminance_mean_under_glyphs": 26.89,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 46,
+      "lines": [
+        "T'voulais de la lumière,",
+        "j'ai éteint les éternelles"
+      ],
+      "width_px": 726,
+      "x_center": 540,
+      "y_center": 1313,
+      "scroll_px": 3,
+      "opacity": 0.1238
+    },
+    "19": {
+      "background_luminance_mean_under_glyphs": 26.82,
+      "background_luminance_p25_under_glyphs": 7,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 12.32,
+      "font_px": 66,
+      "lines": [
+        "Gbafore nouyé,",
+        "j'ignore tes avis"
+      ],
+      "width_px": 638,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 2,
+      "opacity": 0.0829
+    },
+    "20": {
+      "background_luminance_mean_under_glyphs": 8.12,
+      "background_luminance_p25_under_glyphs": 1,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 17.7,
+      "font_px": 46,
+      "lines": [
+        "J'avance dans le noir,",
+        "c'est là qu'j'ai appris"
+      ],
+      "width_px": 602,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 1,
+      "opacity": 0.0499
+    },
+    "21": {
+      "background_luminance_mean_under_glyphs": 20.21,
+      "background_luminance_p25_under_glyphs": 3,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 15.45,
+      "font_px": 46,
+      "lines": [
+        "Tchité, tchité, j'suis",
+        "debout dans la fosse"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0341
+    },
+    "22": {
+      "background_luminance_mean_under_glyphs": 22.43,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 46,
+      "lines": [
+        "Ma haine est silencieuse,",
+        "mais elle est féroce"
+      ],
+      "width_px": 694,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 1,
+      "opacity": 0.0511
+    },
+    "23": {
+      "background_luminance_mean_under_glyphs": 21.96,
+      "background_luminance_p25_under_glyphs": 4,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 14.53,
+      "font_px": 46,
+      "lines": [
+        "Tu voulais le meilleur,",
+        "t'as eu la tempête"
+      ],
+      "width_px": 630,
+      "x_center": 540,
+      "y_center": 1318,
+      "scroll_px": 2,
+      "opacity": 0.0903
+    },
+    "24": {
+      "background_luminance_mean_under_glyphs": 24.28,
+      "background_luminance_p25_under_glyphs": 4,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 14.53,
+      "font_px": 46,
+      "lines": [
+        "J'suis en dessous de ce",
+        "que tu voulais, c'est net"
+      ],
+      "width_px": 676,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0649
+    },
+    "25": {
+      "background_luminance_mean_under_glyphs": 17.72,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 66,
+      "lines": [
+        "En dessous de ce",
+        "que tu voulais"
+      ],
+      "width_px": 605,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0379
+    },
+    "26": {
+      "background_luminance_mean_under_glyphs": 19.59,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 66,
+      "lines": [
+        "J'suis le monstre",
+        "que tu as réveillé"
+      ],
+      "width_px": 674,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 1,
+      "opacity": 0.0505
+    },
+    "27": {
+      "background_luminance_mean_under_glyphs": 21.48,
+      "background_luminance_p25_under_glyphs": 3,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 15.45,
+      "font_px": 66,
+      "lines": [
+        "En dessous de ce",
+        "que tu voulais"
+      ],
+      "width_px": 605,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "28": {
+      "background_luminance_mean_under_glyphs": 19.3,
+      "background_luminance_p25_under_glyphs": 2,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 16.5,
+      "font_px": 46,
+      "lines": [
+        "Maintenant c'est moi qui",
+        "dicte la réalité"
+      ],
+      "width_px": 687,
+      "x_center": 540,
+      "y_center": 1321,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "30": {
+      "background_luminance_mean_under_glyphs": 23.72,
+      "background_luminance_p25_under_glyphs": 23,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.81,
+      "font_px": 66,
+      "lines": [
+        "En dessous..."
+      ],
+      "width_px": 450,
+      "x_center": 540,
+      "y_center": 1316,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "31": {
+      "background_luminance_mean_under_glyphs": 36.33,
+      "background_luminance_p25_under_glyphs": 5,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 13.71,
+      "font_px": 66,
+      "lines": [
+        "T'as voulu tester..."
+      ],
+      "width_px": 719,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0379
+    }
+  },
+  "max_width_px": 729,
+  "width_limit_px": 740
+}

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Normalize generated scene images to exact 1080x1350 4:5 without stretching."""
 from __future__ import annotations
+import argparse
 import json
 from pathlib import Path
 from PIL import Image, ImageOps
@@ -9,10 +10,14 @@ PROD = Path(__file__).resolve().parents[1]
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--salve", choices=("salve-a", "salve-b"), help="normalize only one scene batch")
+    args = parser.parse_args()
     plan = json.loads((PROD / "scene_plan.json").read_text(encoding="utf-8"))
+    scenes = [s for s in plan["scenes"] if args.salve is None or f"/{args.salve}/" in s["image"]]
     missing = []
     done = []
-    for scene in plan["scenes"]:
+    for scene in scenes:
         path = PROD / scene["image"]
         if not path.is_file():
             missing.append(scene["id"])

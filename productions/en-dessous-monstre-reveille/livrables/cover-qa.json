@@ -1,0 +1,57 @@
+{
+  "title_expected": "En Dessous — Le Monstre Réveillé",
+  "literal_title_string_assertion": "passed in build_covers.py before each save",
+  "manual_visual_review_1to1": "passed; all words, accents, and em dash are visibly correct in both covers",
+  "ocr_limit": "OCR confirms title presence but normalizes case, accents, and dash; it is not used as the exact-string oracle. Exact spelling is verified from the deterministic render string and visual review.",
+  "composition": "Existing AI scene artwork with deterministic typesetting; no new image-model cover was generated in this turn; no artist attribution included.",
+  "results": [
+    {
+      "file": "covers/cover-vertical.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ocr_hits": [
+        {
+          "text": "Ew DESSoUS - LE MowSTRe REvEIllE",
+          "confidence": 0.7731
+        }
+      ],
+      "metadata": {
+        "exif_entries": 0,
+        "info_keys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    },
+    {
+      "file": "covers/cover-square.jpg",
+      "dimensions_px": [
+        1080,
+        1080
+      ],
+      "ocr_hits": [
+        {
+          "text": "EN DESSOUS",
+          "confidence": 0.9254
+        },
+        {
+          "text": "LE MONSTRE REVEILLE",
+          "confidence": 0.95
+        }
+      ],
+      "metadata": {
+        "exif_entries": 0,
+        "info_keys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    }
+  ]
+}
