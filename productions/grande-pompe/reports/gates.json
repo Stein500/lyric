@@ -1,0 +1,351 @@
+{
+ "vers_total": 38,
+ "non_conformes": 0,
+ "largeur_max_mesuree": 737,
+ "seuille_largeur": 740,
+ "encres_distinctes": [
+  "crème",
+  "doré"
+ ],
+ "vers": [
+  {
+   "i": 0,
+   "taille": 66,
+   "largeur": 611,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 1,
+   "taille": 66,
+   "largeur": 688,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 2,
+   "taille": 66,
+   "largeur": 543,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 3,
+   "taille": 66,
+   "largeur": 707,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 4,
+   "taille": 62,
+   "largeur": 710,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 5,
+   "taille": 66,
+   "largeur": 687,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 6,
+   "taille": 66,
+   "largeur": 712,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 7,
+   "taille": 66,
+   "largeur": 562,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 8,
+   "taille": 66,
+   "largeur": 557,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 9,
+   "taille": 66,
+   "largeur": 737,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 10,
+   "taille": 62,
+   "largeur": 716,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 11,
+   "taille": 62,
+   "largeur": 699,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 12,
+   "taille": 66,
+   "largeur": 719,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 13,
+   "taille": 66,
+   "largeur": 713,
+   "lignes": 1,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 14,
+   "taille": 66,
+   "largeur": 595,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 15,
+   "taille": 66,
+   "largeur": 597,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 16,
+   "taille": 62,
+   "largeur": 716,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 17,
+   "taille": 66,
+   "largeur": 732,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 18,
+   "taille": 66,
+   "largeur": 578,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 19,
+   "taille": 66,
+   "largeur": 662,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 20,
+   "taille": 66,
+   "largeur": 655,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 21,
+   "taille": 62,
+   "largeur": 708,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 22,
+   "taille": 62,
+   "largeur": 703,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 23,
+   "taille": 62,
+   "largeur": 728,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 24,
+   "taille": 66,
+   "largeur": 650,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 25,
+   "taille": 62,
+   "largeur": 699,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 26,
+   "taille": 66,
+   "largeur": 582,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 27,
+   "taille": 66,
+   "largeur": 567,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 28,
+   "taille": 66,
+   "largeur": 635,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 29,
+   "taille": 66,
+   "largeur": 603,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 30,
+   "taille": 66,
+   "largeur": 715,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 31,
+   "taille": 66,
+   "largeur": 699,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 32,
+   "taille": 66,
+   "largeur": 575,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 33,
+   "taille": 66,
+   "largeur": 588,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 34,
+   "taille": 62,
+   "largeur": 728,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 35,
+   "taille": 54,
+   "largeur": 695,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 36,
+   "taille": 66,
+   "largeur": 573,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  },
+  {
+   "i": 37,
+   "taille": 66,
+   "largeur": 678,
+   "lignes": 2,
+   "chevauchements": 0,
+   "conforme": true
+  }
+ ],
+ "plates": [
+  {
+   "t": 16.0,
+   "nom": "sombre",
+   "fichier": "plate-sombre.png",
+   "encres": [
+    "crème"
+   ],
+   "lignes_mesurees": [
+    1
+   ]
+  },
+  {
+   "t": 43.0,
+   "nom": "clair",
+   "fichier": "plate-clair.png",
+   "encres": [
+    "doré"
+   ],
+   "lignes_mesurees": [
+    14
+   ]
+  },
+  {
+   "t": 79.0,
+   "nom": "cheval",
+   "fichier": "plate-cheval.png",
+   "encres": [
+    "crème"
+   ],
+   "lignes_mesurees": [
+    23
+   ]
+  }
+ ]
+}
