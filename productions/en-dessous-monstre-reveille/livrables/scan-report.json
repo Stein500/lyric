@@ -1,0 +1,153 @@
+{
+  "scan_scope": "all production-folder files except this generated report and work caches",
+  "forbidden_rule_id": "technical_credit_name_from_source",
+  "forbidden_total_occurrences": 0,
+  "control_test": {
+    "term_label": "artist_name_present_in_deliverables",
+    "file_occurrences": 3,
+    "passed": true
+  },
+  "files": [
+    {
+      "file": "CARTE-VERS.md",
+      "size_bytes": 4337,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "FICHE-PRODUCTION.md",
+      "size_bytes": 2471,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "INNOVATION.md",
+      "size_bytes": 1617,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "README.md",
+      "size_bytes": 1415,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "assets/fonts/PermanentMarker-LICENSE.txt",
+      "size_bytes": 11373,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "assets/fonts/PermanentMarker-Regular.woff",
+      "size_bytes": 36116,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "production.json",
+      "size_bytes": 2226,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "requirements.txt",
+      "size_bytes": 53,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scene_plan.json",
+      "size_bytes": 7094,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/build_verses_map.py",
+      "size_bytes": 4411,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/normalize_scenes.py",
+      "size_bytes": 1005,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/render_video.py",
+      "size_bytes": 20402,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/scan_deliverables.py",
+      "size_bytes": 7355,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "verses_map.json",
+      "size_bytes": 12534,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    }
+  ],
+  "passed": true
+}

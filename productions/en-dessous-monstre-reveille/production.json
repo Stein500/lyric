@@ -1,0 +1,55 @@
+{
+  "slug": "en-dessous-monstre-reveille",
+  "title": "En Dessous - Le Monstre Réveillé",
+  "artist": "Treblo",
+  "artist_source": "suffixe du nom du fichier maître; tags source title/artist absents",
+  "language": "français; quelques expressions de langue béninoise non validées à l'écoute",
+  "source_audio_pattern": "En Dessous - Le Monstre Réveillé*.ogg",
+  "source_lrc_pattern": "En Dessous - Le Monstre Réveillé*.lrc",
+  "source_lrc_encoding": "Windows-1252 (décodé en mémoire, source inchangée)",
+  "duration_seconds": 136.62622916666666,
+  "duration_method": "granule Ogg Opus final moins pre-skip, / 48000 Hz",
+  "audio_measurement": {
+    "integrated_lufs": -14.2,
+    "lra_lu": 4.0,
+    "true_peak_dbfs": -1.0,
+    "measurement": "FFmpeg ebur128=peak=true; arrondi comme affiché",
+    "human_listen": false
+  },
+  "visual_style": "heavy metal anime / seinen original, obsidienne, rouge braise, ambre, acier",
+  "character": "personnage fictif adulte, homme noir, locs courts, veste de scène fermée sans logo; une ancre commune",
+  "scenes": {
+    "count": 20,
+    "anchor_included": true,
+    "salves": [10, 10],
+    "native_ratio": "4:5",
+    "native_size": [1080, 1350],
+    "final_video_size": [1080, 1920],
+    "fps": 30
+  },
+  "lyrics_mode": "défilement animé, texte séparé du fond; fins source inconnues = null et calage provisoire",
+  "credit_handling": "ligne(s) techniques détectée(s) dans le LRC, disponibles mais non recopiées dans les livrables et jamais affichées",
+  "teaser": {
+    "count": 1,
+    "source_start": 55.05,
+    "source_end": 65.05,
+    "duration_seconds": 10.0,
+    "frames": 300,
+    "status": "proposé, non rendu",
+    "note": "la borne exacte traverse le début de la ligne suivante; compromis à signaler"
+  },
+  "covers": {
+    "minimum": 2,
+    "vertical": "à générer, texte généré dans l'image puis contrôle à 1:1",
+    "square_mp3": "à générer, texte généré dans l'image puis contrôle à 1:1"
+  },
+  "status": {
+    "scene_plan": "proposé",
+    "salve_a": "à générer",
+    "salve_b": "à générer au prochain tour",
+    "clip": "non rendu",
+    "teaser": "non rendu",
+    "mp3": "non rendu",
+    "covers": "non générées"
+  }
+}
