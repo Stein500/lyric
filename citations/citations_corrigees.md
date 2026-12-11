@@ -1774,3 +1774,23 @@ Les bases sont générées avec le texte dans la BANDE VERTICALE CENTRALE (claus
 **715. (P3 — L'INARRÊTABLE)** `IMPOSSIBLE JUSQU'À FAIT` — Mandela poing levé dans la porte dorée, chemise Madiba colorée — « Cela semble toujours impossible jusqu'à ce que ce soit fait. » — NELSON MANDELA
 
 **716. (P3 — L'INARRÊTABLE — FINALE)** `JE REVIENDRAI` — T-800 veste de cuir et lunettes noires avançant calmement dans la rue nocturne et la brume — « Je reviendrai. » — THE TERMINATOR — T-800 (finale actée après 4 refus filtre sur la première candidate, cf. règle 674)
+
+## SAISON 2 — Série ART LXVII (717 → 725) — « FAIRE AVEC » (citations réelles d'anime sur le fait d'avancer avec ce qu'on a : compenser ses manques, accepter le réalisme, avancer quand même ; originaux EN vérifiés, FR fidèles ; format 3x3 : P1 CE QUE J'AI 717-719, P2 ACCEPTER ET COMPENSER 720-722, P3 AVANCER QUAND MÊME 723-725 ; design poster reconduit, sans EN ni CTA ; QA 9/9 zéro régénération ; PUBLICATION EN 3 LOTS DE 3)
+
+**717. (P1 — CE QUE J'AI)** `LE CANCRE` — Rock Lee coupe bol, combinaison verte, poids métalliques aux jambes, poing bandé sur la poitrine, crépuscule d'entraînement — « Un cancre finit toujours par battre un génie grâce au travail acharné. » — NARUTO — Rock Lee
+
+**718. (P1 — CE QUE J'AI)** `MAIS JE SAUTE` — Hinata ginger en plein saut d'attaque au-dessus du parquet, maillot orange vierge, projecteurs du gymnase — « C'est vrai que je ne suis pas très grand, mais je sais sauter. » — HAIKYU — Shoyo Hinata
+
+**719. (P1 — CE QUE J'AI)** `MONDE IMPARFAIT` — Mustang uniforme noir à tresses argentées, gants blancs, fenêtre sous la pluie nocturne — « Le monde n'est pas parfait. Mais il est là pour nous, il fait de son mieux... et c'est ce qui le rend si beau. » — FULLMETAL ALCHEMIST — Roy Mustang
+
+**720. (P2 — ACCEPTER ET COMPENSER)** `PAS SPÉCIAL` — Mob gakuran sombre marchant sur la rue résidentielle au crépuscule, wisps d'énergie verte — « Ce n'est pas grave de ne pas être spécial. » — MOB PSYCHO 100 — Mob
+
+**721. (P2 — ACCEPTER ET COMPENSER)** `RÉALISTE` — All Might vraie forme maigre sous la pluie, trench beige, main ouverte en geste apaisant — « Rêver, ce n'est pas mal. Mais il faut aussi accepter ce qui est réaliste. » — MY HERO ACADEMIA — All Might
+
+**722. (P2 — ACCEPTER ET COMPENSER)** `POLIR LE TALENT` — Oikawa toss du bout des doigts, sourire confiant, gymnase nocturne — « Le talent, c'est quelque chose qu'on fait éclore. L'instinct, c'est quelque chose qu'on polit. » — HAIKYU — Toru Oikawa
+
+**723. (P3 — AVANCER QUAND MÊME)** `NOUVELLE MAIN` — Naruto poing tendu vers le spectateur, Hokage rock et lanternes nocturnes derrière — « Si le destin te donne une main que tu n'aimes pas, bats-toi pour en avoir une nouvelle. » — NARUTO — Naruto Uzumaki
+
+**724. (P3 — AVANCER QUAND MÊME)** `SANS REGRET` — Levi bras croisés, cravate blanche, couloir de pierre aux chandelles — « La seule chose qu'on a le droit de faire... c'est croire qu'on ne regrettera pas le choix qu'on a fait. » — L'ATTAQUE DES TITANS — Levi
+
+**725. (P3 — AVANCER QUAND MÊME — FINALE)** `SE BATTRE` — Eren poing serré sur le cœur, manteau aux Ailes de la Liberté, murs à l'aube — « Si tu gagnes, tu vis. Si tu perds, tu meurs. Si tu ne te bats pas, tu ne peux pas gagner ! » — L'ATTAQUE DES TITANS — Eren Jäger
