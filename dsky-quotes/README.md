@@ -756,3 +756,12 @@ Mêmes œuvres, mais branding remonté en **zone sûre TikTok** : signature + CT
 | 714 | Inarrêtable — Encaisser | Rocky Balboa (pub 3) |
 | 715 | Inarrêtable — Impossible jusqu'à fait | Nelson Mandela (pub 3) |
 | 716 | Inarrêtable — Je reviendrai finale | T-800, The Terminator (pub 3) |
+| 717 | Faire avec — Le cancre | Rock Lee, Naruto (pub 1) |
+| 718 | Faire avec — Mais je saute | Hinata, Haikyu (pub 1) |
+| 719 | Faire avec — Monde imparfait | Roy Mustang, Fullmetal Alchemist (pub 1) |
+| 720 | Faire avec — Pas spécial | Mob, Mob Psycho 100 (pub 2) |
+| 721 | Faire avec — Réaliste | All Might, My Hero Academia (pub 2) |
+| 722 | Faire avec — Polir le talent | Oikawa, Haikyu (pub 2) |
+| 723 | Faire avec — Nouvelle main | Naruto, Naruto (pub 3) |
+| 724 | Faire avec — Sans regret | Levi, Attack on Titan (pub 3) |
+| 725 | Faire avec — Se battre finale | Eren, Attack on Titan (pub 3) |
