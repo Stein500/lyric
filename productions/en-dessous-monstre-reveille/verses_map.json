@@ -9,7 +9,7 @@
     "image": "scenes/salve-a/scene-01-ancre.jpg",
     "scene": "scene-01",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "credit_masque"
   },
@@ -37,7 +37,7 @@
     "image": "scenes/salve-a/scene-03-miroir.jpg",
     "scene": "scene-03",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -51,7 +51,7 @@
     "image": "scenes/salve-a/scene-04-regard.jpg",
     "scene": "scene-04",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -65,7 +65,7 @@
     "image": "scenes/salve-a/scene-05-ange.jpg",
     "scene": "scene-05",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -79,7 +79,7 @@
     "image": "scenes/salve-a/scene-06-vitrines.jpg",
     "scene": "scene-06",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -93,7 +93,7 @@
     "image": "scenes/salve-a/scene-07-realite.jpg",
     "scene": "scene-07",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -107,7 +107,7 @@
     "image": "scenes/salve-a/scene-08-meprise.jpg",
     "scene": "scene-08",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -121,7 +121,7 @@
     "image": "scenes/salve-a/scene-09-construit.jpg",
     "scene": "scene-09",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },
@@ -135,7 +135,7 @@
     "image": "scenes/salve-a/scene-10-armure.jpg",
     "scene": "scene-10",
     "disponible": true,
-    "image_disponible": false,
+    "image_disponible": true,
     "reprise": false,
     "statut_controle": "provisoire_non_ecoute"
   },

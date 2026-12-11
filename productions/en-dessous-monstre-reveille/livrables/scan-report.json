@@ -20,7 +20,7 @@
     },
     {
       "file": "FICHE-PRODUCTION.md",
-      "size_bytes": 2471,
+      "size_bytes": 2740,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -40,7 +40,7 @@
     },
     {
       "file": "README.md",
-      "size_bytes": 1415,
+      "size_bytes": 1668,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -69,8 +69,28 @@
       "metadata_status": "not_applicable"
     },
     {
+      "file": "generation-log.json",
+      "size_bytes": 1658,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "previews/salve-a-9-sur-10.jpg",
+      "size_bytes": 349490,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
       "file": "production.json",
-      "size_bytes": 2226,
+      "size_bytes": 2448,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
@@ -90,13 +110,103 @@
     },
     {
       "file": "scene_plan.json",
-      "size_bytes": 7094,
+      "size_bytes": 8341,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,
       "filename_occurrences": 0,
       "total_occurrences": 0,
       "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scenes/salve-a/scene-01-ancre.jpg",
+      "size_bytes": 486055,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-03-miroir.jpg",
+      "size_bytes": 565242,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-04-regard.jpg",
+      "size_bytes": 467413,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-05-ange.jpg",
+      "size_bytes": 611619,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-06-vitrines.jpg",
+      "size_bytes": 520039,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-07-realite.jpg",
+      "size_bytes": 704958,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-08-meprise.jpg",
+      "size_bytes": 396872,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-09-construit.jpg",
+      "size_bytes": 514515,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-10-armure.jpg",
+      "size_bytes": 569876,
+      "forbidden_rule": "technical_credit_name_from_source",
+      "byte_occurrences": 0,
+      "metadata_occurrences": 0,
+      "filename_occurrences": 0,
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
     },
     {
       "file": "scripts/build_verses_map.py",
@@ -140,7 +250,7 @@
     },
     {
       "file": "verses_map.json",
-      "size_bytes": 12534,
+      "size_bytes": 12525,
       "forbidden_rule": "technical_credit_name_from_source",
       "byte_occurrences": 0,
       "metadata_occurrences": 0,

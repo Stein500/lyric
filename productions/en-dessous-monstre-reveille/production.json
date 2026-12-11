@@ -21,10 +21,19 @@
   "scenes": {
     "count": 20,
     "anchor_included": true,
-    "salves": [10, 10],
+    "salves": [
+      10,
+      10
+    ],
     "native_ratio": "4:5",
-    "native_size": [1080, 1350],
-    "final_video_size": [1080, 1920],
+    "native_size": [
+      1080,
+      1350
+    ],
+    "final_video_size": [
+      1080,
+      1920
+    ],
     "fps": 30
   },
   "lyrics_mode": "défilement animé, texte séparé du fond; fins source inconnues = null et calage provisoire",
@@ -45,11 +54,11 @@
   },
   "status": {
     "scene_plan": "proposé",
-    "salve_a": "à générer",
-    "salve_b": "à générer au prochain tour",
-    "clip": "non rendu",
-    "teaser": "non rendu",
-    "mp3": "non rendu",
+    "salve_a": "incomplète: 9 fichiers générés; 3 scènes à régénérer (01, 02, 10)",
+    "salve_b": "non commencée; après correction de la salve A",
+    "clip": "non rendu; attente de 20 scènes contrôlées",
+    "teaser": "non rendu; attente de la salve B",
+    "mp3": "non rendu; attente de la cover carrée",
     "covers": "non générées"
   }
 }

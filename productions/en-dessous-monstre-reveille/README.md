@@ -1,6 +1,6 @@
 # Production — En Dessous - Le Monstre Réveillé
 
-État initial : fiche, innovation, plan de scènes, scripts et carte de vers provisoire. L'audio maître et le LRC restent à la racine du dépôt; le dossier ne recopie pas leur nom complet. Aucun master n'est modifié.
+État : fiche, innovation, plan de scènes, scripts et carte de vers provisoire. Le maître et le LRC restent à la racine du dépôt; le dossier ne recopie pas leur nom complet. Aucun master n'est modifié. La première salve reste incomplète : 9 fichiers image générés, 7 acceptables à première vue, 2 à régénérer, 1 manquant après blocage de génération. Le quota de 10 générations de ce tour est atteint; aucun autre appel image ne sera fait dans ce tour.
 
 ## Environnement de reproduction
 

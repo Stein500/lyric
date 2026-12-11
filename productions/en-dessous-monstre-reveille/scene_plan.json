@@ -2,25 +2,185 @@
   "style": "original heavy-metal seinen anime, cinematic, black obsidian, ember red, molten amber, steel silver; vertical 4:5 portrait format; no text at all",
   "global_prompt": "Vertical 4:5 portrait format, 1080 x 1350 composition. Original heavy-metal seinen anime illustration, hand-inked bold contours, dramatic cel shading, cinematic ember-red and molten-amber light against obsidian black, steel-silver accents, storm smoke and sparks. Keep the same fictional adult Black male protagonist as the anchor: short locs swept back, strong clear face in upper third, closed black stage jacket with dark metal armor details, no logo. One protagonist only; chest and torso in lower half; composed for later uniform crop to 9:16. No text at all: no letters, words, typography, numbers, labels, signs, watermarks, logos, flags, or readable marks. No gore, no nudity, no real-person likeness.",
   "scenes": [
-    {"id": 1, "anchor": true, "from": 0.0, "to": 5.62, "image": "scenes/salve-a/scene-01-ancre.jpg", "status": "proposé", "description": "Character anchor: half-body portrait in a ruined obsidian cathedral-stage, ember storm behind him, calm defiant expression, strong silhouette, face unobstructed, centered with generous side margins."},
-    {"id": 2, "anchor": false, "from": 5.62, "to": 12.01, "image": "scenes/salve-a/scene-02-soupcon.jpg", "status": "proposé", "description": "He stands beneath faint puppet strings that stop short of touching him; a shadowy audience recedes into darkness; skeptical expression, dramatic low angle."},
-    {"id": 3, "anchor": false, "from": 12.01, "to": 27.01, "image": "scenes/salve-a/scene-03-miroir.jpg", "status": "proposé", "description": "A cracked mirror reflects a towering horned shadow behind the same human protagonist; the face remains visible and recognizably the anchor; no broken shards near the face."},
-    {"id": 4, "anchor": false, "from": 27.01, "to": 30.84, "image": "scenes/salve-a/scene-04-regard.jpg", "status": "proposé", "description": "Close cinematic gaze: the protagonist looks toward a blurred rival silhouette across a smoky backstage corridor; expression of quiet resolve, no physical confrontation."},
-    {"id": 5, "anchor": false, "from": 30.84, "to": 34.21, "image": "scenes/salve-a/scene-05-ange.jpg", "status": "proposé", "description": "A fractured steel halo and abstract feather-like sparks behind the protagonist, not attached as wings; the image contrasts expectation with a fierce, grounded human presence."},
-    {"id": 6, "anchor": false, "from": 34.21, "to": 37.14, "image": "scenes/salve-a/scene-06-vitrines.jpg", "status": "proposé", "description": "Blank glossy display panels and torn unprinted paper shapes fade behind the protagonist; he turns away from sterile reflections toward the camera; absolutely no writing."},
-    {"id": 7, "anchor": false, "from": 37.14, "to": 40.03, "image": "scenes/salve-a/scene-07-realite.jpg", "status": "proposé", "description": "A glass display case fractures outward into red-gold light; the protagonist's sharp reflection is the only clear figure; no text or product labels."},
-    {"id": 8, "anchor": false, "from": 40.03, "to": 43.24, "image": "scenes/salve-a/scene-08-meprise.jpg", "status": "proposé", "description": "A wide vertical low-angle frame: a small group of anonymous silhouettes underestimate the protagonist from the shadows; he stands steady in a narrow shaft of amber light."},
-    {"id": 9, "anchor": false, "from": 43.24, "to": 46.51, "image": "scenes/salve-a/scene-09-construit.jpg", "status": "proposé", "description": "The protagonist stands on a rising stage of black steel and volcanic stone, looking over a city of abstract towers under a red storm; triumphant but not smiling."},
-    {"id": 10, "anchor": false, "from": 46.51, "to": 50.02, "image": "scenes/salve-a/scene-10-armure.jpg", "status": "proposé", "description": "Dark armor plates with molten seams assemble as a metaphor around the protagonist's closed jacket; no injury, no violence, face and hands clear."},
-    {"id": 11, "anchor": false, "from": 50.02, "to": 55.05, "image": "scenes/salve-b/scene-11-dessous.jpg", "status": "proposé", "description": "A deep underground passage beneath an immense metal stage; the protagonist ascends a stairway through falling sparks, face lifted into a warm beam."},
-    {"id": 12, "anchor": false, "from": 55.05, "to": 58.25, "image": "scenes/salve-b/scene-12-refrain.jpg", "status": "proposé", "description": "A dramatic metal concert-like stage without logos or text; silhouettes and ember rain frame the protagonist at center, intense upward light, no instruments covering the face."},
-    {"id": 13, "anchor": false, "from": 58.25, "to": 61.65, "image": "scenes/salve-b/scene-13-monstre.jpg", "status": "proposé", "description": "The protagonist stays human in the foreground while a colossal horned shadow rises behind him in smoke; no horns on the human, no gore, cinematic reveal."},
-    {"id": 14, "anchor": false, "from": 61.65, "to": 67.0, "image": "scenes/salve-b/scene-14-controle.jpg", "status": "proposé", "description": "The protagonist looks directly forward as puppet strings snap into sparks around him; a controlled red-gold energy arc, grounded confident pose."},
-    {"id": 15, "anchor": false, "from": 67.0, "to": 81.3, "image": "scenes/salve-b/scene-15-silence.jpg", "status": "proposé", "description": "A nearly black backstage corridor with only a distant ember glow and a faint human silhouette; quiet transition image, empty of readable marks or text."},
-    {"id": 16, "anchor": false, "from": 81.3, "to": 84.68, "image": "scenes/salve-b/scene-16-ficelles.jpg", "status": "proposé", "description": "Close-to-medium framing of the protagonist cutting abstract puppet strings with a sharp beam of light, not a weapon; hands natural, no blood, no text."},
-    {"id": 17, "anchor": false, "from": 84.68, "to": 86.69, "image": "scenes/salve-b/scene-17-lumiere.jpg", "status": "proposé", "description": "Stage lights fade to black behind the protagonist; a single molten-amber rim light reveals his clear face and closed jacket, powerful chiaroscuro."},
-    {"id": 18, "anchor": false, "from": 86.69, "to": 91.62, "image": "scenes/salve-b/scene-18-fosse.jpg", "status": "proposé", "description": "The protagonist walks through a dark metal venue tunnel toward an open pit of anonymous cheering silhouettes; controlled energy, no aggressive contact."},
-    {"id": 19, "anchor": false, "from": 91.62, "to": 94.99, "image": "scenes/salve-b/scene-19-tempete.jpg", "status": "proposé", "description": "A red-black tempest swirls around the protagonist; metallic debris and ember streaks pass behind, while he remains centered and steady, face unobstructed."},
-    {"id": 20, "anchor": false, "from": 94.99, "to": 136.626229, "image": "scenes/salve-b/scene-20-aube.jpg", "status": "proposé", "description": "Finale: the protagonist stands on a high obsidian rooftop as the storm breaks into a restrained ember-gold dawn; calm, victorious, human, generous side margins for a slow pan."}
+    {
+      "id": 1,
+      "anchor": true,
+      "from": 0.0,
+      "to": 5.62,
+      "image": "scenes/salve-a/scene-01-ancre.jpg",
+      "status": "à_regénérer_bandes_blanches",
+      "description": "Character anchor: half-body portrait in a ruined obsidian cathedral-stage, ember storm behind him, calm defiant expression, strong silhouette, face unobstructed, centered with generous side margins."
+    },
+    {
+      "id": 2,
+      "anchor": false,
+      "from": 5.62,
+      "to": 12.01,
+      "image": "scenes/salve-a/scene-02-soupcon.jpg",
+      "status": "échec_modération_à_régénérer",
+      "description": "He stands beneath faint puppet strings that stop short of touching him; a shadowy audience recedes into darkness; skeptical expression, dramatic low angle."
+    },
+    {
+      "id": 3,
+      "anchor": false,
+      "from": 12.01,
+      "to": 27.01,
+      "image": "scenes/salve-a/scene-03-miroir.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "A cracked mirror reflects a towering horned shadow behind the same human protagonist; the face remains visible and recognizably the anchor; no broken shards near the face."
+    },
+    {
+      "id": 4,
+      "anchor": false,
+      "from": 27.01,
+      "to": 30.84,
+      "image": "scenes/salve-a/scene-04-regard.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "Close cinematic gaze: the protagonist looks toward a blurred rival silhouette across a smoky backstage corridor; expression of quiet resolve, no physical confrontation."
+    },
+    {
+      "id": 5,
+      "anchor": false,
+      "from": 30.84,
+      "to": 34.21,
+      "image": "scenes/salve-a/scene-05-ange.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "A fractured steel halo and abstract feather-like sparks behind the protagonist, not attached as wings; the image contrasts expectation with a fierce, grounded human presence."
+    },
+    {
+      "id": 6,
+      "anchor": false,
+      "from": 34.21,
+      "to": 37.14,
+      "image": "scenes/salve-a/scene-06-vitrines.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "Blank glossy display panels and torn unprinted paper shapes fade behind the protagonist; he turns away from sterile reflections toward the camera; absolutely no writing."
+    },
+    {
+      "id": 7,
+      "anchor": false,
+      "from": 37.14,
+      "to": 40.03,
+      "image": "scenes/salve-a/scene-07-realite.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "A glass display case fractures outward into red-gold light; the protagonist's sharp reflection is the only clear figure; no text or product labels."
+    },
+    {
+      "id": 8,
+      "anchor": false,
+      "from": 40.03,
+      "to": 43.24,
+      "image": "scenes/salve-a/scene-08-meprise.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "A wide vertical low-angle frame: a small group of anonymous silhouettes underestimate the protagonist from the shadows; he stands steady in a narrow shaft of amber light."
+    },
+    {
+      "id": 9,
+      "anchor": false,
+      "from": 43.24,
+      "to": 46.51,
+      "image": "scenes/salve-a/scene-09-construit.jpg",
+      "status": "généré_planche_seulement_non_validé",
+      "description": "The protagonist stands on a rising stage of black steel and volcanic stone, looking over a city of abstract towers under a red storm; triumphant but not smiling."
+    },
+    {
+      "id": 10,
+      "anchor": false,
+      "from": 46.51,
+      "to": 50.02,
+      "image": "scenes/salve-a/scene-10-armure.jpg",
+      "status": "à_regénérer_bandes_blanches",
+      "description": "Dark armor plates with molten seams assemble as a metaphor around the protagonist's closed jacket; no injury, no violence, face and hands clear."
+    },
+    {
+      "id": 11,
+      "anchor": false,
+      "from": 50.02,
+      "to": 55.05,
+      "image": "scenes/salve-b/scene-11-dessous.jpg",
+      "status": "proposé",
+      "description": "A deep underground passage beneath an immense metal stage; the protagonist ascends a stairway through falling sparks, face lifted into a warm beam."
+    },
+    {
+      "id": 12,
+      "anchor": false,
+      "from": 55.05,
+      "to": 58.25,
+      "image": "scenes/salve-b/scene-12-refrain.jpg",
+      "status": "proposé",
+      "description": "A dramatic metal concert-like stage without logos or text; silhouettes and ember rain frame the protagonist at center, intense upward light, no instruments covering the face."
+    },
+    {
+      "id": 13,
+      "anchor": false,
+      "from": 58.25,
+      "to": 61.65,
+      "image": "scenes/salve-b/scene-13-monstre.jpg",
+      "status": "proposé",
+      "description": "The protagonist stays human in the foreground while a colossal horned shadow rises behind him in smoke; no horns on the human, no gore, cinematic reveal."
+    },
+    {
+      "id": 14,
+      "anchor": false,
+      "from": 61.65,
+      "to": 67.0,
+      "image": "scenes/salve-b/scene-14-controle.jpg",
+      "status": "proposé",
+      "description": "The protagonist looks directly forward as puppet strings snap into sparks around him; a controlled red-gold energy arc, grounded confident pose."
+    },
+    {
+      "id": 15,
+      "anchor": false,
+      "from": 67.0,
+      "to": 81.3,
+      "image": "scenes/salve-b/scene-15-silence.jpg",
+      "status": "proposé",
+      "description": "A nearly black backstage corridor with only a distant ember glow and a faint human silhouette; quiet transition image, empty of readable marks or text."
+    },
+    {
+      "id": 16,
+      "anchor": false,
+      "from": 81.3,
+      "to": 84.68,
+      "image": "scenes/salve-b/scene-16-ficelles.jpg",
+      "status": "proposé",
+      "description": "Close-to-medium framing of the protagonist cutting abstract puppet strings with a sharp beam of light, not a weapon; hands natural, no blood, no text."
+    },
+    {
+      "id": 17,
+      "anchor": false,
+      "from": 84.68,
+      "to": 86.69,
+      "image": "scenes/salve-b/scene-17-lumiere.jpg",
+      "status": "proposé",
+      "description": "Stage lights fade to black behind the protagonist; a single molten-amber rim light reveals his clear face and closed jacket, powerful chiaroscuro."
+    },
+    {
+      "id": 18,
+      "anchor": false,
+      "from": 86.69,
+      "to": 91.62,
+      "image": "scenes/salve-b/scene-18-fosse.jpg",
+      "status": "proposé",
+      "description": "The protagonist walks through a dark metal venue tunnel toward an open pit of anonymous cheering silhouettes; controlled energy, no aggressive contact."
+    },
+    {
+      "id": 19,
+      "anchor": false,
+      "from": 91.62,
+      "to": 94.99,
+      "image": "scenes/salve-b/scene-19-tempete.jpg",
+      "status": "proposé",
+      "description": "A red-black tempest swirls around the protagonist; metallic debris and ember streaks pass behind, while he remains centered and steady, face unobstructed."
+    },
+    {
+      "id": 20,
+      "anchor": false,
+      "from": 94.99,
+      "to": 136.626229,
+      "image": "scenes/salve-b/scene-20-aube.jpg",
+      "status": "proposé",
+      "description": "Finale: the protagonist stands on a high obsidian rooftop as the storm breaks into a restrained ember-gold dawn; calm, victorious, human, generous side margins for a slow pan."
+    }
   ]
 }

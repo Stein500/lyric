@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "requested_scene_count": 20,
+  "requested_salves": [10, 10],
+  "image_generation_limit_per_turn": 10,
+  "generation_attempts_in_turn": 10,
+  "successful_files": 9,
+  "failed_files": 1,
+  "retry_call": "not executed; image-generation turn limit reached",
+  "salve_a": {
+    "expected": 10,
+    "files_created": 9,
+    "scene_01": "generated; visible white side bands in contact-sheet review; regenerate",
+    "scene_02": "blocked by moderation; no file saved; regenerate with a revised prompt",
+    "scene_03": "generated; contact-sheet review only; not final QA",
+    "scene_04": "generated; contact-sheet review only; not final QA",
+    "scene_05": "generated; contact-sheet review only; not final QA",
+    "scene_06": "generated; contact-sheet review only; not final QA",
+    "scene_07": "generated; contact-sheet review only; not final QA",
+    "scene_08": "generated; contact-sheet review only; not final QA",
+    "scene_09": "generated; contact-sheet review only; not final QA",
+    "scene_10": "generated; visible white side bands in contact-sheet review; regenerate"
+  },
+  "quality_checks": {
+    "normalized_existing_files": "9 files resized uniformly/cropped to exact 1080x1350 (4:5); no stretching or outpainting",
+    "contact_sheet": "previews/salve-a-9-sur-10.jpg",
+    "contact_sheet_review": "7 appear usable at thumbnail scale; 2 visibly have white vertical side bands",
+    "full_resolution_visual_review": false,
+    "ocr_or_binary_image_text_check": false,
+    "final_scene_approval": false
+  },
+  "next_step": "Regenerate scenes 01, 02 and 10 to finish salve A; then generate salve B as its own set of 10."
+}
