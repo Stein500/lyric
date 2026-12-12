@@ -6,7 +6,60 @@
  "fichiers": [
   {
    "fichier": "clip-grande-pompe.mp4",
-   "taille_octets": 1301363,
+   "taille_octets": 54965614,
+   "occurrences_octets": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_metadata": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_nom": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "total_interdit": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "controles": {
+    "isom": 3,
+    "mp42": 0,
+    "avc1": 2
+   },
+   "controle_trouve": "isom",
+   "statut": "conforme"
+  },
+  {
+   "fichier": "mp3-grande-pompe.mp3",
+   "taille_octets": 7583952,
+   "occurrences_octets": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_metadata": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_nom": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "total_interdit": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "controles": {
+    "dsky": 0,
+    "grande": 0
+   },
+   "controle_trouve": null,
+   "statut": "conforme"
+  },
+  {
+   "fichier": "teaser-grande-pompe.mp4",
+   "taille_octets": 5022551,
    "occurrences_octets": {
     "treblo": 0,
     "lavf": 0
@@ -30,8 +83,65 @@
    },
    "controle_trouve": "isom",
    "statut": "conforme"
+  },
+  {
+   "fichier": "cover-square.png",
+   "taille_octets": 1891976,
+   "occurrences_octets": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_metadata": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_nom": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "total_interdit": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "controles": {
+    "dsky": 0,
+    "ihdr": 1,
+    "idat": 231
+   },
+   "controle_trouve": "ihdr",
+   "statut": "conforme"
+  },
+  {
+   "fichier": "cover-vertical.png",
+   "taille_octets": 2739366,
+   "occurrences_octets": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_metadata": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_nom": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "total_interdit": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "controles": {
+    "dsky": 0,
+    "ihdr": 1,
+    "idat": 42
+   },
+   "controle_trouve": "ihdr",
+   "statut": "conforme"
   }
  ],
- "test_inverse": {},
+ "test_inverse": {
+  "mp3:dsky": 0,
+  "mp3:grande": 0
+ },
  "ko": 0
 }

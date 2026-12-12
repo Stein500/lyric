@@ -1,32 +1,32 @@
 {
  "fichiers": {
   "clip": {
-   "duree_s": 2.0,
+   "duree_s": 147.07,
    "dimensions": [
     1080,
     1920
    ],
    "fps": 30,
    "audio_codec": "aac",
-   "frames_decodees": 60,
+   "frames_decodees": 4412,
    "faststart_moov_avant_mdat": true,
    "blackdetect_pix_th_0.10": [],
    "blackdetect_pix_th_0.98": [
     [
      "0",
-     "1.966667"
+     "147.033333"
     ]
    ],
    "freezedetect_defaut": [],
    "freezedetect_-70dB": [],
    "diff_max_consecutives": [
-    19.004,
-    30,
-    2
+    126.594,
+    4290,
+    148
    ],
    "ebur128": {
-    "lufs_integre": -18.9,
-    "lra": 0.0
+    "lufs_integre": -14.1,
+    "lra": 6.8
    },
    "conforme_dimensions": true,
    "conforme_fps": true
@@ -48,6 +48,23 @@
     "lufs_integre": -13.4,
     "lra": 1.5
    }
+  },
+  "mp3": {
+   "duree_s": 142.104,
+   "bitrate": 320000,
+   "sample_rate": 48000,
+   "channels": 2,
+   "frames_id3": [
+    "APIC",
+    "TALB",
+    "TIT2",
+    "TPE1"
+   ],
+   "ebur128": {
+    "lufs_integre": -14.0,
+    "lra": 6.6
+   },
+   "conforme_tags": true
   }
  },
  "defauts": 0
