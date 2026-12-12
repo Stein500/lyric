@@ -1,0 +1,21 @@
+{
+ "fichier": "mp3-grande-pompe.mp3",
+ "duree_s": 142.104,
+ "bitrate": 320000,
+ "sample_rate": 48000,
+ "channels": 2,
+ "frames_id3_apres_ecriture": [
+  "APIC",
+  "TALB",
+  "TIT2",
+  "TPE1"
+ ],
+ "valeurs": {
+  "TIT2": "['Grande Pompe']",
+  "TPE1": "['DSKY']",
+  "TALB": "['Grande Pompe']",
+  "APIC": "Cover"
+ },
+ "nb_apic": 1,
+ "apic_poids_octets": 1891976
+}

@@ -43,13 +43,12 @@ def main():
         print(r.stderr[-2000:], file=sys.stderr)
         raise SystemExit("échec encodage mp3")
 
-    # 2) effacement total des frames ID3 puis réécriture stricte
+    # 2) effacement total des frames ID3 (si un header existe) puis réécriture stricte
     try:
-        tags = ID3(OUT)
-        tags.delete()
+        ID3(OUT).delete()
     except ID3NoHeaderError:
         pass
-    tags = ID3(OUT)
+    tags = ID3()   # table vide en mémoire : l'encodage propre n'a laissé aucun header
     tags.add(TIT2(encoding=3, text="Grande Pompe"))
     tags.add(TPE1(encoding=3, text="DSKY"))
     tags.add(TALB(encoding=3, text="Grande Pompe"))
