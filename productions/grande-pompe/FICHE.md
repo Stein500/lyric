@@ -41,11 +41,15 @@ DOSSIER                  : productions/grande-pompe/
 | Étape | Statut |
 |---|---|
 | Sources + LRC + carte des vers | **contrôlé** (encodage cp1252 vérifié sur les octets, 2 artefacts corrigés et consignés) |
-| Salve A (scènes 01 → 10) | **généré + inspecté** (aucun texte détecté à l'œil sur les 10) |
-| Salve B (scènes 11 → 20) | **proposé**, livraison au prochain tour |
-| Covers (carrée + verticale) | **proposé** |
-| Moteur de paroles / clip / teaser / MP3 | **proposé** |
-| Contrôles (§11) | **non mesuré** |
+| Salve A (scènes 01 → 10) | **généré + inspecté** (aucun texte à l'œil ; **05 et 10 à régénérer** : casting incohérent, déclaré) |
+| Salve B (scènes 11 → 20) | **généré + inspecté** (aucun texte ; normalisés 1080×1350) |
+| Moteur de paroles + ports §7.0 | **contrôlé** : 38/38 vers, largeur max 737 px, 0 chevauchement, encres crème/noir/doré mesurées |
+| Fondu entre scènes | **corrigé et revérifié** (ancien → nouvelle sur 0,4 s ; un fantôme inversé avait été détecté sur frame de test) |
+| Teaser (300 frames, 10,00 s) | **rendu + contrôlé** (frames=300, 1080×1920, faststart, noir 0,10 : aucun, ebur128 −13,4 LUFS) — **à re-rendre après régénération de la scène 05** (visible en fondu d'ouverture) |
+| Innovation (étincelles) | **validée** : 1845 px dorés nets au refrain vs 0 en couplet (différence ON/OFF), facteur ∞ ≥ 5 — `reports/rapport_innovation.json` |
+| Clip complet | **proposé** (≈ 5 min de rendu) — après régénérations |
+| Covers (carrée + verticale) | **proposé** (limite de 10 images/tour atteinte) |
+| MP3 + scanner + contrôles complets | scripts **versionnés et testés** (scanner : KO détecté sur test, puis conforme après zappage `encoder`) — exécution finale après covers |
 
 ## Ce qui n'a pas été vérifié
 
