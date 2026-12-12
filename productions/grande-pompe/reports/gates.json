@@ -5,7 +5,7 @@
  "seuille_largeur": 740,
  "encres_distinctes": [
   "crème",
-  "doré"
+  "noir"
  ],
  "vers": [
   {
@@ -330,7 +330,7 @@
    "nom": "clair",
    "fichier": "plate-clair.png",
    "encres": [
-    "doré"
+    "crème"
    ],
    "lignes_mesurees": [
     14
@@ -341,7 +341,7 @@
    "nom": "cheval",
    "fichier": "plate-cheval.png",
    "encres": [
-    "crème"
+    "noir"
    ],
    "lignes_mesurees": [
     23

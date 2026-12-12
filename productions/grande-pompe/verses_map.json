@@ -18,7 +18,7 @@
    "masque": null,
    "image": "scene-02.png",
    "scene": 2,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -31,7 +31,7 @@
    "masque": null,
    "image": "scene-02.png",
    "scene": 2,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -44,7 +44,7 @@
    "masque": null,
    "image": "scene-02.png",
    "scene": 2,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -57,7 +57,7 @@
    "masque": null,
    "image": "scene-02.png",
    "scene": 2,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -70,7 +70,7 @@
    "masque": null,
    "image": "scene-03.png",
    "scene": 3,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -83,7 +83,7 @@
    "masque": null,
    "image": "scene-03.png",
    "scene": 3,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -96,7 +96,7 @@
    "masque": null,
    "image": "scene-03.png",
    "scene": 3,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -109,7 +109,7 @@
    "masque": null,
    "image": "scene-03.png",
    "scene": 3,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -122,7 +122,7 @@
    "masque": null,
    "image": "scene-04.png",
    "scene": 4,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -135,7 +135,7 @@
    "masque": null,
    "image": "scene-04.png",
    "scene": 4,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -148,7 +148,7 @@
    "masque": null,
    "image": "scene-04.png",
    "scene": 4,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -161,7 +161,7 @@
    "masque": null,
    "image": "scene-04.png",
    "scene": 4,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -174,7 +174,7 @@
    "masque": null,
    "image": "scene-05.png",
    "scene": 5,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -187,7 +187,7 @@
    "masque": null,
    "image": "scene-05.png",
    "scene": 5,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -200,7 +200,7 @@
    "masque": null,
    "image": "scene-06.png",
    "scene": 6,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -213,7 +213,7 @@
    "masque": null,
    "image": "scene-06.png",
    "scene": 6,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "correction_encodage: La joie dans nos cSurs -> La joie dans nos cœurs"
   },
@@ -226,7 +226,7 @@
    "masque": null,
    "image": "scene-07.png",
    "scene": 7,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -239,7 +239,7 @@
    "masque": null,
    "image": "scene-07.png",
    "scene": 7,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -252,7 +252,7 @@
    "masque": null,
    "image": "scene-08.png",
    "scene": 8,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -265,7 +265,7 @@
    "masque": null,
    "image": "scene-09.png",
    "scene": 9,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -278,7 +278,7 @@
    "masque": null,
    "image": "scene-09.png",
    "scene": 9,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -291,7 +291,7 @@
    "masque": null,
    "image": "scene-10.png",
    "scene": 10,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -304,7 +304,7 @@
    "masque": null,
    "image": "scene-10.png",
    "scene": 10,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "correction_encodage: J'ai fait des erreurs dans l'cSur -> J'ai fait des erreurs dans l'cœur"
   },
@@ -317,7 +317,7 @@
    "masque": null,
    "image": "scene-11.png",
    "scene": 11,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -330,7 +330,7 @@
    "masque": null,
    "image": "scene-11.png",
    "scene": 11,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -343,7 +343,7 @@
    "masque": null,
    "image": "scene-12.png",
    "scene": 12,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -356,7 +356,7 @@
    "masque": null,
    "image": "scene-12.png",
    "scene": 12,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -369,7 +369,7 @@
    "masque": null,
    "image": "scene-13.png",
    "scene": 13,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -382,7 +382,7 @@
    "masque": null,
    "image": "scene-13.png",
    "scene": 13,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -395,7 +395,7 @@
    "masque": null,
    "image": "scene-14.png",
    "scene": 14,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -408,7 +408,7 @@
    "masque": null,
    "image": "scene-14.png",
    "scene": 14,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -421,7 +421,7 @@
    "masque": null,
    "image": "scene-15.png",
    "scene": 15,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -434,7 +434,7 @@
    "masque": null,
    "image": "scene-15.png",
    "scene": 15,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -447,7 +447,7 @@
    "masque": null,
    "image": "scene-15.png",
    "scene": 15,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "correction_encodage: La joie dans nos cSurs -> La joie dans nos cœurs"
   },
@@ -460,7 +460,7 @@
    "masque": null,
    "image": "scene-16.png",
    "scene": 16,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -473,7 +473,7 @@
    "masque": null,
    "image": "scene-16.png",
    "scene": 16,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -486,7 +486,7 @@
    "masque": null,
    "image": "scene-17.png",
    "scene": 17,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   },
@@ -499,7 +499,7 @@
    "masque": null,
    "image": "scene-17.png",
    "scene": 17,
-   "disponible": false,
+   "disponible": true,
    "reprise": null,
    "statut_controle": "non_controlé"
   }

@@ -34,9 +34,9 @@ HALOS = {"crème": HALO_DARK, "noir": HALO_LIGHT, "doré": HALO_DARK}
 MAX_W = 740                         # largeur maximale mesurée des paroles
 BAND_TOP_DEF = 700                  # bande nominale abaissée (visage dégagé, §6)
 BAND_BOT_DEF = 1340
-# écarts écrits en fiche : scènes à visage bas -> texte descendu
-BAND_TOP = {}
-BAND_BOT = {}
+# écarts écrits en fiche : scènes à visage bas (sujet ou foule) -> texte descendu
+BAND_TOP = {6: 1030, 10: 1030, 16: 1030}
+BAND_BOT = {6: 1400, 10: 1400, 16: 1400}
 SIZES = [66, 62, 58, 54, 50, 46]
 
 REFRAIN_IDX = {14, 15, 16, 17, 18, 32, 33, 34, 35, 36, 37}
