@@ -134,21 +134,18 @@ class Engine:
         return out
 
     def scene_at(self, t):
-        """(sid, sid_suivante, fondu 0..1) — transitions courtes entre fonds uniquement."""
+        """(sid, sid_précédente, progression 0..1) — la transition fond l'ANCIENNE
+        scène vers la NOUVELLE sur 0,4 s, puis reste sur la nouvelle."""
         tl = self.timeline()
-        cur = tl[0][1]
-        nxt = None
-        for i, (t0, s) in enumerate(tl):
+        idx = 0
+        for i, (t0, _s) in enumerate(tl):
             if t >= t0:
-                cur = s
-                nxt = tl[i + 1][1] if i + 1 < len(tl) else None
-                start = t0
-        blend = 0.0
-        if nxt is not None:
-            blend = 1.0 - smooth((t - start) / 0.4)
-            if t - start > 0.4:
-                blend, nxt = 0.0, None
-        return cur, nxt, blend
+                idx = i
+        cur = tl[idx][1]
+        prev = tl[idx - 1][1] if idx > 0 else None
+        start = tl[idx][0]
+        p = smooth((t - start) / 0.4) if prev is not None else 1.0
+        return cur, prev, p
 
     def crop_window(self, sid, t):
         k = 1 + 0.04 * (0.5 - 0.5 * math.cos(2 * math.pi * t / 20.0))   # zoom <= 4 %
@@ -171,11 +168,11 @@ class Engine:
     def background(self, t):
         if t >= self.song_end:
             return self.endcard(t)
-        sid, nxt, blend = self.scene_at(t)
+        sid, prev, p = self.scene_at(t)
         im = self.work_img(sid).crop(self.crop_window(sid, t)).resize((W, H), Image.BILINEAR)
-        if nxt is not None and blend > 0:
-            im2 = self.work_img(nxt).crop(self.crop_window(nxt, t)).resize((W, H), Image.BILINEAR)
-            im = Image.blend(im, im2, 1.0 - blend)
+        if prev is not None and p < 1.0:
+            im_prev = self.work_img(prev).crop(self.crop_window(prev, t)).resize((W, H), Image.BILINEAR)
+            im = Image.blend(im_prev, im, p)
         im = im.convert("RGBA")
         im.alpha_composite(self.vignette())
         return im
