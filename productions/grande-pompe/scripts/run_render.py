@@ -59,7 +59,11 @@ def encode_cmd(out, nframes, audio=None, extra=None):
                 "-c:a", "aac", "-b:a", "192k"]
     else:
         cmd += ["-an"]
-    cmd += ["-t", "%.4f" % dur, "-c:v", "libx264", "-preset", "medium", "-crf", "23",
+    # aucun crédit technique : métadonnées d'entrée zappées, pas de tag encoder
+    cmd += ["-map_metadata", "-1", "-fflags", "+bitexact", "-flags", "+bitexact",
+            "-metadata", "encoder=", "-metadata:s:v", "encoder=",
+            "-metadata:s:a", "encoder=",
+            "-t", "%.4f" % dur, "-c:v", "libx264", "-preset", "medium", "-crf", "23",
             "-pix_fmt", "yuv420p", "-profile:v", "high",
             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
             "-movflags", "+faststart"]
