@@ -1,0 +1,20 @@
+{
+ "methode": "différence de rendu ON/OFF sur mêmes frames, bande y<620",
+ "seuil_annonce": 5,
+ "mesures": {
+  "refrain": {
+   "t": 43.0,
+   "or_on": 5003,
+   "or_off": 3158,
+   "or_net_etincelles": 1845
+  },
+  "couplet": {
+   "t": 15.49,
+   "or_on": 1061,
+   "or_off": 1061,
+   "or_net_etincelles": 0
+  }
+ },
+ "facteur_refrain_sur_couplet": Infinity,
+ "validation": "validée"
+}

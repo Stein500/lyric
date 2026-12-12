@@ -1,0 +1,37 @@
+{
+ "interdits": [
+  "treblo",
+  "lavf"
+ ],
+ "fichiers": [
+  {
+   "fichier": "clip-grande-pompe.mp4",
+   "taille_octets": 1301363,
+   "occurrences_octets": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_metadata": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "occurrences_nom": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "total_interdit": {
+    "treblo": 0,
+    "lavf": 0
+   },
+   "controles": {
+    "isom": 2,
+    "mp42": 0,
+    "avc1": 2
+   },
+   "controle_trouve": "isom",
+   "statut": "conforme"
+  }
+ ],
+ "test_inverse": {},
+ "ko": 0
+}

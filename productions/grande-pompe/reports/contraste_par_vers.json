@@ -1,0 +1,41 @@
+[
+ {
+  "i": 14,
+  "texte": "Nouvelle année, grande pompe",
+  "taille": 66,
+  "luminance_mesuree": 93.4,
+  "p25_fond": 48.1,
+  "encre": "doré",
+  "halo": "sombre",
+  "contraste_encre_halo": 10.99,
+  "contraste_glyphe_fond_p25": 7.27,
+  "largeur_mesuree": 595,
+  "chevauchements": 0
+ },
+ {
+  "i": 15,
+  "texte": "La joie dans nos cœurs",
+  "taille": 66,
+  "luminance_mesuree": 77.3,
+  "p25_fond": 37.9,
+  "encre": "crème",
+  "halo": "sombre",
+  "contraste_encre_halo": 17.23,
+  "contraste_glyphe_fond_p25": 13.25,
+  "largeur_mesuree": 597,
+  "chevauchements": 0
+ },
+ {
+  "i": 16,
+  "texte": "Ce qui n'a pas marché marchera",
+  "taille": 62,
+  "luminance_mesuree": 125.3,
+  "p25_fond": 67.0,
+  "encre": "doré",
+  "halo": "sombre",
+  "contraste_encre_halo": 10.99,
+  "contraste_glyphe_fond_p25": 5.45,
+  "largeur_mesuree": 716,
+  "chevauchements": 0
+ }
+]
