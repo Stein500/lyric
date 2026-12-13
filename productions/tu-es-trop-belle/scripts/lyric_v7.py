@@ -2,17 +2,18 @@
 """lyric_v7.py — moteur de production v7.7 pour TU ES TROP BELLE (§7, §8, §9).
 
 - Écriture chaotique gestuelle (GochiHand) : rotation/échelle/décalage pseudo-aléatoires
-  DÉTERMINISTES (graine = crc32(i|texte)), désordre borné (aucun chevauchement, §7.0/7.1).
-- Encre adaptative (§7.2) : luminance mesurée SOUS les glyphes réels (onde comprise),
-  une seule encre par vers, halo opposé, remplissage posé PAR-DESSUS le halo (alpha-over).
+  DÉTERMINISTES (graine = crc32(i|texte|corps)), désordre borné (0 chevauchement d'encre
+  vérifié sur les masques réels, §7.0/7.1).
+- Encre adaptative (§7.2) : luminance mesurée SOUS les glyphes réels (onde comprise, art
+  éteint compris), une seule encre par vers, halo opposé, remplissage PAR-DESSUS (alpha-over).
 - Animation (§7.3) : onde sinusoïdale lente + dérive douce, fondus 12 %/10 %.
 - Mouvement (§3.2/§8) : scènes 4:5 → couverture hauteur 1920, fenêtre glissante 1080,
   4 trajectoires douces, amplitude ≤ 10 %, zoom ≤ 4 %, jamais de bord noir.
-- Habillage (§9) : badge DSKY↔WTBW, filet de progression, stickers WTBW, vagues,
-  étincelles, clochette vectorielle, pilule de traduction karaoké (INNOVATION.md).
+- Habillage (§9) : badge DSKY↔WTBW, filet, stickers WTBW, vagues, étincelles, clochette,
+  pilule de traduction karaoké (INNOVATION.md).
 - §2 : aucune ligne masquée `credit_technique` n'est jamais peinte (filtre AU RENDU).
 """
-import json, math, os, random, zlib
+import json, math, os, zlib
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -32,12 +33,12 @@ F_SB = os.path.join(FDIR, "Montserrat-SemiBold.ttf")
 INKS = {"creme": (255, 241, 220), "noir": (14, 14, 14), "or": (255, 232, 168)}
 HALOS = {"creme": (8, 8, 8), "noir": (246, 246, 246), "or": (8, 8, 8)}
 
-Y_TOP, Y_BOT = 640, 1340          # bande de paroles (écart consigné §6, fiche)
-MAX_W = 740                        # largeur mesurée max (§6/§7.0)
-PILULE_Y = 1362                    # pilule sous la bande
-STICK_Y = 1452                     # stickers WTBW
-FILET_Y = 1560                     # filet (zone sûre < 1574)
-HAB_ON = 10.52                     # intro muette : habillage à partir du 1er vers affiché (§9/§2.2)
+Y_TOP, Y_BOT = 640, 1340
+MAX_W = 740
+PILULE_Y = 1362
+STICK_Y = 1452
+FILET_Y = 1560
+HAB_ON = 10.52
 
 _fonts = {}
 def get_font(path, size):
@@ -50,15 +51,23 @@ def get_font(path, size):
 class Scene:
     def __init__(self, path, idx):
         img = Image.open(path).convert("RGB")
-        z = H / img.height                       # 1920/1152 = 1,6667
-        self.base = img.resize((round(img.width * z), H), Image.LANCZOS)   # 1547×1920
+        z = H / img.height
+        self.base = img.resize((round(img.width * z), H), Image.LANCZOS)
         self.idx = idx
         self.phi = ((idx * 37) % 100) / 100.0
+        self._zcache = {}
+
+    def _scaled(self, zoom):
+        zq = round(zoom / 0.004) * 0.004
+        if zq not in self._zcache:
+            self._zcache[zq] = self.base.resize((round(self.base.width * zq), round(H * zq)),
+                                                Image.BILINEAR)
+        return self._zcache[zq]
 
     def frame(self, t):
         zoom = 1.02 + 0.02 * math.sin(2 * math.pi * (t / 31.0) + self.phi * 6.28)  # ≤ 4 %
-        zw, zh = round(self.base.width * zoom), round(H * zoom)
-        big = self.base.resize((zw, zh), Image.BILINEAR)
+        big = self._scaled(zoom)
+        zw, zh = big.size
         tr = self.idx % 4
         if tr == 0:
             off = 150 * math.sin(2 * math.pi * (t / 23.0) + self.phi)
@@ -74,22 +83,22 @@ class Scene:
 
 # ----------------------------------------------------------------- glyphes (§7.1)
 _gcache = {}
-def glyph_sprite(ch, size, ink, halo, thick):
-    key = (ch, size, ink, halo, thick)
+def glyph_sprite(ch, size, ink, halo, thick, rot=0.0):
+    key = (ch, size, ink, halo, thick, round(rot, 1))
     if key in _gcache:
         return _gcache[key]
     f = get_font(F_GEST, size)
     bb = f.getbbox(ch)
     if bb is None or bb[2] <= bb[0]:
-        bb = (0, 0, int(size * 0.4), size)         # glyphe absent → largeur par défaut
+        bb = (0, 0, int(size * 0.4), size)
     pad = int(size * 0.5) + 4 * thick + 8
     w, h = bb[2] - bb[0], bb[3] - bb[1]
     img = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
     mask = Image.new("L", img.size, 0)
-    ImageDraw.Draw(mask).text((pad - bb[0], pad - bb[1]), ch, font=f, fill=255)
-    if mask.getbbox() is None:                      # glyphe manquant (ex. œ) → « oe »
-        ImageDraw.Draw(mask).text((pad - bb[0], pad - bb[1]), ch.replace("œ", "oe").replace("Œ", "OE"),
-                                  font=f, fill=255)
+    d = ImageDraw.Draw(mask)
+    d.text((pad - bb[0], pad - bb[1]), ch, font=f, fill=255)
+    if mask.getbbox() is None:
+        d.text((pad - bb[0], pad - bb[1]), ch.replace("œ", "oe").replace("Œ", "OE"), font=f, fill=255)
     if thick:
         hm = mask.filter(ImageFilter.MaxFilter(2 * thick + 1))
         hi = Image.new("RGBA", img.size, halo + (0,))
@@ -98,6 +107,8 @@ def glyph_sprite(ch, size, ink, halo, thick):
     fi = Image.new("RGBA", img.size, ink + (0,))   # remplissage PAR-DESSUS le halo (§7.2)
     fi.putalpha(mask)
     img = Image.alpha_composite(img, fi)
+    if rot:
+        img = img.rotate(rot, resample=Image.BICUBIC, expand=True)   # expand=True (§7.1)
     _gcache[key] = img
     return img
 
@@ -109,7 +120,7 @@ def _lcg(seed):
         return x / 0x7FFFFFFF
     return nxt
 
-def layout_two_lines(text, size, max_w):
+def layout_two_lines(text, size):
     words = text.split()
     if len(words) == 1:
         return [text]
@@ -117,8 +128,8 @@ def layout_two_lines(text, size, max_w):
     f = get_font(F_GEST, size)
     for k in range(1, len(words)):
         a, b = " ".join(words[:k]), " ".join(words[k:])
-        wa = f.getlength(a) + 8 * max(0, len(a) - 1)
-        wb = f.getlength(b) + 8 * max(0, len(b) - 1)
+        wa = f.getlength(a) + 6 * max(0, len(a) - 1)
+        wb = f.getlength(b) + 6 * max(0, len(b) - 1)
         cost = max(wa, wb) + 0.15 * abs(wa - wb)
         if cost < bestcost:
             bestcost, best = cost, [a, b]
@@ -126,21 +137,19 @@ def layout_two_lines(text, size, max_w):
 
 def fit_size(text):
     for size in range(66, 31, -2):
-        lines = layout_two_lines(text, size, MAX_W)
+        lines = layout_two_lines(text, size)
         f = get_font(F_GEST, size)
         ok = all(f.getlength(l) + 6 * max(0, len(l) - 1) + 30 <= MAX_W for l in lines)
         if ok and len(lines) <= 2:
             return size, lines
-    return 32, layout_two_lines(text, 32, MAX_W)
+    return 32, layout_two_lines(text, 32)
 
 class VerseBlock:
-    """Un vers : chaos déterministe borné, onde, encre mesurée (§7.1–7.3)."""
     def __init__(self, i, text, energy, t0, t1):
         self.i, self.text, self.energy = i, text, energy
         self.t0, self.t1 = t0, t1
         self.size, self.lines = fit_size(text)
         amp = 1.5 if energy == "refrain" else 1.0
-        self.amp = amp
         lh = int(self.size * 1.32)
         total_h = lh * len(self.lines)
         track = 6
@@ -183,23 +192,35 @@ class VerseBlock:
                 self.layout_ok = True
                 break
             if ov > 0.5:
-                track = min(16, track + 2)     # collision : tracking +2
+                track = min(16, track + 2)
                 if attempt >= 6:
-                    amp = max(0.35, amp * 0.7)  # repli : désordre borné qui s'adapte
+                    amp = max(0.35, amp * 0.7)   # repli : désordre borné qui s'adapte
             elif wreal > MAX_W and self.size > 32:
-                self.size -= 2                 # largeur : corps réduit, tracking revient à 6
+                self.size -= 2
                 track = 6
             else:
                 self.size = max(32, self.size - 2)
                 track = 6
         self.tracking = track
+        self.amp = amp
+        # canevas réduit + emprises pré-calculées (perf.)
+        minx = miny = 1e9
+        maxx = maxy = -1e9
+        for g in self.glyphs:
+            sp = self._sprite(g, (0, 0, 0), (255, 255, 255), 0)
+            minx = min(minx, g["cx"] - sp.width / 2); maxx = max(maxx, g["cx"] + sp.width / 2)
+            miny = min(miny, g["cy"] - sp.height / 2); maxy = max(maxy, g["cy"] + sp.height / 2)
+        self.off = (int(minx) - 26, int(miny) - 26)
+        self.canvas_size = (int(maxx - minx) + 52, int(maxy - miny) + 52)
+
+    def _sprite(self, g, ink, halo, thick):
+        return glyph_sprite(g["ch"], g["size"], ink, halo, thick, g["rot"])
 
     def _real_metrics(self):
-        """§7.0 : mesures RÉELLES — chevauchement d'encre entre voisins, largeur d'encre."""
+        """§7.0 : chevauchement d'encre entre voisins (remplissage seul) + largeur d'encre."""
         sprites = []
         for g in self.glyphs:
-            sp = glyph_sprite(g["ch"], g["size"], (0, 0, 0), (255, 255, 255), 0)
-            sp = sp.rotate(g["rot"], resample=Image.BICUBIC, expand=True)
+            sp = self._sprite(g, (0, 0, 0), (255, 255, 255), 0)
             sprites.append((sp, g, sp.getchannel("A").getbbox()))
         max_ov = 0.0
         for (s1, g1, b1), (s2, g2, b2) in zip(sprites, sprites[1:]):
@@ -220,13 +241,6 @@ class VerseBlock:
         xs1 = max(g["cx"] - s.width / 2 + b[2] for s, g, b in sprites)
         return max_ov, xs1 - xs0
 
-    def boxes(self):
-        out = []
-        for g in self.glyphs:
-            hw, hh = g["w"] / 2 + 6, g["size"] * 0.62
-            out.append((g["cx"] - hw, g["cy"] - hh, g["cx"] + hw, g["cy"] + hh))
-        return out
-
     def alpha(self, t):
         if t < self.t0 or t > self.t1:
             return 0.0
@@ -234,21 +248,20 @@ class VerseBlock:
         return max(0.0, min(1.0, (t - self.t0) / (0.12 * win), (self.t1 - t) / (0.10 * win)))
 
     def layer(self, t, ink_key):
-        """Compose le bloc (halo puis remplissage) avec onde + dérive ; retourne RGBA."""
         ink, halo = INKS[ink_key], HALOS[ink_key]
         thick = max(2, self.size // 22)
         drift = 14 * math.sin(2 * math.pi * (t / 11.0) + self.i)
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        lay = Image.new("RGBA", self.canvas_size, (0, 0, 0, 0))
+        ox, oy = self.off
         for g in self.glyphs:
             wave = 7 * math.sin(2 * math.pi * (t / 6.5) + self.i * 0.7 + g["cx"] * 0.035)
-            sp = glyph_sprite(g["ch"], g["size"], ink, halo, thick)
-            sp = sp.rotate(g["rot"], resample=Image.BICUBIC, expand=True)   # expand=True (§7.1)
-            lay.alpha_composite(sp, (int(g["cx"] + drift - sp.width / 2),
-                                     int(g["cy"] + wave - sp.height / 2)))
+            sp = self._sprite(g, ink, halo, thick)
+            lay.alpha_composite(sp, (int(g["cx"] + drift - sp.width / 2 - ox),
+                                     int(g["cy"] + wave - sp.height / 2 - oy)))
         a = self.alpha(t)
         if a < 1.0:
             lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a)))
-        return lay
+        return lay, self.off
 
     def measure_ink(self, bg_lum, t):
         """§7.2 : luminance sous les glyphes réels (onde comprise) → 1 encre par vers."""
@@ -286,27 +299,66 @@ class Habillage:
     def __init__(self, map_):
         self.duree = map_["duree_clip"]
         self.bell_events = [51.6, 197.2, 205.08]
+        self._stick = self._build_stickers()
+        self._bells = self._build_bells()
+
+    def _build_stickers(self):
+        lay = Image.new("RGBA", (W, 220), (0, 0, 0, 0))
+        d2 = ImageDraw.Draw(lay)
+        c = (255, 244, 214, 235)
+        hy, s = 66, 26
+        hx = 232
+        d2.polygon([(hx, hy + s * 1.35), (hx - s * 1.35, hy - s * 0.15), (hx - s * 1.15, hy - s * 0.85),
+                    (hx - s * 0.55, hy - s * 1.15), (hx, hy - s * 0.72), (hx + s * 0.55, hy - s * 1.15),
+                    (hx + s * 1.15, hy - s * 0.85), (hx + s * 1.35, hy - s * 0.15)], outline=c, width=3)
+        ex, ey = 320, hy
+        d2.polygon([(ex + 6, ey - 30), (ex - 14, ey + 2), (ex - 2, ey + 2), (ex - 8, ey + 32),
+                    (ex + 14, ey - 4), (ex + 2, ey - 4)], outline=c, width=3)
+        pts = [(262 + i * 2, hy + 5 * math.sin(i / 2.2)) for i in range(22)]
+        d2.line(pts, fill=(255, 244, 214, 180), width=2)
+        f = get_font(F_GEST, 30)
+        d2.text((388, hy - 18), "WTBW", font=f, fill=(255, 232, 168, 225))
+        lay = lay.filter(ImageFilter.GaussianBlur(0.6))
+        glow = lay.filter(ImageFilter.GaussianBlur(7))
+        out = Image.alpha_composite(glow, lay)
+        return out
+
+    def _build_bells(self):
+        frames = []
+        for k in range(13):
+            dt = k / 12 * 0.42
+            sc = min(1.0, dt / 0.12) * (1.0 if dt < 0.3 else max(0.0, 1 - (dt - 0.3) / 0.12))
+            lay = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+            d2 = ImageDraw.Draw(lay)
+            cx, cy, s = 70, 78, 26 * sc
+            c = (255, 236, 190, int(230 * sc))
+            d2.arc([cx - s, cy - s, cx + s, cy + s * 0.4], 180, 360, fill=c, width=3)
+            d2.line([(cx - s, cy - s * 0.3), (cx - s * 1.12, cy + s * 0.25)], fill=c, width=3)
+            d2.line([(cx + s, cy - s * 0.3), (cx + s * 1.12, cy + s * 0.25)], fill=c, width=3)
+            d2.ellipse([cx - 4, cy + s * 0.28, cx + 4, cy + s * 0.28 + 8], fill=c)
+            d2.ellipse([cx - 3, cy - s * 1.12, cx + 3, cy - s * 1.12 + 6], fill=c)
+            frames.append(lay.filter(ImageFilter.GaussianBlur(1.2)))
+        return frames
 
     def gate(self, t):
         return max(0.0, min(1.0, (t - HAB_ON) / 0.6))
 
-    def badge(self, draw, t, alpha):
+    def badge(self, img, t, alpha):
         if alpha <= 0:
             return
         rel = t % 8.0
         f = get_font(F_EB, 34)
+        lay = Image.new("RGBA", (700, 110), (0, 0, 0, 0))
+        d2 = ImageDraw.Draw(lay)
         def put(txt, a, ul):
             if a <= 0:
                 return
             bb = f.getbbox(txt)
             w = bb[2] - bb[0]
-            x = (W - w) / 2
-            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-            d2 = ImageDraw.Draw(lay)
-            d2.text((x - bb[0], 152), txt, font=f, fill=(255, 232, 168, int(255 * 0.72 * a * alpha)))
-            d2.rectangle([x + w / 2 - ul / 2, 192, x + w / 2 + ul / 2, 195],
+            x = (700 - w) / 2
+            d2.text((x - bb[0], 8), txt, font=f, fill=(255, 232, 168, int(255 * 0.72 * a * alpha)))
+            d2.rectangle([x + w / 2 - ul / 2, 48, x + w / 2 + ul / 2, 51],
                          fill=(255, 232, 168, int(200 * a * alpha)))
-            draw._image.alpha_composite(lay)
         if rel < 3.8:
             put("DSKY", 1.0, 62)
         elif rel < 4.2:
@@ -317,6 +369,7 @@ class Habillage:
         else:
             put("WTBW", 1 - (rel - 7.8) / 0.4, 72)
             put("DSKY", (rel - 7.8) / 0.4, 62)
+        img.alpha_composite(lay, (190, 144))
 
     def filet(self, draw, t, alpha):
         if alpha <= 0:
@@ -326,48 +379,26 @@ class Habillage:
         draw.rectangle([170, FILET_Y, 170 + int(740 * prog), FILET_Y + 4],
                        fill=(255, 222, 140, int(255 * alpha)))
 
-    def stickers(self, draw, t, alpha):
+    def stickers(self, img, t, alpha):
         if alpha <= 0:
             return
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        d2 = ImageDraw.Draw(lay)
-        pulse = 0.82 + 0.18 * math.sin(2 * math.pi * (t / 3.1))
-        c = (255, 244, 214, int(235 * alpha * pulse))
-        # cœur
-        hx, hy, s = 232, STICK_Y + 44, 26
-        d2.polygon([(hx, hy + s * 1.35), (hx - s * 1.35, hy - s * 0.15), (hx - s * 1.15, hy - s * 0.85),
-                    (hx - s * 0.55, hy - s * 1.15), (hx, hy - s * 0.72), (hx + s * 0.55, hy - s * 1.15),
-                    (hx + s * 1.15, hy - s * 0.85), (hx + s * 1.35, hy - s * 0.15)], outline=c, width=3)
-        # éclair
-        ex, ey = 320, STICK_Y + 44
-        d2.polygon([(ex + 6, ey - 30), (ex - 14, ey + 2), (ex - 2, ey + 2), (ex - 8, ey + 32),
-                    (ex + 14, ey - 4), (ex + 2, ey - 4)], outline=c, width=3)
-        # filet ondulé entre les deux
-        pts = [(262 + i * 2, STICK_Y + 44 + 5 * math.sin(i / 2.2 + t)) for i in range(22)]
-        d2.line(pts, fill=(255, 244, 214, int(180 * alpha)), width=2)
-        # signature WTBW (la signature convenue §7)
-        f = get_font(F_GEST, 30)
-        d2.text((388, STICK_Y + 26), "WTBW", font=f, fill=(255, 232, 168, int(225 * alpha)))
-        lay = lay.filter(ImageFilter.GaussianBlur(0.6))
-        glow = lay.filter(ImageFilter.GaussianBlur(7))
-        draw._image.alpha_composite(glow)
-        draw._image.alpha_composite(lay)
+        if alpha >= 1.0:
+            img.alpha_composite(self._stick, (0, STICK_Y - 66))
+        else:
+            tmp = self._stick.copy()
+            tmp.putalpha(tmp.getchannel("A").point(lambda v: int(v * alpha)))
+            img.alpha_composite(tmp, (0, STICK_Y - 66))
 
     def waves(self, draw, t, alpha):
         if alpha <= 0:
             return
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        d2 = ImageDraw.Draw(lay)
         for y, ph in ((612, 0.0), (1352, 2.1)):
             pts = [(60 + i * 9.6, y + 9 * math.sin(i / 7.0 + t * 0.7 + ph)) for i in range(100)]
-            d2.line(pts, fill=(240, 248, 255, int(46 * alpha)), width=2)
-        draw._image.alpha_composite(lay)
+            draw.line(pts, fill=(240, 248, 255, int(46 * alpha)), width=2)
 
     def sparkles(self, draw, t, alpha, energy):
         if alpha <= 0 or energy == "couplet":
             return
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        d2 = ImageDraw.Draw(lay)
         rnd = _lcg(int(t * 2) + 77)
         for k in range(7):
             x = 120 + rnd() * 840
@@ -376,28 +407,21 @@ class Habillage:
             a = int(120 * alpha * abs(math.sin(t * 1.7 + k * 1.3)))
             if a <= 6:
                 continue
-            d2.line([(x - r, y), (x + r, y)], fill=(255, 240, 200, a), width=2)
-            d2.line([(x, y - r), (x, y + r)], fill=(255, 240, 200, a), width=2)
-        draw._image.alpha_composite(lay.filter(ImageFilter.GaussianBlur(0.8)))
+            draw.line([(x - r, y), (x + r, y)], fill=(255, 240, 200, a), width=2)
+            draw.line([(x, y - r), (x, y + r)], fill=(255, 240, 200, a), width=2)
 
-    def bell(self, draw, t, alpha):
+    def bell(self, img, t, alpha):
         if alpha <= 0:
             return
         for ev in self.bell_events:
             dt = t - ev
             if 0 <= dt < 0.42:
-                k = dt / 0.42
-                sc = min(1.0, dt / 0.12) * (1.0 if dt < 0.3 else 1 - (dt - 0.3) / 0.12)
-                lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-                d2 = ImageDraw.Draw(lay)
-                cx, cy, s = 958, 342, 26 * sc
-                c = (255, 236, 190, int(230 * sc * alpha))
-                d2.arc([cx - s, cy - s, cx + s, cy + s * 0.4], 180, 360, fill=c, width=3)
-                d2.line([(cx - s, cy - s * 0.3), (cx - s * 1.12, cy + s * 0.25)], fill=c, width=3)
-                d2.line([(cx + s, cy - s * 0.3), (cx + s * 1.12, cy + s * 0.25)], fill=c, width=3)
-                d2.ellipse([cx - 4, cy + s * 0.28, cx + 4, cy + s * 0.28 + 8], fill=c)
-                d2.ellipse([cx - 3, cy - s * 1.12, cx + 3, cy - s * 1.12 + 6], fill=c)
-                draw._image.alpha_composite(lay.filter(ImageFilter.GaussianBlur(1.2)))
+                k = min(12, int(dt / 0.42 * 12))
+                fr = self._bells[k]
+                if alpha < 1.0:
+                    fr = fr.copy()
+                    fr.putalpha(fr.getchannel("A").point(lambda v: int(v * alpha)))
+                img.alpha_composite(fr, (958 - 70, 342 - 78))
 
 # ----------------------------------------------------------------- pilule (INNOVATION)
 class Pilule:
@@ -407,48 +431,49 @@ class Pilule:
         self.ws = [self.f.getlength(w) + 14 for w in words]
         self.total = sum(self.ws) + 48
         assert self.total <= MAX_W, f"pilule trop large {self.total}"
+        self.x0 = (W - self.total) / 2
 
     def layer(self, t, t0, t1):
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        lay = Image.new("RGBA", (int(self.total), 80), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
         win = max(0.6, t1 - t0)
         a = max(0.0, min(1.0, (t - t0) / (0.12 * win), (t1 - t) / (0.10 * win)))
         if a <= 0:
             return lay
-        x0 = (W - self.total) / 2
-        d.rounded_rectangle([x0, PILULE_Y, x0 + self.total, PILULE_Y + 72], radius=24,
-                            fill=(11, 15, 22, int(232 * a)))
+        d.rounded_rectangle([0, 0, self.total, 72], radius=24, fill=(11, 15, 22, int(232 * a)))
         act = max(0, min(len(self.words) - 1, int((t - t0) / max(0.01, t1 - t0) * len(self.words))))
-        pen = x0 + 24
+        pen = 24
         for k, (w, ww) in enumerate(zip(self.words, self.ws)):
             if k == act:
-                d.text((pen, PILULE_Y + 16), w, font=self.f, fill=(255, 224, 122, int(255 * a)))
-                d.rectangle([pen, PILULE_Y + 58, pen + ww - 14, PILULE_Y + 62],
-                            fill=(255, 224, 122, int(230 * a)))
+                d.text((pen, 16), w, font=self.f, fill=(255, 224, 122, int(255 * a)))
+                d.rectangle([pen, 58, pen + ww - 14, 62], fill=(255, 224, 122, int(230 * a)))
             else:
-                d.text((pen, PILULE_Y + 16), w, font=self.f, fill=(214, 224, 236, int(190 * a)))
+                d.text((pen, 16), w, font=self.f, fill=(214, 224, 236, int(190 * a)))
             pen += ww
         return lay
 
 # ----------------------------------------------------------------- cartes (§6/§9)
 class CardBG:
-    """Fond de carte sombre à zoom lent (§8), grain facultatif = non (mots propres)."""
     def __init__(self):
         self.base = Image.new("RGB", (W, H), (6, 10, 16))
         d = ImageDraw.Draw(self.base)
         for y in range(0, H, 3):
-            v = int(10 + 14 * (y / H))
+            v = int(30 + 14 * (y / H))
             d.line([(0, y), (W, y)], fill=(v // 2, v, v + 4))
+        self._zcache = {}
 
     def frame(self, t):
         z = 1.04 + 0.035 * math.sin(2 * math.pi * (t / 7.7))
-        zw, zh = round(W * z), round(H * z)
-        big = self.base.resize((zw, zh), Image.BILINEAR)
+        zq = round(z / 0.004) * 0.004
+        if zq not in self._zcache:
+            self._zcache[zq] = self.base.resize((round(W * zq), round(H * zq)), Image.BILINEAR)
+        big = self._zcache[zq]
+        zw, zh = big.size
         return big.crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
 
 def draw_cta(img, t):
     d = ImageDraw.Draw(img, "RGBA")
-    d.rounded_rectangle([140, 310, 940, 1200], radius=28, fill=(6, 10, 16, 235))
+    d.rounded_rectangle([140, 310, 940, 1200], radius=28, fill=(26, 34, 46, 235))
     f1 = get_font(F_EB, 84)
     txt = "CLIQUE SUR +"
     bb = f1.getbbox(txt)
@@ -501,10 +526,8 @@ class Engine:
             self.blocks[v["i"]] = VerseBlock(v["i"], v["texte_affiche"], v["energie"], t0, t1)
             if v["pilule"]:
                 self.pilules[v["i"]] = Pilule(v["pilule"])
-        self._bg_cache = {}
 
     def seg(self, t):
-        """Segment de fond : le vers (même masqué) dont la fenêtre source contient t."""
         vs = self.map["verses"]
         cur = vs[0]
         for v in vs:
@@ -533,14 +556,12 @@ class Engine:
         return bool(v and v["pilule"])
 
     def frame(self, t):
-        # --- fond (§8) : crossfade 5 frames entre scènes, avant tout calque ---
         if self.is_cta(t) or t >= self.map["duree_master"]:
             bg = self.cardbg.frame(t)
         else:
             seg = self.seg(t)
             cur = self.scenes[seg["image"]]
             bg = cur.frame(t)
-            # crossfade sur les ~0,17 s suivant un changement de segment
             vs = self.map["verses"]
             idx = seg["i"] - 1
             if idx > 0 and (t - seg["debut_source"]) < 0.17 and vs[idx - 1]["image"] != seg["image"]:
@@ -559,28 +580,27 @@ class Engine:
         energy = av["energie"] if av else "couplet"
         self.hab.sparkles(d, t, gate, energy)
 
-        # --- paroles (§7) ---
         if av and av["i"] in self.blocks:
             blk = self.blocks[av["i"]]
             t0, t1 = av["fenetre_affichage"]
             tm = (t0 + t1) / 2
             if av["i"] not in self._ink_done:
-                lum = np.asarray(bg.convert("L")).astype(np.float32)
+                lum = np.asarray(img.convert("L")).astype(np.float32)  # art éteint compris
                 key, rep = blk.measure_ink(lum, tm)
                 self.ink_reports[av["i"]] = (key, rep)
                 self._ink_done.add(av["i"])
             key = self.ink_reports[av["i"]][0]
-            img.alpha_composite(blk.layer(t, key))
+            lay, off = blk.layer(t, key)
+            img.alpha_composite(lay, off)
             if av["pilule"]:
-                img.alpha_composite(self.pilules[av["i"]].layer(t, t0, t1))
+                p = self.pilules[av["i"]]
+                img.alpha_composite(p.layer(t, t0, t1), (int(p.x0), PILULE_Y))
 
-        # --- habillage ---
-        self.hab.badge(d, t, gate)
+        self.hab.badge(img, t, gate)
         self.hab.filet(d, t, gate)
-        self.hab.stickers(d, t, gate)
-        self.hab.bell(d, t, gate)
+        self.hab.stickers(img, t, gate)
+        self.hab.bell(img, t, gate)
 
-        # --- cartes ---
         if self.is_cta(t):
             draw_cta(img, t)
         elif t >= self.map["duree_master"]:

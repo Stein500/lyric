@@ -1,0 +1,108 @@
+{
+ "clip-tu-es-trop-belle-9x16.mp4": {
+  "label": "clip-tu-es-trop-belle-9x16.mp4",
+  "parse": {
+   "duree": 210.07,
+   "fps": 30.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "video": "h264",
+   "audio": "aac"
+  },
+  "frames_decodees": 6302,
+  "blackdetect_010": [
+   "black_start:0 black_end:210.033333"
+  ],
+  "blackdetect_098": [],
+  "freezedetect_defaut": [],
+  "freezedetect_70dB": [],
+  "diff_frames_extrait": {
+   "frames": 30,
+   "diff_min": 0.836998462677002,
+   "diff_moy": 0.955
+  },
+  "diff_frames_fin": {
+   "frames": 30,
+   "diff_min": 0.0,
+   "diff_moy": 0.086
+  },
+  "ebur128": {
+   "lufs": -13.1,
+   "lra": 6.6,
+   "peak_dbfs": null,
+   "lufs_loudnorm": -13.1,
+   "true_peak_dbtp": -0.69,
+   "lra_loudnorm": 6.5
+  },
+  "atomes": [
+   "ftyp",
+   "moov",
+   "free"
+  ],
+  "faststart": true
+ },
+ "teaser-tu-es-trop-belle-10s.mp4": {
+  "label": "teaser-tu-es-trop-belle-10s.mp4",
+  "parse": {
+   "duree": 10.0,
+   "fps": 30.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "video": "h264",
+   "audio": "aac"
+  },
+  "frames_decodees": 300,
+  "blackdetect_010": [
+   "black_start:0 black_end:9.966667"
+  ],
+  "blackdetect_098": [],
+  "freezedetect_defaut": [],
+  "freezedetect_70dB": [],
+  "diff_frames_extrait": {
+   "frames": 30,
+   "diff_min": 0.03510802611708641,
+   "diff_moy": 0.202
+  },
+  "diff_frames_fin": {
+   "frames": 30,
+   "diff_min": 0.5777391791343689,
+   "diff_moy": 1.155
+  },
+  "ebur128": {
+   "lufs": -13.7,
+   "lra": 4.3,
+   "peak_dbfs": null,
+   "lufs_loudnorm": -13.12,
+   "true_peak_dbtp": -2.06,
+   "lra_loudnorm": 4.2
+  },
+  "atomes": [
+   "ftyp",
+   "moov",
+   "free"
+  ],
+  "faststart": true
+ },
+ "tu-es-trop-belle-dsky-320.mp3": {
+  "label": "tu-es-trop-belle-dsky-320.mp3",
+  "parse": {
+   "duree": 205.07999999999998,
+   "fps": null,
+   "dims": null,
+   "video": null,
+   "audio": "mp3"
+  },
+  "ebur128": {
+   "lufs": -13.0,
+   "lra": 6.6,
+   "peak_dbfs": null,
+   "lufs_loudnorm": -13.08,
+   "true_peak_dbtp": -0.4,
+   "lra_loudnorm": 6.5
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "motifs": [
+  "DSKY"
+ ],
+ "self_test": true,
+ "fichiers": {
+  "clip-tu-es-trop-belle-9x16.mp4": {
+   "DSKY": {
+    "octets": 1,
+    "metadonnees": 0,
+    "tags": 0
+   },
+   "_nom_fichier": {
+    "liste_blanche": true
+   }
+  },
+  "tu-es-trop-belle-dsky-320.mp3": {
+   "DSKY": {
+    "octets": 0,
+    "metadonnees": 2,
+    "tags": 1
+   },
+   "_nom_fichier": {
+    "liste_blanche": true
+   }
+  }
+ },
+ "total_occurrences": 4
+}
