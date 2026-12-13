@@ -1,0 +1,1027 @@
+{
+ "production": "TU ES TROP BELLE",
+ "artiste_ecran": "DSKY",
+ "source_paroles": "Tu es trop belle.txt",
+ "master_motif": "Tu es trop belle*",
+ "duree_master": 205.08,
+ "duree_clip": 210.08,
+ "cta_windows": [
+  [
+   51.6,
+   53.65
+  ],
+  [
+   197.2,
+   202.8
+  ]
+ ],
+ "credits_interdits": [
+  "TechStein",
+  "Wolof TechStein",
+  "beat wê",
+  "Wolof TechStein beat wê"
+ ],
+ "scenes_disponibles": {
+  "s-01": true,
+  "s-02": true,
+  "s-03": true,
+  "s-04": true,
+  "s-05": true,
+  "s-06": true,
+  "s-07": true,
+  "s-08": true,
+  "s-09": true,
+  "s-10": true
+ },
+ "verses": [
+  {
+   "i": 1,
+   "debut_source": 6.16,
+   "fin": null,
+   "texte_source": "Wolof TechStein beat wê...",
+   "texte_affiche": null,
+   "masque": "credit_technique",
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "masque_verifie",
+   "fenetre_affichage": null,
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 2,
+   "debut_source": 10.52,
+   "fin": 12.41,
+   "texte_source": "Yeah... Elle est trop belle...",
+   "texte_affiche": "Yeah... Elle est trop belle...",
+   "masque": null,
+   "image": "s-02",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    10.52,
+    12.91
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 3,
+   "debut_source": 13.25,
+   "fin": 16.65,
+   "texte_source": "I'm scared of you, I'm scared of you",
+   "texte_affiche": "I'm scared of you, I'm scared of you",
+   "masque": null,
+   "image": "s-03",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    13.25,
+    17.15
+   ],
+   "pilule": [
+    "J'ai",
+    "peur",
+    "de",
+    "toi",
+    "J'ai",
+    "peur",
+    "de",
+    "toi"
+   ],
+   "energie": "refrain"
+  },
+  {
+   "i": 4,
+   "debut_source": 19.95,
+   "fin": 24.71,
+   "texte_source": "T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou",
+   "texte_affiche": "T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou",
+   "masque": null,
+   "image": "s-04",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    19.95,
+    25.21
+   ],
+   "pilule": null,
+   "energie": "refrain"
+  },
+  {
+   "i": 5,
+   "debut_source": 26.38,
+   "fin": 29.78,
+   "texte_source": "I'm scared of you, I'm scared of you",
+   "texte_affiche": "I'm scared of you, I'm scared of you",
+   "masque": null,
+   "image": "s-05",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    26.38,
+    30.28
+   ],
+   "pilule": [
+    "J'ai",
+    "peur",
+    "de",
+    "toi",
+    "J'ai",
+    "peur",
+    "de",
+    "toi"
+   ],
+   "energie": "refrain"
+  },
+  {
+   "i": 6,
+   "debut_source": 33.38,
+   "fin": 37.46,
+   "texte_source": "Je suis la honte des hommes virils, c'est tout",
+   "texte_affiche": "Je suis la honte des hommes virils, c'est tout",
+   "masque": null,
+   "image": "s-06",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    33.38,
+    37.96
+   ],
+   "pilule": null,
+   "energie": "refrain"
+  },
+  {
+   "i": 7,
+   "debut_source": 38.99,
+   "fin": null,
+   "texte_source": "Wolof TechStein beat wê!",
+   "texte_affiche": null,
+   "masque": "credit_technique",
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "masque_verifie",
+   "fenetre_affichage": null,
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 8,
+   "debut_source": 40.65,
+   "fin": 43.89,
+   "texte_source": "J'ai l'âme en transe, le cœur en déroute",
+   "texte_affiche": "J'ai l'âme en transe, le cœur en déroute",
+   "masque": null,
+   "image": "s-02",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    40.65,
+    42.38
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 9,
+   "debut_source": 42.48,
+   "fin": 44.91,
+   "texte_source": "Devant tes yeux, mes mots s'égouttent",
+   "texte_affiche": "Devant tes yeux, mes mots s'égouttent",
+   "masque": null,
+   "image": "s-03",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    42.48,
+    43.9
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 10,
+   "debut_source": 44.0,
+   "fin": 48.32,
+   "texte_source": "Je suis un maladroit sidéral, un déchet sentimental",
+   "texte_affiche": "Je suis un maladroit sidéral, un déchet sentimental",
+   "masque": null,
+   "image": "s-04",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    44.0,
+    46.57
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 11,
+   "debut_source": 46.67,
+   "fin": 49.91,
+   "texte_source": "Je ne sais pas draguer, je suis plutôt fatal",
+   "texte_affiche": "Je ne sais pas draguer, je suis plutôt fatal",
+   "masque": null,
+   "image": "s-05",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    46.67,
+    50.41
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 12,
+   "debut_source": 53.99,
+   "fin": 56.69,
+   "texte_source": "J'ai la trouille, j'ai la peur au ventre",
+   "texte_affiche": "J'ai la trouille, j'ai la peur au ventre",
+   "masque": null,
+   "image": "s-06",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    53.99,
+    55.51
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 13,
+   "debut_source": 55.61,
+   "fin": 58.85,
+   "texte_source": "Devant ta beauté qui foudroie et qui entre",
+   "texte_affiche": "Devant ta beauté qui foudroie et qui entre",
+   "masque": null,
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    55.61,
+    57.59
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 14,
+   "debut_source": 57.69,
+   "fin": 62.01,
+   "texte_source": "Je suis une créature étrange, un oiseau sans ailes",
+   "texte_affiche": "Je suis une créature étrange, un oiseau sans ailes",
+   "masque": null,
+   "image": "s-02",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    57.69,
+    60.4
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 15,
+   "debut_source": 60.5,
+   "fin": 64.01,
+   "texte_source": "Un homme qui tremble devant une si belle",
+   "texte_affiche": "Un homme qui tremble devant une si belle",
+   "masque": null,
+   "image": "s-03",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    60.5,
+    64.51
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 16,
+   "debut_source": 66.57,
+   "fin": 69.54,
+   "texte_source": "Je suis censé être fort, être un roc",
+   "texte_affiche": "Je suis censé être fort, être un roc",
+   "masque": null,
+   "image": "s-04",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    66.57,
+    69.46
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 17,
+   "debut_source": 69.56,
+   "fin": 72.53,
+   "texte_source": "Mais devant toi, je suis un glas, un éclat",
+   "texte_affiche": "Mais devant toi, je suis un glas, un éclat",
+   "masque": null,
+   "image": "s-05",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    69.56,
+    72.75
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 18,
+   "debut_source": 72.85,
+   "fin": 75.28,
+   "texte_source": "Je suis un guerrier sans armure",
+   "texte_affiche": "Je suis un guerrier sans armure",
+   "masque": null,
+   "image": "s-06",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    72.85,
+    75.78
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 19,
+   "debut_source": 76.41,
+   "fin": 78.84,
+   "texte_source": "Une armée qui se fissure",
+   "texte_affiche": "Une armée qui se fissure",
+   "masque": null,
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    76.41,
+    79.34
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 20,
+   "debut_source": 79.71000000000001,
+   "fin": 83.11,
+   "texte_source": "I'm scared of you, I'm scared of you",
+   "texte_affiche": "I'm scared of you, I'm scared of you",
+   "masque": null,
+   "image": "s-02",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    79.71000000000001,
+    83.61
+   ],
+   "pilule": [
+    "J'ai",
+    "peur",
+    "de",
+    "toi",
+    "J'ai",
+    "peur",
+    "de",
+    "toi"
+   ],
+   "energie": "refrain"
+  },
+  {
+   "i": 21,
+   "debut_source": 86.49,
+   "fin": 91.25,
+   "texte_source": "T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou",
+   "texte_affiche": "T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou",
+   "masque": null,
+   "image": "s-03",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    86.49,
+    91.75
+   ],
+   "pilule": null,
+   "energie": "refrain"
+  },
+  {
+   "i": 22,
+   "debut_source": 93.09,
+   "fin": 96.49,
+   "texte_source": "I'm scared of you, I'm scared of you",
+   "texte_affiche": "I'm scared of you, I'm scared of you",
+   "masque": null,
+   "image": "s-04",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    93.09,
+    96.99
+   ],
+   "pilule": [
+    "J'ai",
+    "peur",
+    "de",
+    "toi",
+    "J'ai",
+    "peur",
+    "de",
+    "toi"
+   ],
+   "energie": "refrain"
+  },
+  {
+   "i": 23,
+   "debut_source": 99.97,
+   "fin": 104.05,
+   "texte_source": "Je suis la honte des hommes virils, c'est tout",
+   "texte_affiche": "Je suis la honte des hommes virils, c'est tout",
+   "masque": null,
+   "image": "s-05",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    99.97,
+    104.55
+   ],
+   "pilule": null,
+   "energie": "refrain"
+  },
+  {
+   "i": 24,
+   "debut_source": 105.45,
+   "fin": null,
+   "texte_source": "Wolof TechStein beat wê!",
+   "texte_affiche": null,
+   "masque": "credit_technique",
+   "image": "s-06",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "masque_verifie",
+   "fenetre_affichage": null,
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 25,
+   "debut_source": 107.15,
+   "fin": 110.66,
+   "texte_source": "J'ai traversé des tempêtes, j'ai dompté des lions",
+   "texte_affiche": "J'ai traversé des tempêtes, j'ai dompté des lions",
+   "masque": null,
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    107.15,
+    108.76
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 26,
+   "debut_source": 108.86,
+   "fin": 112.1,
+   "texte_source": "Mais devant ton sourire, je perds ma raison",
+   "texte_affiche": "Mais devant ton sourire, je perds ma raison",
+   "masque": null,
+   "image": "s-02",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    108.86,
+    110.45
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 27,
+   "debut_source": 110.55,
+   "fin": 113.52,
+   "texte_source": "Je suis un colosse aux pieds d'argile",
+   "texte_affiche": "Je suis un colosse aux pieds d'argile",
+   "masque": null,
+   "image": "s-03",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    110.55,
+    112.11
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 28,
+   "debut_source": 112.21000000000001,
+   "fin": 115.72,
+   "texte_source": "Un géant qui vacille, qui titube, qui file",
+   "texte_affiche": "Un géant qui vacille, qui titube, qui file",
+   "masque": null,
+   "image": "s-04",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    112.21000000000001,
+    113.86
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 29,
+   "debut_source": 113.96000000000001,
+   "fin": 116.93,
+   "texte_source": "Je ne sais pas quoi dire, je suis hagard",
+   "texte_affiche": "Je ne sais pas quoi dire, je suis hagard",
+   "masque": null,
+   "image": "s-05",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    113.96000000000001,
+    115.47
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 30,
+   "debut_source": 115.57,
+   "fin": 119.08,
+   "texte_source": "Mes phrases s'effilochent, je suis dans le brouillard",
+   "texte_affiche": "Mes phrases s'effilochent, je suis dans le brouillard",
+   "masque": null,
+   "image": "s-06",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    115.57,
+    117.15
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 31,
+   "debut_source": 117.25,
+   "fin": 121.3,
+   "texte_source": "Je suis une énigme, un paradoxe ambulant",
+   "texte_affiche": "Je suis une énigme, un paradoxe ambulant",
+   "masque": null,
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    117.25,
+    118.88
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 32,
+   "debut_source": 118.97999999999999,
+   "fin": 122.49,
+   "texte_source": "Un homme qui aime trop, un amoureux transi",
+   "texte_affiche": "Un homme qui aime trop, un amoureux transi",
+   "masque": null,
+   "image": "s-02",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    118.97999999999999,
+    121.63
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 33,
+   "debut_source": 121.73,
+   "fin": 124.7,
+   "texte_source": "Je suis censé être fort, être un roc",
+   "texte_affiche": "Je suis censé être fort, être un roc",
+   "masque": null,
+   "image": "s-03",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    121.73,
+    124.45
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 34,
+   "debut_source": 124.55,
+   "fin": 127.52,
+   "texte_source": "Mais devant toi, je suis un glas, un éclat",
+   "texte_affiche": "Mais devant toi, je suis un glas, un éclat",
+   "masque": null,
+   "image": "s-04",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    124.55,
+    127.74
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 35,
+   "debut_source": 127.84,
+   "fin": 130.27,
+   "texte_source": "Je suis un guerrier sans armure",
+   "texte_affiche": "Je suis un guerrier sans armure",
+   "masque": null,
+   "image": "s-05",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    127.84,
+    130.77
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 36,
+   "debut_source": 131.44,
+   "fin": 133.87,
+   "texte_source": "Une armée qui se fissure",
+   "texte_affiche": "Une armée qui se fissure",
+   "masque": null,
+   "image": "s-06",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    131.44,
+    134.37
+   ],
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 37,
+   "debut_source": 135.49,
+   "fin": 139.54,
+   "texte_source": "Comment avoir la trouille pour de si belles créatures ?",
+   "texte_affiche": "Comment avoir la trouille pour de si belles créatures ?",
+   "masque": null,
+   "image": "s-01",
+   "scene": "nuit",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    135.49,
+    138.72
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 38,
+   "debut_source": 138.82,
+   "fin": 142.6,
+   "texte_source": "Comment un homme peut-il craindre une blessure ?",
+   "texte_affiche": "Comment un homme peut-il craindre une blessure ?",
+   "masque": null,
+   "image": "s-07",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    138.82,
+    141.77
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 39,
+   "debut_source": 141.87,
+   "fin": 144.84,
+   "texte_source": "Je suis étrange, je suis seul, je suis fou",
+   "texte_affiche": "Je suis étrange, je suis seul, je suis fou",
+   "masque": null,
+   "image": "s-08",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    141.87,
+    144.36
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 40,
+   "debut_source": 144.46,
+   "fin": 148.51,
+   "texte_source": "Mais je t'aime, je t'aime, je t'aime, je suis à genoux",
+   "texte_affiche": "Mais je t'aime, je t'aime, je t'aime, je suis à genoux",
+   "masque": null,
+   "image": "s-07",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    144.46,
+    148.37
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 41,
+   "debut_source": 148.47,
+   "fin": 150.9,
+   "texte_source": "Je suis un artiste de la peur",
+   "texte_affiche": "Je suis un artiste de la peur",
+   "masque": null,
+   "image": "s-08",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    148.47,
+    151.4
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 42,
+   "debut_source": 151.99,
+   "fin": 153.88,
+   "texte_source": "Un poète de la douleur",
+   "texte_affiche": "Un poète de la douleur",
+   "masque": null,
+   "image": "s-07",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    151.99,
+    154.38
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 43,
+   "debut_source": 155.27,
+   "fin": 157.43,
+   "texte_source": "Mais c'est pour toi que je tremble",
+   "texte_affiche": "Mais c'est pour toi que je tremble",
+   "masque": null,
+   "image": "s-08",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    155.27,
+    157.93
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 44,
+   "debut_source": 158.04,
+   "fin": 159.93,
+   "texte_source": "Pour toi que je dissemble",
+   "texte_affiche": "Pour toi que je dissemble",
+   "masque": null,
+   "image": "s-07",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": false,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    158.04,
+    160.43
+   ],
+   "pilule": null,
+   "energie": "pont"
+  },
+  {
+   "i": 45,
+   "debut_source": 161.54,
+   "fin": 164.94,
+   "texte_source": "I'm scared of you, I'm scared of you",
+   "texte_affiche": "I'm scared of you, I'm scared of you",
+   "masque": null,
+   "image": "s-08",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    161.54,
+    165.44
+   ],
+   "pilule": [
+    "J'ai",
+    "peur",
+    "de",
+    "toi",
+    "J'ai",
+    "peur",
+    "de",
+    "toi"
+   ],
+   "energie": "refrain"
+  },
+  {
+   "i": 46,
+   "debut_source": 168.46,
+   "fin": 173.22,
+   "texte_source": "T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou",
+   "texte_affiche": "T'es trop belle, t'es trop belle, j'ai la trouille, c'est fou",
+   "masque": null,
+   "image": "s-07",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    168.46,
+    173.72
+   ],
+   "pilule": null,
+   "energie": "refrain"
+  },
+  {
+   "i": 47,
+   "debut_source": 174.82,
+   "fin": 178.22,
+   "texte_source": "I'm scared of you, I'm scared of you",
+   "texte_affiche": "I'm scared of you, I'm scared of you",
+   "masque": null,
+   "image": "s-08",
+   "scene": "aube-a",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    174.82,
+    178.72
+   ],
+   "pilule": [
+    "J'ai",
+    "peur",
+    "de",
+    "toi",
+    "J'ai",
+    "peur",
+    "de",
+    "toi"
+   ],
+   "energie": "refrain"
+  },
+  {
+   "i": 48,
+   "debut_source": 181.7,
+   "fin": 185.78,
+   "texte_source": "Je suis la honte des hommes virils, c'est tout",
+   "texte_affiche": "Je suis la honte des hommes virils, c'est tout",
+   "masque": null,
+   "image": "s-09",
+   "scene": "aube-b",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "calage_provisoire",
+   "fenetre_affichage": [
+    181.7,
+    186.28
+   ],
+   "pilule": null,
+   "energie": "refrain"
+  },
+  {
+   "i": 49,
+   "debut_source": 187.35,
+   "fin": null,
+   "texte_source": "Wolof TechStein beat wê!",
+   "texte_affiche": null,
+   "masque": "credit_technique",
+   "image": "s-10",
+   "scene": "aube-b",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "masque_verifie",
+   "fenetre_affichage": null,
+   "pilule": null,
+   "energie": "couplet"
+  },
+  {
+   "i": 50,
+   "debut_source": 193.79,
+   "fin": null,
+   "texte_source": "Wolof TechStein beat wê!",
+   "texte_affiche": null,
+   "masque": "credit_technique",
+   "image": "s-09",
+   "scene": "aube-b",
+   "disponible": true,
+   "reprise": true,
+   "statut_controle": "masque_verifie",
+   "fenetre_affichage": null,
+   "pilule": null,
+   "energie": "couplet"
+  }
+ ]
+}
