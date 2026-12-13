@@ -92,8 +92,11 @@
   "parse": {
    "duree": 205.07999999999998,
    "fps": null,
-   "dims": null,
-   "video": null,
+   "dims": [
+    1024,
+    1024
+   ],
+   "video": "mjpeg",
    "audio": "mp3"
   },
   "ebur128": {

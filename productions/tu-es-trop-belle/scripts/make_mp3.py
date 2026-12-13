@@ -32,7 +32,7 @@ t = ID3()
 t["TIT2"] = TIT2(encoding=3, text="Tu es trop belle")
 t["TPE1"] = TPE1(encoding=3, text="DSKY")
 t["TALB"] = TALB(encoding=3, text="WTBW")
-sq = os.path.join(PROD, "out", "cover-1x1.jpg")
+sq = os.path.join(PROD, "out", "cover-tu-es-trop-belle-1x1.jpg")
 if os.path.exists(sq):
     t["APIC"] = APIC(encoding=3, mime="image/jpeg", type=3, desc="",
                      data=open(sq, "rb").read())
