@@ -1,0 +1,804 @@
+{
+ "mode": "interdits",
+ "termes": [
+  {
+   "id": "terme#5554129a29",
+   "longueur": 1145
+  },
+  {
+   "id": "terme#fa08123ca4",
+   "longueur": 6
+  },
+  {
+   "id": "terme#ad63a4c5aa",
+   "longueur": 61
+  },
+  {
+   "id": "terme#d120c6709f",
+   "longueur": 128
+  },
+  {
+   "id": "terme#591e48e4c0",
+   "longueur": 11
+  },
+  {
+   "id": "terme#6ac8de4a97",
+   "longueur": 37
+  },
+  {
+   "id": "terme#abbe8c02a4",
+   "longueur": 196
+  },
+  {
+   "id": "terme#6839ec67c8",
+   "longueur": 1146
+  },
+  {
+   "id": "terme#55afe38969",
+   "longueur": 129
+  },
+  {
+   "id": "terme#639fbb4510",
+   "longueur": 64
+  },
+  {
+   "id": "terme#6a2f9ed0d6",
+   "longueur": 61
+  },
+  {
+   "id": "terme#b5bfcef512",
+   "longueur": 50
+  },
+  {
+   "id": "terme#7b64f005b5",
+   "longueur": 24
+  },
+  {
+   "id": "terme#8f872c5efd",
+   "longueur": 1037
+  },
+  {
+   "id": "terme#d9aa63b594",
+   "longueur": 1248
+  },
+  {
+   "id": "terme#c28364009c",
+   "longueur": 3869
+  },
+  {
+   "id": "terme#0cc16ba4cc",
+   "longueur": 102
+  },
+  {
+   "id": "terme#94bdbb1b7d",
+   "longueur": 20
+  },
+  {
+   "id": "terme#88bda22655",
+   "longueur": 14
+  },
+  {
+   "id": "terme#e4a7cd9476",
+   "longueur": 469
+  },
+  {
+   "id": "terme#c2b37e8c8f",
+   "longueur": 1357
+  },
+  {
+   "id": "terme#df69888f2a",
+   "longueur": 662
+  },
+  {
+   "id": "terme#aec3f5893f",
+   "longueur": 411
+  },
+  {
+   "id": "terme#e81424f500",
+   "longueur": 96
+  },
+  {
+   "id": "terme#b2ef8d25c3",
+   "longueur": 1115
+  },
+  {
+   "id": "terme#449e41d9a3",
+   "longueur": 597
+  },
+  {
+   "id": "terme#9a534489f4",
+   "longueur": 1161
+  },
+  {
+   "id": "terme#eee252e3ce",
+   "longueur": 253
+  },
+  {
+   "id": "terme#a0fdebea65",
+   "longueur": 414
+  },
+  {
+   "id": "terme#fb95d2eb8f",
+   "longueur": 551
+  },
+  {
+   "id": "terme#735b3b13c3",
+   "longueur": 58
+  },
+  {
+   "id": "terme#38509c40a5",
+   "longueur": 984
+  },
+  {
+   "id": "terme#6f0ff29daa",
+   "longueur": 106
+  },
+  {
+   "id": "terme#55743b2910",
+   "longueur": 200
+  },
+  {
+   "id": "terme#5c238409de",
+   "longueur": 51
+  },
+  {
+   "id": "terme#a9c8a2a40d",
+   "longueur": 162
+  },
+  {
+   "id": "terme#885e39e7f4",
+   "longueur": 429
+  },
+  {
+   "id": "terme#e26a50e66b",
+   "longueur": 656
+  },
+  {
+   "id": "terme#41299b0eea",
+   "longueur": 2743
+  },
+  {
+   "id": "terme#3bb76eb62a",
+   "longueur": 320
+  },
+  {
+   "id": "terme#d482865d27",
+   "longueur": 734
+  },
+  {
+   "id": "terme#662749f184",
+   "longueur": 359
+  },
+  {
+   "id": "terme#319f580db2",
+   "longueur": 733
+  },
+  {
+   "id": "terme#f27f7e89b0",
+   "longueur": 582
+  },
+  {
+   "id": "terme#cee3a079b2",
+   "longueur": 2346
+  },
+  {
+   "id": "terme#4aa5e8fb52",
+   "longueur": 30
+  },
+  {
+   "id": "terme#d0e544b30c",
+   "longueur": 35066
+  },
+  {
+   "id": "terme#9705169a3b",
+   "longueur": 8
+  },
+  {
+   "id": "terme#54dc9fc608",
+   "longueur": 166
+  },
+  {
+   "id": "terme#8576b0d0d7",
+   "longueur": 14
+  },
+  {
+   "id": "terme#948278a79e",
+   "longueur": 420
+  },
+  {
+   "id": "terme#f0b7314ee2",
+   "longueur": 478
+  },
+  {
+   "id": "terme#60e5ef6429",
+   "longueur": 1076
+  },
+  {
+   "id": "terme#d7c3c13b35",
+   "longueur": 13
+  },
+  {
+   "id": "terme#976c617a20",
+   "longueur": 7
+  },
+  {
+   "id": "terme#e1316c026a",
+   "longueur": 245
+  },
+  {
+   "id": "terme#32528ed224",
+   "longueur": 12
+  },
+  {
+   "id": "terme#1254416855",
+   "longueur": 517
+  },
+  {
+   "id": "terme#c63b220bb4",
+   "longueur": 12
+  },
+  {
+   "id": "terme#19003f40b2",
+   "longueur": 95
+  },
+  {
+   "id": "terme#43f1efecd3",
+   "longueur": 6
+  },
+  {
+   "id": "terme#6b1df38532",
+   "longueur": 14
+  },
+  {
+   "id": "terme#1963189b8b",
+   "longueur": 11
+  },
+  {
+   "id": "terme#6dfe3141ff",
+   "longueur": 17
+  },
+  {
+   "id": "terme#f716ed9367",
+   "longueur": 8
+  },
+  {
+   "id": "terme#77bfa59a4b",
+   "longueur": 862
+  },
+  {
+   "id": "terme#66f01d48dd",
+   "longueur": 1396
+  },
+  {
+   "id": "terme#dcbfb1bcef",
+   "longueur": 9
+  },
+  {
+   "id": "terme#74bda869b6",
+   "longueur": 655
+  },
+  {
+   "id": "terme#28ac49c71f",
+   "longueur": 6
+  },
+  {
+   "id": "terme#a6d9ea59c9",
+   "longueur": 307
+  },
+  {
+   "id": "terme#da0daaba4b",
+   "longueur": 6
+  },
+  {
+   "id": "terme#f8e8b0dd3b",
+   "longueur": 58
+  },
+  {
+   "id": "terme#7f4da2d7e5",
+   "longueur": 9
+  },
+  {
+   "id": "terme#651935ff06",
+   "longueur": 30
+  },
+  {
+   "id": "terme#bf7402ee2d",
+   "longueur": 36
+  },
+  {
+   "id": "terme#048121b4b8",
+   "longueur": 474
+  },
+  {
+   "id": "terme#85738f8f9a",
+   "longueur": 8
+  },
+  {
+   "id": "terme#79ed78a6ef",
+   "longueur": 60
+  },
+  {
+   "id": "terme#aa319c7630",
+   "longueur": 345
+  },
+  {
+   "id": "terme#1e62e58fe9",
+   "longueur": 940
+  }
+ ],
+ "fichiers": [
+  {
+   "fichier": "clip-01-voeux-dsky-wtbw.mp4",
+   "taille": 20986382,
+   "occurrences": {
+    "terme#5554129a29": 0,
+    "terme#fa08123ca4": 0,
+    "terme#ad63a4c5aa": 0,
+    "terme#d120c6709f": 0,
+    "terme#591e48e4c0": 0,
+    "terme#6ac8de4a97": 0,
+    "terme#abbe8c02a4": 0,
+    "terme#6839ec67c8": 0,
+    "terme#55afe38969": 0,
+    "terme#639fbb4510": 0,
+    "terme#6a2f9ed0d6": 0,
+    "terme#b5bfcef512": 0,
+    "terme#7b64f005b5": 0,
+    "terme#8f872c5efd": 0,
+    "terme#d9aa63b594": 0,
+    "terme#c28364009c": 0,
+    "terme#0cc16ba4cc": 0,
+    "terme#94bdbb1b7d": 0,
+    "terme#88bda22655": 0,
+    "terme#e4a7cd9476": 0,
+    "terme#c2b37e8c8f": 0,
+    "terme#df69888f2a": 0,
+    "terme#aec3f5893f": 0,
+    "terme#e81424f500": 0,
+    "terme#b2ef8d25c3": 0,
+    "terme#449e41d9a3": 0,
+    "terme#9a534489f4": 0,
+    "terme#eee252e3ce": 0,
+    "terme#a0fdebea65": 0,
+    "terme#fb95d2eb8f": 0,
+    "terme#735b3b13c3": 0,
+    "terme#38509c40a5": 0,
+    "terme#6f0ff29daa": 0,
+    "terme#55743b2910": 0,
+    "terme#5c238409de": 0,
+    "terme#a9c8a2a40d": 0,
+    "terme#885e39e7f4": 0,
+    "terme#e26a50e66b": 0,
+    "terme#41299b0eea": 0,
+    "terme#3bb76eb62a": 0,
+    "terme#d482865d27": 0,
+    "terme#662749f184": 0,
+    "terme#319f580db2": 0,
+    "terme#f27f7e89b0": 0,
+    "terme#cee3a079b2": 0,
+    "terme#4aa5e8fb52": 0,
+    "terme#d0e544b30c": 0,
+    "terme#9705169a3b": 0,
+    "terme#54dc9fc608": 0,
+    "terme#8576b0d0d7": 0,
+    "terme#948278a79e": 0,
+    "terme#f0b7314ee2": 0,
+    "terme#60e5ef6429": 0,
+    "terme#d7c3c13b35": 0,
+    "terme#976c617a20": 0,
+    "terme#e1316c026a": 0,
+    "terme#32528ed224": 0,
+    "terme#1254416855": 0,
+    "terme#c63b220bb4": 0,
+    "terme#19003f40b2": 0,
+    "terme#43f1efecd3": 0,
+    "terme#6b1df38532": 0,
+    "terme#1963189b8b": 0,
+    "terme#6dfe3141ff": 0,
+    "terme#f716ed9367": 0,
+    "terme#77bfa59a4b": 0,
+    "terme#66f01d48dd": 0,
+    "terme#dcbfb1bcef": 0,
+    "terme#74bda869b6": 0,
+    "terme#28ac49c71f": 0,
+    "terme#a6d9ea59c9": 0,
+    "terme#da0daaba4b": 0,
+    "terme#f8e8b0dd3b": 0,
+    "terme#7f4da2d7e5": 0,
+    "terme#651935ff06": 0,
+    "terme#bf7402ee2d": 0,
+    "terme#048121b4b8": 0,
+    "terme#85738f8f9a": 0,
+    "terme#79ed78a6ef": 0,
+    "terme#aa319c7630": 0,
+    "terme#1e62e58fe9": 0
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 0
+  },
+  {
+   "fichier": "clip-02-encouragement-dsky-wtbw.mp4",
+   "taille": 22751267,
+   "occurrences": {
+    "terme#5554129a29": 0,
+    "terme#fa08123ca4": 0,
+    "terme#ad63a4c5aa": 0,
+    "terme#d120c6709f": 0,
+    "terme#591e48e4c0": 0,
+    "terme#6ac8de4a97": 0,
+    "terme#abbe8c02a4": 0,
+    "terme#6839ec67c8": 0,
+    "terme#55afe38969": 0,
+    "terme#639fbb4510": 0,
+    "terme#6a2f9ed0d6": 0,
+    "terme#b5bfcef512": 0,
+    "terme#7b64f005b5": 0,
+    "terme#8f872c5efd": 0,
+    "terme#d9aa63b594": 0,
+    "terme#c28364009c": 0,
+    "terme#0cc16ba4cc": 0,
+    "terme#94bdbb1b7d": 0,
+    "terme#88bda22655": 0,
+    "terme#e4a7cd9476": 0,
+    "terme#c2b37e8c8f": 0,
+    "terme#df69888f2a": 0,
+    "terme#aec3f5893f": 0,
+    "terme#e81424f500": 0,
+    "terme#b2ef8d25c3": 0,
+    "terme#449e41d9a3": 0,
+    "terme#9a534489f4": 0,
+    "terme#eee252e3ce": 0,
+    "terme#a0fdebea65": 0,
+    "terme#fb95d2eb8f": 0,
+    "terme#735b3b13c3": 0,
+    "terme#38509c40a5": 0,
+    "terme#6f0ff29daa": 0,
+    "terme#55743b2910": 0,
+    "terme#5c238409de": 0,
+    "terme#a9c8a2a40d": 0,
+    "terme#885e39e7f4": 0,
+    "terme#e26a50e66b": 0,
+    "terme#41299b0eea": 0,
+    "terme#3bb76eb62a": 0,
+    "terme#d482865d27": 0,
+    "terme#662749f184": 0,
+    "terme#319f580db2": 0,
+    "terme#f27f7e89b0": 0,
+    "terme#cee3a079b2": 0,
+    "terme#4aa5e8fb52": 0,
+    "terme#d0e544b30c": 0,
+    "terme#9705169a3b": 0,
+    "terme#54dc9fc608": 0,
+    "terme#8576b0d0d7": 0,
+    "terme#948278a79e": 0,
+    "terme#f0b7314ee2": 0,
+    "terme#60e5ef6429": 0,
+    "terme#d7c3c13b35": 0,
+    "terme#976c617a20": 0,
+    "terme#e1316c026a": 0,
+    "terme#32528ed224": 0,
+    "terme#1254416855": 0,
+    "terme#c63b220bb4": 0,
+    "terme#19003f40b2": 0,
+    "terme#43f1efecd3": 0,
+    "terme#6b1df38532": 0,
+    "terme#1963189b8b": 0,
+    "terme#6dfe3141ff": 0,
+    "terme#f716ed9367": 0,
+    "terme#77bfa59a4b": 0,
+    "terme#66f01d48dd": 0,
+    "terme#dcbfb1bcef": 0,
+    "terme#74bda869b6": 0,
+    "terme#28ac49c71f": 0,
+    "terme#a6d9ea59c9": 0,
+    "terme#da0daaba4b": 0,
+    "terme#f8e8b0dd3b": 0,
+    "terme#7f4da2d7e5": 0,
+    "terme#651935ff06": 0,
+    "terme#bf7402ee2d": 0,
+    "terme#048121b4b8": 0,
+    "terme#85738f8f9a": 0,
+    "terme#79ed78a6ef": 0,
+    "terme#aa319c7630": 0,
+    "terme#1e62e58fe9": 0
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 0
+  },
+  {
+   "fichier": "status-01-voeux-dsky-wtbw.mp4",
+   "taille": 7775042,
+   "occurrences": {
+    "terme#5554129a29": 0,
+    "terme#fa08123ca4": 0,
+    "terme#ad63a4c5aa": 0,
+    "terme#d120c6709f": 0,
+    "terme#591e48e4c0": 0,
+    "terme#6ac8de4a97": 0,
+    "terme#abbe8c02a4": 0,
+    "terme#6839ec67c8": 0,
+    "terme#55afe38969": 0,
+    "terme#639fbb4510": 0,
+    "terme#6a2f9ed0d6": 0,
+    "terme#b5bfcef512": 0,
+    "terme#7b64f005b5": 0,
+    "terme#8f872c5efd": 0,
+    "terme#d9aa63b594": 0,
+    "terme#c28364009c": 0,
+    "terme#0cc16ba4cc": 0,
+    "terme#94bdbb1b7d": 0,
+    "terme#88bda22655": 0,
+    "terme#e4a7cd9476": 0,
+    "terme#c2b37e8c8f": 0,
+    "terme#df69888f2a": 0,
+    "terme#aec3f5893f": 0,
+    "terme#e81424f500": 0,
+    "terme#b2ef8d25c3": 0,
+    "terme#449e41d9a3": 0,
+    "terme#9a534489f4": 0,
+    "terme#eee252e3ce": 0,
+    "terme#a0fdebea65": 0,
+    "terme#fb95d2eb8f": 0,
+    "terme#735b3b13c3": 0,
+    "terme#38509c40a5": 0,
+    "terme#6f0ff29daa": 0,
+    "terme#55743b2910": 0,
+    "terme#5c238409de": 0,
+    "terme#a9c8a2a40d": 0,
+    "terme#885e39e7f4": 0,
+    "terme#e26a50e66b": 0,
+    "terme#41299b0eea": 0,
+    "terme#3bb76eb62a": 0,
+    "terme#d482865d27": 0,
+    "terme#662749f184": 0,
+    "terme#319f580db2": 0,
+    "terme#f27f7e89b0": 0,
+    "terme#cee3a079b2": 0,
+    "terme#4aa5e8fb52": 0,
+    "terme#d0e544b30c": 0,
+    "terme#9705169a3b": 0,
+    "terme#54dc9fc608": 0,
+    "terme#8576b0d0d7": 0,
+    "terme#948278a79e": 0,
+    "terme#f0b7314ee2": 0,
+    "terme#60e5ef6429": 0,
+    "terme#d7c3c13b35": 0,
+    "terme#976c617a20": 0,
+    "terme#e1316c026a": 0,
+    "terme#32528ed224": 0,
+    "terme#1254416855": 0,
+    "terme#c63b220bb4": 0,
+    "terme#19003f40b2": 0,
+    "terme#43f1efecd3": 0,
+    "terme#6b1df38532": 0,
+    "terme#1963189b8b": 0,
+    "terme#6dfe3141ff": 0,
+    "terme#f716ed9367": 0,
+    "terme#77bfa59a4b": 0,
+    "terme#66f01d48dd": 0,
+    "terme#dcbfb1bcef": 0,
+    "terme#74bda869b6": 0,
+    "terme#28ac49c71f": 0,
+    "terme#a6d9ea59c9": 0,
+    "terme#da0daaba4b": 0,
+    "terme#f8e8b0dd3b": 0,
+    "terme#7f4da2d7e5": 0,
+    "terme#651935ff06": 0,
+    "terme#bf7402ee2d": 0,
+    "terme#048121b4b8": 0,
+    "terme#85738f8f9a": 0,
+    "terme#79ed78a6ef": 0,
+    "terme#aa319c7630": 0,
+    "terme#1e62e58fe9": 0
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 0
+  },
+  {
+   "fichier": "status-02-encouragement-dsky-wtbw.mp4",
+   "taille": 8689272,
+   "occurrences": {
+    "terme#5554129a29": 0,
+    "terme#fa08123ca4": 0,
+    "terme#ad63a4c5aa": 0,
+    "terme#d120c6709f": 0,
+    "terme#591e48e4c0": 0,
+    "terme#6ac8de4a97": 0,
+    "terme#abbe8c02a4": 0,
+    "terme#6839ec67c8": 0,
+    "terme#55afe38969": 0,
+    "terme#639fbb4510": 0,
+    "terme#6a2f9ed0d6": 0,
+    "terme#b5bfcef512": 0,
+    "terme#7b64f005b5": 0,
+    "terme#8f872c5efd": 0,
+    "terme#d9aa63b594": 0,
+    "terme#c28364009c": 0,
+    "terme#0cc16ba4cc": 0,
+    "terme#94bdbb1b7d": 0,
+    "terme#88bda22655": 0,
+    "terme#e4a7cd9476": 0,
+    "terme#c2b37e8c8f": 0,
+    "terme#df69888f2a": 0,
+    "terme#aec3f5893f": 0,
+    "terme#e81424f500": 0,
+    "terme#b2ef8d25c3": 0,
+    "terme#449e41d9a3": 0,
+    "terme#9a534489f4": 0,
+    "terme#eee252e3ce": 0,
+    "terme#a0fdebea65": 0,
+    "terme#fb95d2eb8f": 0,
+    "terme#735b3b13c3": 0,
+    "terme#38509c40a5": 0,
+    "terme#6f0ff29daa": 0,
+    "terme#55743b2910": 0,
+    "terme#5c238409de": 0,
+    "terme#a9c8a2a40d": 0,
+    "terme#885e39e7f4": 0,
+    "terme#e26a50e66b": 0,
+    "terme#41299b0eea": 0,
+    "terme#3bb76eb62a": 0,
+    "terme#d482865d27": 0,
+    "terme#662749f184": 0,
+    "terme#319f580db2": 0,
+    "terme#f27f7e89b0": 0,
+    "terme#cee3a079b2": 0,
+    "terme#4aa5e8fb52": 0,
+    "terme#d0e544b30c": 0,
+    "terme#9705169a3b": 0,
+    "terme#54dc9fc608": 0,
+    "terme#8576b0d0d7": 0,
+    "terme#948278a79e": 0,
+    "terme#f0b7314ee2": 0,
+    "terme#60e5ef6429": 0,
+    "terme#d7c3c13b35": 0,
+    "terme#976c617a20": 0,
+    "terme#e1316c026a": 0,
+    "terme#32528ed224": 0,
+    "terme#1254416855": 0,
+    "terme#c63b220bb4": 0,
+    "terme#19003f40b2": 0,
+    "terme#43f1efecd3": 0,
+    "terme#6b1df38532": 0,
+    "terme#1963189b8b": 0,
+    "terme#6dfe3141ff": 0,
+    "terme#f716ed9367": 0,
+    "terme#77bfa59a4b": 0,
+    "terme#66f01d48dd": 0,
+    "terme#dcbfb1bcef": 0,
+    "terme#74bda869b6": 0,
+    "terme#28ac49c71f": 0,
+    "terme#a6d9ea59c9": 0,
+    "terme#da0daaba4b": 0,
+    "terme#f8e8b0dd3b": 0,
+    "terme#7f4da2d7e5": 0,
+    "terme#651935ff06": 0,
+    "terme#bf7402ee2d": 0,
+    "terme#048121b4b8": 0,
+    "terme#85738f8f9a": 0,
+    "terme#79ed78a6ef": 0,
+    "terme#aa319c7630": 0,
+    "terme#1e62e58fe9": 0
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 0
+  },
+  {
+   "fichier": "teaser-fetes-2027-dsky-wtbw.mp4",
+   "taille": 3234112,
+   "occurrences": {
+    "terme#5554129a29": 0,
+    "terme#fa08123ca4": 0,
+    "terme#ad63a4c5aa": 0,
+    "terme#d120c6709f": 0,
+    "terme#591e48e4c0": 0,
+    "terme#6ac8de4a97": 0,
+    "terme#abbe8c02a4": 0,
+    "terme#6839ec67c8": 0,
+    "terme#55afe38969": 0,
+    "terme#639fbb4510": 0,
+    "terme#6a2f9ed0d6": 0,
+    "terme#b5bfcef512": 0,
+    "terme#7b64f005b5": 0,
+    "terme#8f872c5efd": 0,
+    "terme#d9aa63b594": 0,
+    "terme#c28364009c": 0,
+    "terme#0cc16ba4cc": 0,
+    "terme#94bdbb1b7d": 0,
+    "terme#88bda22655": 0,
+    "terme#e4a7cd9476": 0,
+    "terme#c2b37e8c8f": 0,
+    "terme#df69888f2a": 0,
+    "terme#aec3f5893f": 0,
+    "terme#e81424f500": 0,
+    "terme#b2ef8d25c3": 0,
+    "terme#449e41d9a3": 0,
+    "terme#9a534489f4": 0,
+    "terme#eee252e3ce": 0,
+    "terme#a0fdebea65": 0,
+    "terme#fb95d2eb8f": 0,
+    "terme#735b3b13c3": 0,
+    "terme#38509c40a5": 0,
+    "terme#6f0ff29daa": 0,
+    "terme#55743b2910": 0,
+    "terme#5c238409de": 0,
+    "terme#a9c8a2a40d": 0,
+    "terme#885e39e7f4": 0,
+    "terme#e26a50e66b": 0,
+    "terme#41299b0eea": 0,
+    "terme#3bb76eb62a": 0,
+    "terme#d482865d27": 0,
+    "terme#662749f184": 0,
+    "terme#319f580db2": 0,
+    "terme#f27f7e89b0": 0,
+    "terme#cee3a079b2": 0,
+    "terme#4aa5e8fb52": 0,
+    "terme#d0e544b30c": 0,
+    "terme#9705169a3b": 0,
+    "terme#54dc9fc608": 0,
+    "terme#8576b0d0d7": 0,
+    "terme#948278a79e": 0,
+    "terme#f0b7314ee2": 0,
+    "terme#60e5ef6429": 0,
+    "terme#d7c3c13b35": 0,
+    "terme#976c617a20": 0,
+    "terme#e1316c026a": 0,
+    "terme#32528ed224": 0,
+    "terme#1254416855": 0,
+    "terme#c63b220bb4": 0,
+    "terme#19003f40b2": 0,
+    "terme#43f1efecd3": 0,
+    "terme#6b1df38532": 0,
+    "terme#1963189b8b": 0,
+    "terme#6dfe3141ff": 0,
+    "terme#f716ed9367": 0,
+    "terme#77bfa59a4b": 0,
+    "terme#66f01d48dd": 0,
+    "terme#dcbfb1bcef": 0,
+    "terme#74bda869b6": 0,
+    "terme#28ac49c71f": 0,
+    "terme#a6d9ea59c9": 0,
+    "terme#da0daaba4b": 0,
+    "terme#f8e8b0dd3b": 0,
+    "terme#7f4da2d7e5": 0,
+    "terme#651935ff06": 0,
+    "terme#bf7402ee2d": 0,
+    "terme#048121b4b8": 0,
+    "terme#85738f8f9a": 0,
+    "terme#79ed78a6ef": 0,
+    "terme#aa319c7630": 0,
+    "terme#1e62e58fe9": 0
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 0
+  }
+ ],
+ "whitelist_echecs": [],
+ "total_occurrences": 0,
+ "exit": 0
+}

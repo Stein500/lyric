@@ -1,0 +1,83 @@
+{
+  "production": "fetes-2027-dsky-wtbw",
+  "langue": "fr",
+  "note": "Pas de paroles chantées (source instrumentale) : messages écrits pour cette production. Les horodatages exacts (debut/fin) sont calculés par le moteur puis écrits dans verses_map.json ; disponible est recalculé depuis les fichiers réels après rendu.",
+  "videos": [
+    {
+      "id": "v1",
+      "titre": "Fêtes 2027",
+      "theme": "voeux",
+      "tranche_source_s": [0.0, 90.0],
+      "intro_s": 3.0,
+      "carte_finale_s": 5.0,
+      "verses": [
+        "Cette année, tu as tenu bon",
+        "Même quand c'était dur, tu es resté debout",
+        "Joyeux Noël à toi et à ceux que tu aimes",
+        "Que cette fête te réchauffe le cœur",
+        "Peu importe où tu es ce soir…",
+        "…tu n'es pas seul",
+        "Merci d'avoir marché avec nous en 2026",
+        "En 2027, que la santé soit ton premier cadeau",
+        "Que l'amour remplisse ta maison",
+        "Que tes projets prennent enfin vie",
+        "Ce que tu as semé cette année va pousser",
+        "Lève la tête : la meilleure partie arrive",
+        "Bonne et heureuse année 2027",
+        "On avance ensemble"
+      ]
+    },
+    {
+      "id": "v2",
+      "titre": "Tu vas y arriver",
+      "theme": "encouragement",
+      "tranche_source_s": [77.0, 167.0],
+      "intro_s": 3.0,
+      "carte_finale_s": 5.0,
+      "verses": [
+        "Je sais que ça ne va pas en ce moment",
+        "Tu doutes de toi. C'est normal.",
+        "Mais regarde d'où tu viens",
+        "Tu as survécu à tous tes pires jours",
+        "À 100 %.",
+        "Ce que tu vis n'est pas la fin de l'histoire",
+        "C'est une étape, pas une destination",
+        "TU VAS Y ARRIVER",
+        "Continue. Même doucement.",
+        "Un pas après l'autre, ça suffit",
+        "Ton tour arrive",
+        "Ce rêve qui t'empêche de dormir…",
+        "…il est en train de se construire",
+        "N'abandonne pas maintenant",
+        "TU VAS Y ARRIVER"
+      ]
+    },
+    {
+      "id": "v3",
+      "titre": "Prière",
+      "theme": "priere",
+      "tranche_source_s": [154.19, 244.19],
+      "intro_s": 3.0,
+      "carte_finale_s": 5.0,
+      "verses": [
+        "Seigneur,",
+        "Tu connais nos combats silencieux",
+        "Fortifie celui qui est fatigué",
+        "Relève celui qui est à terre",
+        "Pour ceux qui pleurent en secret",
+        "Pour ceux qui n'ont plus la force d'espérer",
+        "Ouvre-leur une porte",
+        "Rends-leur l'espérance",
+        "Que ta paix garde nos foyers",
+        "Que ta lumière guide nos pas en 2027",
+        "Bénis nos familles, bénis nos travaux",
+        "En cette fin d'année, couvre-nous de ta grâce",
+        "Amen"
+      ]
+    }
+  ],
+  "fin_de_verse_action": "souffle_lumineux",
+  "sticker": "WTBW",
+  "badge_alternance": ["DSKY", "WTBW"],
+  "carte_finale": "MERCI · WTBW"
+}

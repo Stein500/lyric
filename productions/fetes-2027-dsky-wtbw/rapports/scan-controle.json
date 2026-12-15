@@ -1,0 +1,84 @@
+{
+ "mode": "controle",
+ "termes": [
+  {
+   "id": "terme#a2969460bb",
+   "longueur": 4
+  }
+ ],
+ "fichiers": [
+  {
+   "fichier": "clip-01-voeux-dsky-wtbw.mp4",
+   "taille": 20986382,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  },
+  {
+   "fichier": "clip-02-encouragement-dsky-wtbw.mp4",
+   "taille": 22751267,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  },
+  {
+   "fichier": "status-01-voeux-dsky-wtbw.mp4",
+   "taille": 7775042,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  },
+  {
+   "fichier": "status-02-encouragement-dsky-wtbw.mp4",
+   "taille": 8689272,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  },
+  {
+   "fichier": "teaser-fetes-2027-dsky-wtbw.mp4",
+   "taille": 3234112,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  }
+ ],
+ "whitelist_echecs": [],
+ "total_occurrences": 5,
+ "exit": 0
+}

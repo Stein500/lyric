@@ -1,0 +1,844 @@
+{
+ "fichiers": {
+  "clip-01-voeux-dsky-wtbw.mp4": {
+   "duree_s": 90.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 2700,
+   "duree_attendue": 90.0,
+   "frames_attendues": 2700,
+   "statut": "conforme",
+   "detect": {
+    "black_0.10": [],
+    "black_0.98": [
+     [
+      "0",
+      "89.966667"
+     ]
+    ],
+    "freeze_defaut": [],
+    "freeze_-70dB": []
+   },
+   "audio": {
+    "lufs_integre": -13.5,
+    "lra": 6.8,
+    "crete_vraie_dbfs": 2.7
+   }
+  },
+  "clip-02-encouragement-dsky-wtbw.mp4": {
+   "duree_s": 90.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 2700,
+   "duree_attendue": 90.0,
+   "frames_attendues": 2700,
+   "statut": "conforme",
+   "detect": {
+    "black_0.10": [],
+    "black_0.98": [
+     [
+      "0",
+      "89.966667"
+     ]
+    ],
+    "freeze_defaut": [],
+    "freeze_-70dB": []
+   },
+   "audio": {
+    "lufs_integre": -13.2,
+    "lra": 2.5,
+    "crete_vraie_dbfs": 2.4
+   }
+  },
+  "clip-03-priere-dsky-wtbw.mp4": {
+   "statut": "non mesuré",
+   "raison": "fichier absent"
+  },
+  "status-01-voeux-dsky-wtbw.mp4": {
+   "duree_s": 30.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 900,
+   "duree_attendue": 30.0,
+   "frames_attendues": 900,
+   "statut": "conforme"
+  },
+  "status-02-encouragement-dsky-wtbw.mp4": {
+   "duree_s": 30.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 900,
+   "duree_attendue": 30.0,
+   "frames_attendues": 900,
+   "statut": "conforme"
+  },
+  "status-03-priere-dsky-wtbw.mp4": {
+   "statut": "non mesuré",
+   "raison": "fichier absent"
+  },
+  "teaser-fetes-2027-dsky-wtbw.mp4": {
+   "duree_s": 10.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 300,
+   "duree_attendue": 10.0,
+   "frames_attendues": 300,
+   "statut": "conforme",
+   "detect": {
+    "black_0.10": [],
+    "black_0.98": [
+     [
+      "0",
+      "9.966667"
+     ]
+    ],
+    "freeze_defaut": [],
+    "freeze_-70dB": []
+   },
+   "audio": {
+    "lufs_integre": -14.1,
+    "lra": 1.0,
+    "crete_vraie_dbfs": 1.0
+   }
+  }
+ },
+ "orthographe": [
+  {
+   "video": "v1",
+   "i": 0,
+   "texte": "Cette année, tu as tenu bon",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 1,
+   "texte": "Même quand c'était dur, tu es resté debout",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 2,
+   "texte": "Joyeux Noël à toi et à ceux que tu aimes",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 3,
+   "texte": "Que cette fête te réchauffe le cœur",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 4,
+   "texte": "Peu importe où tu es ce soir…",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 5,
+   "texte": "…tu n'es pas seul",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 6,
+   "texte": "Merci d'avoir marché avec nous en 2026",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 7,
+   "texte": "En 2027, que la santé soit ton premier cadeau",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 8,
+   "texte": "Que l'amour remplisse ta maison",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 9,
+   "texte": "Que tes projets prennent enfin vie",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 10,
+   "texte": "Ce que tu as semé cette année va pousser",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 11,
+   "texte": "Lève la tête : la meilleure partie arrive",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 12,
+   "texte": "Bonne et heureuse année 2027",
+   "identique_source": true
+  },
+  {
+   "video": "v1",
+   "i": 13,
+   "texte": "On avance ensemble",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 0,
+   "texte": "Je sais que ça ne va pas en ce moment",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 1,
+   "texte": "Tu doutes de toi. C'est normal.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 2,
+   "texte": "Mais regarde d'où tu viens",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 3,
+   "texte": "Tu as survécu à tous tes pires jours",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 4,
+   "texte": "À 100 %.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 5,
+   "texte": "Ce que tu vis n'est pas la fin de l'histoire",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 6,
+   "texte": "C'est une étape, pas une destination",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 7,
+   "texte": "TU VAS Y ARRIVER",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 8,
+   "texte": "Continue. Même doucement.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 9,
+   "texte": "Un pas après l'autre, ça suffit",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 10,
+   "texte": "Ton tour arrive",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 11,
+   "texte": "Ce rêve qui t'empêche de dormir…",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 12,
+   "texte": "…il est en train de se construire",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 13,
+   "texte": "N'abandonne pas maintenant",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 14,
+   "texte": "TU VAS Y ARRIVER",
+   "identique_source": true
+  }
+ ],
+ "zones": [
+  {
+   "video": "v1",
+   "i": 0,
+   "w": 351.0,
+   "h": 134.0,
+   "x": [
+    364.5,
+    715.5
+   ],
+   "y": [
+    1073.0,
+    1207.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 1,
+   "w": 536.0,
+   "h": 145.0,
+   "x": [
+    272.0,
+    808.0
+   ],
+   "y": [
+    1067.5,
+    1212.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 2,
+   "w": 466.0,
+   "h": 153.0,
+   "x": [
+    307.0,
+    773.0
+   ],
+   "y": [
+    1063.5,
+    1216.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 3,
+   "w": 417.0,
+   "h": 144.0,
+   "x": [
+    331.5,
+    748.5
+   ],
+   "y": [
+    1068.0,
+    1212.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 4,
+   "w": 355.0,
+   "h": 132.0,
+   "x": [
+    362.5,
+    717.5
+   ],
+   "y": [
+    1074.0,
+    1206.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 5,
+   "w": 220.0,
+   "h": 152.0,
+   "x": [
+    430.0,
+    650.0
+   ],
+   "y": [
+    1064.0,
+    1216.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 6,
+   "w": 512.0,
+   "h": 144.0,
+   "x": [
+    284.0,
+    796.0
+   ],
+   "y": [
+    1068.0,
+    1212.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 7,
+   "w": 555.0,
+   "h": 148.0,
+   "x": [
+    262.5,
+    817.5
+   ],
+   "y": [
+    1066.0,
+    1214.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 8,
+   "w": 470.0,
+   "h": 149.0,
+   "x": [
+    305.0,
+    775.0
+   ],
+   "y": [
+    1065.5,
+    1214.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 9,
+   "w": 441.0,
+   "h": 154.0,
+   "x": [
+    319.5,
+    760.5
+   ],
+   "y": [
+    1063.0,
+    1217.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 10,
+   "w": 538.0,
+   "h": 147.0,
+   "x": [
+    271.0,
+    809.0
+   ],
+   "y": [
+    1066.5,
+    1213.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 11,
+   "w": 525.0,
+   "h": 153.0,
+   "x": [
+    277.5,
+    802.5
+   ],
+   "y": [
+    1063.5,
+    1216.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 12,
+   "w": 443.0,
+   "h": 140.0,
+   "x": [
+    318.5,
+    761.5
+   ],
+   "y": [
+    1070.0,
+    1210.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v1",
+   "i": 13,
+   "w": 262.0,
+   "h": 136.0,
+   "x": [
+    409.0,
+    671.0
+   ],
+   "y": [
+    1072.0,
+    1208.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 0,
+   "w": 479.0,
+   "h": 151.0,
+   "x": [
+    300.5,
+    779.5
+   ],
+   "y": [
+    1064.5,
+    1215.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 1,
+   "w": 384.0,
+   "h": 139.0,
+   "x": [
+    348.0,
+    732.0
+   ],
+   "y": [
+    1070.5,
+    1209.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 2,
+   "w": 329.0,
+   "h": 140.0,
+   "x": [
+    375.5,
+    704.5
+   ],
+   "y": [
+    1070.0,
+    1210.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 3,
+   "w": 454.0,
+   "h": 143.0,
+   "x": [
+    313.0,
+    767.0
+   ],
+   "y": [
+    1068.5,
+    1211.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 4,
+   "w": 171.0,
+   "h": 158.0,
+   "x": [
+    454.5,
+    625.5
+   ],
+   "y": [
+    1061.0,
+    1219.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 5,
+   "w": 523.0,
+   "h": 146.0,
+   "x": [
+    278.5,
+    801.5
+   ],
+   "y": [
+    1067.0,
+    1213.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 6,
+   "w": 469.0,
+   "h": 159.0,
+   "x": [
+    305.5,
+    774.5
+   ],
+   "y": [
+    1060.5,
+    1219.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 7,
+   "w": 275.0,
+   "h": 144.0,
+   "x": [
+    402.5,
+    677.5
+   ],
+   "y": [
+    1068.0,
+    1212.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 8,
+   "w": 379.0,
+   "h": 141.0,
+   "x": [
+    350.5,
+    729.5
+   ],
+   "y": [
+    1069.5,
+    1210.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 9,
+   "w": 387.0,
+   "h": 154.0,
+   "x": [
+    346.5,
+    733.5
+   ],
+   "y": [
+    1063.0,
+    1217.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 10,
+   "w": 225.0,
+   "h": 139.0,
+   "x": [
+    427.5,
+    652.5
+   ],
+   "y": [
+    1070.5,
+    1209.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 11,
+   "w": 499.0,
+   "h": 137.0,
+   "x": [
+    290.5,
+    789.5
+   ],
+   "y": [
+    1071.5,
+    1208.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 12,
+   "w": 386.0,
+   "h": 135.0,
+   "x": [
+    347.0,
+    733.0
+   ],
+   "y": [
+    1072.5,
+    1207.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 13,
+   "w": 383.0,
+   "h": 157.0,
+   "x": [
+    348.5,
+    731.5
+   ],
+   "y": [
+    1061.5,
+    1218.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 14,
+   "w": 266.0,
+   "h": 151.0,
+   "x": [
+    407.0,
+    673.0
+   ],
+   "y": [
+    1064.5,
+    1215.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  }
+ ],
+ "souffle": [
+  {
+   "video": "v1",
+   "vers": 2,
+   "texte": "Joyeux Noël à toi et à ceux que tu aimes",
+   "pixels_dores_hors_bande": {
+    "dispersal": 768,
+    "temoin": 371
+   }
+  },
+  {
+   "video": "v1",
+   "vers": 7,
+   "texte": "En 2027, que la santé soit ton premier cadeau",
+   "pixels_dores_hors_bande": {
+    "dispersal": 15025,
+    "temoin": 14452
+   }
+  },
+  {
+   "video": "v1",
+   "vers": 10,
+   "texte": "Ce que tu as semé cette année va pousser",
+   "pixels_dores_hors_bande": {
+    "dispersal": 15756,
+    "temoin": 17478
+   }
+  },
+  {
+   "video": "v2",
+   "vers": 2,
+   "texte": "Mais regarde d'où tu viens",
+   "pixels_dores_hors_bande": {
+    "dispersal": 138858,
+    "temoin": 145481
+   }
+  },
+  {
+   "video": "v2",
+   "vers": 7,
+   "texte": "TU VAS Y ARRIVER",
+   "pixels_dores_hors_bande": {
+    "dispersal": 38603,
+    "temoin": 37781
+   }
+  },
+  {
+   "video": "v2",
+   "vers": 10,
+   "texte": "Ton tour arrive",
+   "pixels_dores_hors_bande": {
+    "dispersal": 43750,
+    "temoin": 42983
+   }
+  }
+ ],
+ "etiquettes": []
+}
