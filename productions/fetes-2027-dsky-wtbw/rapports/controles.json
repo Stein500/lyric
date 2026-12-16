@@ -67,8 +67,37 @@
    }
   },
   "clip-03-priere-dsky-wtbw.mp4": {
-   "statut": "non mesuré",
-   "raison": "fichier absent"
+   "duree_s": 90.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 2700,
+   "duree_attendue": 90.0,
+   "frames_attendues": 2700,
+   "statut": "conforme",
+   "detect": {
+    "black_0.10": [],
+    "black_0.98": [
+     [
+      "0",
+      "89.966667"
+     ]
+    ],
+    "freeze_defaut": [],
+    "freeze_-70dB": []
+   },
+   "audio": {
+    "lufs_integre": -13.5,
+    "lra": 12.6,
+    "crete_vraie_dbfs": 3.5
+   }
   },
   "status-01-voeux-dsky-wtbw.mp4": {
    "duree_s": 30.0,
@@ -105,8 +134,21 @@
    "statut": "conforme"
   },
   "status-03-priere-dsky-wtbw.mp4": {
-   "statut": "non mesuré",
-   "raison": "fichier absent"
+   "duree_s": 30.0,
+   "dims": [
+    1080,
+    1920
+   ],
+   "fps": 30,
+   "h264": true,
+   "yuv420p": true,
+   "bt709": true,
+   "aac": true,
+   "faststart": true,
+   "frames": 900,
+   "duree_attendue": 30.0,
+   "frames_attendues": 900,
+   "statut": "conforme"
   },
   "teaser-fetes-2027-dsky-wtbw.mp4": {
    "duree_s": 10.0,
@@ -315,6 +357,84 @@
    "video": "v2",
    "i": 14,
    "texte": "TU VAS Y ARRIVER",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 0,
+   "texte": "Seigneur,",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 1,
+   "texte": "Tu connais nos combats silencieux",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 2,
+   "texte": "Fortifie celui qui est fatigué",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 3,
+   "texte": "Relève celui qui est à terre",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 4,
+   "texte": "Pour ceux qui pleurent en secret",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 5,
+   "texte": "Pour ceux qui n'ont plus la force d'espérer",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 6,
+   "texte": "Ouvre-leur une porte",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 7,
+   "texte": "Rends-leur l'espérance",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 8,
+   "texte": "Que ta paix garde nos foyers",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 9,
+   "texte": "Que ta lumière guide nos pas en 2027",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 10,
+   "texte": "Bénis nos familles, bénis nos travaux",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 11,
+   "texte": "En cette fin d'année, couvre-nous de ta grâce",
+   "identique_source": true
+  },
+  {
+   "video": "v3",
+   "i": 12,
+   "texte": "Amen",
    "identique_source": true
   }
  ],
@@ -782,6 +902,214 @@
    ],
    "largeur_ok": true,
    "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 0,
+   "w": 223.0,
+   "h": 86.0,
+   "x": [
+    428.5,
+    651.5
+   ],
+   "y": [
+    1097.0,
+    1183.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 1,
+   "w": 439.0,
+   "h": 135.0,
+   "x": [
+    320.5,
+    759.5
+   ],
+   "y": [
+    1072.5,
+    1207.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 2,
+   "w": 344.0,
+   "h": 158.0,
+   "x": [
+    368.0,
+    712.0
+   ],
+   "y": [
+    1061.0,
+    1219.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 3,
+   "w": 349.0,
+   "h": 152.0,
+   "x": [
+    365.5,
+    714.5
+   ],
+   "y": [
+    1064.0,
+    1216.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 4,
+   "w": 434.0,
+   "h": 147.0,
+   "x": [
+    323.0,
+    757.0
+   ],
+   "y": [
+    1066.5,
+    1213.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 5,
+   "w": 520.0,
+   "h": 151.0,
+   "x": [
+    280.0,
+    800.0
+   ],
+   "y": [
+    1064.5,
+    1215.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 6,
+   "w": 264.0,
+   "h": 155.0,
+   "x": [
+    408.0,
+    672.0
+   ],
+   "y": [
+    1062.5,
+    1217.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 7,
+   "w": 272.0,
+   "h": 151.0,
+   "x": [
+    404.0,
+    676.0
+   ],
+   "y": [
+    1064.5,
+    1215.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 8,
+   "w": 402.0,
+   "h": 153.0,
+   "x": [
+    339.0,
+    741.0
+   ],
+   "y": [
+    1063.5,
+    1216.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 9,
+   "w": 471.0,
+   "h": 153.0,
+   "x": [
+    304.5,
+    775.5
+   ],
+   "y": [
+    1063.5,
+    1216.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 10,
+   "w": 440.0,
+   "h": 138.0,
+   "x": [
+    320.0,
+    760.0
+   ],
+   "y": [
+    1071.0,
+    1209.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 11,
+   "w": 561.0,
+   "h": 151.0,
+   "x": [
+    259.5,
+    820.5
+   ],
+   "y": [
+    1064.5,
+    1215.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 12,
+   "w": 154.0,
+   "h": 73.0,
+   "x": [
+    463.0,
+    617.0
+   ],
+   "y": [
+    1103.5,
+    1176.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
   }
  ],
  "souffle": [
@@ -837,6 +1165,33 @@
    "pixels_dores_hors_bande": {
     "dispersal": 43750,
     "temoin": 42983
+   }
+  },
+  {
+   "video": "v3",
+   "vers": 2,
+   "texte": "Fortifie celui qui est fatigué",
+   "pixels_dores_hors_bande": {
+    "dispersal": 166,
+    "temoin": 180
+   }
+  },
+  {
+   "video": "v3",
+   "vers": 7,
+   "texte": "Rends-leur l'espérance",
+   "pixels_dores_hors_bande": {
+    "dispersal": 2293,
+    "temoin": 2241
+   }
+  },
+  {
+   "video": "v3",
+   "vers": 10,
+   "texte": "Bénis nos familles, bénis nos travaux",
+   "pixels_dores_hors_bande": {
+    "dispersal": 19653,
+    "temoin": 20007
    }
   }
  ],

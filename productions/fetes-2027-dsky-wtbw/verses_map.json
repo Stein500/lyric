@@ -1151,6 +1151,523 @@
      }
     }
    ]
+  },
+  {
+   "id": "v3",
+   "titre": "Prière",
+   "tranche_source_s": [
+    154.19,
+    244.19
+   ],
+   "verses": [
+    {
+     "i": 0,
+     "debut_source": 157.19,
+     "fin": 161.415,
+     "texte_source": "Seigneur,",
+     "texte_affiche": "Seigneur,",
+     "masque": null,
+     "image": null,
+     "scene": "ancre-09.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 12.1,
+      "luminance_p25": 10.2,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.11
+     }
+    },
+    {
+     "i": 1,
+     "debut_source": 161.415,
+     "fin": 168.239,
+     "texte_source": "Tu connais nos combats silencieux",
+     "texte_affiche": "Tu connais nos combats silencieux",
+     "masque": null,
+     "image": null,
+     "scene": "ancre-09.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 38.3,
+      "luminance_p25": 12.8,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 10.0
+     }
+    },
+    {
+     "i": 2,
+     "debut_source": 168.239,
+     "fin": 174.738,
+     "texte_source": "Fortifie celui qui est fatigué",
+     "texte_affiche": "Fortifie celui qui est fatigué",
+     "masque": null,
+     "image": null,
+     "scene": "ancre-09.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 52.5,
+      "luminance_p25": 30.0,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 5.97
+     }
+    },
+    {
+     "i": 3,
+     "debut_source": 174.738,
+     "fin": 181.021,
+     "texte_source": "Relève celui qui est à terre",
+     "texte_affiche": "Relève celui qui est à terre",
+     "masque": null,
+     "image": null,
+     "scene": "ancre-09.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 38.1,
+      "luminance_p25": 10.0,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.19
+     }
+    },
+    {
+     "i": 4,
+     "debut_source": 181.021,
+     "fin": 187.737,
+     "texte_source": "Pour ceux qui pleurent en secret",
+     "texte_affiche": "Pour ceux qui pleurent en secret",
+     "masque": null,
+     "image": null,
+     "scene": "scene-10.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 29.3,
+      "luminance_p25": 6.9,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 12.96
+     }
+    },
+    {
+     "i": 5,
+     "debut_source": 187.737,
+     "fin": 195.644,
+     "texte_source": "Pour ceux qui n'ont plus la force d'espérer",
+     "texte_affiche": "Pour ceux qui n'ont plus la force d'espérer",
+     "masque": null,
+     "image": null,
+     "scene": "scene-10.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 28.3,
+      "luminance_p25": 9.0,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.74
+     }
+    },
+    {
+     "i": 6,
+     "debut_source": 195.644,
+     "fin": 201.061,
+     "texte_source": "Ouvre-leur une porte",
+     "texte_affiche": "Ouvre-leur une porte",
+     "masque": null,
+     "image": null,
+     "scene": "scene-10.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 35.9,
+      "luminance_p25": 8.8,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.82
+     }
+    },
+    {
+     "i": 7,
+     "debut_source": 201.061,
+     "fin": 206.693,
+     "texte_source": "Rends-leur l'espérance",
+     "texte_affiche": "Rends-leur l'espérance",
+     "masque": null,
+     "image": null,
+     "scene": "scene-11.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 9.6,
+      "luminance_p25": 8.5,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.99
+     }
+    },
+    {
+     "i": 8,
+     "debut_source": 206.693,
+     "fin": 212.976,
+     "texte_source": "Que ta paix garde nos foyers",
+     "texte_affiche": "Que ta paix garde nos foyers",
+     "masque": null,
+     "image": null,
+     "scene": "scene-11.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 9.5,
+      "luminance_p25": 8.5,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.99
+     }
+    },
+    {
+     "i": 9,
+     "debut_source": 212.976,
+     "fin": 220.125,
+     "texte_source": "Que ta lumière guide nos pas en 2027",
+     "texte_affiche": "Que ta lumière guide nos pas en 2027",
+     "masque": null,
+     "image": null,
+     "scene": "scene-11.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 10.9,
+      "luminance_p25": 9.3,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 11.56
+     }
+    },
+    {
+     "i": 10,
+     "debut_source": 220.125,
+     "fin": 227.383,
+     "texte_source": "Bénis nos familles, bénis nos travaux",
+     "texte_affiche": "Bénis nos familles, bénis nos travaux",
+     "masque": null,
+     "image": null,
+     "scene": "scene-11.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 47.2,
+      "luminance_p25": 20.1,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 7.77
+     }
+    },
+    {
+     "i": 11,
+     "debut_source": 227.383,
+     "fin": 235.507,
+     "texte_source": "En cette fin d'année, couvre-nous de ta grâce",
+     "texte_affiche": "En cette fin d'année, couvre-nous de ta grâce",
+     "masque": null,
+     "image": null,
+     "scene": "scene-12.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 39.5,
+      "luminance_p25": 16.8,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 8.64
+     }
+    },
+    {
+     "i": 12,
+     "debut_source": 235.507,
+     "fin": 239.19,
+     "texte_source": "Amen",
+     "texte_affiche": "Amen",
+     "masque": null,
+     "image": null,
+     "scene": "scene-12.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      247,
+      242,
+      231
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 58.9,
+      "luminance_p25": 22.6,
+      "encre": [
+       247,
+       242,
+       231
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 11.5,
+      "contraste_glyphes_fond_p25": 7.21
+     }
+    }
+   ]
   }
  ]
 }

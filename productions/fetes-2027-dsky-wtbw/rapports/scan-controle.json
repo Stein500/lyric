@@ -8,6 +8,29 @@
  ],
  "fichiers": [
   {
+   "fichier": "audio-fetes-2027-dsky-wtbw.mp3",
+   "taille": 10119909,
+   "occurrences": {
+    "terme#a2969460bb": 2
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "title           : Fêtes 2027",
+    "artist          : DSKY",
+    "album           : Fêtes 2027",
+    "encoder         : Lavf lame",
+    "title           : cover",
+    "comment         : Cover (front)"
+   ],
+   "tags_audio": {
+    "TIT2": "Fêtes 2027",
+    "TPE1": "DSKY",
+    "TALB": "Fêtes 2027",
+    "APIC:cover": "APIC(encoding=<Encoding.UTF8: 3>, mime='image/jpeg', type=<P"
+   },
+   "total": 2
+  },
+  {
    "fichier": "clip-01-voeux-dsky-wtbw.mp4",
    "taille": 20986382,
    "occurrences": {
@@ -33,6 +56,60 @@
     "encoder         : Lavc libx264",
     "handler_name    : SoundHandler"
    ],
+   "total": 1
+  },
+  {
+   "fichier": "clip-03-priere-dsky-wtbw.mp4",
+   "taille": 20008143,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  },
+  {
+   "fichier": "cover-01-voeux-dsky-wtbw.jpg",
+   "taille": 304406,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [],
+   "total": 1
+  },
+  {
+   "fichier": "cover-02-encouragement-dsky-wtbw.jpg",
+   "taille": 309706,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [],
+   "total": 1
+  },
+  {
+   "fichier": "cover-03-priere-dsky-wtbw.jpg",
+   "taille": 325642,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [],
+   "total": 1
+  },
+  {
+   "fichier": "cover-audio-fetes-2027-dsky-wtbw.jpg",
+   "taille": 307399,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [],
    "total": 1
   },
   {
@@ -64,6 +141,20 @@
    "total": 1
   },
   {
+   "fichier": "status-03-priere-dsky-wtbw.mp4",
+   "taille": 7442715,
+   "occurrences": {
+    "terme#a2969460bb": 1
+   },
+   "nom_conforme": true,
+   "metadonnees_conteneur": [
+    "handler_name    : VideoHandler",
+    "encoder         : Lavc libx264",
+    "handler_name    : SoundHandler"
+   ],
+   "total": 1
+  },
+  {
    "fichier": "teaser-fetes-2027-dsky-wtbw.mp4",
    "taille": 3234112,
    "occurrences": {
@@ -79,6 +170,6 @@
   }
  ],
  "whitelist_echecs": [],
- "total_occurrences": 5,
+ "total_occurrences": 13,
  "exit": 0
 }

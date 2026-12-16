@@ -40,3 +40,20 @@ debut_source = tranche + temps clip ; fin = début du vers suivant.
 | 12 | 146.30 s | 152.30 s | …il est en train de se construire | scene-08.png | (247, 242, 231) | 66.6 | 3.87 | oui | contrôlé |
 | 13 | 152.30 s | 157.62 s | N'abandonne pas maintenant | scene-08.png | (247, 242, 231) | 64.8 | 3.98 | oui | contrôlé |
 | 14 | 157.62 s | 162.00 s | TU VAS Y ARRIVER | scene-08.png | (247, 242, 231) | 72.9 | 3.47 | oui | contrôlé |
+
+## V3 — « Prière » (tranche 154.19 → 244.19 s)
+| i | début source | fin source | texte affiché | scène | encre | lum. sous glyphes | contraste p25 | disponible | statut |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 157.19 s | 161.41 s | Seigneur, | ancre-09.jpg | (247, 242, 231) | 12.1 | 11.11 | oui | contrôlé |
+| 1 | 161.41 s | 168.24 s | Tu connais nos combats silencieux | ancre-09.jpg | (247, 242, 231) | 38.3 | 10.0 | oui | contrôlé |
+| 2 | 168.24 s | 174.74 s | Fortifie celui qui est fatigué | ancre-09.jpg | (247, 242, 231) | 52.5 | 5.97 | oui | contrôlé |
+| 3 | 174.74 s | 181.02 s | Relève celui qui est à terre | ancre-09.jpg | (247, 242, 231) | 38.1 | 11.19 | oui | contrôlé |
+| 4 | 181.02 s | 187.74 s | Pour ceux qui pleurent en secret | scene-10.jpg | (247, 242, 231) | 29.3 | 12.96 | oui | contrôlé |
+| 5 | 187.74 s | 195.64 s | Pour ceux qui n'ont plus la force d'espérer | scene-10.jpg | (247, 242, 231) | 28.3 | 11.74 | oui | contrôlé |
+| 6 | 195.64 s | 201.06 s | Ouvre-leur une porte | scene-10.jpg | (247, 242, 231) | 35.9 | 11.82 | oui | contrôlé |
+| 7 | 201.06 s | 206.69 s | Rends-leur l'espérance | scene-11.jpg | (247, 242, 231) | 9.6 | 11.99 | oui | contrôlé |
+| 8 | 206.69 s | 212.98 s | Que ta paix garde nos foyers | scene-11.jpg | (247, 242, 231) | 9.5 | 11.99 | oui | contrôlé |
+| 9 | 212.98 s | 220.12 s | Que ta lumière guide nos pas en 2027 | scene-11.jpg | (247, 242, 231) | 10.9 | 11.56 | oui | contrôlé |
+| 10 | 220.12 s | 227.38 s | Bénis nos familles, bénis nos travaux | scene-11.jpg | (247, 242, 231) | 47.2 | 7.77 | oui | contrôlé |
+| 11 | 227.38 s | 235.51 s | En cette fin d'année, couvre-nous de ta grâce | scene-12.jpg | (247, 242, 231) | 39.5 | 8.64 | oui | contrôlé |
+| 12 | 235.51 s | 239.19 s | Amen | scene-12.jpg | (247, 242, 231) | 58.9 | 7.21 | oui | contrôlé |

@@ -1,0 +1,504 @@
+{
+ "titre": "Prière",
+ "tranche": [
+  154.19,
+  244.19
+ ],
+ "verses": [
+  {
+   "i": 0,
+   "texte": "Seigneur,",
+   "window": [
+    3.0,
+    7.224570673712021
+   ],
+   "x0": 428.5,
+   "y0": 1097.0,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 12.1,
+    "luminance_p25": 10.2,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.11
+   },
+   "scene": "ancre-09.jpg"
+  },
+  {
+   "i": 1,
+   "texte": "Tu connais nos combats silencieux",
+   "window": [
+    7.224570673712021,
+    14.04887714663144
+   ],
+   "x0": 320.5,
+   "y0": 1072.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 38.3,
+    "luminance_p25": 12.8,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 10.0
+   },
+   "scene": "ancre-09.jpg"
+  },
+  {
+   "i": 2,
+   "texte": "Fortifie celui qui est fatigué",
+   "window": [
+    14.04887714663144,
+    20.548216644649933
+   ],
+   "x0": 368.0,
+   "y0": 1061.0,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 52.5,
+    "luminance_p25": 30.0,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 5.97
+   },
+   "scene": "ancre-09.jpg"
+  },
+  {
+   "i": 3,
+   "texte": "Relève celui qui est à terre",
+   "window": [
+    20.548216644649933,
+    26.83091149273448
+   ],
+   "x0": 365.5,
+   "y0": 1064.0,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 38.1,
+    "luminance_p25": 10.0,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.19
+   },
+   "scene": "ancre-09.jpg"
+  },
+  {
+   "i": 4,
+   "texte": "Pour ceux qui pleurent en secret",
+   "window": [
+    26.83091149273448,
+    33.54689564068693
+   ],
+   "x0": 323.0,
+   "y0": 1066.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 29.3,
+    "luminance_p25": 6.9,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 12.96
+   },
+   "scene": "scene-10.jpg"
+  },
+  {
+   "i": 5,
+   "texte": "Pour ceux qui n'ont plus la force d'espérer",
+   "window": [
+    33.54689564068693,
+    41.454425363276094
+   ],
+   "x0": 280.0,
+   "y0": 1064.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 28.3,
+    "luminance_p25": 9.0,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.74
+   },
+   "scene": "scene-10.jpg"
+  },
+  {
+   "i": 6,
+   "texte": "Ouvre-leur une porte",
+   "window": [
+    41.454425363276094,
+    46.87054161162484
+   ],
+   "x0": 408.0,
+   "y0": 1062.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 35.9,
+    "luminance_p25": 8.8,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.82
+   },
+   "scene": "scene-10.jpg"
+  },
+  {
+   "i": 7,
+   "texte": "Rends-leur l'espérance",
+   "window": [
+    46.87054161162484,
+    52.503302509907535
+   ],
+   "x0": 404.0,
+   "y0": 1064.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 9.6,
+    "luminance_p25": 8.5,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.99
+   },
+   "scene": "scene-11.jpg"
+  },
+  {
+   "i": 8,
+   "texte": "Que ta paix garde nos foyers",
+   "window": [
+    52.503302509907535,
+    58.78599735799208
+   ],
+   "x0": 339.0,
+   "y0": 1063.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 9.5,
+    "luminance_p25": 8.5,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.99
+   },
+   "scene": "scene-11.jpg"
+  },
+  {
+   "i": 9,
+   "texte": "Que ta lumière guide nos pas en 2027",
+   "window": [
+    58.78599735799208,
+    65.93527080581242
+   ],
+   "x0": 304.5,
+   "y0": 1063.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 10.9,
+    "luminance_p25": 9.3,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 11.56
+   },
+   "scene": "scene-11.jpg"
+  },
+  {
+   "i": 10,
+   "texte": "Bénis nos familles, bénis nos travaux",
+   "window": [
+    65.93527080581242,
+    73.19286657859973
+   ],
+   "x0": 320.0,
+   "y0": 1071.0,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 47.2,
+    "luminance_p25": 20.1,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 7.77
+   },
+   "scene": "scene-11.jpg"
+  },
+  {
+   "i": 11,
+   "texte": "En cette fin d'année, couvre-nous de ta grâce",
+   "window": [
+    73.19286657859973,
+    81.31704095112285
+   ],
+   "x0": 259.5,
+   "y0": 1064.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 39.5,
+    "luminance_p25": 16.8,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 8.64
+   },
+   "scene": "scene-12.jpg"
+  },
+  {
+   "i": 12,
+   "texte": "Amen",
+   "window": [
+    81.31704095112285,
+    85.0
+   ],
+   "x0": 463.0,
+   "y0": 1103.5,
+   "size": 66,
+   "ink": [
+    247,
+    242,
+    231
+   ],
+   "halo": [
+    12,
+    9,
+    6
+   ],
+   "metrics": {
+    "luminance_sous_glyphes": 58.9,
+    "luminance_p25": 22.6,
+    "encre": [
+     247,
+     242,
+     231
+    ],
+    "halo": [
+     12,
+     9,
+     6
+    ],
+    "contraste_encre_halo": 11.5,
+    "contraste_glyphes_fond_p25": 7.21
+   },
+   "scene": "scene-12.jpg"
+  }
+ ],
+ "max_width": 561
+}
