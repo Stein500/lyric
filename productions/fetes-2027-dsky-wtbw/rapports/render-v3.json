@@ -7,14 +7,16 @@
  "verses": [
   {
    "i": 0,
-   "texte": "Seigneur,",
+   "texte": "Mon Dieu, donne la force.",
    "window": [
     3.0,
-    7.224570673712021
+    10.024922118380061
    ],
-   "x0": 428.5,
-   "y0": 1097.0,
-   "size": 66,
+   "x0": 207.0,
+   "y0": 468.5,
+   "size": 198,
+   "w": 666,
+   "h": 813,
    "ink": [
     247,
     242,
@@ -26,8 +28,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 12.1,
-    "luminance_p25": 10.2,
+    "luminance_sous_glyphes": 56.6,
+    "luminance_p25": 35.5,
     "encre": [
      247,
      242,
@@ -39,20 +41,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.11
+    "contraste_glyphes_fond_p25": 5.28
    },
-   "scene": "ancre-09.jpg"
+   "scene": "ancre-20.jpg"
   },
   {
    "i": 1,
-   "texte": "Tu connais nos combats silencieux",
+   "texte": "Dépose ton fardeau.",
    "window": [
-    7.224570673712021,
-    14.04887714663144
+    10.024922118380061,
+    16.28348909657321
    ],
-   "x0": 320.5,
-   "y0": 1072.5,
-   "size": 66,
+   "x0": 219.5,
+   "y0": 560.5,
+   "size": 198,
+   "w": 641,
+   "h": 629,
    "ink": [
     247,
     242,
@@ -64,8 +68,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 38.3,
-    "luminance_p25": 12.8,
+    "luminance_sous_glyphes": 59.4,
+    "luminance_p25": 41.2,
     "encre": [
      247,
      242,
@@ -77,20 +81,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 10.0
+    "contraste_glyphes_fond_p25": 4.72
    },
-   "scene": "ancre-09.jpg"
+   "scene": "ancre-20.jpg"
   },
   {
    "i": 2,
-   "texte": "Fortifie celui qui est fatigué",
+   "texte": "Après la nuit, le jour se lève.",
    "window": [
-    14.04887714663144,
-    20.548216644649933
+    16.28348909657321,
+    24.074766355140188
    ],
-   "x0": 368.0,
-   "y0": 1061.0,
-   "size": 66,
+   "x0": 206.5,
+   "y0": 468.5,
+   "size": 198,
+   "w": 667,
+   "h": 813,
    "ink": [
     247,
     242,
@@ -102,8 +108,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 52.5,
-    "luminance_p25": 30.0,
+    "luminance_sous_glyphes": 63.3,
+    "luminance_p25": 47.2,
     "encre": [
      247,
      242,
@@ -115,20 +121,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 5.97
+    "contraste_glyphes_fond_p25": 4.25
    },
-   "scene": "ancre-09.jpg"
+   "scene": "ancre-20.jpg"
   },
   {
    "i": 3,
-   "texte": "Relève celui qui est à terre",
+   "texte": "Une prière sincère ouvre des portes.",
    "window": [
-    20.548216644649933,
-    26.83091149273448
+    24.074766355140188,
+    32.504672897196265
    ],
-   "x0": 365.5,
-   "y0": 1064.0,
-   "size": 66,
+   "x0": 193.5,
+   "y0": 374.5,
+   "size": 192,
+   "w": 693,
+   "h": 1001,
    "ink": [
     247,
     242,
@@ -140,8 +148,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 38.1,
-    "luminance_p25": 10.0,
+    "luminance_sous_glyphes": 62.3,
+    "luminance_p25": 38.3,
     "encre": [
      247,
      242,
@@ -153,100 +161,106 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.19
+    "contraste_glyphes_fond_p25": 4.99
    },
-   "scene": "ancre-09.jpg"
+   "scene": "ancre-20.jpg"
   },
   {
    "i": 4,
-   "texte": "Pour ceux qui pleurent en secret",
+   "texte": "Relève celui qui est à terre.",
    "window": [
-    26.83091149273448,
-    33.54689564068693
+    32.504672897196265,
+    40.04049844236761
    ],
-   "x0": 323.0,
-   "y0": 1066.5,
-   "size": 66,
+   "x0": 235.5,
+   "y0": 470.5,
+   "size": 198,
+   "w": 609,
+   "h": 809,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 29.3,
-    "luminance_p25": 6.9,
+    "luminance_sous_glyphes": 190.2,
+    "luminance_p25": 151.6,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 12.96
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 4.65
    },
-   "scene": "scene-10.jpg"
+   "scene": "scene-21.jpg"
   },
   {
    "i": 5,
-   "texte": "Pour ceux qui n'ont plus la force d'espérer",
+   "texte": "Qui sème en pleurs récolte en joie.",
    "window": [
-    33.54689564068693,
-    41.454425363276094
+    40.04049844236761,
+    48.342679127725866
    ],
-   "x0": 280.0,
-   "y0": 1064.5,
-   "size": 66,
+   "x0": 196.0,
+   "y0": 451.5,
+   "size": 198,
+   "w": 688,
+   "h": 847,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 28.3,
-    "luminance_p25": 9.0,
+    "luminance_sous_glyphes": 159.3,
+    "luminance_p25": 125.0,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.74
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 3.9
    },
-   "scene": "scene-10.jpg"
+   "scene": "scene-21.jpg"
   },
   {
    "i": 6,
-   "texte": "Ouvre-leur une porte",
+   "texte": "Que ta paix garde nos foyers.",
    "window": [
-    41.454425363276094,
-    46.87054161162484
+    48.342679127725866,
+    55.87850467289721
    ],
-   "x0": 408.0,
-   "y0": 1062.5,
-   "size": 66,
+   "x0": 276.0,
+   "y0": 356.0,
+   "size": 198,
+   "w": 528,
+   "h": 1038,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -254,75 +268,79 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 35.9,
-    "luminance_p25": 8.8,
+    "luminance_sous_glyphes": 113.6,
+    "luminance_p25": 96.6,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.82
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.64
    },
-   "scene": "scene-10.jpg"
+   "scene": "scene-21.jpg"
   },
   {
    "i": 7,
-   "texte": "Rends-leur l'espérance",
+   "texte": "La foi déplace les montagnes.",
    "window": [
-    46.87054161162484,
-    52.503302509907535
+    55.87850467289721,
+    63.41433021806855
    ],
-   "x0": 404.0,
-   "y0": 1064.5,
-   "size": 66,
+   "x0": 206.5,
+   "y0": 620.5,
+   "size": 156,
+   "w": 667,
+   "h": 509,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 9.6,
-    "luminance_p25": 8.5,
+    "luminance_sous_glyphes": 161.0,
+    "luminance_p25": 130.1,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.99
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 4.05
    },
-   "scene": "scene-11.jpg"
+   "scene": "scene-21.jpg"
   },
   {
    "i": 8,
-   "texte": "Que ta paix garde nos foyers",
+   "texte": "Tu n'es pas seul dans la course.",
    "window": [
-    52.503302509907535,
-    58.78599735799208
+    63.41433021806855,
+    71.33333333333334
    ],
-   "x0": 339.0,
-   "y0": 1063.5,
-   "size": 66,
+   "x0": 216.0,
+   "y0": 470.0,
+   "size": 198,
+   "w": 648,
+   "h": 810,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -330,37 +348,39 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 9.5,
-    "luminance_p25": 8.5,
+    "luminance_sous_glyphes": 105.9,
+    "luminance_p25": 77.2,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.99
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.99
    },
-   "scene": "scene-11.jpg"
+   "scene": "scene-22.jpg"
   },
   {
    "i": 9,
-   "texte": "Que ta lumière guide nos pas en 2027",
+   "texte": "LA GRÂCE SUFFIT.",
    "window": [
-    58.78599735799208,
-    65.93527080581242
+    71.33333333333334,
+    77.20872274143304
    ],
-   "x0": 304.5,
-   "y0": 1063.5,
-   "size": 66,
+   "x0": 213.0,
+   "y0": 549.5,
+   "size": 198,
+   "w": 654,
+   "h": 651,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -368,37 +388,39 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 10.9,
-    "luminance_p25": 9.3,
+    "luminance_sous_glyphes": 93.6,
+    "luminance_p25": 72.5,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 11.56
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 2.1
    },
-   "scene": "scene-11.jpg"
+   "scene": "scene-22.jpg"
   },
   {
    "i": 10,
-   "texte": "Bénis nos familles, bénis nos travaux",
+   "texte": "Amen. Ton plus beau jour vient.",
    "window": [
-    65.93527080581242,
-    73.19286657859973
+    77.20872274143304,
+    85.00000000000001
    ],
-   "x0": 320.0,
-   "y0": 1071.0,
-   "size": 66,
+   "x0": 202.0,
+   "y0": 374.5,
+   "size": 198,
+   "w": 676,
+   "h": 1001,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -406,99 +428,23 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 47.2,
-    "luminance_p25": 20.1,
+    "luminance_sous_glyphes": 114.9,
+    "luminance_p25": 82.3,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 7.77
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.88
    },
-   "scene": "scene-11.jpg"
-  },
-  {
-   "i": 11,
-   "texte": "En cette fin d'année, couvre-nous de ta grâce",
-   "window": [
-    73.19286657859973,
-    81.31704095112285
-   ],
-   "x0": 259.5,
-   "y0": 1064.5,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 39.5,
-    "luminance_p25": 16.8,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 8.64
-   },
-   "scene": "scene-12.jpg"
-  },
-  {
-   "i": 12,
-   "texte": "Amen",
-   "window": [
-    81.31704095112285,
-    85.0
-   ],
-   "x0": 463.0,
-   "y0": 1103.5,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 58.9,
-    "luminance_p25": 22.6,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 7.21
-   },
-   "scene": "scene-12.jpg"
+   "scene": "scene-22.jpg"
   }
  ],
- "max_width": 561
+ "max_width": 693
 }

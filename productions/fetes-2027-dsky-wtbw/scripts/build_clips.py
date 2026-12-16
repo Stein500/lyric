@@ -171,7 +171,7 @@ def main():
                             duration=90.0)
         results[vid] = res
         # scènes dans la map
-        scenes = M.load_scenes(vid)
+        scenes = M.load_scenes(vid, v)
         for d in res["verses"]:
             da = d["window"][0]
             d["scene"] = os.path.basename(scenes[min(len(scenes) - 1, int(da / (90.0 / len(scenes))))])
@@ -180,12 +180,15 @@ def main():
         dump = []
         for d in res["verses"]:
             dump.append({k: d[k] for k in ("i", "texte", "window", "x0", "y0", "size",
-                                           "ink", "halo", "metrics", "scene")
+                                           "w", "h", "ink", "halo", "metrics", "scene")
                          if k in d})
         with open(os.path.join(RAPPORTS, f"render-{vid}.json"), "w", encoding="utf-8") as f:
             json.dump({"titre": v["titre"], "tranche": v["tranche_source_s"],
                        "verses": dump, "max_width": res["max_width"]},
                       f, ensure_ascii=False, indent=1)
+        # salve C : « unique 3 clips » — statuts/teaser ignorés si CLIPS_ONLY
+        if os.environ.get("CLIPS_ONLY"):
+            continue
         # statut 30 s : démarre sur une frontière de vers
         wins = res["windows"]
         t_deb = wins[2][0]
@@ -194,7 +197,7 @@ def main():
         results[vid]["status_deb"] = t_deb
 
     # teaser unique 10,00 s = 300 frames, sur l'accroche de V2 (si V2 rendu)
-    if "v2" in results:
+    if "v2" in results and not os.environ.get("CLIPS_ONLY"):
         v2 = videos[[v["id"] for v in videos].index("v2")]
         res2 = results["v2"]
         da7 = res2["windows"][7][0]        # « TU VAS Y ARRIVER » (1re occurrence)

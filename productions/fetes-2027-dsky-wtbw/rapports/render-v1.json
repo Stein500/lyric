@@ -7,18 +7,20 @@
  "verses": [
   {
    "i": 0,
-   "texte": "Cette année, tu as tenu bon",
+   "texte": "2026 ne t'a pas vaincu.",
    "window": [
     3.0,
-    8.28135593220339
+    9.217453505007153
    ],
-   "x0": 364.5,
-   "y0": 1073.0,
-   "size": 66,
+   "x0": 218.0,
+   "y0": 585.5,
+   "size": 198,
+   "w": 644,
+   "h": 579,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -26,33 +28,35 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 53.8,
-    "luminance_p25": 44.5,
+    "luminance_sous_glyphes": 94.2,
+    "luminance_p25": 63.1,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 4.45
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 2.36
    },
-   "scene": "ancre-01.png"
+   "scene": "ancre-13.jpg"
   },
   {
    "i": 1,
-   "texte": "Même quand c'était dur, tu es resté debout",
+   "texte": "Tu es debout. Tu as tenu.",
    "window": [
-    8.28135593220339,
-    14.952542372881355
+    9.217453505007153,
+    15.66952789699571
    ],
-   "x0": 272.0,
-   "y0": 1067.5,
-   "size": 66,
+   "x0": 263.5,
+   "y0": 481.5,
+   "size": 198,
+   "w": 553,
+   "h": 787,
    "ink": [
     247,
     242,
@@ -64,8 +68,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 49.2,
-    "luminance_p25": 39.8,
+    "luminance_sous_glyphes": 85.1,
+    "luminance_p25": 48.0,
     "encre": [
      247,
      242,
@@ -77,20 +81,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 4.85
+    "contraste_glyphes_fond_p25": 4.2
    },
-   "scene": "ancre-01.png"
+   "scene": "ancre-13.jpg"
   },
   {
    "i": 2,
-   "texte": "Joyeux Noël à toi et à ceux que tu aimes",
+   "texte": "Joyeux Noël à toi qui tiens bon.",
    "window": [
-    14.952542372881355,
-    21.438418079096046
+    15.66952789699571,
+    22.942775393419172
    ],
-   "x0": 307.0,
-   "y0": 1063.5,
-   "size": 66,
+   "x0": 268.0,
+   "y0": 378.5,
+   "size": 198,
+   "w": 544,
+   "h": 993,
    "ink": [
     247,
     242,
@@ -102,8 +108,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 44.5,
-    "luminance_p25": 35.1,
+    "luminance_sous_glyphes": 91.6,
+    "luminance_p25": 59.3,
     "encre": [
      247,
      242,
@@ -115,24 +121,26 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 5.32
+    "contraste_glyphes_fond_p25": 3.54
    },
-   "scene": "ancre-01.png"
+   "scene": "ancre-13.jpg"
   },
   {
    "i": 3,
-   "texte": "Que cette fête te réchauffe le cœur",
+   "texte": "Après la pluie, le beau temps.",
    "window": [
-    21.438418079096046,
-    27.461016949152544
+    22.942775393419172,
+    29.981402002861234
    ],
-   "x0": 331.5,
-   "y0": 1068.0,
-   "size": 66,
+   "x0": 210.0,
+   "y0": 455.5,
+   "size": 198,
+   "w": 660,
+   "h": 839,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -140,33 +148,35 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 28.3,
-    "luminance_p25": 24.7,
+    "luminance_sous_glyphes": 94.9,
+    "luminance_p25": 51.5,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.82
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 2.79
    },
-   "scene": "ancre-01.png"
+   "scene": "scene-14.jpg"
   },
   {
    "i": 4,
-   "texte": "Peu importe où tu es ce soir…",
+   "texte": "Tes larmes ont arrosé ta force.",
    "window": [
-    27.461016949152544,
-    32.92768361581921
+    29.981402002861234,
+    37.137339055793994
    ],
-   "x0": 362.5,
-   "y0": 1074.0,
-   "size": 66,
+   "x0": 217.5,
+   "y0": 366.0,
+   "size": 198,
+   "w": 645,
+   "h": 1018,
    "ink": [
     247,
     242,
@@ -178,8 +188,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 27.4,
-    "luminance_p25": 20.6,
+    "luminance_sous_glyphes": 83.5,
+    "luminance_p25": 55.3,
     "encre": [
      247,
      242,
@@ -191,20 +201,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 7.65
+    "contraste_glyphes_fond_p25": 3.75
    },
-   "scene": "scene-02.png"
+   "scene": "scene-14.jpg"
   },
   {
    "i": 5,
-   "texte": "…tu n'es pas seul",
+   "texte": "2027 n'attend pas le parfait.",
    "window": [
-    32.92768361581921,
-    37.282485875706215
+    37.137339055793994,
+    44.058655221745354
    ],
-   "x0": 430.0,
-   "y0": 1064.0,
-   "size": 66,
+   "x0": 202.0,
+   "y0": 463.5,
+   "size": 198,
+   "w": 676,
+   "h": 823,
    "ink": [
     247,
     242,
@@ -216,8 +228,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 34.9,
-    "luminance_p25": 31.0,
+    "luminance_sous_glyphes": 88.3,
+    "luminance_p25": 55.9,
     "encre": [
      247,
      242,
@@ -229,20 +241,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 5.83
+    "contraste_glyphes_fond_p25": 3.72
    },
-   "scene": "scene-02.png"
+   "scene": "scene-14.jpg"
   },
   {
    "i": 6,
-   "texte": "Merci d'avoir marché avec nous en 2026",
+   "texte": "Il t'attend, toi.",
    "window": [
-    37.282485875706215,
-    43.58305084745763
+    44.058655221745354,
+    49.5722460658083
    ],
-   "x0": 284.0,
-   "y0": 1068.0,
-   "size": 66,
+   "x0": 213.0,
+   "y0": 571.5,
+   "size": 198,
+   "w": 654,
+   "h": 607,
    "ink": [
     247,
     242,
@@ -254,8 +268,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 33.9,
-    "luminance_p25": 29.9,
+    "luminance_sous_glyphes": 87.6,
+    "luminance_p25": 68.6,
     "encre": [
      247,
      242,
@@ -267,20 +281,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 5.97
+    "contraste_glyphes_fond_p25": 3.13
    },
-   "scene": "scene-02.png"
+   "scene": "scene-14.jpg"
   },
   {
    "i": 7,
-   "texte": "En 2027, que la santé soit ton premier cadeau",
+   "texte": "Le meilleur n'est pas encore écrit.",
    "window": [
-    43.58305084745763,
-    50.53220338983051
+    49.5722460658083,
+    57.197424892703864
    ],
-   "x0": 262.5,
-   "y0": 1066.0,
-   "size": 66,
+   "x0": 203.0,
+   "y0": 369.5,
+   "size": 198,
+   "w": 674,
+   "h": 1011,
    "ink": [
     247,
     242,
@@ -292,8 +308,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 23.5,
-    "luminance_p25": 14.1,
+    "luminance_sous_glyphes": 84.6,
+    "luminance_p25": 63.2,
     "encre": [
      247,
      242,
@@ -305,20 +321,22 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 9.49
+    "contraste_glyphes_fond_p25": 3.36
    },
-   "scene": "scene-02.png"
+   "scene": "scene-15.jpg"
   },
   {
    "i": 8,
-   "texte": "Que l'amour remplisse ta maison",
+   "texte": "Ose enfin. L'année est à toi.",
    "window": [
-    50.53220338983051,
-    56.18418079096045
+    57.197424892703864,
+    64.11874105865523
    ],
-   "x0": 305.0,
-   "y0": 1065.5,
-   "size": 66,
+   "x0": 202.0,
+   "y0": 474.0,
+   "size": 198,
+   "w": 676,
+   "h": 802,
    "ink": [
     247,
     242,
@@ -330,8 +348,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 26.1,
-    "luminance_p25": 14.8,
+    "luminance_sous_glyphes": 86.6,
+    "luminance_p25": 59.6,
     "encre": [
      247,
      242,
@@ -343,24 +361,26 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 9.24
+    "contraste_glyphes_fond_p25": 3.52
    },
-   "scene": "scene-03.png"
+   "scene": "scene-15.jpg"
   },
   {
    "i": 9,
-   "texte": "Que tes projets prennent enfin vie",
+   "texte": "Relève la tête. Le ciel est vaste.",
    "window": [
-    56.18418079096045,
-    62.11412429378531
+    64.11874105865523,
+    71.6266094420601
    ],
-   "x0": 319.5,
-   "y0": 1063.0,
-   "size": 66,
+   "x0": 208.0,
+   "y0": 464.5,
+   "size": 198,
+   "w": 664,
+   "h": 821,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -368,33 +388,35 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 25.7,
-    "luminance_p25": 15.0,
+    "luminance_sous_glyphes": 97.0,
+    "luminance_p25": 68.5,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 9.19
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 2.21
    },
-   "scene": "scene-03.png"
+   "scene": "scene-15.jpg"
   },
   {
    "i": 10,
-   "texte": "Ce que tu as semé cette année va pousser",
+   "texte": "LE MEILLEUR ARRIVE.",
    "window": [
-    62.11412429378531,
-    68.6
+    71.6266094420601,
+    77.37482117310445
    ],
-   "x0": 271.0,
-   "y0": 1066.5,
-   "size": 66,
+   "x0": 195.0,
+   "y0": 640.5,
+   "size": 150,
+   "w": 690,
+   "h": 469,
    "ink": [
     247,
     242,
@@ -406,8 +428,8 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 28.0,
-    "luminance_p25": 16.2,
+    "luminance_sous_glyphes": 91.3,
+    "luminance_p25": 65.3,
     "encre": [
      247,
      242,
@@ -419,24 +441,26 @@
      6
     ],
     "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 8.81
+    "contraste_glyphes_fond_p25": 3.27
    },
-   "scene": "scene-03.png"
+   "scene": "scene-16.jpg"
   },
   {
    "i": 11,
-   "texte": "Lève la tête : la meilleure partie arrive",
+   "texte": "Bonne année à qui refuse de lâcher.",
    "window": [
-    68.6,
-    75.17853107344632
+    77.37482117310445,
+    85.00000000000001
    ],
-   "x0": 277.5,
-   "y0": 1063.5,
-   "size": 66,
+   "x0": 196.5,
+   "y0": 380.0,
+   "size": 198,
+   "w": 687,
+   "h": 990,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -444,99 +468,23 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 8.9,
-    "luminance_p25": 7.1,
+    "luminance_sous_glyphes": 102.7,
+    "luminance_p25": 70.6,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 12.86
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 2.15
    },
-   "scene": "scene-04.png"
-  },
-  {
-   "i": 12,
-   "texte": "Bonne et heureuse année 2027",
-   "window": [
-    75.17853107344632,
-    80.55254237288135
-   ],
-   "x0": 318.5,
-   "y0": 1070.0,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 8.3,
-    "luminance_p25": 6.7,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 13.09
-   },
-   "scene": "scene-04.png"
-  },
-  {
-   "i": 13,
-   "texte": "On avance ensemble",
-   "window": [
-    80.55254237288135,
-    84.99999999999999
-   ],
-   "x0": 409.0,
-   "y0": 1072.0,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 8.5,
-    "luminance_p25": 6.9,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 12.95
-   },
-   "scene": "scene-04.png"
+   "scene": "scene-16.jpg"
   }
  ],
- "max_width": 555
+ "max_width": 690
 }

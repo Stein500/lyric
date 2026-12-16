@@ -55,3 +55,45 @@ liens figés sur le SHA.
 48 kHz · stéréo · CBR 320 · tags : **TIT2 « Fêtes 2027 », TPE1 « DSKY »,
 TALB « Fêtes 2027 », APIC cover carrée — rien d'autre** (pas de TSSE, TCOM, COMM).
 Réencodage déclaré comme traitement (aucune retouche musicale).
+
+---
+
+# SALVE C — Citations motivantes · écrits ×3 · 10 nouvelles scènes
+
+Demande : « change les mots et message… pas seulement pour souhaiter bonne chance,
+mais accompagné de citations vraiment d'anim… génère 10 autres images…
+tu fais unique 3 clips » + « que les écrits soient 3 fois plus gros ».
+
+## Textes (textes/verses.json)
+35 CITATIONS MOTIVANTES courtes (12 + 12 + 11), originales + proverbes du domaine
+public, aucune attribution à un tiers. 4 lignes en capitales (énergie ×1,8) :
+« LE MEILLEUR ARRIVE. » (V1·10), « TU VAS Y ARRIVER » (V2·02 et V2·11),
+« LA GRÂCE SUFFIT. » (V3·09). Mots ≤ 8 caractères de préférence (fit typo).
+
+## Écrits ×3 (moteur.py)
+- SIZE_GAIN = 3.0 : taille cible = taille historique (2 lignes max, 66→46 px) × 3.
+- wrap_vers : coupure greedy avec limite dynamique
+  `lim = (720 - 28·size/66) / 1.06` — borne vérifiée sur rendus :
+  largeur_sprite ≈ 1,06 × largeur_ligne + 28 × (size/66) (rotation + jitter +
+  halo compris) ; sprite final ≤ 720 px (limite v7.7 : 740 ; x2 ≤ 904,5 < 910).
+- 6 lignes max ; hauteur de bloc ≤ BOX_BOT − BOX_TOP = 1090 px (330→1420,
+  sous le badge y≤292, au-dessus du sticker/vague/filet).
+- jitter/stroke/halo_blur proportionnels (k = size/66) : même graphisme chaotique.
+- Résultat : 30/35 citations à ×3,00 exact (198 px) ; 5 plafonnées ×2,27–2,91
+  (lignes en capitales ou mots longs) ; min ×2,27.
+- Cartes intro/fin : mêmes cibles ×3 (titre 354, MERCI · WTBW 384, D S K Y 156)
+  avec fit_block auto-réduit aux zones sûres (≈ ×2 réel sur « Tu vas y arriver »
+  et « MERCI · WTBW » — impossibilité géométrique du ×3 plein sur ces chaînes).
+
+## Scènes (clé « scenes » de verses.json, lues par load_scenes)
+10 images IA 4:5 (1122×1402) q95, sans texte ni filigrane :
+- V1 : ancre-13 (salon de Noël), scene-14 (boules dorées), scene-15 (feux d'artifice),
+  scene-16 (toast) — 4 scènes, crossfade 15 frames.
+- V2 : ancre-17 (randonneur à l'aube), scene-18 (route), scene-19 (ciel de ville).
+- V3 : ancre-20 (cierges), scene-21 (vitrail), scene-22 (mains en prière).
+
+## Rendu — 3 clips uniquement
+`VIDEOS=v1,v2,v3 CLIPS_ONLY=1 python3 scripts/build_clips.py`
+(statuts/teaser ignorés ; MP3, covers et anciens statuts/teaser de la salve B
+inchangés). Contrôles : `python3 scripts/controles.py` (largeur max 740),
+`python3 scripts/scan_interdits.py` puis `--controle DSKY`.

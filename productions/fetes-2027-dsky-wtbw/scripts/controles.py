@@ -23,9 +23,9 @@ TEXTES = os.path.join(ROOT, "textes", "verses.json")
 import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 
-BAND_TOP, BAND_BOT = 940, 1340
+BAND_TOP, BAND_BOT = 330, 1420   # zone des blocs ×3 (salve C)
 SAFE_TOP, SAFE_BOT = 144, 1574
-TEXT_MAX_W = 720
+TEXT_MAX_W = 740   # limite v7.7 stricte (cible moteur 720)
 
 
 def run(args):
@@ -105,14 +105,14 @@ def planche(vid, clip, verses, dst):
         tmp = os.path.join(RAPPORTS, f"_p_{vid}_{d['i']}.png")
         extraire_frame(clip, t, tmp)
         im = Image.open(tmp).convert("RGB")
-        crop = im.crop((0, 880, 1080, 1420)).resize((540, 270), Image.LANCZOS)
+        crop = im.crop((0, 300, 1080, 1440)).resize((486, 513), Image.LANCZOS)
         thumbs.append(crop)
         os.remove(tmp)
     cols = 3
     rows = (len(thumbs) + cols - 1) // cols
-    grid = Image.new("RGB", (cols * 540, rows * 270), (10, 8, 6))
+    grid = Image.new("RGB", (cols * 486, rows * 513), (10, 8, 6))
     for k, th in enumerate(thumbs):
-        grid.paste(th, ((k % cols) * 540, (k // cols) * 270))
+        grid.paste(th, ((k % cols) * 486, (k // cols) * 513))
     grid.save(dst, quality=88)
     return dst
 
@@ -130,8 +130,10 @@ def souffle(vid, clip, verses):
         extraire_frame(clip, fin + 0.35, f_disp)
         extraire_frame(clip, mid, f_tem)
         comptages = {}
+        top = max(150, int(d["y0"]) - 260)
+        bot = max(top + 40, int(d["y0"]) - 20)
         for tag, p in (("dispersal", f_disp), ("temoin", f_tem)):
-            a = np.asarray(Image.open(p).convert("RGB"))[400:880, :, :]
+            a = np.asarray(Image.open(p).convert("RGB"))[top:bot, :, :]
             gold = ((a[:, :, 0] > 190) & (a[:, :, 1] > 150) & (a[:, :, 2] < 160)
                     & ((a[:, :, 0].astype(int) - a[:, :, 2]) > 60))
             comptages[tag] = int(gold.sum())
@@ -200,16 +202,16 @@ def main():
             meme = d["texte"] == orig[d["i"]]
             rap["orthographe"].append({"video": vid, "i": d["i"],
                                        "texte": d["texte"], "identique_source": meme})
-            # dérivés exacts du rendu : x0 = (1080-w)/2 ; y0 = 1140 - h/2
-            w = 1080 - 2 * d["x0"]
-            h = 2 * (1140 - d["y0"])
+            # dérivés exacts du rendu : x0 = (1080-w)/2 ; y0 = 875 - h/2
+            # (w/h stockés dans le dump depuis la salve C)
+            w = d.get("w") or (1080 - 2 * d["x0"])
+            h = d.get("h") or 2 * (875 - d["y0"])
             x1 = d["x0"] + w
             y1 = d["y0"] + h
             z = {"video": vid, "i": d["i"], "w": w, "h": h,
                  "x": [d["x0"], x1], "y": [d["y0"], y1],
                  "largeur_ok": w <= TEXT_MAX_W,
-                 "zone_ok": (y1 <= SAFE_BOT - 190 and d["y0"] >= SAFE_TOP + 600
-                             and x1 <= 910)}
+                 "zone_ok": (y1 <= 1426 and d["y0"] >= 324 and x1 <= 910)}
             rap["zones"].append(z)
         # planche orthographique
         clip = os.path.join(LIVRABLES,
@@ -230,8 +232,9 @@ def main():
     bad = [z for z in rap["zones"] if not (z["largeur_ok"] and z["zone_ok"])]
     md.append(f"- {len(rap['zones'])} vers : "
               f"**{'conforme' if not bad else 'défaut'}** "
-              f"(largeur max {max((z['w'] for z in rap['zones']), default=0)} px / 720 ; "
-              f"bande y {BAND_TOP}→{BAND_BOT} descendue §6 « visage dégagé »)")
+              f"(largeur max {max((z['w'] for z in rap['zones']), default=0)} px / 740 ; "
+              f"bloc y {BAND_TOP}→{BAND_BOT} (salve C « écrits ×3 » ; badge et "
+              f"filet dégagés)")
     md.append("\n## Souffle lumineux (innovation)\n")
     for s in rap["souffle"]:
         md.append(f"- {s['video'] if 'video' in s else ''} vers {s['vers']} « {s['texte']} » : "

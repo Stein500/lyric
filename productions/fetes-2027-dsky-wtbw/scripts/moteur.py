@@ -29,10 +29,13 @@ RAPPORTS = os.path.join(ROOT, "rapports")
 
 W, H = 1080, 1920
 FPS = 30
-# bande des paroles — DESCENDUE de 620 à 940 (§6 : priorité « visage dégagé »
-# sur sources 4:5 recadrées ; écart consigné dans FICHE-PRODUCTION.md).
-BAND_TOP, BAND_BOT = 940, 1340
-TEXT_MAX_W = 720                        # stricte (< 740 §6, évite x≥910)
+# Zone des blocs de vers — salve C : « les écrits 3 fois plus gros ». Sous le
+# badge (y≤292) et au-dessus du sticker/vague/filet (≥1432). BAND_* = alias
+# historique (ancienne bande 940→1340 « visage dégagé » des salves A–B).
+BOX_TOP, BOX_BOT = 330, 1420
+BAND_TOP, BAND_BOT = BOX_TOP, BOX_BOT
+TEXT_MAX_W = 720                        # inchangé (< 740 §6, évite x≥910)
+SIZE_GAIN = 3.0                         # « que les écrits soient 3 fois plus gros »
 SAFE_TOP, SAFE_BOT = 144, 1574
 
 CREAM = (247, 242, 231)
@@ -108,8 +111,8 @@ def glyph_sprite(ch, size, ink, halo, rot, scale, stroke, halo_blur):
 
 # ------------------------------------------------------- mise en page des vers
 
-def wrap_vers(text, max_w=TEXT_MAX_W):
-    """2 lignes max, auto-ajustement 66 → 46 px si nécessaire (§7.1)."""
+def _taille_historique(text, max_w=TEXT_MAX_W):
+    """Taille de référence (salves A–B) : 2 lignes max, 66 → 46 px."""
     words = text.split()
     for size in (66, 62, 58, 54, 50, 46):
         fnt = font(CAVEAT_700, size)
@@ -125,8 +128,39 @@ def wrap_vers(text, max_w=TEXT_MAX_W):
                     best = (w, [l1, l2])
             lines = best[1]
         if max(fnt.getlength(l) for l in lines) <= max_w * 0.94:
+            return size
+    return 46
+
+
+def wrap_vers(text, max_w=TEXT_MAX_W):
+    """« Écrits 3 fois plus gros » (salve C) : taille historique × SIZE_GAIN,
+    coupure greedy dans max_w, décroissance tant que le bloc dépasse la zone
+    verticale BOX_TOP→BOX_BOT (5 lignes max)."""
+    target = int(round(_taille_historique(text, max_w) * SIZE_GAIN))
+    words = text.split()
+    lines, size = [text], target
+    for size in range(target, 83, -3):
+        fnt = font(CAVEAT_700, size)
+        # largeur de ligne garantissant sprite (rotation/jitter/halo compris)
+        # ≤ max_w — borne vérifiée sur rendus : sprite ≈ 1,06·ligne + 28·(s/66)
+        lim = (max_w - 28 * size / 66.0) / 1.06
+        lines, cur = [], ""
+        for w in words:
+            cand = w if not cur else cur + " " + w
+            if not cur or fnt.getlength(cand) <= lim:
+                cur = cand
+            else:
+                lines.append(cur)
+                cur = w
+        if cur:
+            lines.append(cur)
+        if any(fnt.getlength(l) > lim + 1 for l in lines):
+            continue                      # mot isolé plus large que la ligne
+        if len(lines) > 6:
+            continue
+        if (len(lines) - 1) * size * 0.98 + size * 1.45 <= BOX_BOT - BOX_TOP:
             return lines, size
-    return lines, 46
+    return lines, 84
 
 
 def render_verse(text, seed, energy=0, ink=CREAM, halo=HALO_DARK):
@@ -139,8 +173,9 @@ def render_verse(text, seed, energy=0, ink=CREAM, halo=HALO_DARK):
     lines, size = wrap_vers(text)
     rng = random.Random(seed)
     amp = 1.0 + 0.8 * energy
-    stroke = 6 if size >= 56 else 5
-    halo_blur = 3.0
+    k = size / 66.0                      # proportions d'origine conservées (×3)
+    stroke = max(5, round(6 * k))
+    halo_blur = 3.0 * k
     line_gap = int(size * 0.98)
     fnt = font(CAVEAT_700, size)
 
@@ -156,8 +191,8 @@ def render_verse(text, seed, energy=0, ink=CREAM, halo=HALO_DARK):
             # majuscules : rotation atténuée (« T » ne doit pas se lire « 7 »)
             rot = rng.uniform(-6, 6) * amp * (0.45 if ch.isupper() else 1.0)
             sc = rng.uniform(0.94, 1.06)
-            dx = rng.uniform(-2.5, 2.5) * amp
-            dy = rng.uniform(-3.5, 3.5) * amp
+            dx = rng.uniform(-2.5, 2.5) * amp * k
+            dy = rng.uniform(-3.5, 3.5) * amp * k
             placed.append((ch, x, y, rot, sc, dx, dy, adv))
             x += adv
         y += line_gap
@@ -274,13 +309,18 @@ class SceneMotion:
         return arr[y0:y0 + H, x0:x0 + W]
 
 
-def load_scenes(video_id):
-    """Associe les scènes d'une vidéo (ancres incluses) dans l'ordre."""
-    names = {
-        "v1": ["ancre-01", "scene-02", "scene-03", "scene-04"],
-        "v2": ["ancre-05", "scene-06", "scene-07", "scene-08"],
-        "v3": ["ancre-09", "scene-10", "scene-11", "scene-12"],
-    }[video_id]
+def load_scenes(video_id, video=None):
+    """Associe les scènes d'une vidéo (ancres incluses) dans l'ordre.
+    Salve C : la liste vient de verses.json (clé « scenes ») ; repli sur le
+    jeu historique si la clé est absente."""
+    if video and video.get("scenes"):
+        names = list(video["scenes"])
+    else:
+        names = {
+            "v1": ["ancre-01", "scene-02", "scene-03", "scene-04"],
+            "v2": ["ancre-05", "scene-06", "scene-07", "scene-08"],
+            "v3": ["ancre-09", "scene-10", "scene-11", "scene-12"],
+        }[video_id]
     paths = []
     for n in names:
         cands = glob.glob(os.path.join(SCENES, n + ".*"))
@@ -493,8 +533,57 @@ def draw_vague(img, t, y_line):
 
 # --------------------------------------------------------------- cartes
 
+def wrap_greedy(fnt, text, max_w):
+    """Coupure greedy des cartes (intro/fin) en lignes ≤ max_w."""
+    lines, cur = [], ""
+    for w in text.split():
+        cand = w if not cur else cur + " " + w
+        if not cur or fnt.getlength(cand) <= max_w:
+            cur = cand
+        else:
+            lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def fit_block(items, max_w=TEXT_MAX_W, max_h=None):
+    """Cartes ×3 (salve C) : items [(texte, taille_cible, police)] → bloc
+    empilé, réduit proportionnellement s'il dépasse la zone sûre."""
+    if max_h is None:
+        max_h = BOX_BOT - BOX_TOP
+    scale = 1.0
+    while True:
+        blocks, total = [], 0.0
+        for text, size0, fp in items:
+            size = max(24, int(round(size0 * scale)))
+            fnt = font(fp, size)
+            lines = wrap_greedy(fnt, text, max_w)
+            h = len(lines) * size * 1.16
+            blocks.append((lines, size, fp))
+            total += h
+        total += 0.10 * sum(b[1] for b in blocks)
+        if total <= max_h or scale <= 0.34:
+            return blocks, total
+        scale *= 0.92
+
+
+def draw_block(d, blocks, total, y_center, fills):
+    """Dessine le bloc centré (W/2, y_center). fills aligné sur blocks."""
+    y = y_center - total / 2
+    for (lines, size, fp), fill in zip(blocks, fills):
+        fnt = font(fp, size)
+        lh = size * 1.16
+        for li, line in enumerate(lines):
+            d.text((W / 2, y + lh * (li + 0.5)), line, font=fnt,
+                   anchor="mm", fill=fill)
+        y += len(lines) * lh + 0.10 * size
+
+
 def draw_intro(img, p, titre):
-    """Intro : titre exact + DSKY, entre 0 et le premier message (§9)."""
+    """Intro : titre exact + DSKY, entre 0 et le premier message (§9).
+    Salve C : écrits ×3 (bloc ajusté aux zones sûres)."""
     a = 1.0
     if p < 0.18:
         a = p / 0.18
@@ -502,14 +591,15 @@ def draw_intro(img, p, titre):
         a = (1.0 - p) / 0.18
     a = max(0.0, min(1.0, a))
     d = ImageDraw.Draw(img, "RGBA")
-    f1 = font(CAVEAT_700, 118)
-    f2 = font(MONTSERRAT, 52)
-    d.text((W / 2, 900), titre, font=f1, anchor="mm", fill=GOLD_HI + (int(255 * a),))
-    d.text((W / 2, 1040), "D S K Y", font=f2, anchor="mm", fill=CREAM + (int(230 * a),))
+    blocks, total = fit_block([(titre, 354, CAVEAT_700),
+                               ("D S K Y", 156, MONTSERRAT)])
+    draw_block(d, blocks, total, 875,
+               [GOLD_HI + (int(255 * a),), CREAM + (int(230 * a),)])
 
 
 def draw_endcard(img, p, titre):
-    """Carte finale 5,00 s : MERCI · WTBW + titre exact + DSKY. Rien d'autre."""
+    """Carte finale 5,00 s : MERCI · WTBW + titre exact + DSKY. Rien d'autre.
+    Salve C : écrits ×3 (bloc ajusté aux zones sûres)."""
     a = 1.0
     if p < 0.12:
         a = p / 0.12
@@ -517,12 +607,12 @@ def draw_endcard(img, p, titre):
         a = (1.0 - p) / 0.12
     a = max(0.0, min(1.0, a))
     d = ImageDraw.Draw(img, "RGBA")
-    f1 = font(CAVEAT_700, 128)
-    f2 = font(CAVEAT_600, 62)
-    f3 = font(MONTSERRAT, 52)
-    d.text((W / 2, 840), "MERCI · WTBW", font=f1, anchor="mm", fill=GOLD_HI + (int(255 * a),))
-    d.text((W / 2, 1000), titre, font=f2, anchor="mm", fill=CREAM + (int(235 * a),))
-    d.text((W / 2, 1130), "D S K Y", font=f3, anchor="mm", fill=GOLD + (int(225 * a),))
+    blocks, total = fit_block([("MERCI · WTBW", 384, CAVEAT_700),
+                               (titre, 186, CAVEAT_600),
+                               ("D S K Y", 156, MONTSERRAT)])
+    draw_block(d, blocks, total, 875,
+               [GOLD_HI + (int(255 * a),), CREAM + (int(235 * a),),
+                GOLD + (int(225 * a),)])
 
 
 # --------------------------------------------------------------- rendu clip
@@ -569,7 +659,7 @@ def render_clip(video, slice_start, out_path, audio_src, duration=90.0,
         f0 = int(round(t0 * FPS))
         duration = t1 - t0
 
-    scenes = load_scenes(vid)
+    scenes = load_scenes(vid, video)
     motions = [SceneMotion(p, i % 4) for i, p in enumerate(scenes)]
     n_sc = len(scenes)
     scene_dur = duree_clip / n_sc       # répartition sur le clip complet, jamais
@@ -587,13 +677,14 @@ def render_clip(video, slice_start, out_path, audio_src, duration=90.0,
         si = min(n_sc - 1, int(tm / scene_dur))
         p_scene = (tm - si * scene_dur) / scene_dur
         bg = motions[si].crop(p_scene, n_sc)
-        # position verticale nominale du sprite (bande 620→1340)
-        y0 = (BAND_TOP + BAND_BOT) / 2 - spr.height / 2
+        # position verticale nominale du sprite (zone des blocs ×3)
+        y0 = (BOX_TOP + BOX_BOT) / 2 - spr.height / 2
         x0 = (W - spr.width) / 2
         if spr.width > TEXT_MAX_W:
             progress_fn(f"ATTENTION largeur {spr.width} > {TEXT_MAX_W} pour : {txt}")
-        if y0 < BAND_TOP - 40 or y0 + spr.height > BAND_BOT + 40:
-            y0 = max(BAND_TOP, min(y0, BAND_BOT - spr.height))
+        if spr.height > BOX_BOT - BOX_TOP:
+            progress_fn(f"ATTENTION hauteur {spr.height} > zone pour : {txt}")
+        y0 = max(BOX_TOP, min(y0, BOX_BOT - spr.height))
         # onde comprise dans la mesure : décalage vertical à t_mid
         wave_mid = 6 * math.sin(2 * math.pi * tm / 4.2)
         ink, halo, metrics = choisir_encre(Image.fromarray(bg), spr, x0, y0 + wave_mid)
@@ -603,6 +694,7 @@ def render_clip(video, slice_start, out_path, audio_src, duration=90.0,
         verse_data.append({
             "i": i, "texte": txt, "window": (da, db), "sprite": spr,
             "anchors": anchors, "x0": x0, "y0": y0, "size": size,
+            "w": spr.width, "h": spr.height,
             "ink": ink, "halo": halo, "metrics": metrics, "energy": energy,
             "seed": f"{vid}:{i}",
         })
@@ -652,7 +744,7 @@ def render_clip(video, slice_start, out_path, audio_src, duration=90.0,
 
         frame = frame.convert("RGBA")
         # --- vague de lumière (sous les mots, jamais dessus)
-        draw_vague(frame, t_abs, BAND_BOT + 45)
+        draw_vague(frame, t_abs, 1490)
         # --- étincelles + souffle
         sparks.draw(frame, t_abs)
         # --- vers actif

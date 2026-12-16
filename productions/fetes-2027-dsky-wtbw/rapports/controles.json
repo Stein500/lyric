@@ -54,7 +54,19 @@
     "black_0.98": [
      [
       "0",
-      "89.966667"
+      "65.333333"
+     ],
+     [
+      "65.433333",
+      "71.8"
+     ],
+     [
+      "71.933333",
+      "79.233333"
+     ],
+     [
+      "79.366667",
+      "84.966667"
      ]
     ],
     "freeze_defaut": [],
@@ -87,6 +99,14 @@
     "black_0.98": [
      [
       "0",
+      "30"
+     ],
+     [
+      "49.933333",
+      "55.1"
+     ],
+     [
+      "59.533333",
       "89.966667"
      ]
     ],
@@ -188,253 +208,211 @@
   {
    "video": "v1",
    "i": 0,
-   "texte": "Cette année, tu as tenu bon",
+   "texte": "2026 ne t'a pas vaincu.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 1,
-   "texte": "Même quand c'était dur, tu es resté debout",
+   "texte": "Tu es debout. Tu as tenu.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 2,
-   "texte": "Joyeux Noël à toi et à ceux que tu aimes",
+   "texte": "Joyeux Noël à toi qui tiens bon.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 3,
-   "texte": "Que cette fête te réchauffe le cœur",
+   "texte": "Après la pluie, le beau temps.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 4,
-   "texte": "Peu importe où tu es ce soir…",
+   "texte": "Tes larmes ont arrosé ta force.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 5,
-   "texte": "…tu n'es pas seul",
+   "texte": "2027 n'attend pas le parfait.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 6,
-   "texte": "Merci d'avoir marché avec nous en 2026",
+   "texte": "Il t'attend, toi.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 7,
-   "texte": "En 2027, que la santé soit ton premier cadeau",
+   "texte": "Le meilleur n'est pas encore écrit.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 8,
-   "texte": "Que l'amour remplisse ta maison",
+   "texte": "Ose enfin. L'année est à toi.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 9,
-   "texte": "Que tes projets prennent enfin vie",
+   "texte": "Relève la tête. Le ciel est vaste.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 10,
-   "texte": "Ce que tu as semé cette année va pousser",
+   "texte": "LE MEILLEUR ARRIVE.",
    "identique_source": true
   },
   {
    "video": "v1",
    "i": 11,
-   "texte": "Lève la tête : la meilleure partie arrive",
-   "identique_source": true
-  },
-  {
-   "video": "v1",
-   "i": 12,
-   "texte": "Bonne et heureuse année 2027",
-   "identique_source": true
-  },
-  {
-   "video": "v1",
-   "i": 13,
-   "texte": "On avance ensemble",
+   "texte": "Bonne année à qui refuse de lâcher.",
    "identique_source": true
   },
   {
    "video": "v2",
    "i": 0,
-   "texte": "Je sais que ça ne va pas en ce moment",
+   "texte": "Tu doutes. C'est normal.",
    "identique_source": true
   },
   {
    "video": "v2",
    "i": 1,
-   "texte": "Tu doutes de toi. C'est normal.",
+   "texte": "Continue quand même.",
    "identique_source": true
   },
   {
    "video": "v2",
    "i": 2,
-   "texte": "Mais regarde d'où tu viens",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 3,
-   "texte": "Tu as survécu à tous tes pires jours",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 4,
-   "texte": "À 100 %.",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 5,
-   "texte": "Ce que tu vis n'est pas la fin de l'histoire",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 6,
-   "texte": "C'est une étape, pas une destination",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 7,
    "texte": "TU VAS Y ARRIVER",
    "identique_source": true
   },
   {
    "video": "v2",
+   "i": 3,
+   "texte": "Rien de grand ne naît dans le confort.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 4,
+   "texte": "Une porte fermée n'est pas un mur.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 5,
+   "texte": "Ton tour arrive.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 6,
+   "texte": "La sueur du jour fait ta fierté.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
+   "i": 7,
+   "texte": "Ne compare pas ton début.",
+   "identique_source": true
+  },
+  {
+   "video": "v2",
    "i": 8,
-   "texte": "Continue. Même doucement.",
+   "texte": "Chacun avance à son rythme.",
    "identique_source": true
   },
   {
    "video": "v2",
    "i": 9,
-   "texte": "Un pas après l'autre, ça suffit",
+   "texte": "Même à genoux, avance.",
    "identique_source": true
   },
   {
    "video": "v2",
    "i": 10,
-   "texte": "Ton tour arrive",
+   "texte": "Le doute tue plus que l'échec.",
    "identique_source": true
   },
   {
    "video": "v2",
    "i": 11,
-   "texte": "Ce rêve qui t'empêche de dormir…",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 12,
-   "texte": "…il est en train de se construire",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 13,
-   "texte": "N'abandonne pas maintenant",
-   "identique_source": true
-  },
-  {
-   "video": "v2",
-   "i": 14,
    "texte": "TU VAS Y ARRIVER",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 0,
-   "texte": "Seigneur,",
+   "texte": "Mon Dieu, donne la force.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 1,
-   "texte": "Tu connais nos combats silencieux",
+   "texte": "Dépose ton fardeau.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 2,
-   "texte": "Fortifie celui qui est fatigué",
+   "texte": "Après la nuit, le jour se lève.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 3,
-   "texte": "Relève celui qui est à terre",
+   "texte": "Une prière sincère ouvre des portes.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 4,
-   "texte": "Pour ceux qui pleurent en secret",
+   "texte": "Relève celui qui est à terre.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 5,
-   "texte": "Pour ceux qui n'ont plus la force d'espérer",
+   "texte": "Qui sème en pleurs récolte en joie.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 6,
-   "texte": "Ouvre-leur une porte",
+   "texte": "Que ta paix garde nos foyers.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 7,
-   "texte": "Rends-leur l'espérance",
+   "texte": "La foi déplace les montagnes.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 8,
-   "texte": "Que ta paix garde nos foyers",
+   "texte": "Tu n'es pas seul dans la course.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 9,
-   "texte": "Que ta lumière guide nos pas en 2027",
+   "texte": "LA GRÂCE SUFFIT.",
    "identique_source": true
   },
   {
    "video": "v3",
    "i": 10,
-   "texte": "Bénis nos familles, bénis nos travaux",
-   "identique_source": true
-  },
-  {
-   "video": "v3",
-   "i": 11,
-   "texte": "En cette fin d'année, couvre-nous de ta grâce",
-   "identique_source": true
-  },
-  {
-   "video": "v3",
-   "i": 12,
-   "texte": "Amen",
+   "texte": "Amen. Ton plus beau jour vient.",
    "identique_source": true
   }
  ],
@@ -442,15 +420,15 @@
   {
    "video": "v1",
    "i": 0,
-   "w": 351.0,
-   "h": 134.0,
+   "w": 644,
+   "h": 579,
    "x": [
-    364.5,
-    715.5
+    218.0,
+    862.0
    ],
    "y": [
-    1073.0,
-    1207.0
+    585.5,
+    1164.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -458,15 +436,15 @@
   {
    "video": "v1",
    "i": 1,
-   "w": 536.0,
-   "h": 145.0,
+   "w": 553,
+   "h": 787,
    "x": [
-    272.0,
-    808.0
+    263.5,
+    816.5
    ],
    "y": [
-    1067.5,
-    1212.5
+    481.5,
+    1268.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -474,15 +452,15 @@
   {
    "video": "v1",
    "i": 2,
-   "w": 466.0,
-   "h": 153.0,
+   "w": 544,
+   "h": 993,
    "x": [
-    307.0,
-    773.0
+    268.0,
+    812.0
    ],
    "y": [
-    1063.5,
-    1216.5
+    378.5,
+    1371.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -490,15 +468,15 @@
   {
    "video": "v1",
    "i": 3,
-   "w": 417.0,
-   "h": 144.0,
+   "w": 660,
+   "h": 839,
    "x": [
-    331.5,
-    748.5
+    210.0,
+    870.0
    ],
    "y": [
-    1068.0,
-    1212.0
+    455.5,
+    1294.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -506,15 +484,15 @@
   {
    "video": "v1",
    "i": 4,
-   "w": 355.0,
-   "h": 132.0,
+   "w": 645,
+   "h": 1018,
    "x": [
-    362.5,
-    717.5
+    217.5,
+    862.5
    ],
    "y": [
-    1074.0,
-    1206.0
+    366.0,
+    1384.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -522,15 +500,15 @@
   {
    "video": "v1",
    "i": 5,
-   "w": 220.0,
-   "h": 152.0,
+   "w": 676,
+   "h": 823,
    "x": [
-    430.0,
-    650.0
+    202.0,
+    878.0
    ],
    "y": [
-    1064.0,
-    1216.0
+    463.5,
+    1286.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -538,15 +516,15 @@
   {
    "video": "v1",
    "i": 6,
-   "w": 512.0,
-   "h": 144.0,
+   "w": 654,
+   "h": 607,
    "x": [
-    284.0,
-    796.0
+    213.0,
+    867.0
    ],
    "y": [
-    1068.0,
-    1212.0
+    571.5,
+    1178.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -554,15 +532,15 @@
   {
    "video": "v1",
    "i": 7,
-   "w": 555.0,
-   "h": 148.0,
+   "w": 674,
+   "h": 1011,
    "x": [
-    262.5,
-    817.5
+    203.0,
+    877.0
    ],
    "y": [
-    1066.0,
-    1214.0
+    369.5,
+    1380.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -570,15 +548,15 @@
   {
    "video": "v1",
    "i": 8,
-   "w": 470.0,
-   "h": 149.0,
+   "w": 676,
+   "h": 802,
    "x": [
-    305.0,
-    775.0
+    202.0,
+    878.0
    ],
    "y": [
-    1065.5,
-    1214.5
+    474.0,
+    1276.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -586,15 +564,15 @@
   {
    "video": "v1",
    "i": 9,
-   "w": 441.0,
-   "h": 154.0,
+   "w": 664,
+   "h": 821,
    "x": [
-    319.5,
-    760.5
+    208.0,
+    872.0
    ],
    "y": [
-    1063.0,
-    1217.0
+    464.5,
+    1285.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -602,15 +580,15 @@
   {
    "video": "v1",
    "i": 10,
-   "w": 538.0,
-   "h": 147.0,
+   "w": 690,
+   "h": 469,
    "x": [
-    271.0,
-    809.0
+    195.0,
+    885.0
    ],
    "y": [
-    1066.5,
-    1213.5
+    640.5,
+    1109.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -618,47 +596,15 @@
   {
    "video": "v1",
    "i": 11,
-   "w": 525.0,
-   "h": 153.0,
+   "w": 687,
+   "h": 990,
    "x": [
-    277.5,
-    802.5
+    196.5,
+    883.5
    ],
    "y": [
-    1063.5,
-    1216.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v1",
-   "i": 12,
-   "w": 443.0,
-   "h": 140.0,
-   "x": [
-    318.5,
-    761.5
-   ],
-   "y": [
-    1070.0,
-    1210.0
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v1",
-   "i": 13,
-   "w": 262.0,
-   "h": 136.0,
-   "x": [
-    409.0,
-    671.0
-   ],
-   "y": [
-    1072.0,
-    1208.0
+    380.0,
+    1370.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -666,15 +612,15 @@
   {
    "video": "v2",
    "i": 0,
-   "w": 479.0,
-   "h": 151.0,
+   "w": 586,
+   "h": 811,
    "x": [
-    300.5,
-    779.5
+    247.0,
+    833.0
    ],
    "y": [
-    1064.5,
-    1215.5
+    469.5,
+    1280.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -682,15 +628,15 @@
   {
    "video": "v2",
    "i": 1,
-   "w": 384.0,
-   "h": 139.0,
+   "w": 675,
+   "h": 617,
    "x": [
-    348.0,
-    732.0
+    202.5,
+    877.5
    ],
    "y": [
-    1070.5,
-    1209.5
+    566.5,
+    1183.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -698,15 +644,15 @@
   {
    "video": "v2",
    "i": 2,
-   "w": 329.0,
-   "h": 140.0,
+   "w": 677,
+   "h": 401,
    "x": [
-    375.5,
-    704.5
+    201.5,
+    878.5
    ],
    "y": [
-    1070.0,
-    1210.0
+    674.5,
+    1075.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -714,15 +660,15 @@
   {
    "video": "v2",
    "i": 3,
-   "w": 454.0,
-   "h": 143.0,
+   "w": 613,
+   "h": 1008,
    "x": [
-    313.0,
-    767.0
+    233.5,
+    846.5
    ],
    "y": [
-    1068.5,
-    1211.5
+    371.0,
+    1379.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -730,15 +676,15 @@
   {
    "video": "v2",
    "i": 4,
-   "w": 171.0,
-   "h": 158.0,
+   "w": 699,
+   "h": 998,
    "x": [
-    454.5,
-    625.5
+    190.5,
+    889.5
    ],
    "y": [
-    1061.0,
-    1219.0
+    376.0,
+    1374.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -746,15 +692,15 @@
   {
    "video": "v2",
    "i": 5,
-   "w": 523.0,
-   "h": 146.0,
+   "w": 664,
+   "h": 404,
    "x": [
-    278.5,
-    801.5
+    208.0,
+    872.0
    ],
    "y": [
-    1067.0,
-    1213.0
+    673.0,
+    1077.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -762,15 +708,15 @@
   {
    "video": "v2",
    "i": 6,
-   "w": 469.0,
-   "h": 159.0,
+   "w": 661,
+   "h": 821,
    "x": [
-    305.5,
-    774.5
+    209.5,
+    870.5
    ],
    "y": [
-    1060.5,
-    1219.5
+    464.5,
+    1285.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -778,15 +724,15 @@
   {
    "video": "v2",
    "i": 7,
-   "w": 275.0,
-   "h": 144.0,
+   "w": 649,
+   "h": 817,
    "x": [
-    402.5,
-    677.5
+    215.5,
+    864.5
    ],
    "y": [
-    1068.0,
-    1212.0
+    466.5,
+    1283.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -794,15 +740,15 @@
   {
    "video": "v2",
    "i": 8,
-   "w": 379.0,
-   "h": 141.0,
+   "w": 591,
+   "h": 842,
    "x": [
-    350.5,
-    729.5
+    244.5,
+    835.5
    ],
    "y": [
-    1069.5,
-    1210.5
+    454.0,
+    1296.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -810,127 +756,79 @@
   {
    "video": "v2",
    "i": 9,
-   "w": 387.0,
-   "h": 154.0,
+   "w": 623,
+   "h": 616,
    "x": [
-    346.5,
-    733.5
+    228.5,
+    851.5
    ],
    "y": [
-    1063.0,
-    1217.0
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v2",
-   "i": 10,
-   "w": 225.0,
-   "h": 139.0,
-   "x": [
-    427.5,
-    652.5
-   ],
-   "y": [
-    1070.5,
-    1209.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v2",
-   "i": 11,
-   "w": 499.0,
-   "h": 137.0,
-   "x": [
-    290.5,
-    789.5
-   ],
-   "y": [
-    1071.5,
-    1208.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v2",
-   "i": 12,
-   "w": 386.0,
-   "h": 135.0,
-   "x": [
-    347.0,
-    733.0
-   ],
-   "y": [
-    1072.5,
-    1207.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v2",
-   "i": 13,
-   "w": 383.0,
-   "h": 157.0,
-   "x": [
-    348.5,
-    731.5
-   ],
-   "y": [
-    1061.5,
-    1218.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v2",
-   "i": 14,
-   "w": 266.0,
-   "h": 151.0,
-   "x": [
-    407.0,
-    673.0
-   ],
-   "y": [
-    1064.5,
-    1215.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v3",
-   "i": 0,
-   "w": 223.0,
-   "h": 86.0,
-   "x": [
-    428.5,
-    651.5
-   ],
-   "y": [
-    1097.0,
+    567.0,
     1183.0
    ],
    "largeur_ok": true,
    "zone_ok": true
   },
   {
-   "video": "v3",
-   "i": 1,
-   "w": 439.0,
-   "h": 135.0,
+   "video": "v2",
+   "i": 10,
+   "w": 628,
+   "h": 810,
    "x": [
-    320.5,
-    759.5
+    226.0,
+    854.0
    ],
    "y": [
-    1072.5,
-    1207.5
+    470.0,
+    1280.0
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v2",
+   "i": 11,
+   "w": 729,
+   "h": 407,
+   "x": [
+    175.5,
+    904.5
+   ],
+   "y": [
+    671.5,
+    1078.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 0,
+   "w": 666,
+   "h": 813,
+   "x": [
+    207.0,
+    873.0
+   ],
+   "y": [
+    468.5,
+    1281.5
+   ],
+   "largeur_ok": true,
+   "zone_ok": true
+  },
+  {
+   "video": "v3",
+   "i": 1,
+   "w": 641,
+   "h": 629,
+   "x": [
+    219.5,
+    860.5
+   ],
+   "y": [
+    560.5,
+    1189.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -938,15 +836,15 @@
   {
    "video": "v3",
    "i": 2,
-   "w": 344.0,
-   "h": 158.0,
+   "w": 667,
+   "h": 813,
    "x": [
-    368.0,
-    712.0
+    206.5,
+    873.5
    ],
    "y": [
-    1061.0,
-    1219.0
+    468.5,
+    1281.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -954,15 +852,15 @@
   {
    "video": "v3",
    "i": 3,
-   "w": 349.0,
-   "h": 152.0,
+   "w": 693,
+   "h": 1001,
    "x": [
-    365.5,
-    714.5
+    193.5,
+    886.5
    ],
    "y": [
-    1064.0,
-    1216.0
+    374.5,
+    1375.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -970,15 +868,15 @@
   {
    "video": "v3",
    "i": 4,
-   "w": 434.0,
-   "h": 147.0,
+   "w": 609,
+   "h": 809,
    "x": [
-    323.0,
-    757.0
+    235.5,
+    844.5
    ],
    "y": [
-    1066.5,
-    1213.5
+    470.5,
+    1279.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -986,15 +884,15 @@
   {
    "video": "v3",
    "i": 5,
-   "w": 520.0,
-   "h": 151.0,
+   "w": 688,
+   "h": 847,
    "x": [
-    280.0,
-    800.0
+    196.0,
+    884.0
    ],
    "y": [
-    1064.5,
-    1215.5
+    451.5,
+    1298.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -1002,15 +900,15 @@
   {
    "video": "v3",
    "i": 6,
-   "w": 264.0,
-   "h": 155.0,
+   "w": 528,
+   "h": 1038,
    "x": [
-    408.0,
-    672.0
+    276.0,
+    804.0
    ],
    "y": [
-    1062.5,
-    1217.5
+    356.0,
+    1394.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -1018,15 +916,15 @@
   {
    "video": "v3",
    "i": 7,
-   "w": 272.0,
-   "h": 151.0,
+   "w": 667,
+   "h": 509,
    "x": [
-    404.0,
-    676.0
+    206.5,
+    873.5
    ],
    "y": [
-    1064.5,
-    1215.5
+    620.5,
+    1129.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -1034,15 +932,15 @@
   {
    "video": "v3",
    "i": 8,
-   "w": 402.0,
-   "h": 153.0,
+   "w": 648,
+   "h": 810,
    "x": [
-    339.0,
-    741.0
+    216.0,
+    864.0
    ],
    "y": [
-    1063.5,
-    1216.5
+    470.0,
+    1280.0
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -1050,15 +948,15 @@
   {
    "video": "v3",
    "i": 9,
-   "w": 471.0,
-   "h": 153.0,
+   "w": 654,
+   "h": 651,
    "x": [
-    304.5,
-    775.5
+    213.0,
+    867.0
    ],
    "y": [
-    1063.5,
-    1216.5
+    549.5,
+    1200.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -1066,47 +964,15 @@
   {
    "video": "v3",
    "i": 10,
-   "w": 440.0,
-   "h": 138.0,
+   "w": 676,
+   "h": 1001,
    "x": [
-    320.0,
-    760.0
+    202.0,
+    878.0
    ],
    "y": [
-    1071.0,
-    1209.0
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v3",
-   "i": 11,
-   "w": 561.0,
-   "h": 151.0,
-   "x": [
-    259.5,
-    820.5
-   ],
-   "y": [
-    1064.5,
-    1215.5
-   ],
-   "largeur_ok": true,
-   "zone_ok": true
-  },
-  {
-   "video": "v3",
-   "i": 12,
-   "w": 154.0,
-   "h": 73.0,
-   "x": [
-    463.0,
-    617.0
-   ],
-   "y": [
-    1103.5,
-    1176.5
+    374.5,
+    1375.5
    ],
    "largeur_ok": true,
    "zone_ok": true
@@ -1116,82 +982,82 @@
   {
    "video": "v1",
    "vers": 2,
-   "texte": "Joyeux Noël à toi et à ceux que tu aimes",
+   "texte": "Joyeux Noël à toi qui tiens bon.",
    "pixels_dores_hors_bande": {
-    "dispersal": 768,
-    "temoin": 371
+    "dispersal": 9551,
+    "temoin": 1285
    }
   },
   {
    "video": "v1",
    "vers": 7,
-   "texte": "En 2027, que la santé soit ton premier cadeau",
+   "texte": "Le meilleur n'est pas encore écrit.",
    "pixels_dores_hors_bande": {
-    "dispersal": 15025,
-    "temoin": 14452
+    "dispersal": 7016,
+    "temoin": 7054
    }
   },
   {
    "video": "v1",
    "vers": 10,
-   "texte": "Ce que tu as semé cette année va pousser",
+   "texte": "LE MEILLEUR ARRIVE.",
    "pixels_dores_hors_bande": {
-    "dispersal": 15756,
-    "temoin": 17478
+    "dispersal": 21744,
+    "temoin": 28540
    }
   },
   {
    "video": "v2",
    "vers": 2,
-   "texte": "Mais regarde d'où tu viens",
-   "pixels_dores_hors_bande": {
-    "dispersal": 138858,
-    "temoin": 145481
-   }
-  },
-  {
-   "video": "v2",
-   "vers": 7,
    "texte": "TU VAS Y ARRIVER",
    "pixels_dores_hors_bande": {
-    "dispersal": 38603,
-    "temoin": 37781
+    "dispersal": 116319,
+    "temoin": 146617
+   }
+  },
+  {
+   "video": "v2",
+   "vers": 7,
+   "texte": "Ne compare pas ton début.",
+   "pixels_dores_hors_bande": {
+    "dispersal": 224782,
+    "temoin": 215811
    }
   },
   {
    "video": "v2",
    "vers": 10,
-   "texte": "Ton tour arrive",
+   "texte": "Le doute tue plus que l'échec.",
    "pixels_dores_hors_bande": {
-    "dispersal": 43750,
-    "temoin": 42983
+    "dispersal": 39160,
+    "temoin": 39921
    }
   },
   {
    "video": "v3",
    "vers": 2,
-   "texte": "Fortifie celui qui est fatigué",
+   "texte": "Après la nuit, le jour se lève.",
    "pixels_dores_hors_bande": {
-    "dispersal": 166,
-    "temoin": 180
+    "dispersal": 5329,
+    "temoin": 5335
    }
   },
   {
    "video": "v3",
    "vers": 7,
-   "texte": "Rends-leur l'espérance",
+   "texte": "La foi déplace les montagnes.",
    "pixels_dores_hors_bande": {
-    "dispersal": 2293,
-    "temoin": 2241
+    "dispersal": 97314,
+    "temoin": 76701
    }
   },
   {
    "video": "v3",
    "vers": 10,
-   "texte": "Bénis nos familles, bénis nos travaux",
+   "texte": "Amen. Ton plus beau jour vient.",
    "pixels_dores_hors_bande": {
-    "dispersal": 19653,
-    "temoin": 20007
+    "dispersal": 74233,
+    "temoin": 72945
    }
   }
  ],

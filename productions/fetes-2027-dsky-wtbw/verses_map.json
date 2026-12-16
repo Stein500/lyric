@@ -12,19 +12,19 @@
     {
      "i": 0,
      "debut_source": 3.0,
-     "fin": 8.281,
-     "texte_source": "Cette année, tu as tenu bon",
-     "texte_affiche": "Cette année, tu as tenu bon",
+     "fin": 9.217,
+     "texte_source": "2026 ne t'a pas vaincu.",
+     "texte_affiche": "2026 ne t'a pas vaincu.",
      "masque": null,
      "image": null,
-     "scene": "ancre-01.png",
+     "scene": "ancre-13.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -32,31 +32,31 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 53.8,
-      "luminance_p25": 44.5,
+      "luminance_sous_glyphes": 94.2,
+      "luminance_p25": 63.1,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 4.45
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 2.36
      }
     },
     {
      "i": 1,
-     "debut_source": 8.281,
-     "fin": 14.953,
-     "texte_source": "Même quand c'était dur, tu es resté debout",
-     "texte_affiche": "Même quand c'était dur, tu es resté debout",
+     "debut_source": 9.217,
+     "fin": 15.67,
+     "texte_source": "Tu es debout. Tu as tenu.",
+     "texte_affiche": "Tu es debout. Tu as tenu.",
      "masque": null,
      "image": null,
-     "scene": "ancre-01.png",
+     "scene": "ancre-13.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -71,8 +71,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 49.2,
-      "luminance_p25": 39.8,
+      "luminance_sous_glyphes": 85.1,
+      "luminance_p25": 48.0,
       "encre": [
        247,
        242,
@@ -84,18 +84,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 4.85
+      "contraste_glyphes_fond_p25": 4.2
      }
     },
     {
      "i": 2,
-     "debut_source": 14.953,
-     "fin": 21.438,
-     "texte_source": "Joyeux Noël à toi et à ceux que tu aimes",
-     "texte_affiche": "Joyeux Noël à toi et à ceux que tu aimes",
+     "debut_source": 15.67,
+     "fin": 22.943,
+     "texte_source": "Joyeux Noël à toi qui tiens bon.",
+     "texte_affiche": "Joyeux Noël à toi qui tiens bon.",
      "masque": null,
      "image": null,
-     "scene": "ancre-01.png",
+     "scene": "ancre-13.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -110,8 +110,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 44.5,
-      "luminance_p25": 35.1,
+      "luminance_sous_glyphes": 91.6,
+      "luminance_p25": 59.3,
       "encre": [
        247,
        242,
@@ -123,25 +123,25 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 5.32
+      "contraste_glyphes_fond_p25": 3.54
      }
     },
     {
      "i": 3,
-     "debut_source": 21.438,
-     "fin": 27.461,
-     "texte_source": "Que cette fête te réchauffe le cœur",
-     "texte_affiche": "Que cette fête te réchauffe le cœur",
+     "debut_source": 22.943,
+     "fin": 29.981,
+     "texte_source": "Après la pluie, le beau temps.",
+     "texte_affiche": "Après la pluie, le beau temps.",
      "masque": null,
      "image": null,
-     "scene": "ancre-01.png",
+     "scene": "scene-14.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -149,31 +149,31 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 28.3,
-      "luminance_p25": 24.7,
+      "luminance_sous_glyphes": 94.9,
+      "luminance_p25": 51.5,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.82
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 2.79
      }
     },
     {
      "i": 4,
-     "debut_source": 27.461,
-     "fin": 32.928,
-     "texte_source": "Peu importe où tu es ce soir…",
-     "texte_affiche": "Peu importe où tu es ce soir…",
+     "debut_source": 29.981,
+     "fin": 37.137,
+     "texte_source": "Tes larmes ont arrosé ta force.",
+     "texte_affiche": "Tes larmes ont arrosé ta force.",
      "masque": null,
      "image": null,
-     "scene": "scene-02.png",
+     "scene": "scene-14.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -188,8 +188,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 27.4,
-      "luminance_p25": 20.6,
+      "luminance_sous_glyphes": 83.5,
+      "luminance_p25": 55.3,
       "encre": [
        247,
        242,
@@ -201,18 +201,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 7.65
+      "contraste_glyphes_fond_p25": 3.75
      }
     },
     {
      "i": 5,
-     "debut_source": 32.928,
-     "fin": 37.282,
-     "texte_source": "…tu n'es pas seul",
-     "texte_affiche": "…tu n'es pas seul",
+     "debut_source": 37.137,
+     "fin": 44.059,
+     "texte_source": "2027 n'attend pas le parfait.",
+     "texte_affiche": "2027 n'attend pas le parfait.",
      "masque": null,
      "image": null,
-     "scene": "scene-02.png",
+     "scene": "scene-14.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -227,8 +227,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 34.9,
-      "luminance_p25": 31.0,
+      "luminance_sous_glyphes": 88.3,
+      "luminance_p25": 55.9,
       "encre": [
        247,
        242,
@@ -240,18 +240,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 5.83
+      "contraste_glyphes_fond_p25": 3.72
      }
     },
     {
      "i": 6,
-     "debut_source": 37.282,
-     "fin": 43.583,
-     "texte_source": "Merci d'avoir marché avec nous en 2026",
-     "texte_affiche": "Merci d'avoir marché avec nous en 2026",
+     "debut_source": 44.059,
+     "fin": 49.572,
+     "texte_source": "Il t'attend, toi.",
+     "texte_affiche": "Il t'attend, toi.",
      "masque": null,
      "image": null,
-     "scene": "scene-02.png",
+     "scene": "scene-14.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -266,8 +266,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 33.9,
-      "luminance_p25": 29.9,
+      "luminance_sous_glyphes": 87.6,
+      "luminance_p25": 68.6,
       "encre": [
        247,
        242,
@@ -279,18 +279,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 5.97
+      "contraste_glyphes_fond_p25": 3.13
      }
     },
     {
      "i": 7,
-     "debut_source": 43.583,
-     "fin": 50.532,
-     "texte_source": "En 2027, que la santé soit ton premier cadeau",
-     "texte_affiche": "En 2027, que la santé soit ton premier cadeau",
+     "debut_source": 49.572,
+     "fin": 57.197,
+     "texte_source": "Le meilleur n'est pas encore écrit.",
+     "texte_affiche": "Le meilleur n'est pas encore écrit.",
      "masque": null,
      "image": null,
-     "scene": "scene-02.png",
+     "scene": "scene-15.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -305,8 +305,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 23.5,
-      "luminance_p25": 14.1,
+      "luminance_sous_glyphes": 84.6,
+      "luminance_p25": 63.2,
       "encre": [
        247,
        242,
@@ -318,18 +318,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 9.49
+      "contraste_glyphes_fond_p25": 3.36
      }
     },
     {
      "i": 8,
-     "debut_source": 50.532,
-     "fin": 56.184,
-     "texte_source": "Que l'amour remplisse ta maison",
-     "texte_affiche": "Que l'amour remplisse ta maison",
+     "debut_source": 57.197,
+     "fin": 64.119,
+     "texte_source": "Ose enfin. L'année est à toi.",
+     "texte_affiche": "Ose enfin. L'année est à toi.",
      "masque": null,
      "image": null,
-     "scene": "scene-03.png",
+     "scene": "scene-15.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -344,8 +344,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 26.1,
-      "luminance_p25": 14.8,
+      "luminance_sous_glyphes": 86.6,
+      "luminance_p25": 59.6,
       "encre": [
        247,
        242,
@@ -357,25 +357,25 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 9.24
+      "contraste_glyphes_fond_p25": 3.52
      }
     },
     {
      "i": 9,
-     "debut_source": 56.184,
-     "fin": 62.114,
-     "texte_source": "Que tes projets prennent enfin vie",
-     "texte_affiche": "Que tes projets prennent enfin vie",
+     "debut_source": 64.119,
+     "fin": 71.627,
+     "texte_source": "Relève la tête. Le ciel est vaste.",
+     "texte_affiche": "Relève la tête. Le ciel est vaste.",
      "masque": null,
      "image": null,
-     "scene": "scene-03.png",
+     "scene": "scene-15.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -383,31 +383,31 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 25.7,
-      "luminance_p25": 15.0,
+      "luminance_sous_glyphes": 97.0,
+      "luminance_p25": 68.5,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 9.19
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 2.21
      }
     },
     {
      "i": 10,
-     "debut_source": 62.114,
-     "fin": 68.6,
-     "texte_source": "Ce que tu as semé cette année va pousser",
-     "texte_affiche": "Ce que tu as semé cette année va pousser",
+     "debut_source": 71.627,
+     "fin": 77.375,
+     "texte_source": "LE MEILLEUR ARRIVE.",
+     "texte_affiche": "LE MEILLEUR ARRIVE.",
      "masque": null,
      "image": null,
-     "scene": "scene-03.png",
+     "scene": "scene-16.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -422,8 +422,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 28.0,
-      "luminance_p25": 16.2,
+      "luminance_sous_glyphes": 91.3,
+      "luminance_p25": 65.3,
       "encre": [
        247,
        242,
@@ -435,103 +435,25 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 8.81
+      "contraste_glyphes_fond_p25": 3.27
      }
     },
     {
      "i": 11,
-     "debut_source": 68.6,
-     "fin": 75.179,
-     "texte_source": "Lève la tête : la meilleure partie arrive",
-     "texte_affiche": "Lève la tête : la meilleure partie arrive",
-     "masque": null,
-     "image": null,
-     "scene": "scene-04.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 8.9,
-      "luminance_p25": 7.1,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 12.86
-     }
-    },
-    {
-     "i": 12,
-     "debut_source": 75.179,
-     "fin": 80.553,
-     "texte_source": "Bonne et heureuse année 2027",
-     "texte_affiche": "Bonne et heureuse année 2027",
-     "masque": null,
-     "image": null,
-     "scene": "scene-04.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 8.3,
-      "luminance_p25": 6.7,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 13.09
-     }
-    },
-    {
-     "i": 13,
-     "debut_source": 80.553,
+     "debut_source": 77.375,
      "fin": 85.0,
-     "texte_source": "On avance ensemble",
-     "texte_affiche": "On avance ensemble",
+     "texte_source": "Bonne année à qui refuse de lâcher.",
+     "texte_affiche": "Bonne année à qui refuse de lâcher.",
      "masque": null,
      "image": null,
-     "scene": "scene-04.png",
+     "scene": "scene-16.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -539,20 +461,20 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 8.5,
-      "luminance_p25": 6.9,
+      "luminance_sous_glyphes": 102.7,
+      "luminance_p25": 70.6,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 12.95
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 2.15
      }
     }
    ]
@@ -568,19 +490,19 @@
     {
      "i": 0,
      "debut_source": 80.0,
-     "fin": 86.374,
-     "texte_source": "Je sais que ça ne va pas en ce moment",
-     "texte_affiche": "Je sais que ça ne va pas en ce moment",
+     "fin": 86.709,
+     "texte_source": "Tu doutes. C'est normal.",
+     "texte_affiche": "Tu doutes. C'est normal.",
      "masque": null,
      "image": null,
-     "scene": "ancre-05.png",
+     "scene": "ancre-17.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -588,272 +510,116 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 32.0,
-      "luminance_p25": 14.8,
+      "luminance_sous_glyphes": 148.2,
+      "luminance_p25": 118.1,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 9.26
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.37
      }
     },
     {
      "i": 1,
-     "debut_source": 86.374,
-     "fin": 92.176,
-     "texte_source": "Tu doutes de toi. C'est normal.",
-     "texte_affiche": "Tu doutes de toi. C'est normal.",
+     "debut_source": 86.709,
+     "fin": 92.921,
+     "texte_source": "Continue quand même.",
+     "texte_affiche": "Continue quand même.",
      "masque": null,
      "image": null,
-     "scene": "ancre-05.png",
+     "scene": "ancre-17.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 45.6,
-      "luminance_p25": 24.9,
+      "luminance_sous_glyphes": 170.3,
+      "luminance_p25": 141.0,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.77
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 4.35
      }
     },
     {
      "i": 2,
-     "debut_source": 92.176,
-     "fin": 97.503,
-     "texte_source": "Mais regarde d'où tu viens",
-     "texte_affiche": "Mais regarde d'où tu viens",
-     "masque": null,
-     "image": null,
-     "scene": "ancre-05.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 60.5,
-      "luminance_p25": 30.5,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 5.9
-     }
-    },
-    {
-     "i": 3,
-     "debut_source": 97.503,
-     "fin": 103.782,
-     "texte_source": "Tu as survécu à tous tes pires jours",
-     "texte_affiche": "Tu as survécu à tous tes pires jours",
-     "masque": null,
-     "image": null,
-     "scene": "ancre-05.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 29.2,
-      "luminance_p25": 25.7,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.64
-     }
-    },
-    {
-     "i": 4,
-     "debut_source": 103.782,
-     "fin": 107.397,
-     "texte_source": "À 100 %.",
-     "texte_affiche": "À 100 %.",
-     "masque": null,
-     "image": null,
-     "scene": "scene-06.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 28.9,
-      "luminance_p25": 26.0,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.58
-     }
-    },
-    {
-     "i": 5,
-     "debut_source": 107.397,
-     "fin": 114.436,
-     "texte_source": "Ce que tu vis n'est pas la fin de l'histoire",
-     "texte_affiche": "Ce que tu vis n'est pas la fin de l'histoire",
-     "masque": null,
-     "image": null,
-     "scene": "scene-06.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 29.6,
-      "luminance_p25": 26.0,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.58
-     }
-    },
-    {
-     "i": 6,
-     "debut_source": 114.436,
-     "fin": 120.715,
-     "texte_source": "C'est une étape, pas une destination",
-     "texte_affiche": "C'est une étape, pas une destination",
-     "masque": null,
-     "image": null,
-     "scene": "scene-06.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 33.0,
-      "luminance_p25": 27.6,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.32
-     }
-    },
-    {
-     "i": 7,
-     "debut_source": 120.715,
-     "fin": 125.09,
+     "debut_source": 92.921,
+     "fin": 98.636,
      "texte_source": "TU VAS Y ARRIVER",
      "texte_affiche": "TU VAS Y ARRIVER",
      "masque": null,
      "image": null,
-     "scene": "scene-06.png",
+     "scene": "ancre-17.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
+     ],
+     "halo": [
+      250,
+      246,
+      238
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 151.9,
+      "luminance_p25": 137.9,
+      "encre": [
+       26,
+       22,
+       18
+      ],
+      "halo": [
+       250,
+       246,
+       238
+      ],
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 4.27
+     }
+    },
+    {
+     "i": 3,
+     "debut_source": 98.636,
+     "fin": 107.085,
+     "texte_source": "Rien de grand ne naît dans le confort.",
+     "texte_affiche": "Rien de grand ne naît dans le confort.",
+     "masque": null,
+     "image": null,
+     "scene": "ancre-17.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -861,293 +627,332 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 27.5,
-      "luminance_p25": 24.1,
+      "luminance_sous_glyphes": 143.7,
+      "luminance_p25": 102.6,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.93
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.55
+     }
+    },
+    {
+     "i": 4,
+     "debut_source": 107.085,
+     "fin": 115.036,
+     "texte_source": "Une porte fermée n'est pas un mur.",
+     "texte_affiche": "Une porte fermée n'est pas un mur.",
+     "masque": null,
+     "image": null,
+     "scene": "scene-18.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      212,
+      162,
+      76
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 146.7,
+      "luminance_p25": 105.1,
+      "encre": [
+       212,
+       162,
+       76
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.52
+     }
+    },
+    {
+     "i": 5,
+     "debut_source": 115.036,
+     "fin": 120.752,
+     "texte_source": "Ton tour arrive.",
+     "texte_affiche": "Ton tour arrive.",
+     "masque": null,
+     "image": null,
+     "scene": "scene-18.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      212,
+      162,
+      76
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 136.0,
+      "luminance_p25": 97.0,
+      "encre": [
+       212,
+       162,
+       76
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.63
+     }
+    },
+    {
+     "i": 6,
+     "debut_source": 120.752,
+     "fin": 128.455,
+     "texte_source": "La sueur du jour fait ta fierté.",
+     "texte_affiche": "La sueur du jour fait ta fierté.",
+     "masque": null,
+     "image": null,
+     "scene": "scene-18.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      212,
+      162,
+      76
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 144.2,
+      "luminance_p25": 108.5,
+      "encre": [
+       212,
+       162,
+       76
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.48
+     }
+    },
+    {
+     "i": 7,
+     "debut_source": 128.455,
+     "fin": 135.288,
+     "texte_source": "Ne compare pas ton début.",
+     "texte_affiche": "Ne compare pas ton début.",
+     "masque": null,
+     "image": null,
+     "scene": "scene-18.jpg",
+     "disponible": true,
+     "reprise": null,
+     "statut_controle": "controle_rendu",
+     "encre": [
+      212,
+      162,
+      76
+     ],
+     "halo": [
+      12,
+      9,
+      6
+     ],
+     "mesures": {
+      "luminance_sous_glyphes": 128.6,
+      "luminance_p25": 94.8,
+      "encre": [
+       212,
+       162,
+       76
+      ],
+      "halo": [
+       12,
+       9,
+       6
+      ],
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.67
      }
     },
     {
      "i": 8,
-     "debut_source": 125.09,
-     "fin": 130.323,
-     "texte_source": "Continue. Même doucement.",
-     "texte_affiche": "Continue. Même doucement.",
+     "debut_source": 135.288,
+     "fin": 142.37,
+     "texte_source": "Chacun avance à son rythme.",
+     "texte_affiche": "Chacun avance à son rythme.",
      "masque": null,
      "image": null,
-     "scene": "scene-07.png",
+     "scene": "scene-18.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 27.8,
-      "luminance_p25": 25.0,
+      "luminance_sous_glyphes": 201.5,
+      "luminance_p25": 170.9,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.76
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 5.2
      }
     },
     {
      "i": 9,
-     "debut_source": 130.323,
-     "fin": 136.125,
-     "texte_source": "Un pas après l'autre, ça suffit",
-     "texte_affiche": "Un pas après l'autre, ça suffit",
+     "debut_source": 142.37,
+     "fin": 148.83,
+     "texte_source": "Même à genoux, avance.",
+     "texte_affiche": "Même à genoux, avance.",
      "masque": null,
      "image": null,
-     "scene": "scene-07.png",
+     "scene": "scene-19.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 27.9,
-      "luminance_p25": 24.3,
+      "luminance_sous_glyphes": 220.9,
+      "luminance_p25": 199.8,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.89
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 6.02
      }
     },
     {
      "i": 10,
-     "debut_source": 136.125,
-     "fin": 140.406,
-     "texte_source": "Ton tour arrive",
-     "texte_affiche": "Ton tour arrive",
+     "debut_source": 148.83,
+     "fin": 156.285,
+     "texte_source": "Le doute tue plus que l'échec.",
+     "texte_affiche": "Le doute tue plus que l'échec.",
      "masque": null,
      "image": null,
-     "scene": "scene-07.png",
+     "scene": "scene-19.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 31.6,
-      "luminance_p25": 27.0,
+      "luminance_sous_glyphes": 209.2,
+      "luminance_p25": 182.4,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.42
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 5.53
      }
     },
     {
      "i": 11,
-     "debut_source": 140.406,
-     "fin": 146.304,
-     "texte_source": "Ce rêve qui t'empêche de dormir…",
-     "texte_affiche": "Ce rêve qui t'empêche de dormir…",
-     "masque": null,
-     "image": null,
-     "scene": "scene-07.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 31.4,
-      "luminance_p25": 27.1,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 6.41
-     }
-    },
-    {
-     "i": 12,
-     "debut_source": 146.304,
-     "fin": 152.297,
-     "texte_source": "…il est en train de se construire",
-     "texte_affiche": "…il est en train de se construire",
-     "masque": null,
-     "image": null,
-     "scene": "scene-08.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 66.6,
-      "luminance_p25": 53.1,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 3.87
-     }
-    },
-    {
-     "i": 13,
-     "debut_source": 152.297,
-     "fin": 157.624,
-     "texte_source": "N'abandonne pas maintenant",
-     "texte_affiche": "N'abandonne pas maintenant",
-     "masque": null,
-     "image": null,
-     "scene": "scene-08.png",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 64.8,
-      "luminance_p25": 51.3,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 3.98
-     }
-    },
-    {
-     "i": 14,
-     "debut_source": 157.624,
+     "debut_source": 156.285,
      "fin": 162.0,
      "texte_source": "TU VAS Y ARRIVER",
      "texte_affiche": "TU VAS Y ARRIVER",
      "masque": null,
      "image": null,
-     "scene": "scene-08.png",
+     "scene": "scene-19.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 72.9,
-      "luminance_p25": 60.7,
+      "luminance_sous_glyphes": 201.0,
+      "luminance_p25": 141.1,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 3.47
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 4.36
      }
     }
    ]
@@ -1163,12 +968,12 @@
     {
      "i": 0,
      "debut_source": 157.19,
-     "fin": 161.415,
-     "texte_source": "Seigneur,",
-     "texte_affiche": "Seigneur,",
+     "fin": 164.215,
+     "texte_source": "Mon Dieu, donne la force.",
+     "texte_affiche": "Mon Dieu, donne la force.",
      "masque": null,
      "image": null,
-     "scene": "ancre-09.jpg",
+     "scene": "ancre-20.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -1183,8 +988,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 12.1,
-      "luminance_p25": 10.2,
+      "luminance_sous_glyphes": 56.6,
+      "luminance_p25": 35.5,
       "encre": [
        247,
        242,
@@ -1196,18 +1001,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.11
+      "contraste_glyphes_fond_p25": 5.28
      }
     },
     {
      "i": 1,
-     "debut_source": 161.415,
-     "fin": 168.239,
-     "texte_source": "Tu connais nos combats silencieux",
-     "texte_affiche": "Tu connais nos combats silencieux",
+     "debut_source": 164.215,
+     "fin": 170.473,
+     "texte_source": "Dépose ton fardeau.",
+     "texte_affiche": "Dépose ton fardeau.",
      "masque": null,
      "image": null,
-     "scene": "ancre-09.jpg",
+     "scene": "ancre-20.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -1222,8 +1027,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 38.3,
-      "luminance_p25": 12.8,
+      "luminance_sous_glyphes": 59.4,
+      "luminance_p25": 41.2,
       "encre": [
        247,
        242,
@@ -1235,18 +1040,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 10.0
+      "contraste_glyphes_fond_p25": 4.72
      }
     },
     {
      "i": 2,
-     "debut_source": 168.239,
-     "fin": 174.738,
-     "texte_source": "Fortifie celui qui est fatigué",
-     "texte_affiche": "Fortifie celui qui est fatigué",
+     "debut_source": 170.473,
+     "fin": 178.265,
+     "texte_source": "Après la nuit, le jour se lève.",
+     "texte_affiche": "Après la nuit, le jour se lève.",
      "masque": null,
      "image": null,
-     "scene": "ancre-09.jpg",
+     "scene": "ancre-20.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -1261,8 +1066,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 52.5,
-      "luminance_p25": 30.0,
+      "luminance_sous_glyphes": 63.3,
+      "luminance_p25": 47.2,
       "encre": [
        247,
        242,
@@ -1274,18 +1079,18 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 5.97
+      "contraste_glyphes_fond_p25": 4.25
      }
     },
     {
      "i": 3,
-     "debut_source": 174.738,
-     "fin": 181.021,
-     "texte_source": "Relève celui qui est à terre",
-     "texte_affiche": "Relève celui qui est à terre",
+     "debut_source": 178.265,
+     "fin": 186.695,
+     "texte_source": "Une prière sincère ouvre des portes.",
+     "texte_affiche": "Une prière sincère ouvre des portes.",
      "masque": null,
      "image": null,
-     "scene": "ancre-09.jpg",
+     "scene": "ancre-20.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
@@ -1300,8 +1105,8 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 38.1,
-      "luminance_p25": 10.0,
+      "luminance_sous_glyphes": 62.3,
+      "luminance_p25": 38.3,
       "encre": [
        247,
        242,
@@ -1313,103 +1118,103 @@
        6
       ],
       "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.19
+      "contraste_glyphes_fond_p25": 4.99
      }
     },
     {
      "i": 4,
-     "debut_source": 181.021,
-     "fin": 187.737,
-     "texte_source": "Pour ceux qui pleurent en secret",
-     "texte_affiche": "Pour ceux qui pleurent en secret",
+     "debut_source": 186.695,
+     "fin": 194.23,
+     "texte_source": "Relève celui qui est à terre.",
+     "texte_affiche": "Relève celui qui est à terre.",
      "masque": null,
      "image": null,
-     "scene": "scene-10.jpg",
+     "scene": "scene-21.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 29.3,
-      "luminance_p25": 6.9,
+      "luminance_sous_glyphes": 190.2,
+      "luminance_p25": 151.6,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 12.96
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 4.65
      }
     },
     {
      "i": 5,
-     "debut_source": 187.737,
-     "fin": 195.644,
-     "texte_source": "Pour ceux qui n'ont plus la force d'espérer",
-     "texte_affiche": "Pour ceux qui n'ont plus la force d'espérer",
+     "debut_source": 194.23,
+     "fin": 202.533,
+     "texte_source": "Qui sème en pleurs récolte en joie.",
+     "texte_affiche": "Qui sème en pleurs récolte en joie.",
      "masque": null,
      "image": null,
-     "scene": "scene-10.jpg",
+     "scene": "scene-21.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 28.3,
-      "luminance_p25": 9.0,
+      "luminance_sous_glyphes": 159.3,
+      "luminance_p25": 125.0,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.74
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 3.9
      }
     },
     {
      "i": 6,
-     "debut_source": 195.644,
-     "fin": 201.061,
-     "texte_source": "Ouvre-leur une porte",
-     "texte_affiche": "Ouvre-leur une porte",
+     "debut_source": 202.533,
+     "fin": 210.069,
+     "texte_source": "Que ta paix garde nos foyers.",
+     "texte_affiche": "Que ta paix garde nos foyers.",
      "masque": null,
      "image": null,
-     "scene": "scene-10.jpg",
+     "scene": "scene-21.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -1417,77 +1222,77 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 35.9,
-      "luminance_p25": 8.8,
+      "luminance_sous_glyphes": 113.6,
+      "luminance_p25": 96.6,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.82
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.64
      }
     },
     {
      "i": 7,
-     "debut_source": 201.061,
-     "fin": 206.693,
-     "texte_source": "Rends-leur l'espérance",
-     "texte_affiche": "Rends-leur l'espérance",
+     "debut_source": 210.069,
+     "fin": 217.604,
+     "texte_source": "La foi déplace les montagnes.",
+     "texte_affiche": "La foi déplace les montagnes.",
      "masque": null,
      "image": null,
-     "scene": "scene-11.jpg",
+     "scene": "scene-21.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      26,
+      22,
+      18
      ],
      "halo": [
-      12,
-      9,
-      6
+      250,
+      246,
+      238
      ],
      "mesures": {
-      "luminance_sous_glyphes": 9.6,
-      "luminance_p25": 8.5,
+      "luminance_sous_glyphes": 161.0,
+      "luminance_p25": 130.1,
       "encre": [
-       247,
-       242,
-       231
+       26,
+       22,
+       18
       ],
       "halo": [
-       12,
-       9,
-       6
+       250,
+       246,
+       238
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.99
+      "contraste_encre_halo": 7.34,
+      "contraste_glyphes_fond_p25": 4.05
      }
     },
     {
      "i": 8,
-     "debut_source": 206.693,
-     "fin": 212.976,
-     "texte_source": "Que ta paix garde nos foyers",
-     "texte_affiche": "Que ta paix garde nos foyers",
+     "debut_source": 217.604,
+     "fin": 225.523,
+     "texte_source": "Tu n'es pas seul dans la course.",
+     "texte_affiche": "Tu n'es pas seul dans la course.",
      "masque": null,
      "image": null,
-     "scene": "scene-11.jpg",
+     "scene": "scene-22.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -1495,38 +1300,38 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 9.5,
-      "luminance_p25": 8.5,
+      "luminance_sous_glyphes": 105.9,
+      "luminance_p25": 77.2,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.99
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.99
      }
     },
     {
      "i": 9,
-     "debut_source": 212.976,
-     "fin": 220.125,
-     "texte_source": "Que ta lumière guide nos pas en 2027",
-     "texte_affiche": "Que ta lumière guide nos pas en 2027",
+     "debut_source": 225.523,
+     "fin": 231.399,
+     "texte_source": "LA GRÂCE SUFFIT.",
+     "texte_affiche": "LA GRÂCE SUFFIT.",
      "masque": null,
      "image": null,
-     "scene": "scene-11.jpg",
+     "scene": "scene-22.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -1534,116 +1339,38 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 10.9,
-      "luminance_p25": 9.3,
+      "luminance_sous_glyphes": 93.6,
+      "luminance_p25": 72.5,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 11.56
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 2.1
      }
     },
     {
      "i": 10,
-     "debut_source": 220.125,
-     "fin": 227.383,
-     "texte_source": "Bénis nos familles, bénis nos travaux",
-     "texte_affiche": "Bénis nos familles, bénis nos travaux",
-     "masque": null,
-     "image": null,
-     "scene": "scene-11.jpg",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 47.2,
-      "luminance_p25": 20.1,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 7.77
-     }
-    },
-    {
-     "i": 11,
-     "debut_source": 227.383,
-     "fin": 235.507,
-     "texte_source": "En cette fin d'année, couvre-nous de ta grâce",
-     "texte_affiche": "En cette fin d'année, couvre-nous de ta grâce",
-     "masque": null,
-     "image": null,
-     "scene": "scene-12.jpg",
-     "disponible": true,
-     "reprise": null,
-     "statut_controle": "controle_rendu",
-     "encre": [
-      247,
-      242,
-      231
-     ],
-     "halo": [
-      12,
-      9,
-      6
-     ],
-     "mesures": {
-      "luminance_sous_glyphes": 39.5,
-      "luminance_p25": 16.8,
-      "encre": [
-       247,
-       242,
-       231
-      ],
-      "halo": [
-       12,
-       9,
-       6
-      ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 8.64
-     }
-    },
-    {
-     "i": 12,
-     "debut_source": 235.507,
+     "debut_source": 231.399,
      "fin": 239.19,
-     "texte_source": "Amen",
-     "texte_affiche": "Amen",
+     "texte_source": "Amen. Ton plus beau jour vient.",
+     "texte_affiche": "Amen. Ton plus beau jour vient.",
      "masque": null,
      "image": null,
-     "scene": "scene-12.jpg",
+     "scene": "scene-22.jpg",
      "disponible": true,
      "reprise": null,
      "statut_controle": "controle_rendu",
      "encre": [
-      247,
-      242,
-      231
+      212,
+      162,
+      76
      ],
      "halo": [
       12,
@@ -1651,20 +1378,20 @@
       6
      ],
      "mesures": {
-      "luminance_sous_glyphes": 58.9,
-      "luminance_p25": 22.6,
+      "luminance_sous_glyphes": 114.9,
+      "luminance_p25": 82.3,
       "encre": [
-       247,
-       242,
-       231
+       212,
+       162,
+       76
       ],
       "halo": [
        12,
        9,
        6
       ],
-      "contraste_encre_halo": 11.5,
-      "contraste_glyphes_fond_p25": 7.21
+      "contraste_encre_halo": 8.08,
+      "contraste_glyphes_fond_p25": 1.88
      }
     }
    ]

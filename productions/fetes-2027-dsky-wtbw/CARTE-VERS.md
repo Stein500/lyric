@@ -7,53 +7,46 @@ debut_source = tranche + temps clip ; fin = début du vers suivant.
 ## V1 — « Fêtes 2027 » (tranche 0.0 → 90.0 s)
 | i | début source | fin source | texte affiché | scène | encre | lum. sous glyphes | contraste p25 | disponible | statut |
 |---|---|---|---|---|---|---|---|---|---|
-| 0 | 3.00 s | 8.28 s | Cette année, tu as tenu bon | ancre-01.png | (247, 242, 231) | 53.8 | 4.45 | oui | contrôlé |
-| 1 | 8.28 s | 14.95 s | Même quand c'était dur, tu es resté debout | ancre-01.png | (247, 242, 231) | 49.2 | 4.85 | oui | contrôlé |
-| 2 | 14.95 s | 21.44 s | Joyeux Noël à toi et à ceux que tu aimes | ancre-01.png | (247, 242, 231) | 44.5 | 5.32 | oui | contrôlé |
-| 3 | 21.44 s | 27.46 s | Que cette fête te réchauffe le cœur | ancre-01.png | (247, 242, 231) | 28.3 | 6.82 | oui | contrôlé |
-| 4 | 27.46 s | 32.93 s | Peu importe où tu es ce soir… | scene-02.png | (247, 242, 231) | 27.4 | 7.65 | oui | contrôlé |
-| 5 | 32.93 s | 37.28 s | …tu n'es pas seul | scene-02.png | (247, 242, 231) | 34.9 | 5.83 | oui | contrôlé |
-| 6 | 37.28 s | 43.58 s | Merci d'avoir marché avec nous en 2026 | scene-02.png | (247, 242, 231) | 33.9 | 5.97 | oui | contrôlé |
-| 7 | 43.58 s | 50.53 s | En 2027, que la santé soit ton premier cadeau | scene-02.png | (247, 242, 231) | 23.5 | 9.49 | oui | contrôlé |
-| 8 | 50.53 s | 56.18 s | Que l'amour remplisse ta maison | scene-03.png | (247, 242, 231) | 26.1 | 9.24 | oui | contrôlé |
-| 9 | 56.18 s | 62.11 s | Que tes projets prennent enfin vie | scene-03.png | (247, 242, 231) | 25.7 | 9.19 | oui | contrôlé |
-| 10 | 62.11 s | 68.60 s | Ce que tu as semé cette année va pousser | scene-03.png | (247, 242, 231) | 28.0 | 8.81 | oui | contrôlé |
-| 11 | 68.60 s | 75.18 s | Lève la tête : la meilleure partie arrive | scene-04.png | (247, 242, 231) | 8.9 | 12.86 | oui | contrôlé |
-| 12 | 75.18 s | 80.55 s | Bonne et heureuse année 2027 | scene-04.png | (247, 242, 231) | 8.3 | 13.09 | oui | contrôlé |
-| 13 | 80.55 s | 85.00 s | On avance ensemble | scene-04.png | (247, 242, 231) | 8.5 | 12.95 | oui | contrôlé |
+| 0 | 3.00 s | 9.22 s | 2026 ne t'a pas vaincu. | ancre-13.jpg | (212, 162, 76) | 94.2 | 2.36 | oui | contrôlé |
+| 1 | 9.22 s | 15.67 s | Tu es debout. Tu as tenu. | ancre-13.jpg | (247, 242, 231) | 85.1 | 4.2 | oui | contrôlé |
+| 2 | 15.67 s | 22.94 s | Joyeux Noël à toi qui tiens bon. | ancre-13.jpg | (247, 242, 231) | 91.6 | 3.54 | oui | contrôlé |
+| 3 | 22.94 s | 29.98 s | Après la pluie, le beau temps. | scene-14.jpg | (212, 162, 76) | 94.9 | 2.79 | oui | contrôlé |
+| 4 | 29.98 s | 37.14 s | Tes larmes ont arrosé ta force. | scene-14.jpg | (247, 242, 231) | 83.5 | 3.75 | oui | contrôlé |
+| 5 | 37.14 s | 44.06 s | 2027 n'attend pas le parfait. | scene-14.jpg | (247, 242, 231) | 88.3 | 3.72 | oui | contrôlé |
+| 6 | 44.06 s | 49.57 s | Il t'attend, toi. | scene-14.jpg | (247, 242, 231) | 87.6 | 3.13 | oui | contrôlé |
+| 7 | 49.57 s | 57.20 s | Le meilleur n'est pas encore écrit. | scene-15.jpg | (247, 242, 231) | 84.6 | 3.36 | oui | contrôlé |
+| 8 | 57.20 s | 64.12 s | Ose enfin. L'année est à toi. | scene-15.jpg | (247, 242, 231) | 86.6 | 3.52 | oui | contrôlé |
+| 9 | 64.12 s | 71.63 s | Relève la tête. Le ciel est vaste. | scene-15.jpg | (212, 162, 76) | 97.0 | 2.21 | oui | contrôlé |
+| 10 | 71.63 s | 77.38 s | LE MEILLEUR ARRIVE. | scene-16.jpg | (247, 242, 231) | 91.3 | 3.27 | oui | contrôlé |
+| 11 | 77.38 s | 85.00 s | Bonne année à qui refuse de lâcher. | scene-16.jpg | (212, 162, 76) | 102.7 | 2.15 | oui | contrôlé |
 
 ## V2 — « Tu vas y arriver » (tranche 77.0 → 167.0 s)
 | i | début source | fin source | texte affiché | scène | encre | lum. sous glyphes | contraste p25 | disponible | statut |
 |---|---|---|---|---|---|---|---|---|---|
-| 0 | 80.00 s | 86.37 s | Je sais que ça ne va pas en ce moment | ancre-05.png | (247, 242, 231) | 32.0 | 9.26 | oui | contrôlé |
-| 1 | 86.37 s | 92.18 s | Tu doutes de toi. C'est normal. | ancre-05.png | (247, 242, 231) | 45.6 | 6.77 | oui | contrôlé |
-| 2 | 92.18 s | 97.50 s | Mais regarde d'où tu viens | ancre-05.png | (247, 242, 231) | 60.5 | 5.9 | oui | contrôlé |
-| 3 | 97.50 s | 103.78 s | Tu as survécu à tous tes pires jours | ancre-05.png | (247, 242, 231) | 29.2 | 6.64 | oui | contrôlé |
-| 4 | 103.78 s | 107.40 s | À 100 %. | scene-06.png | (247, 242, 231) | 28.9 | 6.58 | oui | contrôlé |
-| 5 | 107.40 s | 114.44 s | Ce que tu vis n'est pas la fin de l'histoire | scene-06.png | (247, 242, 231) | 29.6 | 6.58 | oui | contrôlé |
-| 6 | 114.44 s | 120.72 s | C'est une étape, pas une destination | scene-06.png | (247, 242, 231) | 33.0 | 6.32 | oui | contrôlé |
-| 7 | 120.72 s | 125.09 s | TU VAS Y ARRIVER | scene-06.png | (247, 242, 231) | 27.5 | 6.93 | oui | contrôlé |
-| 8 | 125.09 s | 130.32 s | Continue. Même doucement. | scene-07.png | (247, 242, 231) | 27.8 | 6.76 | oui | contrôlé |
-| 9 | 130.32 s | 136.12 s | Un pas après l'autre, ça suffit | scene-07.png | (247, 242, 231) | 27.9 | 6.89 | oui | contrôlé |
-| 10 | 136.12 s | 140.41 s | Ton tour arrive | scene-07.png | (247, 242, 231) | 31.6 | 6.42 | oui | contrôlé |
-| 11 | 140.41 s | 146.30 s | Ce rêve qui t'empêche de dormir… | scene-07.png | (247, 242, 231) | 31.4 | 6.41 | oui | contrôlé |
-| 12 | 146.30 s | 152.30 s | …il est en train de se construire | scene-08.png | (247, 242, 231) | 66.6 | 3.87 | oui | contrôlé |
-| 13 | 152.30 s | 157.62 s | N'abandonne pas maintenant | scene-08.png | (247, 242, 231) | 64.8 | 3.98 | oui | contrôlé |
-| 14 | 157.62 s | 162.00 s | TU VAS Y ARRIVER | scene-08.png | (247, 242, 231) | 72.9 | 3.47 | oui | contrôlé |
+| 0 | 80.00 s | 86.71 s | Tu doutes. C'est normal. | ancre-17.jpg | (212, 162, 76) | 148.2 | 1.37 | oui | contrôlé |
+| 1 | 86.71 s | 92.92 s | Continue quand même. | ancre-17.jpg | (26, 22, 18) | 170.3 | 4.35 | oui | contrôlé |
+| 2 | 92.92 s | 98.64 s | TU VAS Y ARRIVER | ancre-17.jpg | (26, 22, 18) | 151.9 | 4.27 | oui | contrôlé |
+| 3 | 98.64 s | 107.08 s | Rien de grand ne naît dans le confort. | ancre-17.jpg | (212, 162, 76) | 143.7 | 1.55 | oui | contrôlé |
+| 4 | 107.08 s | 115.04 s | Une porte fermée n'est pas un mur. | scene-18.jpg | (212, 162, 76) | 146.7 | 1.52 | oui | contrôlé |
+| 5 | 115.04 s | 120.75 s | Ton tour arrive. | scene-18.jpg | (212, 162, 76) | 136.0 | 1.63 | oui | contrôlé |
+| 6 | 120.75 s | 128.46 s | La sueur du jour fait ta fierté. | scene-18.jpg | (212, 162, 76) | 144.2 | 1.48 | oui | contrôlé |
+| 7 | 128.46 s | 135.29 s | Ne compare pas ton début. | scene-18.jpg | (212, 162, 76) | 128.6 | 1.67 | oui | contrôlé |
+| 8 | 135.29 s | 142.37 s | Chacun avance à son rythme. | scene-18.jpg | (26, 22, 18) | 201.5 | 5.2 | oui | contrôlé |
+| 9 | 142.37 s | 148.83 s | Même à genoux, avance. | scene-19.jpg | (26, 22, 18) | 220.9 | 6.02 | oui | contrôlé |
+| 10 | 148.83 s | 156.28 s | Le doute tue plus que l'échec. | scene-19.jpg | (26, 22, 18) | 209.2 | 5.53 | oui | contrôlé |
+| 11 | 156.28 s | 162.00 s | TU VAS Y ARRIVER | scene-19.jpg | (26, 22, 18) | 201.0 | 4.36 | oui | contrôlé |
 
 ## V3 — « Prière » (tranche 154.19 → 244.19 s)
 | i | début source | fin source | texte affiché | scène | encre | lum. sous glyphes | contraste p25 | disponible | statut |
 |---|---|---|---|---|---|---|---|---|---|
-| 0 | 157.19 s | 161.41 s | Seigneur, | ancre-09.jpg | (247, 242, 231) | 12.1 | 11.11 | oui | contrôlé |
-| 1 | 161.41 s | 168.24 s | Tu connais nos combats silencieux | ancre-09.jpg | (247, 242, 231) | 38.3 | 10.0 | oui | contrôlé |
-| 2 | 168.24 s | 174.74 s | Fortifie celui qui est fatigué | ancre-09.jpg | (247, 242, 231) | 52.5 | 5.97 | oui | contrôlé |
-| 3 | 174.74 s | 181.02 s | Relève celui qui est à terre | ancre-09.jpg | (247, 242, 231) | 38.1 | 11.19 | oui | contrôlé |
-| 4 | 181.02 s | 187.74 s | Pour ceux qui pleurent en secret | scene-10.jpg | (247, 242, 231) | 29.3 | 12.96 | oui | contrôlé |
-| 5 | 187.74 s | 195.64 s | Pour ceux qui n'ont plus la force d'espérer | scene-10.jpg | (247, 242, 231) | 28.3 | 11.74 | oui | contrôlé |
-| 6 | 195.64 s | 201.06 s | Ouvre-leur une porte | scene-10.jpg | (247, 242, 231) | 35.9 | 11.82 | oui | contrôlé |
-| 7 | 201.06 s | 206.69 s | Rends-leur l'espérance | scene-11.jpg | (247, 242, 231) | 9.6 | 11.99 | oui | contrôlé |
-| 8 | 206.69 s | 212.98 s | Que ta paix garde nos foyers | scene-11.jpg | (247, 242, 231) | 9.5 | 11.99 | oui | contrôlé |
-| 9 | 212.98 s | 220.12 s | Que ta lumière guide nos pas en 2027 | scene-11.jpg | (247, 242, 231) | 10.9 | 11.56 | oui | contrôlé |
-| 10 | 220.12 s | 227.38 s | Bénis nos familles, bénis nos travaux | scene-11.jpg | (247, 242, 231) | 47.2 | 7.77 | oui | contrôlé |
-| 11 | 227.38 s | 235.51 s | En cette fin d'année, couvre-nous de ta grâce | scene-12.jpg | (247, 242, 231) | 39.5 | 8.64 | oui | contrôlé |
-| 12 | 235.51 s | 239.19 s | Amen | scene-12.jpg | (247, 242, 231) | 58.9 | 7.21 | oui | contrôlé |
+| 0 | 157.19 s | 164.22 s | Mon Dieu, donne la force. | ancre-20.jpg | (247, 242, 231) | 56.6 | 5.28 | oui | contrôlé |
+| 1 | 164.22 s | 170.47 s | Dépose ton fardeau. | ancre-20.jpg | (247, 242, 231) | 59.4 | 4.72 | oui | contrôlé |
+| 2 | 170.47 s | 178.26 s | Après la nuit, le jour se lève. | ancre-20.jpg | (247, 242, 231) | 63.3 | 4.25 | oui | contrôlé |
+| 3 | 178.26 s | 186.69 s | Une prière sincère ouvre des portes. | ancre-20.jpg | (247, 242, 231) | 62.3 | 4.99 | oui | contrôlé |
+| 4 | 186.69 s | 194.23 s | Relève celui qui est à terre. | scene-21.jpg | (26, 22, 18) | 190.2 | 4.65 | oui | contrôlé |
+| 5 | 194.23 s | 202.53 s | Qui sème en pleurs récolte en joie. | scene-21.jpg | (26, 22, 18) | 159.3 | 3.9 | oui | contrôlé |
+| 6 | 202.53 s | 210.07 s | Que ta paix garde nos foyers. | scene-21.jpg | (212, 162, 76) | 113.6 | 1.64 | oui | contrôlé |
+| 7 | 210.07 s | 217.60 s | La foi déplace les montagnes. | scene-21.jpg | (26, 22, 18) | 161.0 | 4.05 | oui | contrôlé |
+| 8 | 217.60 s | 225.52 s | Tu n'es pas seul dans la course. | scene-22.jpg | (212, 162, 76) | 105.9 | 1.99 | oui | contrôlé |
+| 9 | 225.52 s | 231.40 s | LA GRÂCE SUFFIT. | scene-22.jpg | (212, 162, 76) | 93.6 | 2.1 | oui | contrôlé |
+| 10 | 231.40 s | 239.19 s | Amen. Ton plus beau jour vient. | scene-22.jpg | (212, 162, 76) | 114.9 | 1.88 | oui | contrôlé |

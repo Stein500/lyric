@@ -7,18 +7,20 @@
  "verses": [
   {
    "i": 0,
-   "texte": "Je sais que ça ne va pas en ce moment",
+   "texte": "Tu doutes. C'est normal.",
    "window": [
     3.0,
-    9.37354988399072
+    9.70909090909091
    ],
-   "x0": 300.5,
-   "y0": 1064.5,
-   "size": 66,
+   "x0": 247.0,
+   "y0": 469.5,
+   "size": 198,
+   "w": 586,
+   "h": 811,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -26,113 +28,119 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 32.0,
-    "luminance_p25": 14.8,
+    "luminance_sous_glyphes": 148.2,
+    "luminance_p25": 118.1,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 9.26
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.37
    },
-   "scene": "ancre-05.png"
+   "scene": "ancre-17.jpg"
   },
   {
    "i": 1,
-   "texte": "Tu doutes de toi. C'est normal.",
+   "texte": "Continue quand même.",
    "window": [
-    9.37354988399072,
-    15.17633410672854
+    9.70909090909091,
+    15.921212121212124
    ],
-   "x0": 348.0,
-   "y0": 1070.5,
-   "size": 66,
+   "x0": 202.5,
+   "y0": 566.5,
+   "size": 198,
+   "w": 675,
+   "h": 617,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 45.6,
-    "luminance_p25": 24.9,
+    "luminance_sous_glyphes": 170.3,
+    "luminance_p25": 141.0,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.77
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 4.35
    },
-   "scene": "ancre-05.png"
+   "scene": "ancre-17.jpg"
   },
   {
    "i": 2,
-   "texte": "Mais regarde d'où tu viens",
+   "texte": "TU VAS Y ARRIVER",
    "window": [
-    15.17633410672854,
-    20.503480278422277
+    15.921212121212124,
+    21.63636363636364
    ],
-   "x0": 375.5,
-   "y0": 1070.0,
-   "size": 66,
+   "x0": 201.5,
+   "y0": 674.5,
+   "size": 171,
+   "w": 677,
+   "h": 401,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 60.5,
-    "luminance_p25": 30.5,
+    "luminance_sous_glyphes": 151.9,
+    "luminance_p25": 137.9,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 5.9
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 4.27
    },
-   "scene": "ancre-05.png"
+   "scene": "ancre-17.jpg"
   },
   {
    "i": 3,
-   "texte": "Tu as survécu à tous tes pires jours",
+   "texte": "Rien de grand ne naît dans le confort.",
    "window": [
-    20.503480278422277,
-    26.78190255220418
+    21.63636363636364,
+    30.08484848484849
    ],
-   "x0": 313.0,
-   "y0": 1068.5,
-   "size": 66,
+   "x0": 233.5,
+   "y0": 371.0,
+   "size": 198,
+   "w": 613,
+   "h": 1008,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -140,37 +148,39 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 29.2,
-    "luminance_p25": 25.7,
+    "luminance_sous_glyphes": 143.7,
+    "luminance_p25": 102.6,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.64
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.55
    },
-   "scene": "ancre-05.png"
+   "scene": "ancre-17.jpg"
   },
   {
    "i": 4,
-   "texte": "À 100 %.",
+   "texte": "Une porte fermée n'est pas un mur.",
    "window": [
-    26.78190255220418,
-    30.396751740139216
+    30.08484848484849,
+    38.036363636363646
    ],
-   "x0": 454.5,
-   "y0": 1061.0,
-   "size": 66,
+   "x0": 190.5,
+   "y0": 376.0,
+   "size": 198,
+   "w": 699,
+   "h": 998,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -178,37 +188,39 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 28.9,
-    "luminance_p25": 26.0,
+    "luminance_sous_glyphes": 146.7,
+    "luminance_p25": 105.1,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.58
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.52
    },
-   "scene": "scene-06.png"
+   "scene": "scene-18.jpg"
   },
   {
    "i": 5,
-   "texte": "Ce que tu vis n'est pas la fin de l'histoire",
+   "texte": "Ton tour arrive.",
    "window": [
-    30.396751740139216,
-    37.436194895591655
+    38.036363636363646,
+    43.751515151515164
    ],
-   "x0": 278.5,
-   "y0": 1067.0,
-   "size": 66,
+   "x0": 208.0,
+   "y0": 673.0,
+   "size": 198,
+   "w": 664,
+   "h": 404,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -216,37 +228,39 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 29.6,
-    "luminance_p25": 26.0,
+    "luminance_sous_glyphes": 136.0,
+    "luminance_p25": 97.0,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.58
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.63
    },
-   "scene": "scene-06.png"
+   "scene": "scene-18.jpg"
   },
   {
    "i": 6,
-   "texte": "C'est une étape, pas une destination",
+   "texte": "La sueur du jour fait ta fierté.",
    "window": [
-    37.436194895591655,
-    43.714617169373554
+    43.751515151515164,
+    51.45454545454547
    ],
-   "x0": 305.5,
-   "y0": 1060.5,
-   "size": 66,
+   "x0": 209.5,
+   "y0": 464.5,
+   "size": 198,
+   "w": 661,
+   "h": 821,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -254,37 +268,39 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 33.0,
-    "luminance_p25": 27.6,
+    "luminance_sous_glyphes": 144.2,
+    "luminance_p25": 108.5,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.32
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.48
    },
-   "scene": "scene-06.png"
+   "scene": "scene-18.jpg"
   },
   {
    "i": 7,
-   "texte": "TU VAS Y ARRIVER",
+   "texte": "Ne compare pas ton début.",
    "window": [
-    43.714617169373554,
-    48.09048723897912
+    51.45454545454547,
+    58.2878787878788
    ],
-   "x0": 402.5,
-   "y0": 1068.0,
-   "size": 66,
+   "x0": 215.5,
+   "y0": 466.5,
+   "size": 198,
+   "w": 649,
+   "h": 817,
    "ink": [
-    247,
-    242,
-    231
+    212,
+    162,
+    76
    ],
    "halo": [
     12,
@@ -292,289 +308,183 @@
     6
    ],
    "metrics": {
-    "luminance_sous_glyphes": 27.5,
-    "luminance_p25": 24.1,
+    "luminance_sous_glyphes": 128.6,
+    "luminance_p25": 94.8,
     "encre": [
-     247,
-     242,
-     231
+     212,
+     162,
+     76
     ],
     "halo": [
      12,
      9,
      6
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.93
+    "contraste_encre_halo": 8.08,
+    "contraste_glyphes_fond_p25": 1.67
    },
-   "scene": "scene-06.png"
+   "scene": "scene-18.jpg"
   },
   {
    "i": 8,
-   "texte": "Continue. Même doucement.",
+   "texte": "Chacun avance à son rythme.",
    "window": [
-    48.09048723897912,
-    53.32250580046404
+    58.2878787878788,
+    65.36969696969699
    ],
-   "x0": 350.5,
-   "y0": 1069.5,
-   "size": 66,
+   "x0": 244.5,
+   "y0": 454.0,
+   "size": 198,
+   "w": 591,
+   "h": 842,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 27.8,
-    "luminance_p25": 25.0,
+    "luminance_sous_glyphes": 201.5,
+    "luminance_p25": 170.9,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.76
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 5.2
    },
-   "scene": "scene-07.png"
+   "scene": "scene-18.jpg"
   },
   {
    "i": 9,
-   "texte": "Un pas après l'autre, ça suffit",
+   "texte": "Même à genoux, avance.",
    "window": [
-    53.32250580046404,
-    59.12529002320186
+    65.36969696969699,
+    71.83030303030306
    ],
-   "x0": 346.5,
-   "y0": 1063.0,
-   "size": 66,
+   "x0": 228.5,
+   "y0": 567.0,
+   "size": 198,
+   "w": 623,
+   "h": 616,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 27.9,
-    "luminance_p25": 24.3,
+    "luminance_sous_glyphes": 220.9,
+    "luminance_p25": 199.8,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.89
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 6.02
    },
-   "scene": "scene-07.png"
+   "scene": "scene-19.jpg"
   },
   {
    "i": 10,
-   "texte": "Ton tour arrive",
+   "texte": "Le doute tue plus que l'échec.",
    "window": [
-    59.12529002320186,
-    63.40603248259862
+    71.83030303030306,
+    79.28484848484851
    ],
-   "x0": 427.5,
-   "y0": 1070.5,
-   "size": 66,
+   "x0": 226.0,
+   "y0": 470.0,
+   "size": 198,
+   "w": 628,
+   "h": 810,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 31.6,
-    "luminance_p25": 27.0,
+    "luminance_sous_glyphes": 209.2,
+    "luminance_p25": 182.4,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.42
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 5.53
    },
-   "scene": "scene-07.png"
+   "scene": "scene-19.jpg"
   },
   {
    "i": 11,
-   "texte": "Ce rêve qui t'empêche de dormir…",
-   "window": [
-    63.40603248259862,
-    69.30394431554525
-   ],
-   "x0": 290.5,
-   "y0": 1071.5,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 31.4,
-    "luminance_p25": 27.1,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 6.41
-   },
-   "scene": "scene-07.png"
-  },
-  {
-   "i": 12,
-   "texte": "…il est en train de se construire",
-   "window": [
-    69.30394431554525,
-    75.2969837587007
-   ],
-   "x0": 347.0,
-   "y0": 1072.5,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 66.6,
-    "luminance_p25": 53.1,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 3.87
-   },
-   "scene": "scene-08.png"
-  },
-  {
-   "i": 13,
-   "texte": "N'abandonne pas maintenant",
-   "window": [
-    75.2969837587007,
-    80.62412993039445
-   ],
-   "x0": 348.5,
-   "y0": 1061.5,
-   "size": 66,
-   "ink": [
-    247,
-    242,
-    231
-   ],
-   "halo": [
-    12,
-    9,
-    6
-   ],
-   "metrics": {
-    "luminance_sous_glyphes": 64.8,
-    "luminance_p25": 51.3,
-    "encre": [
-     247,
-     242,
-     231
-    ],
-    "halo": [
-     12,
-     9,
-     6
-    ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 3.98
-   },
-   "scene": "scene-08.png"
-  },
-  {
-   "i": 14,
    "texte": "TU VAS Y ARRIVER",
    "window": [
-    80.62412993039445,
-    85.00000000000001
+    79.28484848484851,
+    85.00000000000003
    ],
-   "x0": 407.0,
-   "y0": 1064.5,
-   "size": 66,
+   "x0": 175.5,
+   "y0": 671.5,
+   "size": 171,
+   "w": 729,
+   "h": 407,
    "ink": [
-    247,
-    242,
-    231
+    26,
+    22,
+    18
    ],
    "halo": [
-    12,
-    9,
-    6
+    250,
+    246,
+    238
    ],
    "metrics": {
-    "luminance_sous_glyphes": 72.9,
-    "luminance_p25": 60.7,
+    "luminance_sous_glyphes": 201.0,
+    "luminance_p25": 141.1,
     "encre": [
-     247,
-     242,
-     231
+     26,
+     22,
+     18
     ],
     "halo": [
-     12,
-     9,
-     6
+     250,
+     246,
+     238
     ],
-    "contraste_encre_halo": 11.5,
-    "contraste_glyphes_fond_p25": 3.47
+    "contraste_encre_halo": 7.34,
+    "contraste_glyphes_fond_p25": 4.36
    },
-   "scene": "scene-08.png"
+   "scene": "scene-19.jpg"
   }
  ],
- "max_width": 523
+ "max_width": 729
 }
