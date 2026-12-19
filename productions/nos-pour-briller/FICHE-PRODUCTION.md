@@ -32,4 +32,4 @@
 - **Déclaration IA :** les 10 illustrations de scène sont générées par IA ; les covers réutilisent deux de ces images avec un lettrage scripté ; paroles, progression, vagues/étincelles et carte finale sont composés par script. Audio non généré, seulement réencodé.
 - **Non mesuré / non fait :** aucune écoute humaine des paroles (fins provisoires) ; aucune revue visuelle humaine des scènes et du rendu ; aucune validation de l'artiste. Les 2 faux positifs OCR sont listés pour revue.
 - **Fichiers > 50 Mo :** aucun (clip 37,1 Mo, MP3 7,5 Mo).
-- **Publication :** poussé sur la branche de session `arena/2e677dac-lyric`, commit `PENDING` (voir `git rev-parse HEAD`).
+- **Publication :** poussé sur la branche de session `arena/2e677dac-lyric` ; médias et rapports figés au commit `9693adbd3ce831b5920f576036358e359f1f43b4`.
