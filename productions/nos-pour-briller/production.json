@@ -1,0 +1,56 @@
+{
+  "slug": "nes-pour-briller",
+  "title": "Nés Pour Briller",
+  "artist": null,
+  "artist_status": "non confirmé; aucun nom nominatif affiché ni écrit en métadonnées",
+  "language": "français; quelques expressions de langue béninoise (fon/goun) non validées à l'écoute",
+  "source_audio_pattern": "Nés Pour Briller*.ogg",
+  "source_lrc_pattern": "Nés Pour Briller*.lrc",
+  "source_lrc_encoding": "Windows-1252 (décodé en mémoire, source inchangée)",
+  "duration_seconds": 173.87102083333335,
+  "duration_method": "granule Ogg Opus final moins pre-skip, / 48000 Hz",
+  "audio_measurement": {
+    "integrated_lufs": -14.1,
+    "lra_lu": 3.6,
+    "true_peak_dbfs": -0.9,
+    "measurement": "FFmpeg ebur128=peak=true; arrondi comme affiché",
+    "human_listen": false
+  },
+  "visual_style": "anime seinen original, cel-shaded, indigo profond, cyan électrique, or chaud, crème; 4:5 natif",
+  "character": "personnage fictif adulte, homme noir béninois, locs courtes torsadées, yeux ambrés, veste indigo fermée brodée or et garniture cyan; une ancre commune",
+  "scenes": {
+    "count": 10,
+    "anchor_included": true,
+    "salves": [10],
+    "native_ratio": "4:5",
+    "native_size": [1080, 1350],
+    "final_video_size": [1080, 1920],
+    "fps": 30
+  },
+  "lyrics_mode": "défilement animé, texte séparé du fond; fins source inconnues = null et calage provisoire",
+  "credit_handling": "ligne(s) techniques détectée(s) dans le LRC, disponibles mais non recopiées dans les livrables et jamais affichées",
+  "teaser": {
+    "count": 1,
+    "source_start": 106.62,
+    "source_end": 116.62,
+    "duration_seconds": 10.0,
+    "frames": 300,
+    "status": "prévu: 10.00 s / 300 images; nétaie refrain final",
+    "note": "bornes sur le refrain final; aucune coupe de syllabe signalée à la lecture du LRC"
+  },
+  "covers": {
+    "minimum": 2,
+    "vertical": "1080x1350, composition scriptée depuis une illustration IA de scène",
+    "square_mp3": "1080x1080, composition scriptée depuis une illustration IA de scène; intégrée au MP3",
+    "generation_method": "illustrations IA existantes réutilisées; lettrage posé par build_covers.py; aucun nom d'artiste ajouté"
+  },
+  "forbidden_terms": ["Wolof TechStein", "Treblo"],
+  "status": {
+    "scene_plan": "10 scènes prévues en une salve de 10, ancre incluse",
+    "innovation": "annoncée dans INNOVATION.md avant génération",
+    "clip": "à rendre: audio + 5,00 s de carte finale",
+    "teaser": "à rendre: 10,00 s / 300 images",
+    "mp3": "à rendre: 320 kb/s, 48 kHz stéréo, titre/album et cover carrée; aucune frame artiste/crédit technique",
+    "covers": "à rendre: 2 compositions (4:5 et 1:1)"
+  }
+}

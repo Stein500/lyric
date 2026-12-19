@@ -1,0 +1,96 @@
+{
+  "style": "original seinen anime, cel-shaded, cinematic; deep indigo, electric cyan, warm gold, cream; vertical 4:5 portrait format; no text at all",
+  "global_prompt": "Vertical 4:5 portrait format, 1080 x 1350 composition. Original seinen anime illustration, hand-inked bold contours, dramatic cel shading, cinematic lighting, deep indigo and electric cyan with warm gold and cream accents, volumetric light, glowing particles, subtle 35mm film grain. Keep the same fictional adult Black Beninese protagonist as the anchor: late twenties, short twisted locs, golden amber eyes, strong jaw, athletic build, deep indigo high-collar jacket with gold embroidery and glowing cyan trim, thin gold chain, closed elegant outfit, no logo. One protagonist only; face high in the upper third, chest and torso in the lower half; composed for a later uniform crop to 9:16. No text at all: no letters, words, typography, numbers, labels, signs, watermarks, logos, flags, QR codes, or readable marks. No nudity, no real-person likeness, adult fictional character.",
+  "scenes": [
+    {
+      "id": 1,
+      "anchor": true,
+      "from": 0.0,
+      "to": 8.0,
+      "image": "scenes/scene-01-ancre.jpg",
+      "description": "Character anchor: half-body portrait of the protagonist, calm defiant expression, strong silhouette, face unobstructed and centered, generous side margins; stormy sky over a West African coastal city at dawn with distant lightning.",
+      "prompt": "Character anchor: half-body portrait of the protagonist, calm defiant expression, strong silhouette, face unobstructed and centered, generous side margins; stormy sky over a West African coastal city at dawn with distant lightning."
+    },
+    {
+      "id": 2,
+      "anchor": false,
+      "from": 8.0,
+      "to": 21.3,
+      "image": "scenes/scene-02-toit-aube.jpg",
+      "description": "Rooftop dawn: the protagonist stands on a high rooftop at dawn, one fist raised toward a breaking storm, golden light through clouds, abstract coastal city and market roofs below, cyan rim light; determined and calm.",
+      "prompt": "Rooftop dawn: the protagonist stands on a high rooftop at dawn, one fist raised toward a breaking storm, golden light through clouds, abstract coastal city and market roofs below, cyan rim light; determined and calm."
+    },
+    {
+      "id": 3,
+      "anchor": false,
+      "from": 21.3,
+      "to": 39.76,
+      "image": "scenes/scene-03-rue-pluie.jpg",
+      "description": "Rainy street: the protagonist walks forward through a rainy West African street, wet asphalt reflections, anonymous silhouettes pointing and whispering from doorways, he looks up toward the sky; cyan and gold light, no signs.",
+      "prompt": "Rainy street: the protagonist walks forward through a rainy West African street, wet asphalt reflections, anonymous silhouettes pointing and whispering from doorways, he looks up toward the sky; cyan and gold light, no signs."
+    },
+    {
+      "id": 4,
+      "anchor": false,
+      "from": 39.76,
+      "to": 53.3,
+      "image": "scenes/scene-04-chambre.jpg",
+      "description": "Modest room: the protagonist sits on a simple bed in a modest room, holding a notebook, rain on the window, warm dim lamp light, quiet determination, memory of beginnings.",
+      "prompt": "Modest room: the protagonist sits on a simple bed in a modest room, holding a notebook, rain on the window, warm dim lamp light, quiet determination, memory of beginnings."
+    },
+    {
+      "id": 5,
+      "anchor": false,
+      "from": 53.3,
+      "to": 63.89,
+      "image": "scenes/scene-05-ombres.jpg",
+      "description": "Whispers: shadowy anonymous figures lean in and whisper around the protagonist, who turns away calm and steady, gold particles drifting, cyan rim light; no faces visible on the shadows.",
+      "prompt": "Whispers: shadowy anonymous figures lean in and whisper around the protagonist, who turns away calm and steady, gold particles drifting, cyan rim light; no faces visible on the shadows."
+    },
+    {
+      "id": 6,
+      "anchor": false,
+      "from": 63.89,
+      "to": 85.21,
+      "image": "scenes/scene-06-arene.jpg",
+      "description": "Arena: a concert-like arena stage, crowd silhouettes with raised hands, golden sparks and ember rain, dramatic upward light; the protagonist stands centered, no instruments covering the face, no logos.",
+      "prompt": "Arena: a concert-like arena stage, crowd silhouettes with raised hands, golden sparks and ember rain, dramatic upward light; the protagonist stands centered, no instruments covering the face, no logos."
+    },
+    {
+      "id": 7,
+      "anchor": false,
+      "from": 85.21,
+      "to": 101.24,
+      "image": "scenes/scene-07-chemin-nuit.jpg",
+      "description": "Night mountain path: the protagonist climbs a mountain path at night, stars and cyan mist, a warm gold lantern glow, vast valley below; determined stride.",
+      "prompt": "Night mountain path: the protagonist climbs a mountain path at night, stars and cyan mist, a warm gold lantern glow, vast valley below; determined stride."
+    },
+    {
+      "id": 8,
+      "anchor": false,
+      "from": 101.24,
+      "to": 125.4,
+      "image": "scenes/scene-08-sommet-cosmique.jpg",
+      "description": "Cosmic summit: the protagonist reaches one hand toward a sky full of stars, silhouette with a glowing cyan-gold aura, waves of light, abstract cosmic seinen background.",
+      "prompt": "Cosmic summit: the protagonist reaches one hand toward a sky full of stars, silhouette with a glowing cyan-gold aura, waves of light, abstract cosmic seinen background."
+    },
+    {
+      "id": 9,
+      "anchor": false,
+      "from": 125.4,
+      "to": 148.67,
+      "image": "scenes/scene-09-vague-tempete.jpg",
+      "description": "Storm wave: a vast stylized ocean wave and tempest swirl around the protagonist, who remains centered and steady, cyan and gold light, sparks; no text.",
+      "prompt": "Storm wave: a vast stylized ocean wave and tempest swirl around the protagonist, who remains centered and steady, cyan and gold light, sparks; no text."
+    },
+    {
+      "id": 10,
+      "anchor": false,
+      "from": 148.67,
+      "to": 173.871021,
+      "image": "scenes/scene-10-aube-finale.jpg",
+      "description": "Final dawn: the protagonist stands with arms open on a high rooftop as the storm breaks into a restrained golden dawn, calm and victorious, generous side margins for a slow pan.",
+      "prompt": "Final dawn: the protagonist stands with arms open on a high rooftop as the storm breaks into a restrained golden dawn, calm and victorious, generous side margins for a slow pan."
+    }
+  ]
+}

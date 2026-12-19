@@ -1,0 +1,73 @@
+{
+  "timing_status": "provisional; source ends not listened to",
+  "entries": {
+    "41": {
+      "font_px": 66,
+      "lines": [
+        "Debout, debout,",
+        "dans la lumière"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "42": {
+      "background_luminance_mean_under_glyphs": 38.02,
+      "background_luminance_p25_under_glyphs": 25,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.45,
+      "font_px": 66,
+      "lines": [
+        "On avance, on",
+        "persévère"
+      ],
+      "width_px": 503,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 1,
+      "opacity": 0.0505
+    },
+    "43": {
+      "background_luminance_mean_under_glyphs": 50.88,
+      "background_luminance_p25_under_glyphs": 26,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.28,
+      "font_px": 66,
+      "lines": [
+        "Rien ne peut nous",
+        "arrêter"
+      ],
+      "width_px": 657,
+      "x_center": 540,
+      "y_center": 1314,
+      "scroll_px": 2,
+      "opacity": 0.0884
+    },
+    "44": {
+      "background_luminance_mean_under_glyphs": 49.14,
+      "background_luminance_p25_under_glyphs": 25,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.45,
+      "font_px": 66,
+      "lines": [
+        "On est nés pour",
+        "briller"
+      ],
+      "width_px": 590,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    }
+  },
+  "max_width_px": 657,
+  "width_limit_px": 740
+}
