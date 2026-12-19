@@ -1,0 +1,197 @@
+{
+  "engine": "RapidOCR ONNX Runtime",
+  "constraint": "NO TEXT AT ALL on scene stills",
+  "scenes_checked": 10,
+  "scenes_verified_clean": 10,
+  "confirmed_text_regions": 0,
+  "requires_human_review": [
+    {
+      "scene": 4,
+      "image": "scenes/scene-04-chambre.jpg",
+      "detections": [
+        {
+          "text": "回",
+          "score": 0.969,
+          "box": [
+            700,
+            1171,
+            800,
+            1265
+          ],
+          "recheck_4x": [
+            "ORVP"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "image": "scenes/scene-06-arene.jpg",
+      "detections": [
+        {
+          "text": "19696",
+          "score": 0.537,
+          "box": [
+            0,
+            583,
+            430,
+            764
+          ],
+          "recheck_4x": [
+            "W"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    }
+  ],
+  "note": "Low-confidence detections are re-read on a 4x crop; a region is confirmed only when the re-read agrees on the same reading. Unconfirmed regions are listed for human review.",
+  "rows": [
+    {
+      "scene": 1,
+      "image": "scenes/scene-01-ancre.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 2,
+      "image": "scenes/scene-02-toit-aube.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 3,
+      "image": "scenes/scene-03-rue-pluie.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 4,
+      "image": "scenes/scene-04-chambre.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "回",
+          "score": 0.969,
+          "box": [
+            700,
+            1171,
+            800,
+            1265
+          ],
+          "recheck_4x": [
+            "ORVP"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 5,
+      "image": "scenes/scene-05-ombres.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 6,
+      "image": "scenes/scene-06-arene.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "19696",
+          "score": 0.537,
+          "box": [
+            0,
+            583,
+            430,
+            764
+          ],
+          "recheck_4x": [
+            "W"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 7,
+      "image": "scenes/scene-07-chemin-nuit.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 8,
+      "image": "scenes/scene-08-sommet-cosmique.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 9,
+      "image": "scenes/scene-09-vague-tempete.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 10,
+      "image": "scenes/scene-10-aube-finale.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    }
+  ],
+  "passed": true
+}

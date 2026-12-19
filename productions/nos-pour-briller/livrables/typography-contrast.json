@@ -1,7 +1,7 @@
 {
   "timing_status": "provisional; source ends not listened to",
   "entries": {
-    "41": {
+    "1": {
       "font_px": 66,
       "lines": [
         "Debout, debout,",
@@ -9,12 +9,689 @@
       ],
       "width_px": 579,
       "x_center": 540,
-      "y_center": 1323,
+      "y_center": 1320,
       "scroll_px": 0,
       "opacity": 0.0
     },
+    "2": {
+      "background_luminance_mean_under_glyphs": 81.84,
+      "background_luminance_p25_under_glyphs": 62,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.26,
+      "font_px": 66,
+      "lines": [
+        "On avance, on",
+        "persévère"
+      ],
+      "width_px": 503,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0126
+    },
+    "3": {
+      "background_luminance_mean_under_glyphs": 80.1,
+      "background_luminance_p25_under_glyphs": 56,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.54,
+      "font_px": 66,
+      "lines": [
+        "Rien ne peut nous",
+        "arrêter"
+      ],
+      "width_px": 657,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "4": {
+      "font_px": 66,
+      "lines": [
+        "On est nés pour",
+        "briller"
+      ],
+      "width_px": 590,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "5": {
+      "background_luminance_mean_under_glyphs": 48.75,
+      "background_luminance_p25_under_glyphs": 22,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 7.0,
+      "font_px": 66,
+      "lines": [
+        "Debout, debout,",
+        "dans la lumière"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1314,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "6": {
+      "background_luminance_mean_under_glyphs": 42.24,
+      "background_luminance_p25_under_glyphs": 24,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.62,
+      "font_px": 66,
+      "lines": [
+        "On avance, on",
+        "persévère"
+      ],
+      "width_px": 503,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "7": {
+      "background_luminance_mean_under_glyphs": 55.36,
+      "background_luminance_p25_under_glyphs": 25,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.45,
+      "font_px": 66,
+      "lines": [
+        "Rien ne peut nous",
+        "arrêter"
+      ],
+      "width_px": 657,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 0,
+      "opacity": 0.0126
+    },
+    "8": {
+      "background_luminance_mean_under_glyphs": 51.02,
+      "background_luminance_p25_under_glyphs": 24,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.62,
+      "font_px": 66,
+      "lines": [
+        "On est nés pour",
+        "briller"
+      ],
+      "width_px": 590,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "9": {
+      "font_px": 56,
+      "lines": [
+        "On m'a dit de rester",
+        "sage (on m'a dit)"
+      ],
+      "width_px": 651,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "10": {
+      "background_luminance_mean_under_glyphs": 63.57,
+      "background_luminance_p25_under_glyphs": 32,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.44,
+      "font_px": 56,
+      "lines": [
+        "Mais mon cœur vise",
+        "les nuages (nuages)"
+      ],
+      "width_px": 663,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 2,
+      "opacity": 0.0758
+    },
+    "11": {
+      "background_luminance_mean_under_glyphs": 60.68,
+      "background_luminance_p25_under_glyphs": 31,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.56,
+      "font_px": 56,
+      "lines": [
+        "Chaque matin je me",
+        "réveille (réveille)"
+      ],
+      "width_px": 637,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "12": {
+      "background_luminance_mean_under_glyphs": 61.34,
+      "background_luminance_p25_under_glyphs": 29,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.83,
+      "font_px": 56,
+      "lines": [
+        "Avec une force sans",
+        "pareille (oh-oh)"
+      ],
+      "width_px": 649,
+      "x_center": 540,
+      "y_center": 1316,
+      "scroll_px": 0,
+      "opacity": 0.0253
+    },
+    "13": {
+      "background_luminance_mean_under_glyphs": 55.73,
+      "background_luminance_p25_under_glyphs": 29,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.83,
+      "font_px": 46,
+      "lines": [
+        "Je regarde droit devant",
+        "moi (devant moi)"
+      ],
+      "width_px": 663,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 1,
+      "opacity": 0.0379
+    },
+    "14": {
+      "background_luminance_mean_under_glyphs": 59.47,
+      "background_luminance_p25_under_glyphs": 30,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.69,
+      "font_px": 56,
+      "lines": [
+        "Je n'ai plus peur du",
+        "combat (du combat)"
+      ],
+      "width_px": 641,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 2,
+      "opacity": 0.081
+    },
+    "15": {
+      "background_luminance_mean_under_glyphs": 58.01,
+      "background_luminance_p25_under_glyphs": 29,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.83,
+      "font_px": 66,
+      "lines": [
+        "Chaque pas que je",
+        "fais ici (ici)"
+      ],
+      "width_px": 675,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "16": {
+      "background_luminance_mean_under_glyphs": 55.26,
+      "background_luminance_p25_under_glyphs": 29,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.83,
+      "font_px": 66,
+      "lines": [
+        "Me rapproche de",
+        "mon pays"
+      ],
+      "width_px": 601,
+      "x_center": 540,
+      "y_center": 1323,
+      "scroll_px": 0,
+      "opacity": 0.0253
+    },
+    "17": {
+      "background_luminance_mean_under_glyphs": 47.56,
+      "background_luminance_p25_under_glyphs": 26,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.28,
+      "font_px": 56,
+      "lines": [
+        "Je me souviens de mes",
+        "débuts (mes débuts)"
+      ],
+      "width_px": 716,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 0,
+      "opacity": 0.0231
+    },
+    "18": {
+      "background_luminance_mean_under_glyphs": 41.78,
+      "background_luminance_p25_under_glyphs": 25,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.45,
+      "font_px": 56,
+      "lines": [
+        "Sans un franc, sans",
+        "un filet (filet)"
+      ],
+      "width_px": 648,
+      "x_center": 540,
+      "y_center": 1316,
+      "scroll_px": 0,
+      "opacity": 0.0253
+    },
+    "19": {
+      "background_luminance_mean_under_glyphs": 41.72,
+      "background_luminance_p25_under_glyphs": 24,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.62,
+      "font_px": 46,
+      "lines": [
+        "Mais j'ai gardé mes rêves",
+        "en vue (mes rêves)"
+      ],
+      "width_px": 712,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 0,
+      "opacity": 0.011
+    },
+    "20": {
+      "background_luminance_mean_under_glyphs": 47.05,
+      "background_luminance_p25_under_glyphs": 23,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.81,
+      "font_px": 66,
+      "lines": [
+        "Et je n'ai jamais",
+        "reculé (jécoul)"
+      ],
+      "width_px": 655,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 0,
+      "opacity": 0.0253
+    },
+    "21": {
+      "font_px": 40,
+      "lines": [
+        "Gbafore nouyé, les mauvaises",
+        "langues (mauvaises langues)"
+      ],
+      "width_px": 722,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "22": {
+      "font_px": 56,
+      "lines": [
+        "Je les laisse dans",
+        "leur coin (leur coin)"
+      ],
+      "width_px": 660,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "23": {
+      "background_luminance_mean_under_glyphs": 83.56,
+      "background_luminance_p25_under_glyphs": 57,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.49,
+      "font_px": 56,
+      "lines": [
+        "Tchité, je me relève",
+        "encore (tchité)"
+      ],
+      "width_px": 663,
+      "x_center": 540,
+      "y_center": 1318,
+      "scroll_px": 2,
+      "opacity": 0.101
+    },
+    "24": {
+      "background_luminance_mean_under_glyphs": 81.83,
+      "background_luminance_p25_under_glyphs": 56,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.54,
+      "font_px": 66,
+      "lines": [
+        "Je suis le maître",
+        "de mon destin"
+      ],
+      "width_px": 664,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0631
+    },
+    "25": {
+      "background_luminance_mean_under_glyphs": 82.27,
+      "background_luminance_p25_under_glyphs": 56,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.54,
+      "font_px": 66,
+      "lines": [
+        "Debout, debout,",
+        "dans la lumière"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 1,
+      "opacity": 0.0379
+    },
+    "26": {
+      "background_luminance_mean_under_glyphs": 85.64,
+      "background_luminance_p25_under_glyphs": 59,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.39,
+      "font_px": 66,
+      "lines": [
+        "On avance, on",
+        "persévère"
+      ],
+      "width_px": 503,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 1,
+      "opacity": 0.0379
+    },
+    "27": {
+      "background_luminance_mean_under_glyphs": 77.96,
+      "background_luminance_p25_under_glyphs": 53,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.7,
+      "font_px": 66,
+      "lines": [
+        "Rien ne peut nous",
+        "arrêter"
+      ],
+      "width_px": 657,
+      "x_center": 540,
+      "y_center": 1322,
+      "scroll_px": 1,
+      "opacity": 0.0379
+    },
+    "28": {
+      "background_luminance_mean_under_glyphs": 73.8,
+      "background_luminance_p25_under_glyphs": 55,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.59,
+      "font_px": 66,
+      "lines": [
+        "On est nés pour",
+        "briller"
+      ],
+      "width_px": 590,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0253
+    },
+    "29": {
+      "background_luminance_mean_under_glyphs": 78.37,
+      "background_luminance_p25_under_glyphs": 56,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.54,
+      "font_px": 66,
+      "lines": [
+        "Debout, debout,",
+        "dans la lumière"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1318,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "30": {
+      "font_px": 66,
+      "lines": [
+        "On avance, on",
+        "persévère"
+      ],
+      "width_px": 503,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "31": {
+      "font_px": 66,
+      "lines": [
+        "Rien ne peut nous",
+        "arrêter"
+      ],
+      "width_px": 657,
+      "x_center": 540,
+      "y_center": 1316,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "32": {
+      "background_luminance_mean_under_glyphs": 76.99,
+      "background_luminance_p25_under_glyphs": 57,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.49,
+      "font_px": 46,
+      "lines": [
+        "On est nés pour briller",
+        "(on est debout)"
+      ],
+      "width_px": 648,
+      "x_center": 540,
+      "y_center": 1318,
+      "scroll_px": 1,
+      "opacity": 0.0347
+    },
+    "33": {
+      "background_luminance_mean_under_glyphs": 70.15,
+      "background_luminance_p25_under_glyphs": 49,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 3.94,
+      "font_px": 56,
+      "lines": [
+        "Le chemin est long,",
+        "c'est vrai (c'est vrai)"
+      ],
+      "width_px": 700,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 2,
+      "opacity": 0.0876
+    },
+    "34": {
+      "background_luminance_mean_under_glyphs": 36.91,
+      "background_luminance_p25_under_glyphs": 17,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 8.18,
+      "font_px": 66,
+      "lines": [
+        "Mais je garde la",
+        "foi (la foi)"
+      ],
+      "width_px": 638,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0136
+    },
+    "35": {
+      "background_luminance_mean_under_glyphs": 25.37,
+      "background_luminance_p25_under_glyphs": 6,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 12.98,
+      "font_px": 66,
+      "lines": [
+        "Djayi man Roumindé"
+      ],
+      "width_px": 724,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 2,
+      "opacity": 0.0779
+    },
+    "36": {
+      "background_luminance_mean_under_glyphs": 31.91,
+      "background_luminance_p25_under_glyphs": 15,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 8.77,
+      "font_px": 66,
+      "lines": [
+        "Je tombe mais je",
+        "me bats"
+      ],
+      "width_px": 665,
+      "x_center": 540,
+      "y_center": 1316,
+      "scroll_px": 2,
+      "opacity": 0.0805
+    },
+    "37": {
+      "font_px": 66,
+      "lines": [
+        "Wanyiyi dans mon",
+        "cœur (mon cœur)"
+      ],
+      "width_px": 646,
+      "x_center": 540,
+      "y_center": 1316,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "38": {
+      "background_luminance_mean_under_glyphs": 32.84,
+      "background_luminance_p25_under_glyphs": 12,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 9.83,
+      "font_px": 66,
+      "lines": [
+        "L'amour me donne",
+        "la force (la force)"
+      ],
+      "width_px": 722,
+      "x_center": 540,
+      "y_center": 1315,
+      "scroll_px": 2,
+      "opacity": 0.0884
+    },
+    "39": {
+      "background_luminance_mean_under_glyphs": 32.64,
+      "background_luminance_p25_under_glyphs": 12,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 9.83,
+      "font_px": 56,
+      "lines": [
+        "Je vais toucher les",
+        "étoiles (les étoiles)"
+      ],
+      "width_px": 680,
+      "x_center": 540,
+      "y_center": 1319,
+      "scroll_px": 2,
+      "opacity": 0.101
+    },
+    "40": {
+      "background_luminance_mean_under_glyphs": 35.72,
+      "background_luminance_p25_under_glyphs": 18,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 7.91,
+      "font_px": 66,
+      "lines": [
+        "Je vais atteindre",
+        "mon but"
+      ],
+      "width_px": 658,
+      "x_center": 540,
+      "y_center": 1322,
+      "scroll_px": 2,
+      "opacity": 0.101
+    },
+    "41": {
+      "background_luminance_mean_under_glyphs": 47.53,
+      "background_luminance_p25_under_glyphs": 25,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.45,
+      "font_px": 66,
+      "lines": [
+        "Debout, debout,",
+        "dans la lumière"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1322,
+      "scroll_px": 1,
+      "opacity": 0.0505
+    },
     "42": {
-      "background_luminance_mean_under_glyphs": 38.02,
+      "background_luminance_mean_under_glyphs": 38.01,
       "background_luminance_p25_under_glyphs": 25,
       "ink": "cream",
       "halo": "dark",
@@ -27,12 +704,12 @@
       ],
       "width_px": 503,
       "x_center": 540,
-      "y_center": 1319,
-      "scroll_px": 1,
-      "opacity": 0.0505
+      "y_center": 1317,
+      "scroll_px": 2,
+      "opacity": 0.101
     },
     "43": {
-      "background_luminance_mean_under_glyphs": 50.88,
+      "background_luminance_mean_under_glyphs": 50.85,
       "background_luminance_p25_under_glyphs": 26,
       "ink": "cream",
       "halo": "dark",
@@ -45,12 +722,12 @@
       ],
       "width_px": 657,
       "x_center": 540,
-      "y_center": 1314,
-      "scroll_px": 2,
-      "opacity": 0.0884
+      "y_center": 1316,
+      "scroll_px": 0,
+      "opacity": 0.0126
     },
     "44": {
-      "background_luminance_mean_under_glyphs": 49.14,
+      "background_luminance_mean_under_glyphs": 49.09,
       "background_luminance_p25_under_glyphs": 25,
       "ink": "cream",
       "halo": "dark",
@@ -63,11 +740,129 @@
       ],
       "width_px": 590,
       "x_center": 540,
-      "y_center": 1315,
+      "y_center": 1314,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "45": {
+      "background_luminance_mean_under_glyphs": 60.21,
+      "background_luminance_p25_under_glyphs": 26,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.28,
+      "font_px": 66,
+      "lines": [
+        "Debout, debout,",
+        "dans la lumière"
+      ],
+      "width_px": 579,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "46": {
+      "background_luminance_mean_under_glyphs": 52.4,
+      "background_luminance_p25_under_glyphs": 28,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 5.97,
+      "font_px": 66,
+      "lines": [
+        "On avance, on",
+        "persévère"
+      ],
+      "width_px": 503,
+      "x_center": 540,
+      "y_center": 1324,
+      "scroll_px": 0,
+      "opacity": 0.0126
+    },
+    "47": {
+      "background_luminance_mean_under_glyphs": 70.82,
+      "background_luminance_p25_under_glyphs": 27,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 6.12,
+      "font_px": 40,
+      "lines": [
+        "Rien ne peut nous arrêter",
+        "(rien ne peut nous arrêter)"
+      ],
+      "width_px": 671,
+      "x_center": 540,
+      "y_center": 1323,
       "scroll_px": 1,
-      "opacity": 0.0631
+      "opacity": 0.0613
+    },
+    "48": {
+      "font_px": 66,
+      "lines": [
+        "On est nés pour",
+        "briller"
+      ],
+      "width_px": 590,
+      "x_center": 540,
+      "y_center": 1320,
+      "scroll_px": 0,
+      "opacity": 0.0
+    },
+    "50": {
+      "background_luminance_mean_under_glyphs": 77.62,
+      "background_luminance_p25_under_glyphs": 36,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 4.99,
+      "font_px": 66,
+      "lines": [
+        "On est debout..."
+      ],
+      "width_px": 573,
+      "x_center": 540,
+      "y_center": 1313,
+      "scroll_px": 3,
+      "opacity": 0.1136
+    },
+    "51": {
+      "background_luminance_mean_under_glyphs": 79.2,
+      "background_luminance_p25_under_glyphs": 36,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 4.99,
+      "font_px": 66,
+      "lines": [
+        "Pour toujours..."
+      ],
+      "width_px": 590,
+      "x_center": 540,
+      "y_center": 1317,
+      "scroll_px": 2,
+      "opacity": 0.0758
+    },
+    "52": {
+      "background_luminance_mean_under_glyphs": 82.25,
+      "background_luminance_p25_under_glyphs": 36,
+      "ink": "cream",
+      "halo": "dark",
+      "ink_halo_contrast_ratio": 18.6,
+      "glyph_background_contrast_p25": 4.99,
+      "font_px": 66,
+      "lines": [
+        "(On est né pour",
+        "briller)"
+      ],
+      "width_px": 583,
+      "x_center": 540,
+      "y_center": 1321,
+      "scroll_px": 2,
+      "opacity": 0.0758
     }
   },
-  "max_width_px": 657,
+  "max_width_px": 724,
   "width_limit_px": 740
 }

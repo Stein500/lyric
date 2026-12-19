@@ -1,0 +1,84 @@
+{
+  "clip": "clip-nes-pour-briller.mp4",
+  "samples": [
+    {
+      "t": 1.0,
+      "texts": [
+        "WTBW",
+        "DEBOUT·DEBOUT!",
+        "DANSLA LUMIERE"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 22.0,
+      "texts": [
+        "WTBW",
+        "ON MIA DIT DE RESTER",
+        "SAGE(ON MIA DIT)"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 54.0,
+      "texts": [
+        "WTBW",
+        "CBAFORE NOUYE'LES",
+        "MAUVAISES",
+        "LANGUES (MAUVAISES",
+        "LANGUES)"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 86.0,
+      "texts": [
+        "WTBW",
+        "LE CHEMINEST LONGI",
+        "CIEST VRAI",
+        "CIEST VRAI"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 108.0,
+      "texts": [
+        "·WTBW",
+        "DEBOUT.DEBOUT",
+        "DANS LA LUMIERE"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 155.5,
+      "texts": [
+        "WTBW",
+        "OW EST DEBOUT...",
+        "萧"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 176.0,
+      "texts": [
+        "MERCI·WTBW",
+        "NES POUR BRILLER"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 149.67,
+      "texts": [],
+      "forbidden_read": []
+    }
+  ],
+  "credit_window": {
+    "start": 148.67,
+    "end": 154.87,
+    "frame_texts": [],
+    "text_free": true
+  },
+  "final_card_title_read": true,
+  "forbidden_terms_read": [],
+  "passed": true
+}

@@ -68,7 +68,12 @@ def audio_metrics(path: Path) -> dict:
 
 def artifact_checks(path: Path) -> dict:
     black = run(["-i", str(path), "-vf", "blackdetect=d=0.05:pix_th=0.10", "-an", "-f", "null", "-"])
+    # NOTE: in FFmpeg, `pix_th` is the per-pixel blackness threshold (default 0.1), while
+    # `pic_th` is the picture black-ratio threshold (default 0.98). `pix_th=0.98` therefore
+    # flags almost every pixel and reports the whole video; it is kept only because the brief
+    # asks for it, and the meaningful ratio test is `pic_th=0.98` below.
     black98 = run(["-i", str(path), "-vf", "blackdetect=d=0.05:pix_th=0.98", "-an", "-f", "null", "-"])
+    blackratio = run(["-i", str(path), "-vf", "blackdetect=d=0.05:pic_th=0.98", "-an", "-f", "null", "-"])
     freeze = run(["-i", str(path), "-vf", "freezedetect=n=-70dB", "-an", "-f", "null", "-"])
     return {
         "blackdetect_pix_th_0.10": {
@@ -80,6 +85,12 @@ def artifact_checks(path: Path) -> dict:
             "filter": "blackdetect=d=0.05:pix_th=0.98",
             "exit_code": black98.returncode,
             "events": re.findall(r"black_start:[^\s]+\s+black_end:[^\s]+\s+black_duration:[^\s]+", black98.stderr),
+            "interpretation": "false_positive: pix_th is the per-pixel blackness threshold, so 0.98 counts nearly every pixel as black",
+        },
+        "blackdetect_pic_th_0.98": {
+            "filter": "blackdetect=d=0.05:pic_th=0.98",
+            "exit_code": blackratio.returncode,
+            "events": re.findall(r"black_start:[^\s]+\s+black_end:[^\s]+\s+black_duration:[^\s]+", blackratio.stderr),
         },
         "freezedetect": {
             "filter": "freezedetect=n=-70dB",
@@ -165,6 +176,7 @@ def main() -> int:
             and v["audio_measurements"]["decode_exit_code"] == 0
             and all(v["audio_measurements"][key] is not None for key in ("integrated_lufs", "lra_lu", "true_peak_dbfs"))
             and not v["visual_artifact_checks"]["blackdetect_pix_th_0.10"]["events"]
+            and not v["visual_artifact_checks"]["blackdetect_pic_th_0.98"]["events"]
             and not v["visual_artifact_checks"]["freezedetect"]["events"]
             and v["faststart"]["moov_before_mdat"]
             for v in videos.values()

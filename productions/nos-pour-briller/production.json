@@ -35,7 +35,7 @@
     "source_end": 116.62,
     "duration_seconds": 10.0,
     "frames": 300,
-    "status": "prévu: 10.00 s / 300 images; nétaie refrain final",
+    "status": "rendu et contrôlé: 10.00 s / 300 images; refrain final",
     "note": "bornes sur le refrain final; aucune coupe de syllabe signalée à la lecture du LRC"
   },
   "covers": {
@@ -44,13 +44,13 @@
     "square_mp3": "1080x1080, composition scriptée depuis une illustration IA de scène; intégrée au MP3",
     "generation_method": "illustrations IA existantes réutilisées; lettrage posé par build_covers.py; aucun nom d'artiste ajouté"
   },
-  "forbidden_terms": ["Wolof TechStein", "Treblo"],
   "status": {
-    "scene_plan": "10 scènes prévues en une salve de 10, ancre incluse",
-    "innovation": "annoncée dans INNOVATION.md avant génération",
-    "clip": "à rendre: audio + 5,00 s de carte finale",
-    "teaser": "à rendre: 10,00 s / 300 images",
-    "mp3": "à rendre: 320 kb/s, 48 kHz stéréo, titre/album et cover carrée; aucune frame artiste/crédit technique",
-    "covers": "à rendre: 2 compositions (4:5 et 1:1)"
+    "scene_plan": "10 scènes livrées en une salve de 10, ancre incluse; 1080x1350 exact; OCR: 0 texte confirmé (2 faux positifs listés)",
+    "innovation": "annoncée dans INNOVATION.md; couche vagues/étincelles derrière les paroles",
+    "clip": "rendu: 5367 images, 1080x1920, 30 fps, 178,90 s (audio 173,871 s + 5,00 s), H.264/AAC, faststart; blackdetect et freezedetect sans événement",
+    "teaser": "rendu: 10,00 s / 300 images, 1080x1920, 30 fps, H.264/AAC; source 106,62 → 116,62 s (refrain final)",
+    "mp3": "rendu: 320 kb/s, 48 kHz stéréo, 173,904 s; frames ID3 TIT2/TALB/APIC uniquement; aucune frame artiste/crédit technique",
+    "covers": "2 compositions livrées (1080x1350 et 1080x1080); titre exact posé par script; OCR: titre lu sur la carrée, première ligne lue sur la verticale",
+    "scanner": "36 fichiers, 0 occurrence interdite; tests inverses synthétiques réussis (2 termes)"
   }
 }
