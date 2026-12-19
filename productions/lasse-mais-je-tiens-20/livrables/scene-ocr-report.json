@@ -1,0 +1,1026 @@
+{
+  "engine": "RapidOCR ONNX Runtime",
+  "constraint": "NO TEXT AT ALL on scene stills",
+  "scenes_checked": 20,
+  "scenes_verified_clean": 20,
+  "confirmed_text_regions": 0,
+  "requires_human_review": [
+    {
+      "scene": 1,
+      "image": "scenes/salve-a/scene-01-ancre.jpg",
+      "detections": [
+        {
+          "text": "AVAV",
+          "score": 0.52,
+          "box": [
+            224,
+            722,
+            370,
+            820
+          ],
+          "recheck_4x": [
+            "VAV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "AVAVA",
+          "score": 0.569,
+          "box": [
+            389,
+            713,
+            549,
+            765
+          ],
+          "recheck_4x": [
+            "AVAV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "A",
+          "score": 0.512,
+          "box": [
+            242,
+            791,
+            358,
+            873
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "image": "scenes/salve-a/scene-04-escalier.jpg",
+      "detections": [
+        {
+          "text": "VV",
+          "score": 0.706,
+          "box": [
+            221,
+            706,
+            354,
+            795
+          ],
+          "recheck_4x": [
+            "AVA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "AAYAVAA",
+          "score": 0.623,
+          "box": [
+            393,
+            681,
+            701,
+            754
+          ],
+          "recheck_4x": [
+            "VAVA",
+            "AATA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "image": "scenes/salve-a/scene-07-loin.jpg",
+      "detections": [
+        {
+          "text": "AVA",
+          "score": 0.526,
+          "box": [
+            397,
+            598,
+            475,
+            615
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "image": "scenes/salve-a/scene-08-ami.jpg",
+      "detections": [
+        {
+          "text": "N",
+          "score": 0.558,
+          "box": [
+            226,
+            721,
+            370,
+            825
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "image": "scenes/salve-a/scene-09-retombe.jpg",
+      "detections": [
+        {
+          "text": "VA",
+          "score": 0.632,
+          "box": [
+            299,
+            654,
+            413,
+            741
+          ],
+          "recheck_4x": [
+            "AV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "image": "scenes/salve-a/scene-10-soleil.jpg",
+      "detections": [
+        {
+          "text": "NV",
+          "score": 0.58,
+          "box": [
+            228,
+            722,
+            372,
+            825
+          ],
+          "recheck_4x": [
+            "VV",
+            "福"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 11,
+      "image": "scenes/salve-b/scene-11-pluie.jpg",
+      "detections": [
+        {
+          "text": "AV",
+          "score": 0.598,
+          "box": [
+            510,
+            711,
+            627,
+            748
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 12,
+      "image": "scenes/salve-b/scene-12-arbre.jpg",
+      "detections": [
+        {
+          "text": "AAVAVA",
+          "score": 0.542,
+          "box": [
+            385,
+            705,
+            622,
+            767
+          ],
+          "recheck_4x": [
+            "AAYA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "A",
+          "score": 0.604,
+          "box": [
+            240,
+            802,
+            339,
+            852
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 13,
+      "image": "scenes/salve-b/scene-13-ciel.jpg",
+      "detections": [
+        {
+          "text": "A",
+          "score": 0.544,
+          "box": [
+            569,
+            714,
+            595,
+            725
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "XU",
+          "score": 0.755,
+          "box": [
+            610,
+            1308,
+            652,
+            1326
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 15,
+      "image": "scenes/salve-b/scene-15-lanterne.jpg",
+      "detections": [
+        {
+          "text": "AV",
+          "score": 0.698,
+          "box": [
+            559,
+            737,
+            642,
+            781
+          ],
+          "recheck_4x": [
+            "V"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 16,
+      "image": "scenes/salve-b/scene-16-montee.jpg",
+      "detections": [
+        {
+          "text": "AAAAA",
+          "score": 0.551,
+          "box": [
+            460,
+            632,
+            678,
+            695
+          ],
+          "recheck_4x": [
+            "AAAAA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "CLUe",
+          "score": 0.526,
+          "box": [
+            466,
+            1271,
+            544,
+            1315
+          ],
+          "recheck_4x": [
+            "CLUe"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 17,
+      "image": "scenes/salve-b/scene-17-sommet.jpg",
+      "detections": [
+        {
+          "text": "ATAAA",
+          "score": 0.604,
+          "box": [
+            439,
+            641,
+            661,
+            698
+          ],
+          "recheck_4x": [
+            "AAAA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "VAN",
+          "score": 0.593,
+          "box": [
+            406,
+            845,
+            681,
+            917
+          ],
+          "recheck_4x": [
+            "VAN"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 18,
+      "image": "scenes/salve-b/scene-18-sourire.jpg",
+      "detections": [
+        {
+          "text": "AVAV",
+          "score": 0.79,
+          "box": [
+            91,
+            1044,
+            334,
+            1185
+          ],
+          "recheck_4x": [
+            "AVV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 19,
+      "image": "scenes/salve-b/scene-19-bras.jpg",
+      "detections": [
+        {
+          "text": "K",
+          "score": 0.78,
+          "box": [
+            903,
+            458,
+            1031,
+            575
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "AVAVN",
+          "score": 0.509,
+          "box": [
+            443,
+            906,
+            649,
+            954
+          ],
+          "recheck_4x": [
+            "AVN"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 20,
+      "image": "scenes/salve-b/scene-20-debout.jpg",
+      "detections": [
+        {
+          "text": "AAAZ",
+          "score": 0.537,
+          "box": [
+            474,
+            487,
+            609,
+            519
+          ],
+          "recheck_4x": [
+            "AAAAL"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "WVV",
+          "score": 0.631,
+          "box": [
+            470,
+            629,
+            599,
+            660
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    }
+  ],
+  "note": "Low-confidence detections are re-read on a 4x crop; a region is confirmed only when the re-read agrees on the same reading. Unconfirmed regions are listed for human review.",
+  "rows": [
+    {
+      "scene": 1,
+      "image": "scenes/salve-a/scene-01-ancre.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AVAV",
+          "score": 0.52,
+          "box": [
+            224,
+            722,
+            370,
+            820
+          ],
+          "recheck_4x": [
+            "VAV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "AVAVA",
+          "score": 0.569,
+          "box": [
+            389,
+            713,
+            549,
+            765
+          ],
+          "recheck_4x": [
+            "AVAV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "A",
+          "score": 0.512,
+          "box": [
+            242,
+            791,
+            358,
+            873
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 2,
+      "image": "scenes/salve-a/scene-02-lit.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 3,
+      "image": "scenes/salve-a/scene-03-cartable.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 4,
+      "image": "scenes/salve-a/scene-04-escalier.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "VV",
+          "score": 0.706,
+          "box": [
+            221,
+            706,
+            354,
+            795
+          ],
+          "recheck_4x": [
+            "AVA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "AAYAVAA",
+          "score": 0.623,
+          "box": [
+            393,
+            681,
+            701,
+            754
+          ],
+          "recheck_4x": [
+            "VAVA",
+            "AATA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 5,
+      "image": "scenes/salve-a/scene-05-classe.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 6,
+      "image": "scenes/salve-a/scene-06-couloir.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 7,
+      "image": "scenes/salve-a/scene-07-loin.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AVA",
+          "score": 0.526,
+          "box": [
+            397,
+            598,
+            475,
+            615
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 8,
+      "image": "scenes/salve-a/scene-08-ami.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "N",
+          "score": 0.558,
+          "box": [
+            226,
+            721,
+            370,
+            825
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 9,
+      "image": "scenes/salve-a/scene-09-retombe.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "VA",
+          "score": 0.632,
+          "box": [
+            299,
+            654,
+            413,
+            741
+          ],
+          "recheck_4x": [
+            "AV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 10,
+      "image": "scenes/salve-a/scene-10-soleil.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "NV",
+          "score": 0.58,
+          "box": [
+            228,
+            722,
+            372,
+            825
+          ],
+          "recheck_4x": [
+            "VV",
+            "福"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 11,
+      "image": "scenes/salve-b/scene-11-pluie.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AV",
+          "score": 0.598,
+          "box": [
+            510,
+            711,
+            627,
+            748
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 12,
+      "image": "scenes/salve-b/scene-12-arbre.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AAVAVA",
+          "score": 0.542,
+          "box": [
+            385,
+            705,
+            622,
+            767
+          ],
+          "recheck_4x": [
+            "AAYA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "A",
+          "score": 0.604,
+          "box": [
+            240,
+            802,
+            339,
+            852
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 13,
+      "image": "scenes/salve-b/scene-13-ciel.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "A",
+          "score": 0.544,
+          "box": [
+            569,
+            714,
+            595,
+            725
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "XU",
+          "score": 0.755,
+          "box": [
+            610,
+            1308,
+            652,
+            1326
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 14,
+      "image": "scenes/salve-b/scene-14-plante.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 15,
+      "image": "scenes/salve-b/scene-15-lanterne.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AV",
+          "score": 0.698,
+          "box": [
+            559,
+            737,
+            642,
+            781
+          ],
+          "recheck_4x": [
+            "V"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 16,
+      "image": "scenes/salve-b/scene-16-montee.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AAAAA",
+          "score": 0.551,
+          "box": [
+            460,
+            632,
+            678,
+            695
+          ],
+          "recheck_4x": [
+            "AAAAA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "CLUe",
+          "score": 0.526,
+          "box": [
+            466,
+            1271,
+            544,
+            1315
+          ],
+          "recheck_4x": [
+            "CLUe"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 17,
+      "image": "scenes/salve-b/scene-17-sommet.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "ATAAA",
+          "score": 0.604,
+          "box": [
+            439,
+            641,
+            661,
+            698
+          ],
+          "recheck_4x": [
+            "AAAA"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "VAN",
+          "score": 0.593,
+          "box": [
+            406,
+            845,
+            681,
+            917
+          ],
+          "recheck_4x": [
+            "VAN"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 18,
+      "image": "scenes/salve-b/scene-18-sourire.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AVAV",
+          "score": 0.79,
+          "box": [
+            91,
+            1044,
+            334,
+            1185
+          ],
+          "recheck_4x": [
+            "AVV"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 19,
+      "image": "scenes/salve-b/scene-19-bras.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "K",
+          "score": 0.78,
+          "box": [
+            903,
+            458,
+            1031,
+            575
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "AVAVN",
+          "score": 0.509,
+          "box": [
+            443,
+            906,
+            649,
+            954
+          ],
+          "recheck_4x": [
+            "AVN"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 20,
+      "image": "scenes/salve-b/scene-20-debout.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "AAAZ",
+          "score": 0.537,
+          "box": [
+            474,
+            487,
+            609,
+            519
+          ],
+          "recheck_4x": [
+            "AAAAL"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "WVV",
+          "score": 0.631,
+          "box": [
+            470,
+            629,
+            599,
+            660
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    }
+  ],
+  "passed": true
+}

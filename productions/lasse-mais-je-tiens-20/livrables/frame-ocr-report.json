@@ -1,0 +1,97 @@
+{
+  "clip": "clip-lasse-mais-je-tiens.mp4",
+  "samples": [
+    {
+      "t": 1.0,
+      "texts": [
+        "WTBW"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 22.0,
+      "texts": [
+        "WTBW"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 54.0,
+      "texts": [
+        "WTBW",
+        "Et qui nont",
+        "rien dans le",
+        "corps"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 86.0,
+      "texts": [
+        "WTBW"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 108.0,
+      "texts": [
+        "WTBW",
+        "J'suis",
+        "lasseééé",
+        "mais je tiens",
+        "XU"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 155.5,
+      "texts": [
+        "WTBW",
+        "Mais",
+        "Je",
+        "reste sur mon",
+        "chemin"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 176.0,
+      "texts": [],
+      "forbidden_read": []
+    },
+    {
+      "t": 200.0,
+      "texts": [
+        "WTBW"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 211.0,
+      "texts": [
+        "MERCI·WTBW",
+        "Casse Mais Je Tiens"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 74.68,
+      "texts": [],
+      "forbidden_read": []
+    }
+  ],
+  "credit_window": {
+    "start": 73.68,
+    "end": 81.8,
+    "frame_texts": [],
+    "text_free": true
+  },
+  "final_card_title_read": true,
+  "final_card_title_raw": [
+    "WTBW",
+    "MERCI·WTBW",
+    "Casse Mais Je Tiens"
+  ],
+  "forbidden_terms_read": [],
+  "passed": true
+}

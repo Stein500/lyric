@@ -1,0 +1,56 @@
+{
+  "slug": "lasse-mais-je-tiens-20",
+  "title": "Lassé Mais Je Tiens",
+  "artist": null,
+  "artist_status": "non confirmé; aucun nom nominatif affiché ni écrit en métadonnées",
+  "language": "français; quelques expressions de langue béninoise (fon/goun) non validées à l'écoute",
+  "source_audio_pattern": "Lassé Mais Je Tiens*.ogg",
+  "source_lrc_pattern": "Lassé Mais Je Tiens*.lrc",
+  "source_lrc_encoding": "Windows-1252 (décodé en mémoire, source inchangée)",
+  "duration_seconds": 208.79383333333334,
+  "duration_method": "granule Ogg Opus final moins pre-skip, / 48000 Hz",
+  "audio_measurement": {
+    "integrated_lufs": -14.1,
+    "lra_lu": 7.0,
+    "true_peak_dbfs": -1.0,
+    "measurement": "FFmpeg ebur128=peak=true; arrondi comme affiché",
+    "human_listen": false
+  },
+  "visual_style": "anime enfant doux et résilient, cel-shaded, bleu poussiéreux, or chaud, corail, crème; 4:5 natif",
+  "character": "personnage fictif, enfant béninois de 6 ans, cheveux bouclés courts, t-shirt coloré et short, sandales; fatigué mais résilient; ancre commune",
+  "scenes": {
+    "count": 20,
+    "anchor_included": true,
+    "salves": [10, 10],
+    "native_ratio": "4:5",
+    "native_size": [1080, 1350],
+    "final_video_size": [1080, 1920],
+    "fps": 30
+  },
+  "lyrics_mode": "défilement animé, texte séparé du fond; fins source inconnues = null et calage provisoire",
+  "lyrics_size": "base ~132 px (environ 2× la moyenne), Caveat 700, écriture chaotique déterministe, max 5 lignes, largeur ≤ 740 px, halo opaque épais",
+  "credit_handling": "ligne(s) techniques/signature détectée(s) dans le LRC, disponibles mais non recopiées dans les livrables et jamais affichées",
+  "teaser": {
+    "count": 1,
+    "source_start": 106.55,
+    "source_end": 116.55,
+    "duration_seconds": 10.0,
+    "frames": 300,
+    "status": "prévu: 10.00 s / 300 images; refrain",
+    "note": "bornes sur le refrain; aucune coupe de syllabe signalée à la lecture du LRC"
+  },
+  "covers": {
+    "minimum": 2,
+    "vertical": "1080x1350, composition scriptée depuis une illustration IA de scène",
+    "square_mp3": "1080x1080, composition scriptée depuis une illustration IA de scène; intégrée au MP3",
+    "generation_method": "illustrations IA existantes réutilisées; lettrage posé par build_covers.py; aucun nom d'artiste ajouté"
+  },
+  "status": {
+    "scene_plan": "20 scènes livrées en deux salves de 10, ancre incluse; 1080x1350 exact",
+    "innovation": "annoncée dans INNOVATION.md avant génération",
+    "clip": "à rendre: audio + 5,00 s de carte finale",
+    "teaser": "à rendre: 10,00 s / 300 images",
+    "mp3": "à rendre: 320 kb/s, 48 kHz stéréo, titre/album et cover carrée; aucune frame artiste/crédit technique",
+    "covers": "à rendre: 2 compositions (4:5 et 1:1)"
+  }
+}

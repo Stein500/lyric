@@ -1,0 +1,326 @@
+{
+  "source_lrc_sha256": "83721c248af4abf9ea99477b19096d8fb7caf168d18a5143e15b0e9d04499196",
+  "source_lrc_ref": "repository root, see production.json source_lrc_pattern",
+  "timing_status": "unheard; fin de vers non disponible -> bornes provisoires",
+  "rows": [
+    {
+      "tag": "[length:03:28]",
+      "debut_source": null,
+      "texte_source": "",
+      "texte_affiche": ""
+    },
+    {
+      "debut_source": 2.86,
+      "texte_source": "J'suis lassé mais je tiens",
+      "texte_affiche": "J'suis lassé mais je tiens",
+      "masque": null
+    },
+    {
+      "debut_source": 5.21,
+      "texte_source": "J'suis lassé mais je reviens",
+      "texte_affiche": "J'suis lassé mais je reviens",
+      "masque": null
+    },
+    {
+      "debut_source": 23.42,
+      "texte_source": "J'suis lassé de faire semblant",
+      "texte_affiche": "J'suis lassé de faire semblant",
+      "masque": null
+    },
+    {
+      "debut_source": 27.05,
+      "texte_source": "De sourire en attendant",
+      "texte_affiche": "De sourire en attendant",
+      "masque": null
+    },
+    {
+      "debut_source": 31.74,
+      "texte_source": "Que la vie me tende la main",
+      "texte_affiche": "Que la vie me tende la main",
+      "masque": null
+    },
+    {
+      "debut_source": 35.52,
+      "texte_source": "Sans jamais donner demain",
+      "texte_affiche": "Sans jamais donner demain",
+      "masque": null
+    },
+    {
+      "debut_source": 40.37,
+      "texte_source": "J'suis lassé des faux discours",
+      "texte_affiche": "J'suis lassé des faux discours",
+      "masque": null
+    },
+    {
+      "debut_source": 44.01,
+      "texte_source": "Des promesses sans secours",
+      "texte_affiche": "Des promesses sans secours",
+      "masque": null
+    },
+    {
+      "debut_source": 48.4,
+      "texte_source": "Des gens qui parlent trop fort",
+      "texte_affiche": "Des gens qui parlent trop fort",
+      "masque": null
+    },
+    {
+      "debut_source": 51.76,
+      "texte_source": "Et qui n'ont rien dans le corps",
+      "texte_affiche": "Et qui n'ont rien dans le corps",
+      "masque": null
+    },
+    {
+      "debut_source": 56.38,
+      "texte_source": "J'suis lasséééé mais je tiens",
+      "texte_affiche": "J'suis lasséééé mais je tiens",
+      "masque": null
+    },
+    {
+      "debut_source": 60.39,
+      "texte_source": "J'suis lasséééé mais je reviens",
+      "texte_affiche": "J'suis lasséééé mais je reviens",
+      "masque": null
+    },
+    {
+      "debut_source": 64.73,
+      "texte_source": "Chaque matin je me relève",
+      "texte_affiche": "Chaque matin je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 69.03,
+      "texte_source": "Et je poursuis mon rêve",
+      "texte_affiche": "Et je poursuis mon rêve",
+      "masque": null
+    },
+    {
+      "debut_source": 73.68,
+      "texte_source": null,
+      "texte_affiche": "",
+      "masque": "credit_technique"
+    },
+    {
+      "debut_source": 77.86,
+      "texte_source": null,
+      "texte_affiche": "",
+      "masque": "credit_technique"
+    },
+    {
+      "debut_source": 81.8,
+      "texte_source": "Je me relève",
+      "texte_affiche": "Je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 85.97,
+      "texte_source": "Je me relève",
+      "texte_affiche": "Je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 90.11,
+      "texte_source": "J'suis lassé de ces regards",
+      "texte_affiche": "J'suis lassé de ces regards",
+      "masque": null
+    },
+    {
+      "debut_source": 91.9,
+      "texte_source": "Qui me jugent dans le brouillard",
+      "texte_affiche": "Qui me jugent dans le brouillard",
+      "masque": null
+    },
+    {
+      "debut_source": 94.03,
+      "texte_source": "De ces voix qui me répètent",
+      "texte_affiche": "De ces voix qui me répètent",
+      "masque": null
+    },
+    {
+      "debut_source": 96.21,
+      "texte_source": "Que mes rêves sont des arêtes",
+      "texte_affiche": "Que mes rêves sont des arêtes",
+      "masque": null
+    },
+    {
+      "debut_source": 98.33,
+      "texte_source": "Mais je garde mon chemin",
+      "texte_affiche": "Mais je garde mon chemin",
+      "masque": null
+    },
+    {
+      "debut_source": 100.38,
+      "texte_source": "Mon courage dans mes deux mains",
+      "texte_affiche": "Mon courage dans mes deux mains",
+      "masque": null
+    },
+    {
+      "debut_source": 102.48,
+      "texte_source": "Gbafore nouyé je trace",
+      "texte_affiche": "Gbafore nouyé je trace",
+      "masque": null
+    },
+    {
+      "debut_source": 104.6,
+      "texte_source": "Je laisse le vent qui passe",
+      "texte_affiche": "Je laisse le vent qui passe",
+      "masque": null
+    },
+    {
+      "debut_source": 106.55,
+      "texte_source": "J'suis lasséééé mais je tiens",
+      "texte_affiche": "J'suis lasséééé mais je tiens",
+      "masque": null
+    },
+    {
+      "debut_source": 110.62,
+      "texte_source": "J'suis lasséééé mais je reviens",
+      "texte_affiche": "J'suis lasséééé mais je reviens",
+      "masque": null
+    },
+    {
+      "debut_source": 115.01,
+      "texte_source": "Chaque matin je me relève",
+      "texte_affiche": "Chaque matin je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 119.18,
+      "texte_source": "Et je poursuis mon rêve",
+      "texte_affiche": "Et je poursuis mon rêve",
+      "masque": null
+    },
+    {
+      "debut_source": 123.9,
+      "texte_source": null,
+      "texte_affiche": "",
+      "masque": "credit_technique"
+    },
+    {
+      "debut_source": 128.06,
+      "texte_source": null,
+      "texte_affiche": "",
+      "masque": "credit_technique"
+    },
+    {
+      "debut_source": 131.79,
+      "texte_source": "Je me relève",
+      "texte_affiche": "Je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 136.21,
+      "texte_source": "Je me relève",
+      "texte_affiche": "Je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 140.35,
+      "texte_source": "Tchité je me lève encore",
+      "texte_affiche": "Tchité je me lève encore",
+      "masque": null
+    },
+    {
+      "debut_source": 142.67,
+      "texte_source": "Même quand le ciel est mort",
+      "texte_affiche": "Même quand le ciel est mort",
+      "masque": null
+    },
+    {
+      "debut_source": 144.47,
+      "texte_source": "Djayi man Roumindé",
+      "texte_affiche": "Djayi man Roumindé",
+      "masque": null
+    },
+    {
+      "debut_source": 146.46,
+      "texte_source": "Tomber ne m'a rien coûté",
+      "texte_affiche": "Tomber ne m'a rien coûté",
+      "masque": null
+    },
+    {
+      "debut_source": 148.86,
+      "texte_source": "Wanyiyi dans mon cSur",
+      "texte_affiche": "Wanyiyi dans mon cSur",
+      "masque": null
+    },
+    {
+      "debut_source": 150.92,
+      "texte_source": "Me redonne de la chaleur",
+      "texte_affiche": "Me redonne de la chaleur",
+      "masque": null
+    },
+    {
+      "debut_source": 152.67,
+      "texte_source": "Je suis lassé c'est certain",
+      "texte_affiche": "Je suis lassé c'est certain",
+      "masque": null
+    },
+    {
+      "debut_source": 154.62,
+      "texte_source": "Mais je reste sur mon chemin",
+      "texte_affiche": "Mais je reste sur mon chemin",
+      "masque": null
+    },
+    {
+      "debut_source": 156.51,
+      "texte_source": "J'suis lasséééé mais je tiens",
+      "texte_affiche": "J'suis lasséééé mais je tiens",
+      "masque": null
+    },
+    {
+      "debut_source": 160.8,
+      "texte_source": "J'suis lasséééé mais je reviens",
+      "texte_affiche": "J'suis lasséééé mais je reviens",
+      "masque": null
+    },
+    {
+      "debut_source": 165.39,
+      "texte_source": "Chaque matin je me relève",
+      "texte_affiche": "Chaque matin je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 168.97,
+      "texte_source": "Et je poursuis mon rêve",
+      "texte_affiche": "Et je poursuis mon rêve",
+      "masque": null
+    },
+    {
+      "debut_source": 173.98,
+      "texte_source": null,
+      "texte_affiche": "",
+      "masque": "credit_technique"
+    },
+    {
+      "debut_source": 178.23,
+      "texte_source": null,
+      "texte_affiche": "",
+      "masque": "credit_technique"
+    },
+    {
+      "debut_source": 182.23,
+      "texte_source": "Je me relève",
+      "texte_affiche": "Je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 186.19,
+      "texte_source": "Je me relève",
+      "texte_affiche": "Je me relève",
+      "masque": null
+    },
+    {
+      "debut_source": 190.15,
+      "texte_source": "J'suis lassé",
+      "texte_affiche": "J'suis lassé",
+      "masque": null
+    },
+    {
+      "debut_source": 191.35,
+      "texte_source": "Mais je tiens",
+      "texte_affiche": "Mais je tiens",
+      "masque": null
+    }
+  ],
+  "credit_lines_masked": 6
+}
