@@ -10,7 +10,9 @@ Le lettrage défilant est un calque séparé en **Caveat 700, base 132 px (≈2�
 
 **Apport de ce tour : la lisibilité mesurée sous les glyphes.** Après un premier rendu où les couleurs des paroles se fondaient dans celles des décors, le critère de choix a été changé : on ne regarde plus la luminance moyenne mais les deux extrémités (P10/P90) du fond **réellement visible entre les glyphes**, et on impose un halo élargi (dilatation + flou + seuil) pour garantir un détourage solide. Les ratios halo/fond (P10 et P90) et encre/fond sont consignés par vers dans `livrables/typography-contrast.json`, même sous 4,5:1. Le filtre halo est appliqué sur la boîte englobante des glyphes pour garder le rendu rapide.
 
-Le rendu ajoute un filet de progression, la signature WTBW, une clochette visuelle silencieuse et une carte finale ; aucun nom d'artiste non confirmé ni effet sonore n'est ajouté.
+Le rendu ajoute un filet de progression, un badge **animé** en haut, une clochette visuelle silencieuse et une carte finale ; aucun nom d'artiste non confirmé ni effet sonore n'est ajouté.
+
+**Badge animé (même style que les paroles).** Le badge est dessiné dans la **même police Caveat 700** et la **même écriture chaotique bornée** que les paroles (rotation ± 2,6°, échelle 0,965 → 1,035, décalage vertical), avec la **même ondulation** (sinusoïde lente + dérive). Il **alterne** `WTBW` ↔ `Lassé Mais Je Tiens` (l'artiste n'est pas confirmé) avec un **fondu croisé** de 0,7 s, 4 s par état. Opacité ≤ 0,78, jamais sur le visage ni sur les paroles.
 
 ## Vérification prévue
 

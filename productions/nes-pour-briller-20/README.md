@@ -14,6 +14,10 @@ Le maître audio et le LRC restent à la racine du dépôt et ne sont pas recopi
 - `verses_map.json` : horodatages LRC conservés, ligne de crédit masquée, fins provisoires.
 - `livrables/media-qa.json`, `cover-qa.json`, `scene-ocr-report.json`, `scan-report.json`, `typography-contrast.json`, `frame-ocr-report.json` : rapports de contrôle.
 
+## Badge animé
+
+Le badge en haut est dessiné dans la **même police Caveat 700** et la **même écriture chaotique bornée** que les paroles (rotation, échelle, ondulation), et **alterne** `WTBW` ↔ `Nés Pour Briller` avec un fondu croisé (l'artiste n'est pas confirmé). Opacité ≤ 0,78.
+
 ## Paroles : taille et lisibilité
 
 Les paroles sont volontairement **environ 2× plus grosses** que la moyenne (base **132 px** en Caveat 700, contre 66 px dans une mise en page classique), avec un **halo épais quasi opaque** choisi parmi encre crème/noir/doré. Le choix se fait sur les extrémités de luminance du fond mesuré **sous les glyphes réels** (percentiles 10 et 90) : le halo doit contraster avec les deux extrémités, pas seulement avec la moyenne. Le remplissage est posé **par-dessus** le halo (alpha-over), en une seule encre par vers. Largeur maximale 740 px, 5 lignes maximum, écriture chaotique déterministe.

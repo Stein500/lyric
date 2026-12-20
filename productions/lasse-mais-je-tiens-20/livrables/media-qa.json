@@ -7,7 +7,7 @@
       "decode_exit_code": 0,
       "decoded_frames": 6414,
       "container_duration_seconds": 213.8,
-      "video_stream_summary": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 1255 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "video_stream_summary": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 1487 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
       "resolution_px": [
         1080,
         1920
@@ -31,10 +31,11 @@
           "exit_code": 0,
           "events": [
             "black_start:0 black_end:182.3 black_duration:182.3",
-            "black_start:182.5 black_end:183.5 black_duration:1",
-            "black_start:184.6 black_end:186.233333 black_duration:1.633333",
-            "black_start:186.3 black_end:187.866667 black_duration:1.566667",
-            "black_start:188.566667 black_end:190.766667 black_duration:2.2",
+            "black_start:182.466667 black_end:183.2 black_duration:0.733333",
+            "black_start:184.633333 black_end:186.233333 black_duration:1.6",
+            "black_start:186.366667 black_end:187.666667 black_duration:1.3",
+            "black_start:187.7 black_end:187.866667 black_duration:0.166667",
+            "black_start:188.566667 black_end:190.633333 black_duration:2.066667",
             "black_start:191.366667 black_end:191.933333 black_duration:0.566667",
             "black_start:192.233333 black_end:193.166667 black_duration:0.933333",
             "black_start:193.733333 black_end:213.766667 black_duration:20.033333"
@@ -56,8 +57,8 @@
         "top_level_atom_offsets": {
           "ftyp": 0,
           "moov": 32,
-          "free": 232202,
-          "mdat": 232210
+          "free": 232346,
+          "mdat": 232354
         },
         "moov_before_mdat": true
       },
@@ -68,7 +69,7 @@
       "decode_exit_code": 0,
       "decoded_frames": 300,
       "container_duration_seconds": 10.0,
-      "video_stream_summary": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 1716 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "video_stream_summary": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 2000 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
       "resolution_px": [
         1080,
         1920
@@ -110,8 +111,8 @@
         "top_level_atom_offsets": {
           "ftyp": 0,
           "moov": 32,
-          "free": 12318,
-          "mdat": 12326
+          "free": 12342,
+          "mdat": 12350
         },
         "moov_before_mdat": true
       },

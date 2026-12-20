@@ -3,7 +3,7 @@
   "forbidden_rule_id": "technical_credit_terms_from_source",
   "term_count": 2,
   "terms_redacted_from_report": true,
-  "scanned_file_count": 47,
+  "scanned_file_count": 49,
   "forbidden_total_occurrences": 0,
   "metadata_check_errors": 0,
   "synthetic_reverse_tests": {
@@ -33,8 +33,19 @@
       "metadata_status": "not_applicable"
     },
     {
+      "file": "COMMANDES-TERMUX.txt",
+      "size_bytes": 3641,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
       "file": "FICHE-PRODUCTION.md",
-      "size_bytes": 4662,
+      "size_bytes": 4654,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -45,7 +56,7 @@
     },
     {
       "file": "INNOVATION.md",
-      "size_bytes": 3029,
+      "size_bytes": 3521,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -56,7 +67,7 @@
     },
     {
       "file": "README.md",
-      "size_bytes": 3700,
+      "size_bytes": 3998,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -100,7 +111,7 @@
     },
     {
       "file": "livrables/clip-nes-pour-briller.mp4",
-      "size_bytes": 40529940,
+      "size_bytes": 45538412,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -121,8 +132,19 @@
       "metadata_status": "not_applicable"
     },
     {
+      "file": "livrables/frame-ocr-report.json",
+      "size_bytes": 1851,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
       "file": "livrables/media-qa.json",
-      "size_bytes": 5700,
+      "size_bytes": 5848,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -155,7 +177,7 @@
     },
     {
       "file": "livrables/teaser-nes-pour-briller.mp4",
-      "size_bytes": 2243263,
+      "size_bytes": 2504933,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -463,7 +485,7 @@
     },
     {
       "file": "scripts/frame_ocr.py",
-      "size_bytes": 4590,
+      "size_bytes": 4983,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -496,7 +518,7 @@
     },
     {
       "file": "scripts/render_video.py",
-      "size_bytes": 26570,
+      "size_bytes": 28295,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,

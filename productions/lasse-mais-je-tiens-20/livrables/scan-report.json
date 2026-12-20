@@ -3,7 +3,7 @@
   "forbidden_rule_id": "technical_credit_terms_from_source",
   "term_count": 2,
   "terms_redacted_from_report": true,
-  "scanned_file_count": 48,
+  "scanned_file_count": 49,
   "forbidden_total_occurrences": 0,
   "metadata_check_errors": 0,
   "synthetic_reverse_tests": {
@@ -33,8 +33,19 @@
       "metadata_status": "not_applicable"
     },
     {
+      "file": "COMMANDES-TERMUX.txt",
+      "size_bytes": 3707,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
       "file": "FICHE-PRODUCTION.md",
-      "size_bytes": 4959,
+      "size_bytes": 4951,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -45,7 +56,7 @@
     },
     {
       "file": "INNOVATION.md",
-      "size_bytes": 3141,
+      "size_bytes": 3636,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -100,7 +111,7 @@
     },
     {
       "file": "livrables/clip-lasse-mais-je-tiens.mp4",
-      "size_bytes": 40499682,
+      "size_bytes": 46682055,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -122,7 +133,7 @@
     },
     {
       "file": "livrables/frame-ocr-report.json",
-      "size_bytes": 1529,
+      "size_bytes": 1539,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -144,7 +155,7 @@
     },
     {
       "file": "livrables/media-qa.json",
-      "size_bytes": 5567,
+      "size_bytes": 5662,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -166,7 +177,7 @@
     },
     {
       "file": "livrables/teaser-lasse-mais-je-tiens.mp4",
-      "size_bytes": 2483466,
+      "size_bytes": 2839467,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -177,7 +188,7 @@
     },
     {
       "file": "livrables/typography-contrast.json",
-      "size_bytes": 40995,
+      "size_bytes": 2872,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -507,7 +518,7 @@
     },
     {
       "file": "scripts/render_video.py",
-      "size_bytes": 26579,
+      "size_bytes": 28304,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
