@@ -1,0 +1,595 @@
+{
+  "engine": "RapidOCR ONNX Runtime",
+  "constraint": "NO TEXT AT ALL on scene stills",
+  "scenes_checked": 20,
+  "scenes_verified_clean": 20,
+  "confirmed_text_regions": 0,
+  "requires_human_review": [
+    {
+      "scene": 5,
+      "image": "scenes/salve-a/scene-05-saut.jpg",
+      "detections": [
+        {
+          "text": "X",
+          "score": 0.753,
+          "box": [
+            561,
+            571,
+            657,
+            623
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "XXX",
+          "score": 0.644,
+          "box": [
+            414,
+            642,
+            643,
+            734
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "XXX",
+          "score": 0.72,
+          "box": [
+            407,
+            730,
+            661,
+            801
+          ],
+          "recheck_4x": [
+            "XXX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "image": "scenes/salve-a/scene-06-colline.jpg",
+      "detections": [
+        {
+          "text": "A",
+          "score": 0.635,
+          "box": [
+            668,
+            615,
+            761,
+            709
+          ],
+          "recheck_4x": [
+            "V"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "口",
+          "score": 0.628,
+          "box": [
+            595,
+            688,
+            638,
+            735
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "image": "scenes/salve-a/scene-08-marche.jpg",
+      "detections": [
+        {
+          "text": "XX",
+          "score": 0.714,
+          "box": [
+            386,
+            1011,
+            672,
+            1086
+          ],
+          "recheck_4x": [
+            "XXX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "image": "scenes/salve-a/scene-10-cerf-volant.jpg",
+      "detections": [
+        {
+          "text": "米",
+          "score": 0.795,
+          "box": [
+            770,
+            788,
+            869,
+            888
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 12,
+      "image": "scenes/salve-b/scene-12-amis.jpg",
+      "detections": [
+        {
+          "text": "回",
+          "score": 0.87,
+          "box": [
+            454,
+            686,
+            516,
+            752
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 14,
+      "image": "scenes/salve-b/scene-14-cartable.jpg",
+      "detections": [
+        {
+          "text": "XO",
+          "score": 0.608,
+          "box": [
+            476,
+            1085,
+            663,
+            1131
+          ],
+          "recheck_4x": [
+            "KXX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 17,
+      "image": "scenes/salve-b/scene-17-mer.jpg",
+      "detections": [
+        {
+          "text": "**",
+          "score": 0.693,
+          "box": [
+            763,
+            148,
+            980,
+            279
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 19,
+      "image": "scenes/salve-b/scene-19-matinee.jpg",
+      "detections": [
+        {
+          "text": "X",
+          "score": 0.716,
+          "box": [
+            555,
+            661,
+            675,
+            745
+          ],
+          "recheck_4x": [
+            "OX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    }
+  ],
+  "note": "Low-confidence detections are re-read on a 4x crop; a region is confirmed only when the re-read agrees on the same reading. Unconfirmed regions are listed for human review.",
+  "rows": [
+    {
+      "scene": 1,
+      "image": "scenes/salve-a/scene-01-ancre.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 2,
+      "image": "scenes/salve-a/scene-02-course.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 3,
+      "image": "scenes/salve-a/scene-03-reves.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 4,
+      "image": "scenes/salve-a/scene-04-dessin.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 5,
+      "image": "scenes/salve-a/scene-05-saut.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "X",
+          "score": 0.753,
+          "box": [
+            561,
+            571,
+            657,
+            623
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "XXX",
+          "score": 0.644,
+          "box": [
+            414,
+            642,
+            643,
+            734
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "XXX",
+          "score": 0.72,
+          "box": [
+            407,
+            730,
+            661,
+            801
+          ],
+          "recheck_4x": [
+            "XXX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 6,
+      "image": "scenes/salve-a/scene-06-colline.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "A",
+          "score": 0.635,
+          "box": [
+            668,
+            615,
+            761,
+            709
+          ],
+          "recheck_4x": [
+            "V"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "口",
+          "score": 0.628,
+          "box": [
+            595,
+            688,
+            638,
+            735
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 7,
+      "image": "scenes/salve-a/scene-07-pluie.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 8,
+      "image": "scenes/salve-a/scene-08-marche.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "XX",
+          "score": 0.714,
+          "box": [
+            386,
+            1011,
+            672,
+            1086
+          ],
+          "recheck_4x": [
+            "XXX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 9,
+      "image": "scenes/salve-a/scene-09-arbre.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 10,
+      "image": "scenes/salve-a/scene-10-cerf-volant.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "米",
+          "score": 0.795,
+          "box": [
+            770,
+            788,
+            869,
+            888
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 11,
+      "image": "scenes/salve-b/scene-11-foot.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 12,
+      "image": "scenes/salve-b/scene-12-amis.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "回",
+          "score": 0.87,
+          "box": [
+            454,
+            686,
+            516,
+            752
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 13,
+      "image": "scenes/salve-b/scene-13-nuit.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 14,
+      "image": "scenes/salve-b/scene-14-cartable.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "XO",
+          "score": 0.608,
+          "box": [
+            476,
+            1085,
+            663,
+            1131
+          ],
+          "recheck_4x": [
+            "KXX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 15,
+      "image": "scenes/salve-b/scene-15-danse.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 16,
+      "image": "scenes/salve-b/scene-16-construction.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 17,
+      "image": "scenes/salve-b/scene-17-mer.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "**",
+          "score": 0.693,
+          "box": [
+            763,
+            148,
+            980,
+            279
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 18,
+      "image": "scenes/salve-b/scene-18-lucioles.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 19,
+      "image": "scenes/salve-b/scene-19-matinee.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "X",
+          "score": 0.716,
+          "box": [
+            555,
+            661,
+            675,
+            745
+          ],
+          "recheck_4x": [
+            "OX"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 20,
+      "image": "scenes/salve-b/scene-20-levé.jpg",
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    }
+  ],
+  "passed": true
+}

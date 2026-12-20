@@ -1,0 +1,57 @@
+{
+  "title": "Nés Pour Briller",
+  "lettering_method": "scripted deterministic layout (build_covers.py), not painted by an image model",
+  "covers": {
+    "cover-vertical.jpg": {
+      "dimensions_px": [
+        1080,
+        1350
+      ],
+      "expected_dimensions_px": [
+        1080,
+        1350
+      ],
+      "dimensions_ok": true,
+      "metadata_keys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exif_entries": 0,
+      "ocr_texts": [
+        "Nes Pour"
+      ],
+      "ocr_full_title_found": false,
+      "ocr_first_line_found": true,
+      "title_spelling_source_exact": "Nés Pour Briller"
+    },
+    "cover-square.jpg": {
+      "dimensions_px": [
+        1080,
+        1080
+      ],
+      "expected_dimensions_px": [
+        1080,
+        1080
+      ],
+      "dimensions_ok": true,
+      "metadata_keys": [
+        "jfif",
+        "jfif_density",
+        "jfif_unit",
+        "jfif_version"
+      ],
+      "exif_entries": 0,
+      "ocr_texts": [
+        "米",
+        "多",
+        "Nes Pour Briller"
+      ],
+      "ocr_full_title_found": false,
+      "ocr_first_line_found": true,
+      "title_spelling_source_exact": "Nés Pour Briller"
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,112 @@
+{
+  "clip": "clip-nes-pour-briller.mp4",
+  "samples": [
+    {
+      "t": 1.0,
+      "texts": [
+        "WTBW",
+        "Debout'",
+        "debout' dans",
+        "la lumiere"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 22.0,
+      "texts": [
+        "WTBW",
+        "On ma",
+        "dit",
+        "de rester",
+        "(on mia",
+        "sage",
+        "dit)"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 54.0,
+      "texts": [
+        "WTBW",
+        "Ghafore nouyé'",
+        "Ies mauvaises",
+        "langues",
+        "mauvaises",
+        "(angues)"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 86.0,
+      "texts": [
+        "WTBW",
+        "Le chemin est",
+        "lohg' cest",
+        "(c'est",
+        "vrai",
+        "vrai)"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 108.0,
+      "texts": [
+        "WTBW",
+        "Debout'",
+        "debout' dans",
+        "la /umiere"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 147.79,
+      "texts": [
+        "WTBW"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 171.87,
+      "texts": [
+        "WTBW"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 175.87,
+      "texts": [
+        "MERCI·WTBW",
+        "Nes Pour Briller"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 177.87,
+      "texts": [
+        "MERCI:WTBW",
+        "Nes Pour Briller"
+      ],
+      "forbidden_read": []
+    },
+    {
+      "t": 149.67,
+      "texts": [],
+      "forbidden_read": []
+    }
+  ],
+  "credit_window": {
+    "start": 148.67,
+    "end": 154.87,
+    "frame_texts": [],
+    "text_free": true
+  },
+  "final_card_title_read": true,
+  "final_card_title_raw": [
+    "MERCI·WTBW",
+    "Nes Pour Briller",
+    "MERCI:WTBW",
+    "Nes Pour Briller"
+  ],
+  "forbidden_terms_read": [],
+  "passed": true
+}

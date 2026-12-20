@@ -1,0 +1,23 @@
+# INNOVATION — annoncée avant génération
+
+**Production :** « Nés Pour Briller » (version 20 images) — **proposée** le 19 décembre 2026, avant les appels de génération d'images.
+
+## Innovation proposée
+
+Un arc anime enfant joyeux en **20 scènes 4:5 natives** (ancre comprise), livrées en deux salves de 10. Le personnage est un enfant béninois fictif de 6 ans, joyeux, curieux et émerveillé ; la trajectoire visuelle court : ancre, course, rêves, dessin, saut, colline, pluie, marche, arbre, cerf-volant, foot, amis, nuit étoilée, cartable, danse, construction, mer, lucioles, matinée, levé au soleil. Le passage en 9:16 se fait par agrandissement uniforme et fenêtre panoramique horizontale, jamais par étirement ni outpainting.
+
+Le lettrage défilant est un calque séparé en **Caveat 700, base 132 px (≈2× la moyenne)**, avec variations pseudo-aléatoires mais déterministes par glyphe et déplacement vertical ascendant. Une seule encre est choisie par vers à partir des extrémités de luminance mesurées sous le masque réel du lettrage (percentiles 10 et 90) ; le halo est l'opposé de l'encre et **quasi opaque**, posé en dessous du remplissage. L'image bouge par panoramique et fondu, le texte reste net.
+
+**Apport de ce tour : la lisibilité mesurée sous les glyphes.** Le critère de choix porte sur les deux extrémités (P10/P90) du fond **réellement visible entre les glyphes**, et le halo est élargi (dilatation + flou + seuil) pour garantir un détourage solide. Les ratios de séparation encre/halo vs fond sont consignés par vers dans `livrables/typography-contrast.json`, même sous 4,5:1. Le filtre halo est appliqué sur la boîte englobante des glyphes pour garder le rendu rapide.
+
+Le rendu ajoute un filet de progression, la signature WTBW, une clochette visuelle silencieuse et une carte finale ; aucun nom d'artiste non confirmé ni effet sonore n'est ajouté.
+
+## Vérification prévue
+
+- Ratios réels des 20 fichiers : exactement 4:5 après normalisation non-déformante.
+- Cohérence ancre/personnage et palette : décors générés avec l'ancre en référence ; contrôle OCR et dimensions (pas de revue visuelle humaine).
+- Largeur de chaque vers, tracking compris : contrôle scripté, seuil maximal 740 px, 5 lignes maximum, 132 → 116 → 100 → 86 → 74 → 64 → 56 → 48 px.
+- Luminance/choix d'encre/halo : consignés par vers ; contraste de séparation aux extrémités et encre/fond au percentile 25 également consignés, même sous 4,5:1.
+- Pas de crédit technique visible : filtre de rendu et scanner post-rendu. La ligne masquée reste `disponible: true` ; son contenu source n'est pas recopié dans le dossier livré.
+
+**Statut :** innovation proposée avant génération puis implémentée. Dimensions, lisibilité, rendu audio/vidéo, OCR des fonds et absence de texte généré sur les 20 fonds sont consignés dans les rapports `livrables/`. L'écoute humaine des paroles et l'approbation utilisateur finale ne sont pas revendiquées.
