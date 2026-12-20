@@ -1,0 +1,41 @@
+# ---------------------------------------------------------------------
+#  Les URL ci-dessous portent le SHA publié, injecté APRÈS le commit.
+#  Un fichier ne peut pas contenir le SHA du commit qui le contient :
+#  il changerait à chaque écriture. Le SHA de référence est celui du
+#  message de livraison ; contrôle :  git ls-remote origin arena/2e677dac-lyric
+# ---------------------------------------------------------------------
+
+# =====================================================================
+#  NÉS POUR BRILLER (20 images) — téléchargement Termux
+#  commit figé : 3fa9b56
+#  5 fichiers vérifiés (existence + taille) via l'API GitHub à ce SHA
+#  Note : le téléchargement HTTP n'a pas pu être testé depuis le bac à sable
+#  (hôte raw.githubusercontent.com non joignable) ; repli API ci-dessous.
+# =====================================================================
+
+# 1) installation (une seule fois)
+pkg install -y curl
+termux-setup-storage
+
+# 2) dossier de destination
+mkdir -p /storage/emulated/0/Download/nes-pour-briller-20
+
+# 3) téléchargement — une ligne, séparateur ;
+B=https://raw.githubusercontent.com/Stein500/lyric/3fa9b56/productions/nes-pour-briller-20; D=/storage/emulated/0/Download/nes-pour-briller-20; curl -fL --retry 3 -o $D/clip-nes-pour-briller.mp4 "$B/livrables/clip-nes-pour-briller.mp4"; curl -fL --retry 3 -o $D/teaser-nes-pour-briller.mp4 "$B/livrables/teaser-nes-pour-briller.mp4"; curl -fL --retry 3 -o $D/nes-pour-briller.mp3 "$B/livrables/nes-pour-briller.mp3"; curl -fL --retry 3 -o $D/cover-vertical.jpg "$B/covers/cover-vertical.jpg"; curl -fL --retry 3 -o $D/cover-square.jpg "$B/covers/cover-square.jpg"
+
+# 4) contrôle taille + empreinte (doit afficher 5 lignes)
+D=/storage/emulated/0/Download/nes-pour-briller-20; sha256sum "$D/clip-nes-pour-briller.mp4" "$D/teaser-nes-pour-briller.mp4" "$D/nes-pour-briller.mp3" "$D/cover-vertical.jpg" "$D/cover-square.jpg"
+
+# Empreintes attendues :
+# 08abf317084e4bb9fa5c2b0c343d71a086f2039eb932daf18881c485719e559c  clip-nes-pour-briller.mp4   (40 529 940 o)
+# 218804d5b8fe61091180692c297c006036977c85979ee9c5cac0dca392901356  teaser-nes-pour-briller.mp4  (2 243 263 o)
+# 12417f47b2d0c2bba421b89c41947f1ec9edc06ce514568393a063ef6a125f5a  nes-pour-briller.mp3        (7 517 390 o)
+# 88e97a382887de2a5b0236d436b9281d07d3b9f7d12b8a161ccd8e2b0b909f35  cover-vertical.jpg          (625 488 o)
+# 2bd1cb35e890fcc52dda39ecd616625754c0f996266f2ead7846837173085b45  cover-square.jpg            (552 192 o)
+
+# 5) si raw.githubusercontent.com est bloqué sur ton réseau : repli par l'API GitHub
+#    (même commit, mêmes octets ; l'API renvoie le contenu brut avec l'en-tête Accept)
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/nes-pour-briller-20; R=3fa9b56; D=/storage/emulated/0/Download/nes-pour-briller-20; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-nes-pour-briller.mp4 "$A/livrables/clip-nes-pour-briller.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-nes-pour-briller.mp4 "$A/livrables/teaser-nes-pour-briller.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/nes-pour-briller.mp3 "$A/livrables/nes-pour-briller.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-vertical.jpg "$A/covers/cover-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-square.jpg "$A/covers/cover-square.jpg?ref=$R"
+
+# 6) lecture
+termux-open "$D/clip-nes-pour-briller.mp4"; termux-open "$D/teaser-nes-pour-briller.mp4"; termux-open "$D/nes-pour-briller.mp3"
