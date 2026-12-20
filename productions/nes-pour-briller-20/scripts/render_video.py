@@ -392,16 +392,54 @@ def make_wave_variants():
     return [base.crop((dx, 0, dx + W, H)) for dx in (0, 30, 60, 30)]
 
 
-def add_badge(frame: Image.Image, t: float, hidden: bool):
-    if hidden:
+def make_badge_masks(cfg: dict, size: int = 48):
+    """Badge labels drawn with the SAME gestural writer as the lyrics."""
+    labels = ["WTBW"]
+    if cfg.get("artist") and cfg.get("artist_status") == "confirmed":
+        labels.append(cfg["artist"])
+    else:
+        labels.append(cfg["title"])
+    masks = []
+    for label in labels:
+        font = ImageFont.truetype(str(FONT_PATH), size)
+        masks.append(glyph_line(label, font, zlib.crc32(f"badge|{label}|{size}".encode())))
+    return masks
+
+
+def add_badge(frame: Image.Image, t: float, hidden: bool, badge_masks):
+    """Animated badge: same Caveat writer, same bounded chaos, crossfading alternation."""
+    if hidden or not badge_masks:
         return frame
-    font = ImageFont.truetype(str(FONT_PATH), 38)
-    label = "WTBW"
+    count = len(badge_masks)
+    period, fade_s = 4.0, 0.7
+    local = t % (period * count)
+    idx = int(local // period)
+    frac = (local % period) / period
+    nxt = (idx + 1) % count
+    fade_frac = fade_s / period
+    alpha_a, alpha_b = 1.0, 0.0
+    if frac > 1 - fade_frac:
+        k = (frac - (1 - fade_frac)) / fade_frac
+        alpha_a, alpha_b = 1 - k, k
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
-    x, y = 88, 158
-    alpha = int(255 * 0.72)
-    draw.text((x, y), label, font=font, fill=(255, 237, 204, alpha), stroke_width=2, stroke_fill=(4, 4, 8, alpha))
+    for mask, alpha in ((badge_masks[idx], alpha_a), (badge_masks[nxt], alpha_b)):
+        if alpha <= 0.02:
+            continue
+        m = mask
+        angle = 2.6 * math.sin(t * 2 * math.pi / 5.0)
+        scale = 1.0 + 0.035 * math.sin(t * 2 * math.pi / 3.6 + 0.8)
+        if abs(angle) > 0.05:
+            m = m.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
+        if abs(scale - 1.0) > 0.001:
+            m = m.resize((max(1, int(m.width * scale)), max(1, int(m.height * scale))), Image.Resampling.BICUBIC)
+        x = 84 + int(4 * math.sin(t * 2 * math.pi / 6.3))
+        y = 156 + int(3 * math.sin(t * 2 * math.pi / 4.1))
+        op = int(255 * 0.78 * alpha)
+        if op <= 0:
+            continue
+        halo = m.filter(ImageFilter.MaxFilter(5)).point(lambda v: op if v > 40 else 0)
+        layer.paste(HALO_DARK, (x, y), halo)
+        layer.paste((255, 237, 204), (x, y), m.point(lambda v: op if v > 60 else 0))
     return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
 
 
@@ -515,6 +553,7 @@ def render(mode: str, output: Path | None):
             cache[int(scene["id"])] = ImageOps.fit(im.convert("RGB"), (1536, 1920), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
     sparkles = make_sparkle_variants()
     waves = make_wave_variants()
+    badge_masks = make_badge_masks(cfg)
     work = PROD / "work"
     work.mkdir(parents=True, exist_ok=True)
     temp_video = work / f"{mode}-video-only.mp4"
@@ -550,7 +589,7 @@ def render(mode: str, output: Path | None):
                 alpha = min(1.0, max(0.0, (local_t - (float(scene["from"]) - time_offset)) / 0.35))
                 frame = Image.blend(old, frame, alpha)
             hidden = credit_window(src_t, verses, duration)
-            frame = add_badge(frame, src_t, hidden)
+            frame = add_badge(frame, src_t, hidden, badge_masks)
             active = active_lyric(src_t, verses)
             if active and not hidden:
                 idx, row, start, end = active
