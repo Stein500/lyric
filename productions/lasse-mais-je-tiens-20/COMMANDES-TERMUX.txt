@@ -7,7 +7,7 @@
 
 # =====================================================================
 #  LASSÉ MAIS JE TIENS — téléchargement Termux
-#  commit figé : 6dc0f5f
+#  commit figé : 92ee252
 #  5 fichiers vérifiés (existence + taille) via l'API GitHub à ce SHA
 #  Note : le téléchargement HTTP n'a pas pu être testé depuis le bac à sable
 #  (hôte raw.githubusercontent.com non joignable) ; repli API ci-dessous.
@@ -21,21 +21,21 @@ termux-setup-storage
 mkdir -p /storage/emulated/0/Download/lasse-mais-je-tiens
 
 # 3) téléchargement — une ligne, séparateur ;
-B=https://raw.githubusercontent.com/Stein500/lyric/6dc0f5f/productions/lasse-mais-je-tiens-20; D=/storage/emulated/0/Download/lasse-mais-je-tiens; curl -fL --retry 3 -o $D/clip-lasse-mais-je-tiens.mp4 "$B/livrables/clip-lasse-mais-je-tiens.mp4"; curl -fL --retry 3 -o $D/teaser-lasse-mais-je-tiens.mp4 "$B/livrables/teaser-lasse-mais-je-tiens.mp4"; curl -fL --retry 3 -o $D/lasse-mais-je-tiens.mp3 "$B/livrables/lasse-mais-je-tiens.mp3"; curl -fL --retry 3 -o $D/cover-vertical.jpg "$B/covers/cover-vertical.jpg"; curl -fL --retry 3 -o $D/cover-square.jpg "$B/covers/cover-square.jpg"
+B=https://raw.githubusercontent.com/Stein500/lyric/92ee252/productions/lasse-mais-je-tiens-20; D=/storage/emulated/0/Download/lasse-mais-je-tiens; curl -fL --retry 3 -o $D/clip-lasse-mais-je-tiens.mp4 "$B/livrables/clip-lasse-mais-je-tiens.mp4"; curl -fL --retry 3 -o $D/teaser-lasse-mais-je-tiens.mp4 "$B/livrables/teaser-lasse-mais-je-tiens.mp4"; curl -fL --retry 3 -o $D/lasse-mais-je-tiens.mp3 "$B/livrables/lasse-mais-je-tiens.mp3"; curl -fL --retry 3 -o $D/cover-vertical.jpg "$B/covers/cover-vertical.jpg"; curl -fL --retry 3 -o $D/cover-square.jpg "$B/covers/cover-square.jpg"
 
 # 4) contrôle taille + empreinte (doit afficher 5 lignes)
 D=/storage/emulated/0/Download/lasse-mais-je-tiens; sha256sum "$D/clip-lasse-mais-je-tiens.mp4" "$D/teaser-lasse-mais-je-tiens.mp4" "$D/lasse-mais-je-tiens.mp3" "$D/cover-vertical.jpg" "$D/cover-square.jpg"
 
 # Empreintes attendues :
-# e1363f5246af9ab18f0ccea858dfb0d217577a0aa37a9e37c9a83c0c875f2924  clip-lasse-mais-je-tiens.mp4   (40 499 682 o)
-# 833564b6105df6805a4648b64522ac7c1f03f26fb7b2cfb3b9698d819471524f  teaser-lasse-mais-je-tiens.mp4  (2 483 466 o)
+# 8ed1ff03986f50876aaedf60d7f37270bca10c38c04dac822d1ab8b664fe9f1f  clip-lasse-mais-je-tiens.mp4   (46 682 055 o)
+# ca1cfedcf52761d43d9e006756efbf2ae46838ee521bbe4d33054d37b7c0977e  teaser-lasse-mais-je-tiens.mp4  (2 839 467 o)
 # b52edc78bc402f2ff3518fcb11e0ad231ca9e85cd983af522c285e4ccd5f5480  lasse-mais-je-tiens.mp3        (8 788 436 o)
 # f75cb382a50398416045305d5c8f0cc3935ccbaa9bf90cb9ef49c9a2642736d4  cover-vertical.jpg             (504 509 o)
 # 34c575d7418db951f8a4887180598306417a873ca407d9c1bcf0055f2d9b9262  cover-square.jpg               (425 036 o)
 
 # 5) si raw.githubusercontent.com est bloqué sur ton réseau : repli par l'API GitHub
 #    (même commit, mêmes octets ; l'API renvoie le contenu brut avec l'en-tête Accept)
-A=https://api.github.com/repos/Stein500/lyric/contents/productions/lasse-mais-je-tiens-20; R=6dc0f5f; D=/storage/emulated/0/Download/lasse-mais-je-tiens; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-lasse-mais-je-tiens.mp4 "$A/livrables/clip-lasse-mais-je-tiens.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-lasse-mais-je-tiens.mp4 "$A/livrables/teaser-lasse-mais-je-tiens.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/lasse-mais-je-tiens.mp3 "$A/livrables/lasse-mais-je-tiens.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-vertical.jpg "$A/covers/cover-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-square.jpg "$A/covers/cover-square.jpg?ref=$R"
+A=https://api.github.com/repos/Stein500/lyric/contents/productions/lasse-mais-je-tiens-20; R=92ee252; D=/storage/emulated/0/Download/lasse-mais-je-tiens; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-lasse-mais-je-tiens.mp4 "$A/livrables/clip-lasse-mais-je-tiens.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-lasse-mais-je-tiens.mp4 "$A/livrables/teaser-lasse-mais-je-tiens.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/lasse-mais-je-tiens.mp3 "$A/livrables/lasse-mais-je-tiens.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-vertical.jpg "$A/covers/cover-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-square.jpg "$A/covers/cover-square.jpg?ref=$R"
 
 # 6) lecture
 termux-open "$D/clip-lasse-mais-je-tiens.mp4"; termux-open "$D/teaser-lasse-mais-je-tiens.mp4"; termux-open "$D/lasse-mais-je-tiens.mp3"

@@ -31,4 +31,5 @@
 - `livrables/scan-report.json` : **0 occurrence interdite** ; tests inverses synthétiques réussis (2 termes).
 - **Déclaration IA :** les 20 illustrations de scène sont générées par IA ; les covers réutilisent deux de ces images avec un lettrage scripté ; paroles, progression, vagues/étincelles et carte finale sont composés par script. Audio non généré, seulement réencodé.
 - **Non mesuré / non fait :** aucune écoute humaine des paroles (fins provisoires) ; aucune revue visuelle humaine des scènes et du rendu ; aucune validation de l'artiste.
-- **Publication :** poussé sur la branche de session `arena/2e677dac-lyric` ; médias et rapports figés au commit `809132b`.
+- **Badge animé** : `WTBW` ↔ `Nés Pour Briller` en Caveat 700, même écriture chaotique bornée et même ondulation que les paroles, fondu croisé 0,7 s, 4 s par état, opacité ≤ 0,78.
+- **Publication :** poussé sur la branche de session `arena/2e677dac-lyric` ; médias et rapports figés au commit `92ee252`.
