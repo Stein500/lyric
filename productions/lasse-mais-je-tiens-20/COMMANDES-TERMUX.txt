@@ -1,41 +1,99 @@
-# ---------------------------------------------------------------------
-#  Les URL ci-dessous portent le SHA publié, injecté APRÈS le commit.
-#  Un fichier ne peut pas contenir le SHA du commit qui le contient :
-#  il changerait à chaque écriture. Le SHA de référence est celui du
-#  message de livraison ; contrôle :  git ls-remote origin arena/2e677dac-lyric
-# ---------------------------------------------------------------------
-
 # =====================================================================
-#  LASSÉ MAIS JE TIENS — téléchargement Termux
+#  LASSE-MAIS-JE-TIENS — téléchargement Termux COMPLET (avec reprise)
 #  commit figé : 92ee252
-#  5 fichiers vérifiés (existence + taille) via l'API GitHub à ce SHA
-#  Note : le téléchargement HTTP n'a pas pu être testé depuis le bac à sable
-#  (hôte raw.githubusercontent.com non joignable) ; repli API ci-dessous.
+#  -C - : en cas de coupure, curl reprend le fichier à l'octet déjà reçu,
+#          il ne recommence PAS depuis le début.
+#  --speed-time/--speed-limit : abandon propre si le débit s'effondre,
+#          la boucle relance alors la reprise après 3 s.
+#  Le dossier complet est téléchargé : 20 scènes, clip, teaser, MP3,
+#  covers, rapports de contrôle, scripts, et le prompt universel v8.0.
 # =====================================================================
 
 # 1) installation (une seule fois)
 pkg install -y curl
 termux-setup-storage
 
-# 2) dossier de destination
-mkdir -p /storage/emulated/0/Download/lasse-mais-je-tiens
+# 2) dépôt et dossier de destination
+B=https://raw.githubusercontent.com/Stein500/lyric/92ee252
+P=productions/lasse-mais-je-tiens-20
+D=/storage/emulated/0/Download/lasse-mais-je-tiens
+mkdir -p "$D"
 
-# 3) téléchargement — une ligne, séparateur ;
-B=https://raw.githubusercontent.com/Stein500/lyric/92ee252/productions/lasse-mais-je-tiens-20; D=/storage/emulated/0/Download/lasse-mais-je-tiens; curl -fL --retry 3 -o $D/clip-lasse-mais-je-tiens.mp4 "$B/livrables/clip-lasse-mais-je-tiens.mp4"; curl -fL --retry 3 -o $D/teaser-lasse-mais-je-tiens.mp4 "$B/livrables/teaser-lasse-mais-je-tiens.mp4"; curl -fL --retry 3 -o $D/lasse-mais-je-tiens.mp3 "$B/livrables/lasse-mais-je-tiens.mp3"; curl -fL --retry 3 -o $D/cover-vertical.jpg "$B/covers/cover-vertical.jpg"; curl -fL --retry 3 -o $D/cover-square.jpg "$B/covers/cover-square.jpg"
+# 3) fonction de téléchargement AVEC REPRISE
+dl() {  # $1 = chemin distant (URL), $2 = chemin local (facultatif, défaut = $1)
+  remote="$1"; dst="${2:-$1}"
+  mkdir -p "$D/$(dirname "$dst")"
+  while true; do
+    curl -fL -C - --retry 5 --retry-delay 2 --retry-all-errors \
+         --speed-time 20 --speed-limit 1024 \
+         -o "$D/$dst" "$B/$remote" && break
+    echo ">> coupure sur $dst - reprise dans 3 s (le fichier n'est PAS recommence)"
+    sleep 3
+  done
+}
 
-# 4) contrôle taille + empreinte (doit afficher 5 lignes)
-D=/storage/emulated/0/Download/lasse-mais-je-tiens; sha256sum "$D/clip-lasse-mais-je-tiens.mp4" "$D/teaser-lasse-mais-je-tiens.mp4" "$D/lasse-mais-je-tiens.mp3" "$D/cover-vertical.jpg" "$D/cover-square.jpg"
+# 4) liste complète — un fichier par ligne, téléchargement à la suite
+dl "CARTE-VERS.md"
+dl "COMMANDES-TERMUX.txt"
+dl "FICHE-PRODUCTION.md"
+dl "INNOVATION.md"
+dl "README.md"
+dl "assets/fonts/Caveat-700.ttf"
+dl "covers/cover-square.jpg"
+dl "covers/cover-vertical.jpg"
+dl "livrables/clip-lasse-mais-je-tiens.mp4"
+dl "livrables/cover-qa.json"
+dl "livrables/frame-ocr-report.json"
+dl "livrables/lasse-mais-je-tiens.mp3"
+dl "livrables/media-qa.json"
+dl "livrables/scan-report.json"
+dl "livrables/scene-ocr-report.json"
+dl "livrables/teaser-lasse-mais-je-tiens.mp4"
+dl "livrables/typography-contrast.json"
+dl "production.json"
+dl "requirements.txt"
+dl "scene_plan.json"
+dl "scenes/salve-a/scene-01-ancre.jpg"
+dl "scenes/salve-a/scene-02-lit.jpg"
+dl "scenes/salve-a/scene-03-cartable.jpg"
+dl "scenes/salve-a/scene-04-escalier.jpg"
+dl "scenes/salve-a/scene-05-classe.jpg"
+dl "scenes/salve-a/scene-06-couloir.jpg"
+dl "scenes/salve-a/scene-07-loin.jpg"
+dl "scenes/salve-a/scene-08-ami.jpg"
+dl "scenes/salve-a/scene-09-retombe.jpg"
+dl "scenes/salve-a/scene-10-soleil.jpg"
+dl "scenes/salve-b/scene-11-pluie.jpg"
+dl "scenes/salve-b/scene-12-arbre.jpg"
+dl "scenes/salve-b/scene-13-ciel.jpg"
+dl "scenes/salve-b/scene-14-plante.jpg"
+dl "scenes/salve-b/scene-15-lanterne.jpg"
+dl "scenes/salve-b/scene-16-montee.jpg"
+dl "scenes/salve-b/scene-17-sommet.jpg"
+dl "scenes/salve-b/scene-18-sourire.jpg"
+dl "scenes/salve-b/scene-19-bras.jpg"
+dl "scenes/salve-b/scene-20-debout.jpg"
+dl "scripts/build_covers.py"
+dl "scripts/build_verses_map.py"
+dl "scripts/cover_qa.py"
+dl "scripts/frame_ocr.py"
+dl "scripts/normalize_scenes.py"
+dl "scripts/ocr_scenes.py"
+dl "scripts/render_video.py"
+dl "scripts/scan_deliverables.py"
+dl "scripts/verify_media.py"
+dl "verses_map.json"
+
+# 5) le prompt universel v8.0 (à la racine du dépôt)
+dl "PROMPT_UNIVERSEL_v8.0.md"
+
+# 6) contrôle des empreintes des 5 fichiers principaux (doit afficher 5 lignes)
+D=/storage/emulated/0/Download/lasse-mais-je-tiens
+sha256sum "$D/livrables/clip-lasse-mais-je-tiens.mp4" "$D/livrables/teaser-lasse-mais-je-tiens.mp4" "$D/livrables/lasse-mais-je-tiens.mp3" "$D/covers/cover-vertical.jpg" "$D/covers/cover-square.jpg"
 
 # Empreintes attendues :
-# 8ed1ff03986f50876aaedf60d7f37270bca10c38c04dac822d1ab8b664fe9f1f  clip-lasse-mais-je-tiens.mp4   (46 682 055 o)
+# 8ed1ff03986f50876aaedf60d7f37270bca10c38c04dac822d1ab8b664fe9f1f  clip-lasse-mais-je-tiens.mp4  (46 682 055 o)
 # ca1cfedcf52761d43d9e006756efbf2ae46838ee521bbe4d33054d37b7c0977e  teaser-lasse-mais-je-tiens.mp4  (2 839 467 o)
-# b52edc78bc402f2ff3518fcb11e0ad231ca9e85cd983af522c285e4ccd5f5480  lasse-mais-je-tiens.mp3        (8 788 436 o)
-# f75cb382a50398416045305d5c8f0cc3935ccbaa9bf90cb9ef49c9a2642736d4  cover-vertical.jpg             (504 509 o)
-# 34c575d7418db951f8a4887180598306417a873ca407d9c1bcf0055f2d9b9262  cover-square.jpg               (425 036 o)
-
-# 5) si raw.githubusercontent.com est bloqué sur ton réseau : repli par l'API GitHub
-#    (même commit, mêmes octets ; l'API renvoie le contenu brut avec l'en-tête Accept)
-A=https://api.github.com/repos/Stein500/lyric/contents/productions/lasse-mais-je-tiens-20; R=92ee252; D=/storage/emulated/0/Download/lasse-mais-je-tiens; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/clip-lasse-mais-je-tiens.mp4 "$A/livrables/clip-lasse-mais-je-tiens.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/teaser-lasse-mais-je-tiens.mp4 "$A/livrables/teaser-lasse-mais-je-tiens.mp4?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/lasse-mais-je-tiens.mp3 "$A/livrables/lasse-mais-je-tiens.mp3?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-vertical.jpg "$A/covers/cover-vertical.jpg?ref=$R"; curl -fL --retry 3 -H "Accept: application/vnd.github.raw" -o $D/cover-square.jpg "$A/covers/cover-square.jpg?ref=$R"
-
-# 6) lecture
-termux-open "$D/clip-lasse-mais-je-tiens.mp4"; termux-open "$D/teaser-lasse-mais-je-tiens.mp4"; termux-open "$D/lasse-mais-je-tiens.mp3"
+# b52edc78bc402f2ff3518fcb11e0ad231ca9e85cd983af522c285e4ccd5f5480  lasse-mais-je-tiens.mp3  (8 788 436 o)
+# f75cb382a50398416045305d5c8f0cc3935ccbaa9bf90cb9ef49c9a2642736d4  cover-vertical.jpg  (504 509 o)
+# 34c575d7418db951f8a4887180598306417a873ca407d9c1bcf0055f2d9b9262  cover-square.jpg  (425 036 o)
