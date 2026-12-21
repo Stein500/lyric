@@ -59,7 +59,7 @@
       51.41
     ],
     "note": "Extrait proposé, coupure et synchronisation à vérifier à l’écoute.",
-    "statut": "Maquette non finale : fond fixe, habillage et contrôle P10/P90 incomplets, synchronisation à vérifier."
+    "statut": "Maquette non finale : 300 images / 10,00 s au conteneur ; fond fixe, habillage incomplet, synchronisation non écoutée."
   },
   "couvertures": {
     "nb": 2,
@@ -81,6 +81,17 @@
     "MOTION_COVER": false
   },
   "dossier": "productions/rien-a-prouver/",
-  "statut": "20 scènes et 2 couvertures générées ; maquette de teaser créée ; 2 clips, teaser définitif et contrôles finaux à réaliser.",
-  "scenes_resolution_reelle": "01 : 1122×1402 ; 02–20 : 928×1152. Non natives en 1080×1350 ; adaptation nécessaire sans déformation."
+  "statut": "20 scènes, 2 couvertures et 3 maquettes vidéo disponibles ; montages définitifs et contrôles complets à faire.",
+  "scenes_resolution_reelle": "01 : 1122×1402 ; 02–20 : 928×1152. Non natives en 1080×1350 ; adaptation nécessaire sans déformation.",
+  "montages_provisoires": {
+    "9x16": "travail/clip-9x16-maquette.mp4",
+    "4x5": "travail/clip-4x5-maquette.mp4",
+    "avertissements": [
+      "Fonds statiques sans mouvements visuels ni transitions élaborées.",
+      "Fin vocale estimée et limitée à cinq secondes par ligne, non contrôlée à l’écoute.",
+      "Recadrages et évitement des visages à contrôler sur tous les plans.",
+      "Badge, stickers et animations incomplets ; contrôles de contraste, gels et de sécurité non terminés.",
+      "Découpage au refrain du teaser à réécouter."
+    ]
+  }
 }

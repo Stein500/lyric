@@ -28,6 +28,7 @@ def scan(files, needles):
     return matches
 
 files = [p for p in (PROD / 'livrables').iterdir() if p.is_file()]
+files += [p for p in (PROD / 'travail').glob('*-maquette.mp4') if p.is_file()]
 control = 'controlepositif7319'
 with tempfile.TemporaryDirectory() as d:
     probe = Path(d) / 'test.dat'
@@ -37,7 +38,7 @@ hits = scan(files, terms)
 print('Contrôle positif synthétique :', 'DÉTECTÉ' if reverse_ok else 'ÉCHEC')
 print('Fichiers examinés :', len(files))
 print('Résultat noms et octets UTF-8 :', 'DÉTECTION' if hits else 'aucune détection')
-print('Périmètre : couvertures livrables présentes uniquement ; pas de contrôle OCR, audio, métadonnées structurées ou encodages alternatifs.')
+print('Périmètre : couvertures livrables et maquettes MP4 présentes ; pas de contrôle OCR, audio, métadonnées structurées ou encodages alternatifs.')
 if hits:
     print('Fichiers concernés :', ', '.join(hits))
 if not reverse_ok or hits:

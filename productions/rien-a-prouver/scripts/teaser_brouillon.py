@@ -60,4 +60,8 @@ background = PROD / 'fonds' / 'scene-06.jpg'
 filters = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,ass=filename='{ass}':fontsdir='{PROD / 'fonts'}'"
 cmd = [imageio_ffmpeg.get_ffmpeg_exe(), '-y', '-hide_banner', '-loop', '1', '-framerate', '30', '-i', str(background), '-ss', str(start), '-i', str(source[0]), '-t', str(duration), '-map', '0:v:0', '-map', '1:a:0', '-vf', filters, '-r', '30', '-frames:v', '300', '-c:v', 'libx264', '-threads', '2', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-map_metadata', '-1', '-movflags', '+faststart', str(out)]
 subprocess.run(cmd, check=True)
+from mutagen.mp4 import MP4
+tags = MP4(out)
+tags.delete()
+tags.save()
 print(f'Maquette créée : {out}')

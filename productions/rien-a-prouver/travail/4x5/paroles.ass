@@ -1,0 +1,293 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1350
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Paroles,Caveat,132,&H00FFFFFF,&H00FFFFFF,&H00151525,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,170,170,0,1
+Style: Badge,Caveat,55,&H30FFFFFF,&H30FFFFFF,&H00151525,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,170,170,160,1
+Style: Fin,Caveat,110,&H00FFFFFF,&H00FFFFFF,&H00151525,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,170,170,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:02.40,0:00:04.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:04.80,0:00:07.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:07.20,0:00:09.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:09.60,0:00:12.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:12.00,0:00:14.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:14.40,0:00:16.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:16.80,0:00:19.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:19.20,0:00:21.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:21.60,0:00:24.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:24.00,0:00:26.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:26.40,0:00:28.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:28.80,0:00:31.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:31.20,0:00:33.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:33.60,0:00:36.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:36.00,0:00:38.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:38.40,0:00:40.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:40.80,0:00:43.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:43.20,0:00:45.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:45.60,0:00:48.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:48.00,0:00:50.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:50.40,0:00:52.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:52.80,0:00:55.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:55.20,0:00:57.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:00:57.60,0:01:00.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:00.00,0:01:02.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:02.40,0:01:04.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:04.80,0:01:07.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:07.20,0:01:09.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:09.60,0:01:12.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:12.00,0:01:14.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:14.40,0:01:16.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:16.80,0:01:19.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:19.20,0:01:21.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:21.60,0:01:24.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:24.00,0:01:26.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:26.40,0:01:28.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:28.80,0:01:31.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:31.20,0:01:33.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:33.60,0:01:36.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:36.00,0:01:38.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:38.40,0:01:40.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:40.80,0:01:43.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:43.20,0:01:45.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:45.60,0:01:48.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:48.00,0:01:50.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:50.40,0:01:52.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:52.80,0:01:55.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:01:55.20,0:01:57.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:01:57.60,0:02:00.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:00.00,0:02:02.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:02.40,0:02:04.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:04.80,0:02:07.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:07.20,0:02:09.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:09.60,0:02:12.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:12.00,0:02:14.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:14.40,0:02:16.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:16.80,0:02:19.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:19.20,0:02:21.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:21.60,0:02:24.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:24.00,0:02:26.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:26.40,0:02:28.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:28.80,0:02:31.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:31.20,0:02:33.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:33.60,0:02:36.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:36.00,0:02:38.40,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:38.40,0:02:40.80,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:40.80,0:02:43.20,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:43.20,0:02:45.60,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:02:45.60,0:02:48.00,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}RIEN À PROUVER
+Dialogue: 1,0:02:48.00,0:02:49.88,Badge,,0,0,0,,{\an9\pos(895,104)\fad(300,300)}WTBW
+Dialogue: 1,0:00:00.00,0:00:01.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 174 1220 174 1223 170 1223{\p0}
+Dialogue: 1,0:00:01.00,0:00:02.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 179 1220 179 1223 170 1223{\p0}
+Dialogue: 1,0:00:02.00,0:00:03.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 183 1220 183 1223 170 1223{\p0}
+Dialogue: 1,0:00:03.00,0:00:04.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 187 1220 187 1223 170 1223{\p0}
+Dialogue: 1,0:00:04.00,0:00:05.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 192 1220 192 1223 170 1223{\p0}
+Dialogue: 1,0:00:05.00,0:00:06.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 196 1220 196 1223 170 1223{\p0}
+Dialogue: 1,0:00:06.00,0:00:07.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 200 1220 200 1223 170 1223{\p0}
+Dialogue: 1,0:00:07.00,0:00:08.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 205 1220 205 1223 170 1223{\p0}
+Dialogue: 1,0:00:08.00,0:00:09.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 209 1220 209 1223 170 1223{\p0}
+Dialogue: 1,0:00:09.00,0:00:10.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 214 1220 214 1223 170 1223{\p0}
+Dialogue: 1,0:00:10.00,0:00:11.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 218 1220 218 1223 170 1223{\p0}
+Dialogue: 1,0:00:11.00,0:00:12.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 222 1220 222 1223 170 1223{\p0}
+Dialogue: 1,0:00:12.00,0:00:13.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 227 1220 227 1223 170 1223{\p0}
+Dialogue: 1,0:00:13.00,0:00:14.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 231 1220 231 1223 170 1223{\p0}
+Dialogue: 1,0:00:14.00,0:00:15.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 235 1220 235 1223 170 1223{\p0}
+Dialogue: 1,0:00:15.00,0:00:16.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 240 1220 240 1223 170 1223{\p0}
+Dialogue: 1,0:00:16.00,0:00:17.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 244 1220 244 1223 170 1223{\p0}
+Dialogue: 1,0:00:17.00,0:00:18.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 248 1220 248 1223 170 1223{\p0}
+Dialogue: 1,0:00:18.00,0:00:19.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 253 1220 253 1223 170 1223{\p0}
+Dialogue: 1,0:00:19.00,0:00:20.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 257 1220 257 1223 170 1223{\p0}
+Dialogue: 1,0:00:20.00,0:00:21.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 261 1220 261 1223 170 1223{\p0}
+Dialogue: 1,0:00:21.00,0:00:22.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 266 1220 266 1223 170 1223{\p0}
+Dialogue: 1,0:00:22.00,0:00:23.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 270 1220 270 1223 170 1223{\p0}
+Dialogue: 1,0:00:23.00,0:00:24.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 275 1220 275 1223 170 1223{\p0}
+Dialogue: 1,0:00:24.00,0:00:25.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 279 1220 279 1223 170 1223{\p0}
+Dialogue: 1,0:00:25.00,0:00:26.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 283 1220 283 1223 170 1223{\p0}
+Dialogue: 1,0:00:26.00,0:00:27.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 288 1220 288 1223 170 1223{\p0}
+Dialogue: 1,0:00:27.00,0:00:28.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 292 1220 292 1223 170 1223{\p0}
+Dialogue: 1,0:00:28.00,0:00:29.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 296 1220 296 1223 170 1223{\p0}
+Dialogue: 1,0:00:29.00,0:00:30.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 301 1220 301 1223 170 1223{\p0}
+Dialogue: 1,0:00:30.00,0:00:31.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 305 1220 305 1223 170 1223{\p0}
+Dialogue: 1,0:00:31.00,0:00:32.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 309 1220 309 1223 170 1223{\p0}
+Dialogue: 1,0:00:32.00,0:00:33.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 314 1220 314 1223 170 1223{\p0}
+Dialogue: 1,0:00:33.00,0:00:34.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 318 1220 318 1223 170 1223{\p0}
+Dialogue: 1,0:00:34.00,0:00:35.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 322 1220 322 1223 170 1223{\p0}
+Dialogue: 1,0:00:35.00,0:00:36.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 327 1220 327 1223 170 1223{\p0}
+Dialogue: 1,0:00:36.00,0:00:37.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 331 1220 331 1223 170 1223{\p0}
+Dialogue: 1,0:00:37.00,0:00:38.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 336 1220 336 1223 170 1223{\p0}
+Dialogue: 1,0:00:38.00,0:00:39.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 340 1220 340 1223 170 1223{\p0}
+Dialogue: 1,0:00:39.00,0:00:40.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 344 1220 344 1223 170 1223{\p0}
+Dialogue: 1,0:00:40.00,0:00:41.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 349 1220 349 1223 170 1223{\p0}
+Dialogue: 1,0:00:41.00,0:00:42.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 353 1220 353 1223 170 1223{\p0}
+Dialogue: 1,0:00:42.00,0:00:43.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 357 1220 357 1223 170 1223{\p0}
+Dialogue: 1,0:00:43.00,0:00:44.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 362 1220 362 1223 170 1223{\p0}
+Dialogue: 1,0:00:44.00,0:00:45.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 366 1220 366 1223 170 1223{\p0}
+Dialogue: 1,0:00:45.00,0:00:46.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 370 1220 370 1223 170 1223{\p0}
+Dialogue: 1,0:00:46.00,0:00:47.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 375 1220 375 1223 170 1223{\p0}
+Dialogue: 1,0:00:47.00,0:00:48.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 379 1220 379 1223 170 1223{\p0}
+Dialogue: 1,0:00:48.00,0:00:49.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 383 1220 383 1223 170 1223{\p0}
+Dialogue: 1,0:00:49.00,0:00:50.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 388 1220 388 1223 170 1223{\p0}
+Dialogue: 1,0:00:50.00,0:00:51.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 392 1220 392 1223 170 1223{\p0}
+Dialogue: 1,0:00:51.00,0:00:52.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 397 1220 397 1223 170 1223{\p0}
+Dialogue: 1,0:00:52.00,0:00:53.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 401 1220 401 1223 170 1223{\p0}
+Dialogue: 1,0:00:53.00,0:00:54.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 405 1220 405 1223 170 1223{\p0}
+Dialogue: 1,0:00:54.00,0:00:55.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 410 1220 410 1223 170 1223{\p0}
+Dialogue: 1,0:00:55.00,0:00:56.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 414 1220 414 1223 170 1223{\p0}
+Dialogue: 1,0:00:56.00,0:00:57.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 418 1220 418 1223 170 1223{\p0}
+Dialogue: 1,0:00:57.00,0:00:58.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 423 1220 423 1223 170 1223{\p0}
+Dialogue: 1,0:00:58.00,0:00:59.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 427 1220 427 1223 170 1223{\p0}
+Dialogue: 1,0:00:59.00,0:01:00.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 431 1220 431 1223 170 1223{\p0}
+Dialogue: 1,0:01:00.00,0:01:01.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 436 1220 436 1223 170 1223{\p0}
+Dialogue: 1,0:01:01.00,0:01:02.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 440 1220 440 1223 170 1223{\p0}
+Dialogue: 1,0:01:02.00,0:01:03.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 444 1220 444 1223 170 1223{\p0}
+Dialogue: 1,0:01:03.00,0:01:04.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 449 1220 449 1223 170 1223{\p0}
+Dialogue: 1,0:01:04.00,0:01:05.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 453 1220 453 1223 170 1223{\p0}
+Dialogue: 1,0:01:05.00,0:01:06.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 457 1220 457 1223 170 1223{\p0}
+Dialogue: 1,0:01:06.00,0:01:07.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 462 1220 462 1223 170 1223{\p0}
+Dialogue: 1,0:01:07.00,0:01:08.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 466 1220 466 1223 170 1223{\p0}
+Dialogue: 1,0:01:08.00,0:01:09.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 471 1220 471 1223 170 1223{\p0}
+Dialogue: 1,0:01:09.00,0:01:10.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 475 1220 475 1223 170 1223{\p0}
+Dialogue: 1,0:01:10.00,0:01:11.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 479 1220 479 1223 170 1223{\p0}
+Dialogue: 1,0:01:11.00,0:01:12.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 484 1220 484 1223 170 1223{\p0}
+Dialogue: 1,0:01:12.00,0:01:13.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 488 1220 488 1223 170 1223{\p0}
+Dialogue: 1,0:01:13.00,0:01:14.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 492 1220 492 1223 170 1223{\p0}
+Dialogue: 1,0:01:14.00,0:01:15.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 497 1220 497 1223 170 1223{\p0}
+Dialogue: 1,0:01:15.00,0:01:16.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 501 1220 501 1223 170 1223{\p0}
+Dialogue: 1,0:01:16.00,0:01:17.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 505 1220 505 1223 170 1223{\p0}
+Dialogue: 1,0:01:17.00,0:01:18.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 510 1220 510 1223 170 1223{\p0}
+Dialogue: 1,0:01:18.00,0:01:19.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 514 1220 514 1223 170 1223{\p0}
+Dialogue: 1,0:01:19.00,0:01:20.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 518 1220 518 1223 170 1223{\p0}
+Dialogue: 1,0:01:20.00,0:01:21.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 523 1220 523 1223 170 1223{\p0}
+Dialogue: 1,0:01:21.00,0:01:22.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 527 1220 527 1223 170 1223{\p0}
+Dialogue: 1,0:01:22.00,0:01:23.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 532 1220 532 1223 170 1223{\p0}
+Dialogue: 1,0:01:23.00,0:01:24.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 536 1220 536 1223 170 1223{\p0}
+Dialogue: 1,0:01:24.00,0:01:25.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 540 1220 540 1223 170 1223{\p0}
+Dialogue: 1,0:01:25.00,0:01:26.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 545 1220 545 1223 170 1223{\p0}
+Dialogue: 1,0:01:26.00,0:01:27.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 549 1220 549 1223 170 1223{\p0}
+Dialogue: 1,0:01:27.00,0:01:28.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 553 1220 553 1223 170 1223{\p0}
+Dialogue: 1,0:01:28.00,0:01:29.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 558 1220 558 1223 170 1223{\p0}
+Dialogue: 1,0:01:29.00,0:01:30.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 562 1220 562 1223 170 1223{\p0}
+Dialogue: 1,0:01:30.00,0:01:31.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 566 1220 566 1223 170 1223{\p0}
+Dialogue: 1,0:01:31.00,0:01:32.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 571 1220 571 1223 170 1223{\p0}
+Dialogue: 1,0:01:32.00,0:01:33.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 575 1220 575 1223 170 1223{\p0}
+Dialogue: 1,0:01:33.00,0:01:34.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 579 1220 579 1223 170 1223{\p0}
+Dialogue: 1,0:01:34.00,0:01:35.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 584 1220 584 1223 170 1223{\p0}
+Dialogue: 1,0:01:35.00,0:01:36.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 588 1220 588 1223 170 1223{\p0}
+Dialogue: 1,0:01:36.00,0:01:37.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 593 1220 593 1223 170 1223{\p0}
+Dialogue: 1,0:01:37.00,0:01:38.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 597 1220 597 1223 170 1223{\p0}
+Dialogue: 1,0:01:38.00,0:01:39.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 601 1220 601 1223 170 1223{\p0}
+Dialogue: 1,0:01:39.00,0:01:40.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 606 1220 606 1223 170 1223{\p0}
+Dialogue: 1,0:01:40.00,0:01:41.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 610 1220 610 1223 170 1223{\p0}
+Dialogue: 1,0:01:41.00,0:01:42.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 614 1220 614 1223 170 1223{\p0}
+Dialogue: 1,0:01:42.00,0:01:43.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 619 1220 619 1223 170 1223{\p0}
+Dialogue: 1,0:01:43.00,0:01:44.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 623 1220 623 1223 170 1223{\p0}
+Dialogue: 1,0:01:44.00,0:01:45.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 627 1220 627 1223 170 1223{\p0}
+Dialogue: 1,0:01:45.00,0:01:46.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 632 1220 632 1223 170 1223{\p0}
+Dialogue: 1,0:01:46.00,0:01:47.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 636 1220 636 1223 170 1223{\p0}
+Dialogue: 1,0:01:47.00,0:01:48.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 640 1220 640 1223 170 1223{\p0}
+Dialogue: 1,0:01:48.00,0:01:49.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 645 1220 645 1223 170 1223{\p0}
+Dialogue: 1,0:01:49.00,0:01:50.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 649 1220 649 1223 170 1223{\p0}
+Dialogue: 1,0:01:50.00,0:01:51.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 654 1220 654 1223 170 1223{\p0}
+Dialogue: 1,0:01:51.00,0:01:52.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 658 1220 658 1223 170 1223{\p0}
+Dialogue: 1,0:01:52.00,0:01:53.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 662 1220 662 1223 170 1223{\p0}
+Dialogue: 1,0:01:53.00,0:01:54.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 667 1220 667 1223 170 1223{\p0}
+Dialogue: 1,0:01:54.00,0:01:55.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 671 1220 671 1223 170 1223{\p0}
+Dialogue: 1,0:01:55.00,0:01:56.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 675 1220 675 1223 170 1223{\p0}
+Dialogue: 1,0:01:56.00,0:01:57.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 680 1220 680 1223 170 1223{\p0}
+Dialogue: 1,0:01:57.00,0:01:58.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 684 1220 684 1223 170 1223{\p0}
+Dialogue: 1,0:01:58.00,0:01:59.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 688 1220 688 1223 170 1223{\p0}
+Dialogue: 1,0:01:59.00,0:02:00.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 693 1220 693 1223 170 1223{\p0}
+Dialogue: 1,0:02:00.00,0:02:01.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 697 1220 697 1223 170 1223{\p0}
+Dialogue: 1,0:02:01.00,0:02:02.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 701 1220 701 1223 170 1223{\p0}
+Dialogue: 1,0:02:02.00,0:02:03.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 706 1220 706 1223 170 1223{\p0}
+Dialogue: 1,0:02:03.00,0:02:04.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 710 1220 710 1223 170 1223{\p0}
+Dialogue: 1,0:02:04.00,0:02:05.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 715 1220 715 1223 170 1223{\p0}
+Dialogue: 1,0:02:05.00,0:02:06.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 719 1220 719 1223 170 1223{\p0}
+Dialogue: 1,0:02:06.00,0:02:07.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 723 1220 723 1223 170 1223{\p0}
+Dialogue: 1,0:02:07.00,0:02:08.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 728 1220 728 1223 170 1223{\p0}
+Dialogue: 1,0:02:08.00,0:02:09.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 732 1220 732 1223 170 1223{\p0}
+Dialogue: 1,0:02:09.00,0:02:10.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 736 1220 736 1223 170 1223{\p0}
+Dialogue: 1,0:02:10.00,0:02:11.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 741 1220 741 1223 170 1223{\p0}
+Dialogue: 1,0:02:11.00,0:02:12.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 745 1220 745 1223 170 1223{\p0}
+Dialogue: 1,0:02:12.00,0:02:13.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 749 1220 749 1223 170 1223{\p0}
+Dialogue: 1,0:02:13.00,0:02:14.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 754 1220 754 1223 170 1223{\p0}
+Dialogue: 1,0:02:14.00,0:02:15.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 758 1220 758 1223 170 1223{\p0}
+Dialogue: 1,0:02:15.00,0:02:16.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 762 1220 762 1223 170 1223{\p0}
+Dialogue: 1,0:02:16.00,0:02:17.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 767 1220 767 1223 170 1223{\p0}
+Dialogue: 1,0:02:17.00,0:02:18.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 771 1220 771 1223 170 1223{\p0}
+Dialogue: 1,0:02:18.00,0:02:19.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 775 1220 775 1223 170 1223{\p0}
+Dialogue: 1,0:02:19.00,0:02:20.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 780 1220 780 1223 170 1223{\p0}
+Dialogue: 1,0:02:20.00,0:02:21.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 784 1220 784 1223 170 1223{\p0}
+Dialogue: 1,0:02:21.00,0:02:22.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 789 1220 789 1223 170 1223{\p0}
+Dialogue: 1,0:02:22.00,0:02:23.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 793 1220 793 1223 170 1223{\p0}
+Dialogue: 1,0:02:23.00,0:02:24.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 797 1220 797 1223 170 1223{\p0}
+Dialogue: 1,0:02:24.00,0:02:25.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 802 1220 802 1223 170 1223{\p0}
+Dialogue: 1,0:02:25.00,0:02:26.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 806 1220 806 1223 170 1223{\p0}
+Dialogue: 1,0:02:26.00,0:02:27.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 810 1220 810 1223 170 1223{\p0}
+Dialogue: 1,0:02:27.00,0:02:28.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 815 1220 815 1223 170 1223{\p0}
+Dialogue: 1,0:02:28.00,0:02:29.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 819 1220 819 1223 170 1223{\p0}
+Dialogue: 1,0:02:29.00,0:02:30.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 823 1220 823 1223 170 1223{\p0}
+Dialogue: 1,0:02:30.00,0:02:31.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 828 1220 828 1223 170 1223{\p0}
+Dialogue: 1,0:02:31.00,0:02:32.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 832 1220 832 1223 170 1223{\p0}
+Dialogue: 1,0:02:32.00,0:02:33.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 836 1220 836 1223 170 1223{\p0}
+Dialogue: 1,0:02:33.00,0:02:34.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 841 1220 841 1223 170 1223{\p0}
+Dialogue: 1,0:02:34.00,0:02:35.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 845 1220 845 1223 170 1223{\p0}
+Dialogue: 1,0:02:35.00,0:02:36.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 850 1220 850 1223 170 1223{\p0}
+Dialogue: 1,0:02:36.00,0:02:37.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 854 1220 854 1223 170 1223{\p0}
+Dialogue: 1,0:02:37.00,0:02:38.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 858 1220 858 1223 170 1223{\p0}
+Dialogue: 1,0:02:38.00,0:02:39.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 863 1220 863 1223 170 1223{\p0}
+Dialogue: 1,0:02:39.00,0:02:40.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 867 1220 867 1223 170 1223{\p0}
+Dialogue: 1,0:02:40.00,0:02:41.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 871 1220 871 1223 170 1223{\p0}
+Dialogue: 1,0:02:41.00,0:02:42.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 876 1220 876 1223 170 1223{\p0}
+Dialogue: 1,0:02:42.00,0:02:43.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 880 1220 880 1223 170 1223{\p0}
+Dialogue: 1,0:02:43.00,0:02:44.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 884 1220 884 1223 170 1223{\p0}
+Dialogue: 1,0:02:44.00,0:02:45.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 889 1220 889 1223 170 1223{\p0}
+Dialogue: 1,0:02:45.00,0:02:46.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 893 1220 893 1223 170 1223{\p0}
+Dialogue: 1,0:02:46.00,0:02:47.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 897 1220 897 1223 170 1223{\p0}
+Dialogue: 1,0:02:47.00,0:02:48.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 902 1220 902 1223 170 1223{\p0}
+Dialogue: 1,0:02:48.00,0:02:49.00,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 906 1220 906 1223 170 1223{\p0}
+Dialogue: 1,0:02:49.00,0:02:49.88,Paroles,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\1c&H00FFFFFF&\p1}m 170 1220 l 910 1220 910 1223 170 1223{\p0}
+Dialogue: 0,0:00:07.74,0:00:11.04,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}J'ai plus rien à\Nprouver
+Dialogue: 0,0:00:11.04,0:00:13.31,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je trace ma\Nroute
+Dialogue: 0,0:00:13.31,0:00:16.51,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}J'ai plus rien à\Nprouver
+Dialogue: 0,0:00:16.51,0:00:19.82,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je marche avec\Nma vérité
+Dialogue: 0,0:00:19.82,0:00:23.43,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Gbafore nouyé\Nje reste focus
+Dialogue: 0,0:00:23.43,0:00:27.11,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Monwê c'est\Nma réalité
+Dialogue: 0,0:00:27.11,0:00:30.30,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}J'ai construit\Nmon propre\Nempire
+Dialogue: 0,0:00:30.30,0:00:33.98,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Sans jamais\Nbaisser les yeux
+Dialogue: 0,0:00:33.98,0:00:37.19,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Ceux qui\Ndoutaient hier
+Dialogue: 0,0:00:37.19,0:00:41.41,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Me regardent\Nbriller\Naujourd'hui
+Dialogue: 0,0:00:41.41,0:00:45.11,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver\Nje suis en paix
+Dialogue: 0,0:00:45.11,0:00:48.44,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver\Nje vais briller
+Dialogue: 0,0:00:48.44,0:00:52.22,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Gloire à venir\Ntout est tracé
+Dialogue: 0,0:00:52.22,0:00:55.06,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je savoure le\Nchemin sans\Nme presser
+Dialogue: 0,0:00:55.06,0:00:58.74,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}J'ai connu des\Nnuits difficiles
+Dialogue: 0,0:00:58.74,0:01:02.13,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Mais j'ai gardé\Nla foi
+Dialogue: 0,0:01:02.13,0:01:06.07,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Tchité je me\Nrelève encore
+Dialogue: 0,0:01:06.07,0:01:09.22,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Djayi man\NRoumindé je\Ncrois
+Dialogue: 0,0:01:09.22,0:01:13.44,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Gbètché vivi\Nma vie me plaît
+Dialogue: 0,0:01:13.44,0:01:16.83,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Vivi oor chaque\Ninstant est\Ndoux
+Dialogue: 0,0:01:16.83,0:01:19.84,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Wassého\Nécoute mon\Nhistoire
+Dialogue: 0,0:01:19.84,0:01:23.55,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je suis debout\Nje suis partout
+Dialogue: 0,0:01:23.55,0:01:27.64,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver\Nje suis en paix
+Dialogue: 0,0:01:27.64,0:01:31.17,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver\Nje vais briller
+Dialogue: 0,0:01:31.17,0:01:34.79,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Gloire à venir\Ntout est tracé
+Dialogue: 0,0:01:34.79,0:01:39.79,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je savoure le\Nchemin sans\Nme presser
+Dialogue: 0,0:01:51.84,0:01:56.08,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Le succès n'est\Npas une course
+Dialogue: 0,0:01:56.08,0:01:59.43,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}C'est un voyage\Nintérieur
+Dialogue: 0,0:01:59.43,0:02:03.13,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je respire je\Nremercie
+Dialogue: 0,0:02:03.13,0:02:06.37,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Et je garde le\NcSur léger
+Dialogue: 0,0:02:06.37,0:02:10.37,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver\Nje suis en paix
+Dialogue: 0,0:02:10.37,0:02:13.83,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver\Nje vais briller
+Dialogue: 0,0:02:13.83,0:02:17.50,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Gloire à venir\Ntout est tracé
+Dialogue: 0,0:02:17.50,0:02:22.50,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Je savoure le\Nchemin sans\Nme presser
+Dialogue: 0,0:02:29.70,0:02:31.75,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Rien à prouver
+Dialogue: 0,0:02:31.75,0:02:36.75,Paroles,,0,0,0,,{\1c&H00FFFFFF&\3c&H00151525&\move(540,835,540,770,0,350)\fad(120,120)}Juste vivre
+Dialogue: 2,0:02:49.88,0:02:54.90,Fin,,0,0,0,,{\pos(540,675)\fad(400,400)}MERCI · WTBW
