@@ -1,0 +1,4 @@
+Contrôle positif synthétique : DÉTECTÉ
+Fichiers examinés : 5
+Résultat noms et octets UTF-8 : aucune détection
+Périmètre : fichiers livrables présents ; pas de contrôle OCR, audio, métadonnées structurées ou encodages alternatifs.
