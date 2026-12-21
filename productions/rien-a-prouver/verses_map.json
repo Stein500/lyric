@@ -5,344 +5,383 @@
     {
       "index": 1,
       "debut": 4.57,
-      "fin": 7.74,
+      "fin": null,
       "texte_source": null,
       "disponible": true,
       "texte_affiche": null,
-      "masque": "credit_technique"
+      "masque": "credit_technique",
+      "fin_transition_estimee": 7.74
     },
     {
       "index": 2,
       "debut": 7.74,
-      "fin": 11.04,
+      "fin": null,
       "texte_source": "J'ai plus rien à prouver",
       "disponible": true,
       "texte_affiche": "J'ai plus rien à prouver",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 11.04
     },
     {
       "index": 3,
       "debut": 11.04,
-      "fin": 13.31,
+      "fin": null,
       "texte_source": "Je trace ma route",
       "disponible": true,
       "texte_affiche": "Je trace ma route",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 13.31
     },
     {
       "index": 4,
       "debut": 13.31,
-      "fin": 16.51,
+      "fin": null,
       "texte_source": "J'ai plus rien à prouver",
       "disponible": true,
       "texte_affiche": "J'ai plus rien à prouver",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 16.51
     },
     {
       "index": 5,
       "debut": 16.51,
-      "fin": 19.82,
+      "fin": null,
       "texte_source": "Je marche avec ma vérité",
       "disponible": true,
       "texte_affiche": "Je marche avec ma vérité",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 19.82
     },
     {
       "index": 6,
       "debut": 19.82,
-      "fin": 23.43,
+      "fin": null,
       "texte_source": "Gbafore nouyé je reste focus",
       "disponible": true,
       "texte_affiche": "Gbafore nouyé je reste focus",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 23.43
     },
     {
       "index": 7,
       "debut": 23.43,
-      "fin": 27.11,
+      "fin": null,
       "texte_source": "Monwê c'est ma réalité",
       "disponible": true,
       "texte_affiche": "Monwê c'est ma réalité",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 27.11
     },
     {
       "index": 8,
       "debut": 27.11,
-      "fin": 30.3,
+      "fin": null,
       "texte_source": "J'ai construit mon propre empire",
       "disponible": true,
       "texte_affiche": "J'ai construit mon propre empire",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 30.3
     },
     {
       "index": 9,
       "debut": 30.3,
-      "fin": 33.98,
+      "fin": null,
       "texte_source": "Sans jamais baisser les yeux",
       "disponible": true,
       "texte_affiche": "Sans jamais baisser les yeux",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 33.98
     },
     {
       "index": 10,
       "debut": 33.98,
-      "fin": 37.19,
+      "fin": null,
       "texte_source": "Ceux qui doutaient hier",
       "disponible": true,
       "texte_affiche": "Ceux qui doutaient hier",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 37.19
     },
     {
       "index": 11,
       "debut": 37.19,
-      "fin": 41.41,
+      "fin": null,
       "texte_source": "Me regardent briller aujourd'hui",
       "disponible": true,
       "texte_affiche": "Me regardent briller aujourd'hui",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 41.41
     },
     {
       "index": 12,
       "debut": 41.41,
-      "fin": 45.11,
+      "fin": null,
       "texte_source": "Rien à prouver je suis en paix",
       "disponible": true,
       "texte_affiche": "Rien à prouver je suis en paix",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 45.11
     },
     {
       "index": 13,
       "debut": 45.11,
-      "fin": 48.44,
+      "fin": null,
       "texte_source": "Rien à prouver je vais briller",
       "disponible": true,
       "texte_affiche": "Rien à prouver je vais briller",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 48.44
     },
     {
       "index": 14,
       "debut": 48.44,
-      "fin": 52.22,
+      "fin": null,
       "texte_source": "Gloire à venir tout est tracé",
       "disponible": true,
       "texte_affiche": "Gloire à venir tout est tracé",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 52.22
     },
     {
       "index": 15,
       "debut": 52.22,
-      "fin": 55.06,
+      "fin": null,
       "texte_source": "Je savoure le chemin sans me presser",
       "disponible": true,
       "texte_affiche": "Je savoure le chemin sans me presser",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 55.06
     },
     {
       "index": 16,
       "debut": 55.06,
-      "fin": 58.74,
+      "fin": null,
       "texte_source": "J'ai connu des nuits difficiles",
       "disponible": true,
       "texte_affiche": "J'ai connu des nuits difficiles",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 58.74
     },
     {
       "index": 17,
       "debut": 58.74,
-      "fin": 62.13,
+      "fin": null,
       "texte_source": "Mais j'ai gardé la foi",
       "disponible": true,
       "texte_affiche": "Mais j'ai gardé la foi",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 62.13
     },
     {
       "index": 18,
       "debut": 62.13,
-      "fin": 66.07,
+      "fin": null,
       "texte_source": "Tchité je me relève encore",
       "disponible": true,
       "texte_affiche": "Tchité je me relève encore",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 66.07
     },
     {
       "index": 19,
       "debut": 66.07,
-      "fin": 69.22,
+      "fin": null,
       "texte_source": "Djayi man Roumindé je crois",
       "disponible": true,
       "texte_affiche": "Djayi man Roumindé je crois",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 69.22
     },
     {
       "index": 20,
       "debut": 69.22,
-      "fin": 73.44,
+      "fin": null,
       "texte_source": "Gbètché vivi ma vie me plaît",
       "disponible": true,
       "texte_affiche": "Gbètché vivi ma vie me plaît",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 73.44
     },
     {
       "index": 21,
       "debut": 73.44,
-      "fin": 76.83,
+      "fin": null,
       "texte_source": "Vivi oor chaque instant est doux",
       "disponible": true,
       "texte_affiche": "Vivi oor chaque instant est doux",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 76.83
     },
     {
       "index": 22,
       "debut": 76.83,
-      "fin": 79.84,
+      "fin": null,
       "texte_source": "Wassého écoute mon histoire",
       "disponible": true,
       "texte_affiche": "Wassého écoute mon histoire",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 79.84
     },
     {
       "index": 23,
       "debut": 79.84,
-      "fin": 83.55,
+      "fin": null,
       "texte_source": "Je suis debout je suis partout",
       "disponible": true,
       "texte_affiche": "Je suis debout je suis partout",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 83.55
     },
     {
       "index": 24,
       "debut": 83.55,
-      "fin": 87.64,
+      "fin": null,
       "texte_source": "Rien à prouver je suis en paix",
       "disponible": true,
       "texte_affiche": "Rien à prouver je suis en paix",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 87.64
     },
     {
       "index": 25,
       "debut": 87.64,
-      "fin": 91.17,
+      "fin": null,
       "texte_source": "Rien à prouver je vais briller",
       "disponible": true,
       "texte_affiche": "Rien à prouver je vais briller",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 91.17
     },
     {
       "index": 26,
       "debut": 91.17,
-      "fin": 94.79,
+      "fin": null,
       "texte_source": "Gloire à venir tout est tracé",
       "disponible": true,
       "texte_affiche": "Gloire à venir tout est tracé",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 94.79
     },
     {
       "index": 27,
       "debut": 94.79,
-      "fin": 111.84,
+      "fin": null,
       "texte_source": "Je savoure le chemin sans me presser",
       "disponible": true,
       "texte_affiche": "Je savoure le chemin sans me presser",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 111.84
     },
     {
       "index": 28,
       "debut": 111.84,
-      "fin": 116.08,
+      "fin": null,
       "texte_source": "Le succès n'est pas une course",
       "disponible": true,
       "texte_affiche": "Le succès n'est pas une course",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 116.08
     },
     {
       "index": 29,
       "debut": 116.08,
-      "fin": 119.43,
+      "fin": null,
       "texte_source": "C'est un voyage intérieur",
       "disponible": true,
       "texte_affiche": "C'est un voyage intérieur",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 119.43
     },
     {
       "index": 30,
       "debut": 119.43,
-      "fin": 123.13,
+      "fin": null,
       "texte_source": "Je respire je remercie",
       "disponible": true,
       "texte_affiche": "Je respire je remercie",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 123.13
     },
     {
       "index": 31,
       "debut": 123.13,
-      "fin": 126.37,
+      "fin": null,
       "texte_source": "Et je garde le cSur léger",
       "disponible": true,
       "texte_affiche": "Et je garde le cSur léger",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 126.37
     },
     {
       "index": 32,
       "debut": 126.37,
-      "fin": 130.37,
+      "fin": null,
       "texte_source": "Rien à prouver je suis en paix",
       "disponible": true,
       "texte_affiche": "Rien à prouver je suis en paix",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 130.37
     },
     {
       "index": 33,
       "debut": 130.37,
-      "fin": 133.83,
+      "fin": null,
       "texte_source": "Rien à prouver je vais briller",
       "disponible": true,
       "texte_affiche": "Rien à prouver je vais briller",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 133.83
     },
     {
       "index": 34,
       "debut": 133.83,
-      "fin": 137.5,
+      "fin": null,
       "texte_source": "Gloire à venir tout est tracé",
       "disponible": true,
       "texte_affiche": "Gloire à venir tout est tracé",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 137.5
     },
     {
       "index": 35,
       "debut": 137.5,
-      "fin": 143.09,
+      "fin": null,
       "texte_source": "Je savoure le chemin sans me presser",
       "disponible": true,
       "texte_affiche": "Je savoure le chemin sans me presser",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 143.09
     },
     {
       "index": 36,
       "debut": 143.09,
-      "fin": 149.7,
+      "fin": null,
       "texte_source": null,
       "disponible": true,
       "texte_affiche": null,
-      "masque": "credit_technique"
+      "masque": "credit_technique",
+      "fin_transition_estimee": 149.7
     },
     {
       "index": 37,
       "debut": 149.7,
-      "fin": 151.75,
+      "fin": null,
       "texte_source": "Rien à prouver",
       "disponible": true,
       "texte_affiche": "Rien à prouver",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 151.75
     },
     {
       "index": 38,
       "debut": 151.75,
-      "fin": 169.88,
+      "fin": null,
       "texte_source": "Juste vivre",
       "disponible": true,
       "texte_affiche": "Juste vivre",
-      "masque": null
+      "masque": null,
+      "fin_transition_estimee": 169.88
     }
-  ]
+  ],
+  "note_calage": "Débuts issus du LRC ; limites de transition estimées au début de la ligne suivante, non vérifiées à l’écoute. Fins réelles inconnues."
 }

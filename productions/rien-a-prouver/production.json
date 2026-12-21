@@ -2,7 +2,7 @@
   "titre_exact": "Rien à Prouver",
   "artiste_a_ecran": null,
   "artiste_note": "Non confirmé — badge WTBW <-> TITRE (section 10). Jamais de nom inventé.",
-  "langues": "français + fon/wolof (vers)",
+  "langues": "Non vérifiées",
   "audio_maitre": "source conservée, jamais générée, désignée par motif Rien à Prouver - En Paix*",
   "audio_duree": 169.88,
   "format_scenes": "4:5 — 1080x1350",
@@ -58,7 +58,7 @@
       41.41,
       51.41
     ],
-    "note": "Coupe signalée : la 3e ligne du refrain est tronquée à 51,41 (compromis 10,00 s strictes)"
+    "note": "Extrait proposé, coupure et synchronisation à vérifier à l’écoute."
   },
   "couvertures": {
     "nb": 2,
@@ -76,5 +76,6 @@
     "MOTION_COVER": false
   },
   "dossier": "productions/rien-a-prouver/",
-  "statut": "En cours : scènes 01 à 10 générées ; scènes 11 à 20, couvertures et rendus à produire."
+  "statut": "20 scènes générées ; couvertures, rendus et contrôles finaux à produire.",
+  "scenes_resolution_reelle": "01 : 1122×1402 ; 02–20 : 928×1152. Non natives en 1080×1350 ; adaptation nécessaire sans déformation."
 }
