@@ -66,7 +66,11 @@
       "1080x1350",
       "1080x1080"
     ],
-    "statut": "à générer — 100% IA texte compris"
+    "statut": "Générées par IA, titre contrôlé visuellement, mises à dimensions par recadrage/redimensionnement sans déformation ; sources conservées.",
+    "sources_natives": [
+      "928×1152",
+      "1024×1024"
+    ]
   },
   "mp3_delivery": false,
   "options": {
@@ -76,6 +80,6 @@
     "MOTION_COVER": false
   },
   "dossier": "productions/rien-a-prouver/",
-  "statut": "20 scènes générées ; couvertures, rendus et contrôles finaux à produire.",
+  "statut": "20 scènes et deux couvertures générées ; rendus, contrôle visuel des scènes et contrôles finaux à effectuer.",
   "scenes_resolution_reelle": "01 : 1122×1402 ; 02–20 : 928×1152. Non natives en 1080×1350 ; adaptation nécessaire sans déformation."
 }
