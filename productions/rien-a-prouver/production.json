@@ -1,0 +1,80 @@
+{
+  "titre_exact": "Rien à Prouver",
+  "artiste_a_ecran": null,
+  "artiste_note": "Non confirmé — badge WTBW <-> TITRE (section 10). Jamais de nom inventé.",
+  "langues": "français + fon/wolof (vers)",
+  "audio_maitre": "source conservée, jamais générée, désignée par motif Rien à Prouver - En Paix*",
+  "audio_duree": 169.88,
+  "format_scenes": "4:5 — 1080x1350",
+  "mode": "PAROLES DÉFILANTES ANIMÉES, ÉCRITURE CHAOTIQUE, x2",
+  "police": "Caveat 700 — base 132 px (SIZE_GAIN 2.0), 5 lignes max, largeur <= 740 px",
+  "nb_images_scenes": 20,
+  "salves": "2 x 10",
+  "formats_livraison": {
+    "clip_9_16": "1080x1920",
+    "clip_4_5": "1080x1350"
+  },
+  "zones_sures": {
+    "9_16": {
+      "haut": 144,
+      "bas": 1574,
+      "droite_x": 910,
+      "droite_y": [
+        960,
+        1690
+      ],
+      "bande_paroles": [
+        620,
+        1340
+      ]
+    },
+    "4_5": {
+      "haut": 96,
+      "bas": 1254,
+      "droite_x": 910,
+      "droite_y": [
+        640,
+        1140
+      ],
+      "bande_paroles": [
+        500,
+        1100
+      ]
+    }
+  },
+  "style": "Carte blanche — personnage féminin fictif, style anime, adolescente (tenues fermées, non sexualisé), aube dorée + nuit indigo",
+  "personnage_ancre": "scene-01-anchor",
+  "refrain": {
+    "bornes_source": [
+      41.41,
+      55.06
+    ],
+    "statut": "identifié (3 occurrences)"
+  },
+  "teaser": {
+    "duree": 10.0,
+    "format": "1080x1920",
+    "bornes_source": [
+      41.41,
+      51.41
+    ],
+    "note": "Coupe signalée : la 3e ligne du refrain est tronquée à 51,41 (compromis 10,00 s strictes)"
+  },
+  "couvertures": {
+    "nb": 2,
+    "formats": [
+      "1080x1350",
+      "1080x1080"
+    ],
+    "statut": "à générer — 100% IA texte compris"
+  },
+  "mp3_delivery": false,
+  "options": {
+    "REFRAIN_GIF": false,
+    "MAKING_OF": false,
+    "ALT_GRADE": false,
+    "MOTION_COVER": false
+  },
+  "dossier": "productions/rien-a-prouver/",
+  "statut": "En cours : scènes 01 à 10 générées ; scènes 11 à 20, couvertures et rendus à produire."
+}
