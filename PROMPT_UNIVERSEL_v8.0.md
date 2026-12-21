@@ -48,6 +48,10 @@ dynamiques ; clochette visuelle courte sans bruitage ; stickers WTBW ; carte fin
 **un teaser de 10 s** ; MP3 ; **au moins deux covers**, dont une carrée pour le MP3. Les images
 peuvent être réutilisées.
 
+**Innovations optionnelles (§13) : tout est à `false` par défaut.** Elles ne s'activent que sur
+demande explicite, produisent un livrable **supplémentaire** et ne remplacent jamais le livrable de
+référence.
+
 ---
 
 ## 1 — HIÉRARCHIE DES DÉCISIONS
@@ -422,3 +426,43 @@ Installation initiale si nécessaire : `pkg install -y curl && termux-setup-stor
 
 Les options sont des **propositions à comparer**, pas des validations anticipées. Une étape
 inachevée doit être présentée comme telle.
+
+---
+
+## 13 — INNOVATIONS OPTIONNELLES (au choix de l'artiste, jamais imposées)
+
+Chaque innovation ci-dessous est **facultative**. Un drapeau explicite (`true`/`false`) dans
+`production.json` décide ; **par défaut tout est à `false`**. Tant qu'il est à `false`, rien n'est
+généré ni livré, et la production reste conforme au corps du prompt.
+
+### 13.1 « GIF du refrain » — **option, drapeau `REFRAIN_GIF`**
+
+- **Quoi :** une **boucle animée de 4,00 s** du refrain, avec les paroles, au format **GIF** prêt
+  pour les réseaux (pas de son). C'est l'équivalent d'une « deviation animée » : un extrait qui se
+  répète, lisible sans audio.
+- **Pourquoi :** le refrain est la partie la plus reconnaissable ; une boucle muette sert de carte de
+  visite quand il n'y a pas de son (fil, messagerie, galerie).
+- **Réglages :** 540 × 960, 20 i/s, 80 images, palette limitée (256 couleurs), léger
+  (`< 8 Mo`), **aucun crédit technique**, même moteur de paroles que le clip, halo solide conservé.
+- **Bornes :** les mêmes que le teaser (extrait réel du refrain). Si 4,00 s coupent une syllabe,
+  choisir le meilleur compromis et **le signaler**.
+- **Vérification :** 80 images exactement, boucle sans saccade (première ≈ dernière), lisibilité
+  contrôlée sur 3 images, scanner des interdits appliqué au fichier GIF.
+- **Défauts à éviter :** GIF trop lourd ; couleurs dégradées qui font baver le texte ; boucle qui
+  saute à la jointure ; paroles recadrées en 16:9.
+
+### 13.2 Autres options proposées (drapeaux séparés)
+
+- **`MAKING_OF` — planche de fabrication** : une image verticale 1080 × 1500 assemblant l'ancre, les
+  20 scènes en miniature et le détail des réglages (police, taille, halo). Utile pour publier le
+  « comment c'est fait ». Aucune parole sur cette planche, aucun crédit technique.
+- **`ALT_GRADE` — version alternative** : un second rendu du clip avec un étalonnage différent
+  (ex. « croquis », niveaux de gris, vignette forte), livré à part. Le clip principal reste
+  inchangé et reste le livrable de référence.
+- **`MOTION_COVER` — couverture animée** : une boucle de 5,00 s de la cover (lumière qui traverse,
+  particules) pour les plateformes qui l'acceptent ; la cover fixe reste livrée elle aussi.
+
+**Règle commune aux options :** une option activée produit un **livrable supplémentaire**, jamais un
+remplacement ; elle est **consignée** dans la fiche (drapeau, fichiers, empreintes) et soumise aux
+**mêmes contrôles** que le corps de la production (interdits, dimensions, lisibilité). Une option
+refusée ne doit laisser **aucune trace** dans les livrables.
