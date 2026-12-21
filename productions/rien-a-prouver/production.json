@@ -58,7 +58,8 @@
       41.41,
       51.41
     ],
-    "note": "Extrait proposé, coupure et synchronisation à vérifier à l’écoute."
+    "note": "Extrait proposé, coupure et synchronisation à vérifier à l’écoute.",
+    "statut": "Maquette non finale : fond fixe, habillage et contrôle P10/P90 incomplets, synchronisation à vérifier."
   },
   "couvertures": {
     "nb": 2,
@@ -80,6 +81,6 @@
     "MOTION_COVER": false
   },
   "dossier": "productions/rien-a-prouver/",
-  "statut": "20 scènes et deux couvertures générées ; rendus, contrôle visuel des scènes et contrôles finaux à effectuer.",
+  "statut": "20 scènes et 2 couvertures générées ; maquette de teaser créée ; 2 clips, teaser définitif et contrôles finaux à réaliser.",
   "scenes_resolution_reelle": "01 : 1122×1402 ; 02–20 : 928×1152. Non natives en 1080×1350 ; adaptation nécessaire sans déformation."
 }
