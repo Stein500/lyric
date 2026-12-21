@@ -1,33 +1,55 @@
 # PROMPT UNIVERSEL DE PRODUCTION LYRICS — v8.0
-## « WTBW · CRÉDIT TECHNIQUE INTERDIT, 4:5 NATIF, PAROLES ×2, HALO SOLIDE, BADGE ANIMÉ »
+## « CRÉDIT TECHNIQUE INTERDIT · 4:5 NATIF · CLIP 9:16 + 4:5 · PAROLES ×2 · HALO SOLIDE · BADGE ANIMÉ »
 
 **Document autonome.** Ce prompt définit une méthode de création pour n'importe quelle chanson ;
 aucun ancien prompt, fichier de production ou résultat antérieur n'est nécessaire pour le comprendre.
 Les chiffres sont des consignes ou des objectifs, **pas des mesures prétendument obtenues**.
 
-> ### Ce qui remplace la v7.7 — cinq apports, tous nés de la production réelle
-> 1. **Paroles ×2.** La demande explicite est « des paroles **deux fois plus grosses** que la
->    moyenne, stylées ». La base devient **132 px** au lieu de 66 px (`SIZE_GAIN = 2.0`), avec une
->    échelle `132 → 116 → 100 → 86 → 74 → 64 → 56 → 48 px`, **5 lignes maximum**, largeur mesurée
->    ≤ 740 px. La police est **Caveat 700** (gestuelle, manuscrite).
-> 2. **Halo solide.** Le problème rencontré : les couleurs des paroles se fondaient dans celles
->    des décors. Le halo devient **quasi opaque** : dilatation + flou large + seuil dur. Le filtre
->    est appliqué sur la **boîte englobante des glyphes** (pas sur l'image entière) pour garder le
->    rendu rapide.
-> 3. **Encre décidée sur les extrémités du fond.** On mesure la luminance **sous les glyphes
->    réels** aux **percentiles 10 et 90** (pas la moyenne). On choisit la paire encre/halo qui
->    maximise la **séparation** `max(contraste(encre,fond), contraste(halo,fond))` sur ces deux
->    extrémités. Comme le halo est l'opposé de l'encre, la séparation reste élevée même sur un fond
->    bicolore. La métrique est **consignée par vers**, même sous 4,5:1.
-> 4. **Badge animé dans le même style.** Le badge WTBW en haut utilise la **même police gestuelle
->    et la même animation** que les paroles (rotation bornée, échelle, ondulation, fondu croisé),
->    pas un texte fixe.
-> 5. **Règle absolue inchangée : un crédit technique ne sort JAMAIS** (écran, tags, octets, noms
->    de fichiers). Elle prime sur toute envie de « rendre hommage ».
+---
+
+## RÉSUMÉ DES LIVRABLES (v8.0)
+
+| Livrable | Format | Obligatoire |
+|---|---|---|
+| **Clip 9:16** | 1080 × 1920, 30 i/s | **oui** (référence plein écran) |
+| **Clip 4:5** | 1080 × 1350, 30 i/s | **oui** (natif, rien de rogné) |
+| **Teaser** | 1080 × 1920, 10,00 s = 300 i | **oui**, 9:16 uniquement |
+| **Covers** | verticale 1080 × 1350 + carrée 1080 × 1080 | **oui** (≥ 2, 100 % IA) |
+| **MP3 320 kb/s** | — | **non** (option `MP3_DELIVERY`) |
+| GIF du refrain, making-of, version alternative, cover animée | — | **non** (options, §13) |
+
+Scènes générées en **4:5 natif 1080 × 1350** (ancre comprise). Aucun crédit technique, nulle part.
 
 ---
 
-## 0 — DEUX QUESTIONS UNIQUEMENT AVANT DE GÉNÉRER
+## 0 — CE QUI CHANGE DEPUIS LA v7.7
+
+Six apports, tous nés de la production réelle :
+
+1. **Paroles ×2.** Demande explicite : « des paroles **deux fois plus grosses** que la moyenne,
+   stylées ». Base **132 px** au lieu de 66 px (`SIZE_GAIN = 2.0`), échelle
+   `132 → 116 → 100 → 86 → 74 → 64 → 56 → 48 px`, **5 lignes maximum**, largeur mesurée ≤ 740 px,
+   police **Caveat 700**.
+2. **Halo solide.** Les couleurs des paroles se fondaient dans celles des décors. Le halo devient
+   **quasi opaque** : dilatation + flou large + seuil dur, appliqué sur la **boîte englobante des
+   glyphes** pour garder le rendu rapide.
+3. **Encre décidée sur les extrémités du fond.** Luminance mesurée **sous les glyphes réels** aux
+   **percentiles 10 et 90** (pas la moyenne). On choisit la paire encre/halo qui maximise la
+   **séparation** `max(contraste(encre,fond), contraste(halo,fond))` sur ces deux extrémités. La
+   métrique est **consignée par vers**, même sous 4,5:1.
+4. **Badge animé, même habillage que les paroles.** Le badge WTBW utilise la **même police, la même
+   écriture chaotique bornée, la même encre adaptative et le même halo solide** que les paroles —
+   pas un texte fixe en encre.
+5. **Deux formats de clip : 9:16 ET 4:5** (§3bis). Le 4:5 est le format natif, **rien de rogné**.
+   Le **3:4 n'est pas un format de livraison**.
+6. **MP3 devenu option** (`MP3_DELIVERY`) ; **teaser conservé, 9:16 uniquement**.
+
+> **La règle absolue ne bouge pas : un crédit technique ne sort JAMAIS** (écran, tags, octets, noms
+> de fichiers). Elle prime sur toute envie de « rendre hommage ».
+
+---
+
+## 1 — DEUX QUESTIONS UNIQUEMENT AVANT DE GÉNÉRER
 
 Vérifier les fichiers et indications déjà disponibles. Poser en un seul message, **uniquement si
 l'information manque** :
@@ -43,23 +65,18 @@ Ne poser aucune autre question avant la génération. Ensuite, créer et avancer
 d'approbation supplémentaire.
 
 **Choix fixés par défaut :** paroles défilantes animées et lisibles, **grosses (×2)** ; animations
-variées ; filet de progression ; badge animé artiste ↔ WTBW ; vagues et étincelles ; transitions
-dynamiques ; clochette visuelle courte sans bruitage ; stickers WTBW ; carte finale ; **clip complet
-en 9:16 ET en 4:5** (§3bis) ; **un teaser de 10 s, en 9:16 uniquement** (§10) ; **au moins deux
-covers**. Les images peuvent être réutilisées. **Le MP3 n'est plus un livrable obligatoire** :
-c'est une option (drapeau `MP3_DELIVERY`, §11).
-
-**Innovations optionnelles (§13) : tout est à `false` par défaut.** Elles ne s'activent que sur
-demande explicite, produisent un livrable **supplémentaire** et ne remplacent jamais le livrable de
-référence.
+variées ; filet de progression ; badge animé ; vagues et étincelles ; transitions dynamiques ;
+clochette visuelle courte sans bruitage ; stickers WTBW ; carte finale ; **clip complet en 9:16 ET
+en 4:5** ; **un teaser de 10 s en 9:16** ; **au moins deux covers**. Les images peuvent être
+réutilisées. **Le MP3 n'est pas un livrable obligatoire.**
 
 ---
 
-## 1 — HIÉRARCHIE DES DÉCISIONS
+## 2 — HIÉRARCHIE DES DÉCISIONS
 
 1. Demande explicite actuelle de l'artiste.
 2. Sources et choix fournis pour ce morceau.
-3. Choix par défaut de la section 0.
+3. Choix par défaut de la section 1.
 4. Le présent document.
 
 **Priorités :** exactitude des mots et du sens > contenu musical du maître > lisibilité et visage
@@ -70,14 +87,14 @@ une mesure, une validation, un push ou un SHA.
 
 ---
 
-## 2 — RÈGLE ABSOLUE : AUCUN CRÉDIT TECHNIQUE À L'ÉCRAN
+## 3 — RÈGLE ABSOLUE : AUCUN CRÉDIT TECHNIQUE À L'ÉCRAN
 
 > **Un nom de beatmaker, de producteur, d'ingénieur du son, de studio, de plateforme ou de
 > distributeur ne doit jamais apparaître dans un livrable.** Ni à l'écran, ni dans les métadonnées,
 > ni dans un nom de fichier. Cette règle prime sur toute envie de « rendre hommage » ou de
 > « créditer correctement ».
 
-### 2.1 Les cinq endroits à contrôler
+### 3.1 Les cinq endroits à contrôler
 
 | Endroit | Ce qu'on vérifie | Comment |
 |---|---|---|
@@ -85,9 +102,9 @@ une mesure, une validation, un push ou un SHA.
 | **Métadonnées conteneur** | `encoder`, `handler_name`, `comment`, `title`, `artist`, `album` | `ffmpeg -i` et lecture brute |
 | **Tags audio** | ID3 `TIT2`, `TPE1`, `TALB`, `TCOM`, `TSSE`, `COMM`, `APIC` | `mutagen` |
 | **Octets bruts** | chaînes résiduelles du muxer, texte EXIF du JPEG | recherche binaire insensible à la casse |
-| **Nom du fichier livré** | `clip-*`, `teaser-*`, `*.mp3`, `cover-*` | liste blanche de noms |
+| **Nom du fichier livré** | `clip-*`, `teaser-*`, `cover-*` | liste blanche de noms |
 
-### 2.2 Le piège n° 1 : le premier « vers »
+### 3.2 Le piège n° 1 : le premier « vers »
 
 Beaucoup de LRC commencent par un crédit dit en intro (« <nom> beat wê », « <nom> on the beat »).
 **Ce n'est pas une parole chantée : c'est un crédit.** On ne l'affiche donc jamais.
@@ -98,7 +115,7 @@ Beaucoup de LRC commencent par un crédit dit en intro (« <nom> beat wê », «
   documentation que le rendu ignore ne protège de rien.
 - Après rendu, on vérifie sur des frames du début **qu'aucun texte n'apparaît** pendant ce passage.
 
-### 2.3 Le piège n° 2 : hériter du nom du maître
+### 3.3 Le piège n° 2 : hériter du nom du maître
 
 Le nom du fichier source peut contenir le crédit. On ne le recopie **nulle part** :
 
@@ -108,7 +125,7 @@ Le nom du fichier source peut contenir le crédit. On ne le recopie **nulle part
   `Wadjaya - Gbètéché Vivi*`, et non par son nom complet) ;
 - pas dans un chemin de dossier livré.
 
-### 2.4 Vérification obligatoire, chiffrée et publiée
+### 3.4 Vérification obligatoire, chiffrée et publiée
 
 Écrire un script qui, pour chaque livrable :
 
@@ -122,7 +139,7 @@ Le script doit être **testé à l'envers** : on lui donne un mot réellement pr
 détecte rien ne prouve rien. On publie les deux résultats : le mot interdit (0 occurrence) et le
 test de contrôle (n occurrences trouvées).
 
-### 2.5 Si le mot apparaît quand même
+### 3.5 Si le mot apparaît quand même
 
 On **régénère** le livrable concerné après correction de la source du problème (texte, tag, nom).
 On ne « masque » pas une frame fautive, on ne rogne pas, on ne corrige pas une image à la main.
@@ -130,9 +147,9 @@ Et on le dit : « la version précédente contenait X, elle est remplacée par Y
 
 ---
 
-## 3 — RÉGLAGES 4:5 NATIFS
+## 4 — RÉGLAGES 4:5 NATIFS
 
-### 3.1 Génération
+### 4.1 Génération
 
 - **Toutes les scènes sont générées en 4:5**, ratio 0,8, résolution de travail **1080 × 1350**
   (ou 928 × 1152 selon l'outil : le ratio doit être exactement 4:5).
@@ -142,36 +159,37 @@ Et on le dit : « la version précédente contenait X, elle est remplacée par Y
 - L'ancre est générée dans le même format, sinon le contrôle de cohérence porte sur une autre
   géométrie que les scènes.
 
-### 3.2 Passage au 9:16 sans déformation
+### 4.2 Le clip 9:16 : recadrage sans déformation
 
-Le clip final est **1080 × 1920**. Une image 4:5 agrandie à la largeur 1080 ne fait que 1350 px de
+Le clip 9:16 est **1080 × 1920**. Une image 4:5 agrandie à la largeur 1080 ne fait que 1350 px de
 haut : insuffisant. Donc :
 
 1. on **couvre** la hauteur : échelle `1920 / 1350 = 1,422` → image de **1536 × 1920** ;
 2. on fait glisser une **fenêtre de 1080 de large** dans ces 1536 px : marge horizontale de
    **±228 px**, ce qui suffit largement pour une trajectoire douce ;
-3. **aucun étirement** : l'échelle est uniforme. On recadre, on ne déforme pas.
-4. On n'élargit jamais l'image par génération outpainting pendant le rendu : ce serait du contenu
+3. **aucun étirement** : l'échelle est uniforme. On recadre, on ne déforme pas ;
+4. on n'élargit jamais l'image par génération outpainting pendant le rendu : ce serait du contenu
    inventé, donc une fausse déclaration IA.
 
-### 3.3 Zones utiles après recadrage
+### 4.3 Ce que le recadrage change vraiment
 
-Le recadrage 4:5 → 9:16 **perd du haut et du bas**. Conséquences à anticiper :
-
-- placer le **visage haut** dans le 4:5, sinon il tombe hors cadre ;
-- réserver le bas du 4:5 au **torse** : c'est là que vivront les paroles ;
-- vérifier les zones sûres **après** recadrage, pas avant.
+- Le 9:16 **conserve toute la hauteur** et **rogne la gauche et la droite** (±228 px). Le haut et
+  le bas ne sont **pas** rognés.
+- Le **4:5 ne rogne rien** : c'est l'image générée, telle quelle.
+- Conséquences pour le 9:16 : placer le **visage haut** dans le 4:5 (sinon il tombe hors champ
+  visuel), réserver le bas du 4:5 au **torse** (c'est là que vivront les paroles).
+- Vérifier les zones sûres **après** recadrage, pas avant — et **pour chaque format**.
 
 ---
 
-## 3bis — FORMATS DE LIVRAISON : 9:16 ET 4:5
+## 5 — FORMATS DE LIVRAISON : 9:16 ET 4:5
 
 **Deux formats de clip, rendus depuis les mêmes scènes, tous deux livrés.**
 
 | Format | Taille | Rôle |
 |---|---|---|
 | **9:16** | 1080 × 1920 | **référence**, plein écran plateforme (TikTok, Reels, Shorts) |
-| **4:5** | 1080 × 1350 | **natif** : les scènes sont utilisées **entières**, **rien de rogné** |
+| **4:5** | 1080 × 1350 | **natif** : scènes **entières**, **rien de rogné** |
 
 - Le **4:5 est le format « tout visible »** : haut et bas restent dans une zone confortable,
   lisible sur un écran large. C'est aussi le format de la **Daily Deviation** (image forte, entière,
@@ -180,69 +198,41 @@ Le recadrage 4:5 → 9:16 **perd du haut et du bas**. Conséquences à anticiper
   pour garder le mouvement.
 - Le **3:4 n'est PAS un format de livraison** : compromis sans avantage distinct (ni plein écran,
   ni natif), peu standard. On ne le produit pas.
-- Les **zones sûres sont recalculées pour chaque format** (badge, filet de progression, bande de
-  paroles) : ce qui est sûr en 9:16 ne l'est pas en 4:5.
-- **Chaque format est contrôlé séparément** : dimensions, nombre d'images, noir, gel, lisibilité,
-  interdits. Les rapports sont publiés **par format**.
-- Le **teaser est en 9:16 uniquement** (§10).
+- Les **zones sûres sont recalculées pour chaque format** (§6) : ce qui est sûr en 9:16 ne l'est pas
+  en 4:5.
+- **Chaque format est contrôlé séparément** (§12) : dimensions, nombre d'images, noir, gel,
+  lisibilité, interdits. Les rapports sont publiés **par format**.
+- Le **teaser est en 9:16 uniquement** (§11).
 
 ---
 
-## 4 — FICHE DE PRODUCTION
+## 6 — ZONES SÛRES, PAR FORMAT
 
-```text
-TITRE EXACT              : …
-ARTISTE À L'ÉCRAN        : …
-LANGUES                  : …
-AUDIO MAÎTRE             : source conservée, jamais générée, désignée par motif
-PAROLES / HORODATAGES    : …
-CRÉDITS INTERDITS        : liste des noms à ne jamais afficher (jamais recopiés dans les livrables)
-FORMAT DES SCÈNES        : 4:5 — 1080×1350 (ou 928×1152)
-MODE                     : PAROLES DÉFILANTES ANIMÉES, ÉCRITURE CHAOTIQUE, ×2
-POLICE / TAILLE          : Caveat 700 — base 132 px (SIZE_GAIN 2.0), 5 lignes max
-IMAGES DE SCÈNES         : nombre, salves (ex. 20 en 2 × 10)
-INNOVATION               : … (annoncée dans INNOVATION.md AVANT génération)
-ANIMATIONS DES PAROLES   : ondulation, dérive, fondu 12 %/10 %, halo solide
-BADGE                    : WTBW animé (même police, même animation)
-STYLE ET PALETTE         : …
-PERSONNAGE / ANCRE       : …
-REFRAIN                  : début et fin source ; identifié / provisoire
-TEASER (1 seul, 10,00 s) : [début, fin] source ; concept ; statut
-COUVERTURES              : nombre, concepts, statut — 100 % IA texte compris (vérifié)
-DOSSIER                  : productions/<slug>/
-```
+Pixels carrés, 30 i/s. **Ne jamais étirer les personnages.**
 
-Dans l'habillage, écrire uniquement **WTBW**, sans développer automatiquement le sigle.
-
----
-
-## 5 — SOURCES, CALAGE ET CARTE DES VERS
-
-- Utiliser le maître de l'artiste : **aucune voix, musique ou bruitage générés**. Conserver les
-  originaux. Tout réencodage est un traitement à déclarer.
-- Retrouver la source **par motif** (`<Artiste> - <Titre>*`) et ne jamais recopier son nom complet
-  dans un livrable.
-- Conserver accents, apostrophes, ponctuation. Les fins ne sont pas forcément les débuts suivants :
-  contrôler syllabes tenues et respirations. Fin inconnue ⇒ `null`, calage `provisoire`.
-- Générer `verses_map.json` (`i`, `debut_source`, `fin`, `texte_source`, `texte_affiche`, `masque`,
-  `image`, `scene`, `disponible`, `reprise`, `statut_controle`) puis `CARTE-VERS.md`.
-- `disponible` est **recalculé depuis les fichiers réels**, jamais supposé.
-- Les trous du LRC (passages chantés sans ligne) sont **signalés**, pas comblés par invention.
-- Le clip dure la **durée décodée mesurée + 5,00 s** de carte finale, sauf accord différent.
-
----
-
-## 6 — FORMAT ET ZONES SÛRES
-
-**1080 × 1920**, 9:16, pixels carrés, 30 i/s. Ne pas étirer les personnages.
+### 6.1 Clip 9:16 — 1080 × 1920
 
 - Aucun texte ni élément essentiel dans `y < 144` ni sous `y = 1574`.
 - Éviter `x ≥ 910` entre `y = 960` et `1690` (commandes TikTok).
 - Paroles centrées, largeur **mesurée ≤ 740 px**, dans une bande qui **ne traverse jamais le visage**.
-  La bande nominale est `y = 620 → 1340`. **Sur des sources 4:5 recadrées, le visage descend
-  souvent jusqu'à `y ≈ 560` et le texte doit alors être descendu** : c'est la priorité « visage
-  dégagé » qui s'applique, et l'écart doit être **écrit dans la fiche**, pas subi en silence.
+  Bande nominale `y = 620 → 1340`. **Sur des sources 4:5 recadrées, le visage descend souvent
+  jusqu'à `y ≈ 560` et le texte doit alors être descendu** : c'est la priorité « visage dégagé » qui
+  s'applique, et l'écart doit être **écrit dans la fiche**.
+
+### 6.2 Clip 4:5 — 1080 × 1350
+
+- Aucun texte ni élément essentiel dans `y < 96` ni sous `y = 1254`.
+- Éviter `x ≥ 910` dans la moitié centrale (`y = 640 → 1140`) si la plateforme superpose des
+  commandes.
+- Paroles centrées, largeur mesurée ≤ **740 px**, bande nominale `y = 500 → 1100`, jamais sur le
+  visage.
+- **Consigner dans la fiche** les bornes réellement utilisées pour ce format.
+
+### 6.3 Commun aux deux formats
+
 - Aucun drapeau, QR, coordonnées, lien ou logo. Tenues fermées, personnages fictifs.
+- Le badge et le filet de progression ne doivent **jamais** passer sous l'interface de la
+  plateforme : les rentrer dans la zone sûre, **au format près**.
 
 ---
 
@@ -305,8 +295,8 @@ Un halo flou de 4 px ne sépare pas un texte crème d'un décor crème. Le halo 
 
 1. **Dilatation** du masque de glyphes (`MaxFilter`, diamètre ≈ 15 px) ;
 2. **Flou large** (`GaussianBlur`, rayon ≈ `max(14, 0,24 × taille)`) ;
-3. **Seuil dur** (`> 12` → 255, sinon 0) pour obtenir un contour **solide**, pas un dégradé.
-4. Poser le halo **sous** le remplissage.
+3. **Seuil dur** (`> 12` → 255, sinon 0) pour obtenir un contour **solide**, pas un dégradé ;
+4. Poser le halo **sous** le remplissage ;
 5. **Performance** : appliquer les trois opérations sur la **boîte englobante des glyphes**
    (plus une marge `rayon + 20`), puis recoller. Traiter 1080×1920 par image rend le clip
    inutilement long sans changer le résultat.
@@ -326,8 +316,11 @@ y compris entre deux lettres proches.
 ## 8 — MOUVEMENT : VIVANT MAIS SANS VOILE
 
 - L'image vit, **la parole reste nette** : aucun flou, assombrissement ou plaque sur les paroles.
-- Préparer chaque image agrandie puis glisser une fenêtre ; alterner quatre trajectoires douces,
-  amplitude ≤ 10 %, zoom lent ≤ 4 %, jamais de bord noir.
+- **9:16** : préparer chaque image agrandie (1536 × 1920) puis glisser une fenêtre de 1080 px ;
+  alterner quatre trajectoires douces, amplitude ≤ 10 %.
+- **4:5** : image entière, **zoom lent ≤ 4 %** (donc un recadrage de 4 % au plus), pas de
+  panoramique.
+- **Jamais de bord noir**, jamais d'étirement.
 - Transitions courtes **entre fonds uniquement**, avant le calque des paroles.
 - Grain et vignette facultatifs, jamais sur les mots. Relever les gels mesurés, sans prétendre
   « zéro gel » avant mesure. Un `freezedetect` à `-33 dB` sur une carte finale lente est un **faux
@@ -336,10 +329,10 @@ y compris entre deux lettres proches.
 
 ---
 
-## 8bis — COUVERTURES 100 % IA
+## 9 — COUVERTURES 100 % IA
 
-**Toute cover est générée entièrement par l'IA, écritures comprises.** Cela vaut pour les covers
-verticales **et** pour la cover carrée (qui sert de pochette **si le MP3 est livré**).
+**Toute cover est générée entièrement par l'IA, écritures comprises.** Cela vaut pour la cover
+verticale **et** pour la cover carrée (qui sert de pochette **si le MP3 est livré**).
 
 - Le prompt **demande explicitement le texte** : titre exact, artiste exact et « WTBW », avec
   l'orthographe, les accents et la casse voulus. On écrit les lettres une par une dans le prompt.
@@ -353,7 +346,7 @@ verticales **et** pour la cover carrée (qui sert de pochette **si le MP3 est li
 
 ---
 
-## 9 — INTRO, OUTRO, BADGE ANIMÉ ET HABILLAGE WTBW
+## 10 — INTRO, OUTRO, BADGE ANIMÉ ET HABILLAGE WTBW
 
 - **Intro** : entre 0 et le premier vers seulement ; titre et artiste exacts, ouverture élégante.
   **Si l'audio commence par un crédit parlé, on n'écrit rien** : l'intro visuelle reste muette.
@@ -377,20 +370,28 @@ verticales **et** pour la cover carrée (qui sert de pochette **si le MP3 est li
 
 ---
 
-## 10 — UN SEUL TEASER DE 10 SECONDES
+## 11 — TEASER : UN SEUL, 10,00 SECONDES, 9:16
 
-- **Une seule vidéo teaser, 10,00 s exactes = 300 frames**, **1080 × 1920 (9:16 uniquement)**,
-  30 i/s. Le teaser vit sur les plateformes pleine écran : **pas de version 4:5**.
+- **Une seule vidéo teaser, 10,00 s exactes = 300 frames**, **1080 × 1920**, 30 i/s. Le teaser vit
+  sur les plateformes pleine écran : **pas de version 4:5**.
 - Utiliser un **extrait réel du maître** qui reprend le refrain. Noter les bornes source et dire si
   elles sont incertaines.
 - Si 10,00 s strictes coupent une syllabe, choisir le meilleur compromis et **le signaler**.
-- Même moteur de paroles que le clip, et **même interdiction de crédit**.
+- Même moteur de paroles, même badge, **même interdiction de crédit** que le clip.
 
 ---
 
-## 11 — MP3 (OPTION), ENCODAGE ET CONTRÔLES
+## 12 — ENCODAGE, MP3 (OPTION) ET CONTRÔLES
 
-### Audio — **option, drapeau `MP3_DELIVERY` (défaut : `false`)**
+### 12.1 Vidéo — les deux formats
+
+H.264 `libx264`, `yuv420p`, pixels carrés, 30 i/s, BT.709, `+faststart`, `moov` avant `mdat`.
+
+- **9:16** : 1080 × 1920, images = `ceil((durée audio + 5,00) × 30)`.
+- **4:5** : 1080 × 1350, même nombre d'images et même audio.
+- Vérifier, remuxer en `-c copy -movflags +faststart` si nécessaire.
+
+### 12.2 Audio / MP3 — **option, drapeau `MP3_DELIVERY` (défaut : `false`)**
 
 Le MP3 **n'est plus un livrable obligatoire**. S'il est activé :
 
@@ -403,26 +404,24 @@ Le MP3 **n'est plus un livrable obligatoire**. S'il est activé :
   techniques entrent dans un fichier livré.
 - Relire tous les tags après écriture et consigner la liste exacte.
 
-### Vidéo
-H.264 `libx264`, `yuv420p`, pixels carrés, 1080 × 1920, 30 i/s, BT.709, `+faststart`, `moov` avant
-`mdat`. Vérifier, remuxer en `-c copy -movflags +faststart` si nécessaire.
+### 12.3 Contrôles réels — **par format**
 
-### Contrôles réels
-- Durée, dimensions, frames, cadence, codecs. **Teaser : 300 frames.**
+- Durée, dimensions, frames, cadence, codecs, pour **chacun des deux clips**.
+- **Teaser : 300 frames.**
 - `blackdetect=d=0.05:pix_th=0.10` **et** `pix_th=0.98` : rapporter et inspecter.
 - `freezedetect` : au seuil par défaut **et** à `-70 dB` ; mesurer la différence entre frames
   consécutives avant de conclure.
-- `ebur128` : LUFS, LRA, crête vraie pour le clip, le teaser et le MP3.
+- `ebur128` : LUFS, LRA, crête vraie pour chaque clip, le teaser et (si livré) le MP3.
 - Planche de tous les plans ; crops 1:1 des covers ; vérifier l'orthographe de **chaque vers**.
 - Vérifier la **largeur maximale mesurée** des paroles, pas seulement à l'œil.
 - Vérifier le **halo** : sur une frame témoin, l'anneau est continu et la séparation mesurée est
   consignée par vers.
-- **Scanner les interdits** de la §2 sur chaque livrable et publier le rapport.
+- **Scanner les interdits** de la §3 sur chaque livrable et publier le rapport.
 - Consigner ce qui n'a pas été vérifié (notamment si l'audio n'a pas été écouté).
 
 ---
 
-## 12 — LIVRAISON, GIT ET TERMUX
+## 13 — LIVRAISON, GIT ET TERMUX
 
 Travailler uniquement sur la branche de session. **Commit et push après chaque étape.** Ne jamais
 inventer un push ou un SHA. Avant de donner des liens, vérifier `git ls-remote` et l'existence et
@@ -452,9 +451,10 @@ la taille des fichiers via l'API GitHub. **Figer les liens sur le SHA publié**,
 7. **Déclaration IA** : visuels oui/non, provenance audio, traitements réellement effectués.
 8. **Contrôles réels** : durées, images, audio, noir, gel, faststart, typographie, zones sûres ;
    distinguer **non mesuré / défaut / conforme**.
-9. **Commandes Termux vérifiées**, une ligne par fichier, séparateur `;`, téléchargement direct dans
-   `/storage/emulated/0/Download/<dossier>/` après `termux-setup-storage`, avec URL figée sur le
-   commit publié. Signaler les échecs ; ne pas fabriquer d'URL.
+9. **Commandes Termux** : une fonction `dl` avec reprise (`curl -C -`), un fichier par ligne,
+   téléchargement dans `/storage/emulated/0/Download/<dossier>/` après `termux-setup-storage`,
+   URL figée sur le commit publié, empreintes attendues imprimées. Signaler les échecs ; ne pas
+   fabriquer d'URL.
 10. **Le prompt universel autonome final et complet**, et les scripts de reproduction.
 
 Installation initiale si nécessaire : `pkg install -y curl && termux-setup-storage`.
@@ -464,13 +464,13 @@ inachevée doit être présentée comme telle.
 
 ---
 
-## 13 — INNOVATIONS OPTIONNELLES (au choix de l'artiste, jamais imposées)
+## 14 — INNOVATIONS OPTIONNELLES (au choix de l'artiste, jamais imposées)
 
 Chaque innovation ci-dessous est **facultative**. Un drapeau explicite (`true`/`false`) dans
 `production.json` décide ; **par défaut tout est à `false`**. Tant qu'il est à `false`, rien n'est
 généré ni livré, et la production reste conforme au corps du prompt.
 
-### 13.1 « GIF du refrain » — **option, drapeau `REFRAIN_GIF`**
+### 14.1 « GIF du refrain » — **option, drapeau `REFRAIN_GIF`**
 
 - **Quoi :** une **boucle animée de 4,00 s** du refrain, avec les paroles, au format **GIF** prêt
   pour les réseaux (pas de son). C'est l'équivalent d'une « deviation animée » : un extrait qui se
@@ -486,7 +486,7 @@ généré ni livré, et la production reste conforme au corps du prompt.
 - **Défauts à éviter :** GIF trop lourd ; couleurs dégradées qui font baver le texte ; boucle qui
   saute à la jointure ; paroles recadrées en 16:9.
 
-### 13.2 Autres options proposées (drapeaux séparés)
+### 14.2 Autres options proposées (drapeaux séparés)
 
 - **`MP3_DELIVERY` — MP3 320 kb/s** (anciennement obligatoire) : le produit et le tagge
   (`TIT2`, `TALB`, `APIC`, rien d'autre). Désactivé par défaut.
@@ -503,3 +503,34 @@ généré ni livré, et la production reste conforme au corps du prompt.
 remplacement ; elle est **consignée** dans la fiche (drapeau, fichiers, empreintes) et soumise aux
 **mêmes contrôles** que le corps de la production (interdits, dimensions, lisibilité). Une option
 refusée ne doit laisser **aucune trace** dans les livrables.
+
+---
+
+## ANNEXE — FICHE DE PRODUCTION (modèle)
+
+```text
+TITRE EXACT              : …
+ARTISTE À L'ÉCRAN        : …
+LANGUES                  : …
+AUDIO MAÎTRE             : source conservée, jamais générée, désignée par motif
+PAROLES / HORODATAGES    : …
+CRÉDITS INTERDITS        : liste des noms à ne jamais afficher (jamais recopiés dans les livrables)
+FORMAT DES SCÈNES        : 4:5 — 1080×1350 (ou 928×1152)
+MODE                     : PAROLES DÉFILANTES ANIMÉES, ÉCRITURE CHAOTIQUE, ×2
+POLICE / TAILLE          : Caveat 700 — base 132 px (SIZE_GAIN 2.0), 5 lignes max
+IMAGES DE SCÈNES         : nombre, salves (ex. 20 en 2 × 10)
+FORMATS DE LIVRAISON      : 9:16 (1080×1920) + 4:5 (1080×1350) — zones sûres : …
+INNOVATION               : … (annoncée dans INNOVATION.md AVANT génération)
+ANIMATIONS DES PAROLES   : ondulation, dérive, fondu 12 %/10 %, halo solide
+BADGE                    : WTBW animé — même police, même encre adaptative, même halo solide
+STYLE ET PALETTE         : …
+PERSONNAGE / ANCRE       : …
+REFRAIN                  : début et fin source ; identifié / provisoire
+TEASER (1 seul, 10,00 s) : 9:16 — [début, fin] source ; concept ; statut
+COUVERTURES              : nombre, concepts, statut — 100 % IA texte compris (vérifié)
+MP3                      : option MP3_DELIVERY = true/false ; frames ID3 ; empreinte
+OPTIONS                  : REFRAIN_GIF / MAKING_OF / ALT_GRADE / MOTION_COVER = true/false
+DOSSIER                  : productions/<slug>/
+```
+
+Dans l'habillage, écrire uniquement **WTBW**, sans développer automatiquement le sigle.
