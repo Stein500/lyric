@@ -44,9 +44,10 @@ d'approbation supplémentaire.
 
 **Choix fixés par défaut :** paroles défilantes animées et lisibles, **grosses (×2)** ; animations
 variées ; filet de progression ; badge animé artiste ↔ WTBW ; vagues et étincelles ; transitions
-dynamiques ; clochette visuelle courte sans bruitage ; stickers WTBW ; carte finale ; clip complet ;
-**un teaser de 10 s** ; MP3 ; **au moins deux covers**, dont une carrée pour le MP3. Les images
-peuvent être réutilisées.
+dynamiques ; clochette visuelle courte sans bruitage ; stickers WTBW ; carte finale ; **clip complet
+en 9:16 ET en 4:5** (§3bis) ; **un teaser de 10 s, en 9:16 uniquement** (§10) ; **au moins deux
+covers**. Les images peuvent être réutilisées. **Le MP3 n'est plus un livrable obligatoire** :
+c'est une option (drapeau `MP3_DELIVERY`, §11).
 
 **Innovations optionnelles (§13) : tout est à `false` par défaut.** Elles ne s'activent que sur
 demande explicite, produisent un livrable **supplémentaire** et ne remplacent jamais le livrable de
@@ -160,6 +161,30 @@ Le recadrage 4:5 → 9:16 **perd du haut et du bas**. Conséquences à anticiper
 - placer le **visage haut** dans le 4:5, sinon il tombe hors cadre ;
 - réserver le bas du 4:5 au **torse** : c'est là que vivront les paroles ;
 - vérifier les zones sûres **après** recadrage, pas avant.
+
+---
+
+## 3bis — FORMATS DE LIVRAISON : 9:16 ET 4:5
+
+**Deux formats de clip, rendus depuis les mêmes scènes, tous deux livrés.**
+
+| Format | Taille | Rôle |
+|---|---|---|
+| **9:16** | 1080 × 1920 | **référence**, plein écran plateforme (TikTok, Reels, Shorts) |
+| **4:5** | 1080 × 1350 | **natif** : les scènes sont utilisées **entières**, **rien de rogné** |
+
+- Le **4:5 est le format « tout visible »** : haut et bas restent dans une zone confortable,
+  lisible sur un écran large. C'est aussi le format de la **Daily Deviation** (image forte, entière,
+  titrée).
+- Le 4:5 **ne rogne rien** : pas de recadrage, pas de panoramique ; au plus un **zoom lent ≤ 4 %**
+  pour garder le mouvement.
+- Le **3:4 n'est PAS un format de livraison** : compromis sans avantage distinct (ni plein écran,
+  ni natif), peu standard. On ne le produit pas.
+- Les **zones sûres sont recalculées pour chaque format** (badge, filet de progression, bande de
+  paroles) : ce qui est sûr en 9:16 ne l'est pas en 4:5.
+- **Chaque format est contrôlé séparément** : dimensions, nombre d'images, noir, gel, lisibilité,
+  interdits. Les rapports sont publiés **par format**.
+- Le **teaser est en 9:16 uniquement** (§10).
 
 ---
 
@@ -314,7 +339,7 @@ y compris entre deux lettres proches.
 ## 8bis — COUVERTURES 100 % IA
 
 **Toute cover est générée entièrement par l'IA, écritures comprises.** Cela vaut pour les covers
-verticales **et** pour la cover carrée intégrée au MP3.
+verticales **et** pour la cover carrée (qui sert de pochette **si le MP3 est livré**).
 
 - Le prompt **demande explicitement le texte** : titre exact, artiste exact et « WTBW », avec
   l'orthographe, les accents et la casse voulus. On écrit les lettres une par une dans le prompt.
@@ -341,7 +366,12 @@ verticales **et** pour la cover carrée intégrée au MP3.
   - **Alternance** : `<ARTISTE>` ↔ `WTBW`, un seul texte visible à la fois, **fondu croisé** (pas de
     superposition). Si l'artiste n'est **pas confirmé**, alterner `WTBW` ↔ `<TITRE>` ; jamais de
     nom inventé.
-  - Opacité ≤ 0,72, jamais sur le visage ni sur les paroles.
+  - **Même habillage que les paroles, pas un texte brut.** Le badge passe par le **même peintre**
+    que les paroles : encre choisie **sur la luminance mesurée sous ses propres glyphes** (P10/P90,
+    §7.2), halo **opposé et solide épais** (§7.3), remplissage posé **par-dessus** (alpha-over).
+    Un badge en encre fixe (toujours crème, halo fin) est **non conforme** : il ne ressemble pas aux
+    paroles.
+  - Opacité ≤ 0,78, jamais sur le visage ni sur les paroles.
 - **Filet** : progression proportionnelle, dans une zone sûre, sans toucher texte ni badge.
 - **Clochette** : courte, vectorielle, sans bruitage ; jamais sur une syllabe ou un visage.
 
@@ -349,7 +379,8 @@ verticales **et** pour la cover carrée intégrée au MP3.
 
 ## 10 — UN SEUL TEASER DE 10 SECONDES
 
-- **Une seule vidéo teaser, 10,00 s exactes = 300 frames**, 1080 × 1920, 30 i/s.
+- **Une seule vidéo teaser, 10,00 s exactes = 300 frames**, **1080 × 1920 (9:16 uniquement)**,
+  30 i/s. Le teaser vit sur les plateformes pleine écran : **pas de version 4:5**.
 - Utiliser un **extrait réel du maître** qui reprend le refrain. Noter les bornes source et dire si
   elles sont incertaines.
 - Si 10,00 s strictes coupent une syllabe, choisir le meilleur compromis et **le signaler**.
@@ -357,9 +388,12 @@ verticales **et** pour la cover carrée intégrée au MP3.
 
 ---
 
-## 11 — MP3, ENCODAGE ET CONTRÔLES
+## 11 — MP3 (OPTION), ENCODAGE ET CONTRÔLES
 
-### Audio
+### Audio — **option, drapeau `MP3_DELIVERY` (défaut : `false`)**
+
+Le MP3 **n'est plus un livrable obligatoire**. S'il est activé :
+
 - Mesurer le maître réel : durée décodée, LUFS intégré, crête vraie, LRA, silences.
 - Produire un **MP3 séparé** depuis le maître, sans changer le contenu musical.
 - Export indicatif : 48 kHz, stéréo, MP3 CBR 320 kb/s, `-vn`.
@@ -409,7 +443,8 @@ la taille des fichiers via l'API GitHub. **Figer les liens sur le SHA publié**,
 
 1. **Titre et artiste exacts.**
 2. **Captions** et au plus **13 hashtags**.
-3. **Clip, teaser, MP3 et covers** : fichiers, différences, choix provisoire.
+3. **Clips (9:16 + 4:5), teaser (9:16) et covers** : fichiers, différences, choix provisoire.
+   Le **MP3 seulement si l'option `MP3_DELIVERY` est activée**.
 4. **Innovation** : laquelle a été annoncée, comment elle a été vérifiée, et **ce qui a échoué**.
 5. **Covers** : confirmer pour chacune que le lettrage est généré dans l'image, ou le dire.
 6. **Crédits interdits** : rapport du scanner (nombre d'occurrences par fichier) **et** résultat du
@@ -453,6 +488,8 @@ généré ni livré, et la production reste conforme au corps du prompt.
 
 ### 13.2 Autres options proposées (drapeaux séparés)
 
+- **`MP3_DELIVERY` — MP3 320 kb/s** (anciennement obligatoire) : le produit et le tagge
+  (`TIT2`, `TALB`, `APIC`, rien d'autre). Désactivé par défaut.
 - **`MAKING_OF` — planche de fabrication** : une image verticale 1080 × 1500 assemblant l'ancre, les
   20 scènes en miniature et le détail des réglages (police, taille, halo). Utile pour publier le
   « comment c'est fait ». Aucune parole sur cette planche, aucun crédit technique.
