@@ -1,0 +1,730 @@
+{
+  "scan_scope": "all production-folder files except this generated report and work caches",
+  "forbidden_rule_id": "technical_credit_terms_from_source",
+  "term_count": 2,
+  "terms_redacted_from_report": true,
+  "scanned_file_count": 64,
+  "forbidden_total_occurrences": 0,
+  "metadata_check_errors": 0,
+  "synthetic_reverse_tests": {
+    "term_1": {
+      "method": "synthetic in-memory insertion through the same byte/filename/metadata counter; nothing persisted",
+      "detected_occurrences": 3,
+      "expected": 3,
+      "passed": true
+    },
+    "term_2": {
+      "method": "synthetic in-memory insertion through the same byte/filename/metadata counter; nothing persisted",
+      "detected_occurrences": 3,
+      "expected": 3,
+      "passed": true
+    }
+  },
+  "files": [
+    {
+      "file": ".gitignore",
+      "size_bytes": 19,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "CAPTIONS.md",
+      "size_bytes": 413,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "CARTE-VERS.md",
+      "size_bytes": 3440,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "FICHE-PRODUCTION.md",
+      "size_bytes": 5163,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "INNOVATION.md",
+      "size_bytes": 1101,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "PROMPT_UNIVERSEL_v8.1.md",
+      "size_bytes": 33159,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "assets/fonts/Caveat-700.ttf",
+      "size_bytes": 112788,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "assets/fonts/OFL.txt",
+      "size_bytes": 4385,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/clip-wanyiyi-4x5.mp4",
+      "size_bytes": 44371641,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "livrables/clip-wanyiyi-9x16.mp4",
+      "size_bytes": 46054582,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "livrables/frame-ocr-clip-wanyiyi-4x5.json",
+      "size_bytes": 10884,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/frame-ocr-clip-wanyiyi-9x16.json",
+      "size_bytes": 11013,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/scene-ocr-report.json",
+      "size_bytes": 44465,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/teaser-wanyiyi-9x16.mp4",
+      "size_bytes": 4540809,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "plans.json",
+      "size_bytes": 4651,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "production.json",
+      "size_bytes": 1294,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "prompts_covers.json",
+      "size_bytes": 1210,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "prompts_salve_b.json",
+      "size_bytes": 2743,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/controle.json",
+      "size_bytes": 2610,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/lisibilite-4x5.json",
+      "size_bytes": 23280,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/lisibilite-9x16.json",
+      "size_bytes": 23293,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/lisibilite-teaser.json",
+      "size_bytes": 1955,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/mise-en-page-4x5.json",
+      "size_bytes": 22001,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/mise-en-page-9x16.json",
+      "size_bytes": 22013,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/planche-20-scenes.jpg",
+      "size_bytes": 1264224,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-plans-4x5.jpg",
+      "size_bytes": 1236279,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-plans-9x16.jpg",
+      "size_bytes": 1645034,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "requirements.txt",
+      "size_bytes": 51,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scene_plan.json",
+      "size_bytes": 4124,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scenes/salve-a/scene-01-ancre.jpg",
+      "size_bytes": 1115431,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-02-pirogue.jpg",
+      "size_bytes": 841014,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-03-elle.jpg",
+      "size_bytes": 837336,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-04-lui.jpg",
+      "size_bytes": 992735,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-05-rue-porto-novo.jpg",
+      "size_bytes": 1176533,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-06-fleur.jpg",
+      "size_bytes": 1136019,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-07-train.jpg",
+      "size_bytes": 919379,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-08-jetee.jpg",
+      "size_bytes": 756167,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-09-lune.jpg",
+      "size_bytes": 970133,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-a/scene-10-parapluie.jpg",
+      "size_bytes": 1043765,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-11-etreinte.jpg",
+      "size_bytes": 892984,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-12-lanternes.jpg",
+      "size_bytes": 943461,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-13-retrouvailles.jpg",
+      "size_bytes": 1236573,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-14-dos-a-dos.jpg",
+      "size_bytes": 1004827,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-15-the.jpg",
+      "size_bytes": 1143043,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-16-danse.jpg",
+      "size_bytes": 957733,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-17-fil-rouge.jpg",
+      "size_bytes": 743698,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-18-coucher.jpg",
+      "size_bytes": 879986,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-19-feux.jpg",
+      "size_bytes": 1106738,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/salve-b/scene-20-aube.jpg",
+      "size_bytes": 1154804,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scripts/construire_cartes.py",
+      "size_bytes": 4963,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/controler.py",
+      "size_bytes": 5957,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/finaliser.py",
+      "size_bytes": 835,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/frame_ocr.py",
+      "size_bytes": 5592,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/mise_en_page.py",
+      "size_bytes": 1046,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/moteur.py",
+      "size_bytes": 33023,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/normaliser_scenes.py",
+      "size_bytes": 1066,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/ocr_scenes.py",
+      "size_bytes": 4121,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/planche.py",
+      "size_bytes": 1136,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/pleine.py",
+      "size_bytes": 229,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/rendre.py",
+      "size_bytes": 2500,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/scan_deliverables.py",
+      "size_bytes": 8278,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/temoins.py",
+      "size_bytes": 647,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "verses_map.json",
+      "size_bytes": 14630,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "visages.json",
+      "size_bytes": 1120,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    }
+  ],
+  "passed": true
+}

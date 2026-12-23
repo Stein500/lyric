@@ -1,0 +1,591 @@
+{
+ "clip": "clip-wanyiyi-9x16.mp4",
+ "seuil": 0.8,
+ "vers_lus": 52,
+ "vers_ok": 51,
+ "a_relire": [
+  {
+   "id": "v12",
+   "attendu": "Yiwan noumi, djalé",
+   "lu": "Yiwan houmi,",
+   "ressemblance": 0.6,
+   "ok": false
+  }
+ ],
+ "images_muettes_controlees": 37,
+ "images_muettes_avec_texte": [],
+ "ajout_max_muet_pct": 0.0,
+ "test_a_l_envers_images_avec_texte": [
+  {
+   "t": 9.0,
+   "ajout_pct": 8.067
+  },
+  {
+   "t": 38.5,
+   "ajout_pct": 14.321
+  },
+  {
+   "t": 100.5,
+   "ajout_pct": 14.141
+  },
+  {
+   "t": 177.0,
+   "ajout_pct": 12.855
+  }
+ ],
+ "termes_interdits_lus": 0,
+ "passed": false,
+ "vers": [
+  {
+   "id": "v02",
+   "attendu": "Aishiteru Je t'aime",
+   "lu": "Aishiteru Je t'aime",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v03",
+   "attendu": "Wanyiyi",
+   "lu": "Wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v04",
+   "attendu": "Kimi wo aishiteru Toi, je t'aime",
+   "lu": "Kimi v om aishiteru Toi, je t'aime",
+   "ressemblance": 0.923,
+   "ok": true
+  },
+  {
+   "id": "v05",
+   "attendu": "Tu sais que je t'aime",
+   "lu": "Tu sais que je t'aime",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v06",
+   "attendu": "Wanyiyi non monwê",
+   "lu": "Wanyiyi hon monwe",
+   "ressemblance": 0.933,
+   "ok": true
+  },
+  {
+   "id": "v07",
+   "attendu": "Zutto soba ni iru yo Je serai toujours à tes côtés",
+   "lu": "Zutto soba hii iru yo Je serai toujours a tes cotes",
+   "ressemblance": 0.951,
+   "ok": true
+  },
+  {
+   "id": "v08",
+   "attendu": "Je reste toujours près de toi",
+   "lu": "Je reste toujours pres de toi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v09",
+   "attendu": "Kissi noumi, nonvi",
+   "lu": "Kissi noumi, hohvi",
+   "ressemblance": 0.867,
+   "ok": true
+  },
+  {
+   "id": "v10",
+   "attendu": "Suki da yo, wakatteru Je t'aime, tu le sais",
+   "lu": "Suki da yo. wakatteru Je t'aime, tu le sais",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v11",
+   "attendu": "Tu connais déjà mon cœur",
+   "lu": "Tu I connais deja mon coeur",
+   "ressemblance": 0.955,
+   "ok": true
+  },
+  {
+   "id": "v12",
+   "attendu": "Yiwan noumi, djalé",
+   "lu": "Yiwan houmi,",
+   "ressemblance": 0.6,
+   "ok": false
+  },
+  {
+   "id": "v13",
+   "attendu": "Aishiteru, shitteru desho Je t'aime, tu le sais, non ?",
+   "lu": "Aishiteru, shitteru desho Je t'aime. tu le sais, non",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v14",
+   "attendu": "Tu sais que je t'aime, oui",
+   "lu": "Tu sais que je t'aime, oui",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v15",
+   "attendu": "Wanyiyi, monwê, dagbé",
+   "lu": "Wanyiyi monwe, dagbe",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v16",
+   "attendu": "Hanaretemo wasurenai Même loin, je ne t'oublie pas",
+   "lu": "Hanaretemo wasurenai Meme loin, je ne t'oublie pas",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v17",
+   "attendu": "Même à distance, je t'oublie pas",
+   "lu": "Meme a distance, je t'oublie pas",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v18",
+   "attendu": "Non yé mawu, wanyiyi",
+   "lu": "Non ye mawu wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v19",
+   "attendu": "Aishiteru, aishiteru Je t'aime, je t'aime",
+   "lu": "Aishiteru, aishiteru Je t'aime, je t'aime",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v20",
+   "attendu": "Wanyiyi, wanyiyi",
+   "lu": "Wanyiyi, wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v21",
+   "attendu": "Kokoro kara aishiteru Je t'aime du fond du cœur",
+   "lu": "Kokoro kara aishiteru Je t'aime du Fond du coeur",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v22",
+   "attendu": "Je t'aime du fond de l'âme",
+   "lu": "Je t'aime du Fond de lame",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v23",
+   "attendu": "Vivi oor min kpè",
+   "lu": "Vivi oor min kpe",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v24",
+   "attendu": "Dakishimete, hanasanai de Serre-moi fort, ne me lâche pas",
+   "lu": "Dakishimete, hanasanai de Serre-moi fort, ne me lache pas",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v25",
+   "attendu": "Serre-moi fort, ne pars pas",
+   "lu": "Serre-moi i fort ne pars pas",
+   "ressemblance": 0.955,
+   "ok": true
+  },
+  {
+   "id": "v26",
+   "attendu": "Kissi noumi, yiwan noumi",
+   "lu": "Kissi noumi yiwan noumi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v27",
+   "attendu": "Itsumo arigatou Merci pour tout, toujours",
+   "lu": "Itsumo arigatou Merci pour tout, toujours",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v28",
+   "attendu": "Merci pour tous ces instants",
+   "lu": "Merci pour tous ces instants",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v29",
+   "attendu": "Aishiteru, shitteru desho Je t'aime, tu le sais, non ?",
+   "lu": "Aishiteru, shitteru desho Je t'aime, tu le sais, non",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v30",
+   "attendu": "Tu sais que je t'aime, oui",
+   "lu": "Tu sais que je t'aime, oui",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v31",
+   "attendu": "Wanyiyi, monwê, dagbé",
+   "lu": "Wanyiyi, monwe, dagbe",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v32",
+   "attendu": "Hanaretemo wasurenai Même loin, je ne t'oublie pas",
+   "lu": "Hanaretemo wasurehai Meme loin, je ne t'oublie pas",
+   "ressemblance": 0.976,
+   "ok": true
+  },
+  {
+   "id": "v33",
+   "attendu": "Même à distance, je t'oublie pas",
+   "lu": "Meme a distance, je t'oublie pas",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v34",
+   "attendu": "Non yé mawu, wanyiyi",
+   "lu": "Non yé  mawu wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v35",
+   "attendu": "Aishiteru, aishiteru Je t'aime, je t'aime",
+   "lu": "Aishiteru aishiteru Je t'aime, je t'aime",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v36",
+   "attendu": "Wanyiyi, wanyiyi",
+   "lu": "Wanyiyi. wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v37",
+   "attendu": "Ayon dèkpè, kimi wa kirei Tu es belle",
+   "lu": "Ayon dekpe, kimi v wa kirei Tu es belle",
+   "ressemblance": 0.967,
+   "ok": true
+  },
+  {
+   "id": "v38",
+   "attendu": "Tu es si belle à voir",
+   "lu": "Tu es si belle a voir",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v39",
+   "attendu": "Wadjaya, gbètché vivi",
+   "lu": "Wadjaya, gbetchevivi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v40",
+   "attendu": "Shinjiteru yo Je crois en toi",
+   "lu": "Shinjiteru yo Je crois en toi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v41",
+   "attendu": "Je crois en nous, en toi",
+   "lu": "Je crois en nous, en toi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v42",
+   "attendu": "Monwê, wanyiyi",
+   "lu": "Monwe, wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v43",
+   "attendu": "Aishiteru, shitteru desho Je t'aime, tu le sais, non ?",
+   "lu": "Aishiteru, shitteru desho Je t'aime, tu le sais, non",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v44",
+   "attendu": "Tu sais que je t'aime, oui",
+   "lu": "Tu sais que je t'aime, oui",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v45",
+   "attendu": "Wanyiyi, monwê, dagbé",
+   "lu": "Wanyiyi, monwe, dagbe",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v46",
+   "attendu": "Hanaretemo wasurenai Même loin, je ne t'oublie pas",
+   "lu": "Hanaretemo wasurenai Meme loin, je ne t'oublie pas",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v47",
+   "attendu": "Même à distance, je t'oublie pas",
+   "lu": "Meme a distance, je t'oublie pas",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v48",
+   "attendu": "Non yé mawu, wanyiyi",
+   "lu": "Non yé mawu wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v49",
+   "attendu": "Aishiteru, aishiteru Je t'aime, je t'aime",
+   "lu": "Aishiteru, aishiteru Je t'aime, je t'aime",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v50",
+   "attendu": "Wanyiyi, wanyiyi",
+   "lu": "Wanyiyi. wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v52",
+   "attendu": "Aishiteru Je t'aime",
+   "lu": "Aishiteru Je t'aime",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v53",
+   "attendu": "Wanyiyi",
+   "lu": "Wanyiyi",
+   "ressemblance": 1.0,
+   "ok": true
+  },
+  {
+   "id": "v54",
+   "attendu": "Dagbé",
+   "lu": "Dagbe",
+   "ressemblance": 1.0,
+   "ok": true
+  }
+ ],
+ "fenetres_muettes": [
+  {
+   "fenetre": "intro",
+   "t": 0.05,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 0.45,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 0.85,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 1.25,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 1.65,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 2.05,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 2.45,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 2.85,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 3.25,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 3.65,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 4.05,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 4.45,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 4.85,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 5.25,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 5.65,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "intro",
+   "t": 6.05,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v01",
+   "t": 6.31,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v01",
+   "t": 6.71,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v01",
+   "t": 7.11,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v01",
+   "t": 7.51,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 150.26,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 150.66,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 151.06,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 151.46,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 151.86,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 152.26,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 152.66,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 153.06,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 153.46,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 153.86,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 154.26,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 154.66,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 155.06,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 155.46,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 155.86,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 156.26,
+   "ajout_pct": 0.0
+  },
+  {
+   "fenetre": "v51",
+   "t": 156.66,
+   "ajout_pct": 0.0
+  }
+ ]
+}

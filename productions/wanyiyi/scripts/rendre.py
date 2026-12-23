@@ -3,6 +3,7 @@ H.264 yuv420p BT.709, 30 i/s, faststart ; aucune métadonnée, aucun nom d'encod
 import json, pathlib, subprocess, sys, tempfile, time, wave
 import numpy as np
 from moteur import BASE, FF, FPS, SR, Film
+from finaliser import finaliser
 quoi, sortie = sys.argv[1:3]
 TEASER = (36.30, 10.0)
 f = Film('9x16', *TEASER, teaser=True) if quoi == 'teaser' else Film(quoi)
@@ -25,7 +26,7 @@ p = subprocess.Popen(cmd, stdin=subprocess.PIPE); t = time.time()
 for i in range(n):
     p.stdin.write(f.image(i).tobytes())
     if i % 300 == 299: print(f'{i+1}/{n}  {(i+1)/(time.time()-t):.1f} i/s', flush=True)
-p.stdin.close(); assert p.wait() == 0; pathlib.Path(wav).unlink()
+p.stdin.close(); assert p.wait() == 0; pathlib.Path(wav).unlink(); finaliser(sortie)
 json.dump(dict(format=quoi, images=n, duree=n / FPS, plans=len(f.plans), plans_substitues=f.S.substituts,
                medaille_touche_visage=[q['scene'] for q in f.plans if q.get('touche')], vers=f.rapport),
           open(BASE / f'qa/lisibilite-{quoi}.json', 'w'), ensure_ascii=False, indent=1)

@@ -1,0 +1,167 @@
+{
+ "clip-wanyiyi-4x5.mp4": {
+  "octets": 44371641,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1080x1350",
+  "images": 5379,
+  "duree": 179.3,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pic098": 0,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -14.1,
+  "lra": 7.7,
+  "crete_vraie": -0.9,
+  "cercle": [
+   {
+    "t": 20,
+    "attendu": 0.115,
+    "mesure": 0.113
+   },
+   {
+    "t": 60,
+    "attendu": 0.344,
+    "mesure": 0.344
+   },
+   {
+    "t": 95,
+    "attendu": 0.545,
+    "mesure": 0.546
+   },
+   {
+    "t": 130,
+    "attendu": 0.746,
+    "mesure": 0.748
+   },
+   {
+    "t": 160,
+    "attendu": 0.918,
+    "mesure": 0.918
+   },
+   {
+    "t": 178,
+    "attendu": 1,
+    "mesure": 0.998
+   }
+  ],
+  "son": {
+   "correlation": 0.9998,
+   "decalage_ms": 0.0
+  },
+  "conforme": true
+ },
+ "clip-wanyiyi-9x16.mp4": {
+  "octets": 46054582,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1080x1920",
+  "images": 5379,
+  "duree": 179.3,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pic098": 0,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -14.1,
+  "lra": 7.7,
+  "crete_vraie": -0.9,
+  "cercle": [
+   {
+    "t": 20,
+    "attendu": 0.115,
+    "mesure": 0.113
+   },
+   {
+    "t": 60,
+    "attendu": 0.344,
+    "mesure": 0.344
+   },
+   {
+    "t": 95,
+    "attendu": 0.545,
+    "mesure": 0.546
+   },
+   {
+    "t": 130,
+    "attendu": 0.746,
+    "mesure": 0.747
+   },
+   {
+    "t": 160,
+    "attendu": 0.918,
+    "mesure": 0.917
+   },
+   {
+    "t": 178,
+    "attendu": 1,
+    "mesure": 0.999
+   }
+  ],
+  "son": {
+   "correlation": 0.9998,
+   "decalage_ms": 0.0
+  },
+  "conforme": true
+ },
+ "teaser-wanyiyi-9x16.mp4": {
+  "octets": 4540809,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1080x1920",
+  "images": 300,
+  "duree": 10.0,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pic098": 0,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -13.4,
+  "lra": 0.8,
+  "crete_vraie": -1.8,
+  "cercle": [
+   {
+    "t": 2.5,
+    "attendu": 0.25,
+    "mesure": 0.25
+   },
+   {
+    "t": 5,
+    "attendu": 0.5,
+    "mesure": 0.503
+   },
+   {
+    "t": 7.5,
+    "attendu": 0.75,
+    "mesure": 0.753
+   }
+  ],
+  "son": {
+   "correlation": 0.9999,
+   "decalage_ms": 0.0
+  },
+  "conforme": true
+ }
+}
