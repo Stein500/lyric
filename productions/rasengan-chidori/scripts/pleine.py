@@ -1,4 +1,4 @@
-"""Une image à taille réelle : pleine.py <9x16|4x5> <sortie.png> <t>"""
+"""Une image à taille réelle : pleine.py <9x16|5x7> <sortie.png> <t>"""
 import sys
 from PIL import Image
 from moteur import Film

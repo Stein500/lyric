@@ -45,8 +45,8 @@ for f in sorted(p for p in dossier.iterdir() if p.suffix in ('.mp4', '.jpg', '.p
                  faststart=data.find(b'moov') < data.find(b'mdat'), noir_pix010=plein.count('black_start'), noir_pix098=strict.count('black_start'),
                  gels_70dB=plein.count('freeze_start'), gels_defaut=strict.count('freeze_start'), lufs=float(re.search(r'I:\s+(-?[\d.]+)', s).group(1)),
                  lra=float(re.search(r'LRA:\s+([\d.]+)', s).group(1)), crete_vraie=float(re.search(r'Peak:\s+(-?[\d.]+)', s).group(1)))
-        F = FORMATS['9x16' if h == 1920 else '4x5']; D = 174.29 if n > 400 else 10
-        r['cercle'] = [dict(t=t, attendu=round(min(1, t / D), 3), mesure=round(angle_cercle(image(str(f), t, w, h), F), 3)) for t in ([20, 60, 95, 130, 160, 178] if n > 400 else [2.5, 5, 7.5])]
+        F = FORMATS['9x16' if h == 1920 else '5x7']; D = 165.419 if n > 400 else 10  # duree audio reelle mesuree au decode (165,419 s)
+        r['cercle'] = [dict(t=t, attendu=round(min(1, t / D), 3), mesure=round(angle_cercle(image(str(f), t, w, h), F), 3)) for t in ([20, 60, 95, 130, 160, 168] if n > 400 else [2.5, 5, 7.5])]
     rap[f.name] = r
 json.dump(rap, open(BASE / 'qa/controle.json', 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(rap, ensure_ascii=False, indent=1)); print('CREDITS INTERDITS :', 'TROUVÉS' if faute else 'aucun'); sys.exit(int(faute))

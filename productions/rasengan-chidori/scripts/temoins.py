@@ -1,4 +1,4 @@
-"""Images témoins : temoins.py <9x16|4x5> <sortie.jpg> t1 t2 ...   (réduites, côte à côte)"""
+"""Images témoins : temoins.py <9x16|5x7> <sortie.jpg> t1 t2 ...   (réduites, côte à côte)"""
 import sys, time
 from PIL import Image
 from moteur import Film

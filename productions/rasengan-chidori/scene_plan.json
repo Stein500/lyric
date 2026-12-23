@@ -2,219 +2,88 @@
  "slug": "rasengan-chidori",
  "title": "Rasengan Chidori",
  "subtitle": "Vent et Foudre",
- "version": "v2 Naruto/Sasuke/Kakashi (tour 3, demande explicite de l'artiste)",
- "style": "anime Naruto en action (demande explicite de l'artiste, tour 3) : Naruto Rasengan spirale bleue, Sasuke Chidori foudre violette, Kakashi sensei masque ; village ninja, vallee de la cascade, aube ; visage haut, torse bas calme ; aucun texte ni logo",
+ "version": "v3 Naruto uniquement, formats 9:16 + 5.5:7 (tour 6, demande explicite)",
+ "style": "Naruto seul en action (Rasengan spirale bleue) ; village ninja, foret, cascade, aube ; visage haut ; aucun texte ni autre personnage",
  "scenes": [
   {
    "id": 1,
-   "anchor": true,
    "image": "scenes/salve-a/scene-01-naruto-ancre.jpg",
-   "description": "ANCRE Naruto : Rasengan spirale bleue en main basse, village et roc Hokage au crépuscule",
-   "plans": [
-    0.0,
-    13.91,
-    65.51,
-    124.03
-   ]
+   "description": "Naruto ancre, Rasengan bas, roc des Hokage au crépuscule"
   },
   {
    "id": 2,
-   "anchor": true,
-   "image": "scenes/salve-a/scene-02-sasuke-ancre.jpg",
-   "description": "ANCRE Sasuke : Chidori foudre violette en main basse, vallée et statues dans la tempête",
-   "plans": [
-    17.04,
-    52.72,
-    81.95,
-    158.78
-   ]
+   "image": "scenes/salve-a/scene-02-naruto-spirale.jpg",
+   "description": "Naruto façonne le Rasengan entre ses mains, forêt dorée"
   },
   {
    "id": 3,
-   "anchor": true,
-   "image": "scenes/salve-a/scene-03-kakashi-ancre.jpg",
-   "description": "ANCRE Kakashi : sensei masqué, bandeau incliné, lame de foudre en paume basse, toits au coucher du soleil",
-   "plans": [
-    47.56,
-    94.03
-   ]
+   "image": "scenes/salve-a/scene-03-naruto-course.jpg",
+   "description": "Naruto court dans le village, traînée de vent en spirale"
   },
   {
    "id": 4,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-04-duel.jpg",
-   "description": "DUEL iconique : Rasengan de Naruto contre Chidori de Sasuke, choc central bas, vallée des statues",
-   "plans": [
-    9.66,
-    61.74,
-    121.26
-   ]
+   "image": "scenes/salve-a/scene-04-naruto-rochers.jpg",
+   "description": "Naruto : le tourbillon du Rasengan brise un mur de rochers"
   },
   {
    "id": 5,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-05-naruto-spirale.jpg",
-   "description": "Naruto façonne le Rasengan entre ses mains, forêt d'entraînement dorée",
-   "plans": [
-    23.4,
-    40.87,
-    130.11
-   ]
+   "image": "scenes/salve-a/scene-05-naruto-etincelles.jpg",
+   "description": "Naruto : chaque étincelle trace sa route, Voie lactée (visage au milieu, regard vers le ciel)"
   },
   {
    "id": 6,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-06-sasuke-chidori.jpg",
-   "description": "Sasuke frappe en Chidori, oiseaux de foudre, sol craquelé",
-   "plans": [
-    20.87,
-    100.83
-   ]
+   "image": "scenes/salve-a/scene-06-naruto-victoire.jpg",
+   "description": "Naruto victoire validée, poing levé, coucher de soleil"
   },
   {
    "id": 7,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-07-kakashi-maitre.jpg",
-   "description": "Kakashi guide la main de Naruto sur le Rasengan en formation, toits au coucher du soleil",
-   "plans": [
-    42.53,
-    44.13
-   ]
+   "image": "scenes/salve-a/scene-07-naruto-aube.jpg",
+   "description": "Naruto nouveau départ validé, aube au roc des Hokage"
   },
   {
    "id": 8,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-08-naruto-course.jpg",
-   "description": "Naruto court dans le village, traînée de vent en spirale",
-   "plans": [
-    26.77,
-    131.87
-   ]
+   "image": "scenes/salve-a/scene-08-naruto-profil.jpg",
+   "description": "Naruto de profil déterminé, grand geste en spirale"
   },
   {
    "id": 9,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-09-sasuke-orage.jpg",
-   "description": "Sasuke dans l'orage, éclair géant derrière lui, Chidori en main basse",
-   "plans": [
-    90.53,
-    95.92
-   ]
+   "image": "scenes/salve-a/scene-09-naruto-releve.jpg",
+   "description": "Naruto se relève après la chute, foudre d'aube"
   },
   {
    "id": 10,
-   "anchor": false,
-   "image": "scenes/salve-a/scene-10-kakashi-nuit.jpg",
-   "description": "Kakashi accroupi sur un toit de nuit, lame de foudre au sol, lune",
-   "plans": [
-    92.28,
-    107.69
-   ]
+   "image": "scenes/salve-b/scene-10-naruto-pluie.jpg",
+   "description": "Naruto court sous la pluie dans le village, traînée de vent"
   },
   {
    "id": 11,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-11-naruto-rochers.jpg",
-   "description": "Naruto : le tourbillon du Rasengan brise un mur de rochers, forêt d'entraînement",
-   "plans": [
-    49.21,
-    114.3
-   ]
+   "image": "scenes/salve-b/scene-11-naruto-paume.jpg",
+   "description": "Naruto gros plan : paume avec Rasengan, visage haut déterminé"
   },
   {
    "id": 12,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-12-sasuke-concentre.jpg",
-   "description": "Sasuke concentré : anneaux de foudre autour du Chidori, yeux fermés",
-   "plans": [
-    73.28,
-    99.19,
-    117.41
-   ]
-  },
-  {
-   "id": 13,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-13-naruto-etincelles.jpg",
-   "description": "Naruto : chaque étincelle trace sa route, pluie d'étincelles sous la Voie lactée",
-   "plans": [
-    89.15,
-    97.52,
-    140.69
-   ]
+   "image": "scenes/salve-b/scene-12-naruto-concentre.jpg",
+   "description": "Naruto concentré, yeux fermés, anneaux autour du Rasengan"
   },
   {
    "id": 14,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-14-kakashi-equilibre.jpg",
-   "description": "Kakashi entre Naruto et Sasuke, il équilibre Rasengan et Chidori des deux mains",
-   "plans": [
-    71.65,
-    112.6
-   ]
+   "image": "scenes/salve-b/scene-14-naruto-meditation.jpg",
+   "description": "Naruto en méditation, orbite de vent en anneaux pacifiques"
   },
   {
    "id": 15,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-15-naruto-victoire.jpg",
-   "description": "Naruto victoire validée : poing levé, soleil couchant sur le village, grand sourire",
-   "plans": [
-    75.01,
-    102.69,
-    119.06,
-    133.43
-   ]
+   "image": "scenes/salve-b/scene-15-naruto-toit.jpg",
+   "description": "Naruto sur les toits du village à l'aube"
   },
   {
    "id": 16,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-16-sasuke-voix.jpg",
-   "description": "Sasuke : la foudre répond à sa voix, cri vers le ciel d'orage, éclairs en spirale",
-   "plans": [
-    60.36
-   ]
+   "image": "scenes/salve-b/scene-16-naruto-proue.jpg",
+   "description": "Naruto debout sur la proue d'un bateau, vallée de la cascade"
   },
   {
    "id": 17,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-17-kakashi-toits.jpg",
-   "description": "Kakashi debout sur les toits à l'aube, village calme, main foudre éteinte en sourire masqué",
-   "plans": [
-    115.61
-   ]
-  },
-  {
-   "id": 18,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-18-naruto-aube.jpg",
-   "description": "Naruto nouveau départ validé : aube, roc des Hokage, Rasengan calme et doux en paume",
-   "plans": [
-    54.38,
-    94.03
-   ]
-  },
-  {
-   "id": 19,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-19-final-boom.jpg",
-   "description": "Boom final : Rasengan et Chidori se percutent en une grande explosion d'énergie contrôlée, joie des deux rivaux",
-   "plans": [
-    33.04,
-    69.03,
-    127.47,
-    146.06,
-    160.3
-   ]
-  },
-  {
-   "id": 20,
-   "anchor": false,
-   "image": "scenes/salve-b/scene-20-trio-horizon.jpg",
-   "description": "Final : trio de dos face à l'horizon à l'aube, Kakashi au centre, Naruto Rasengan à gauche, Sasuke Chidori à droite",
-   "plans": [
-    155.4,
-    157.47
-   ]
+   "image": "scenes/salve-b/scene-17-naruto-boom.jpg",
+   "description": "Naruto boom final solo : explosion contrôlée d'énergie de vent, joie"
   }
  ]
 }

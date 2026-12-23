@@ -15,12 +15,12 @@ BASE = pathlib.Path(__file__).resolve().parents[1]
 RACINE = BASE.parents[1]
 POLICE = str(BASE / 'assets/fonts/Caveat-700.ttf')
 FPS, OUTRO, SR = 30, 5.0, 48000
-SRC_W, SRC_H = 1536, 1920
+SRC_W, SRC_H = 1540, 1960  # scenes 5.5:7 exact (11:14 x140)
 
 FORMATS = {
     # haut/bas : zones sûres ; med : centre de la médaille ; R : rayon du cercle ; zoom : bornes
     '9x16': dict(W=1080, H=1920, haut=144, bas=1574, med=(192, 292), R=112, zoom=(1.06, 1.10), vise=1090),
-    '4x5': dict(W=1080, H=1350, haut=96, bas=1254, med=(172, 222), R=98, zoom=(1.00, 1.04), vise=880),
+    '5x7': dict(W=1100, H=1400, haut=100, bas=1300, med=(175, 226), R=100, zoom=(1.00, 1.04), vise=913),  # 5.5:7 demande explicite (remplace le 4:5)
 }
 LARGEUR_MAX = 740
 ECHELLE = [176, 160, 146, 132, 116, 100, 86, 74, 64, 56, 48]   # base demandée : 132 ; plus grand si ça tient
@@ -266,7 +266,7 @@ class Scenes:
         e = base * z; lw, lh = W / e, H / e                           # fenêtre dans la source
         v = self.vis.get(p['scene'], [])
         c = (min(b[0] for b in v) + max(b[2] for b in v)) / 2 if v else .5
-        c = {'07': .50, '11': .455, '12': .50, '13': .53}.get(p['scene'], c) * SRC_W
+        c = c * SRC_W
         amp = min(.05 * lw, (SRC_W - lw) / 2)
         c = float(np.clip(c, lw / 2 + amp, SRC_W - lw / 2 - amp))
         c += {'gauche': amp * (1 - 2 * u), 'droite': amp * (2 * u - 1)}.get(m, amp * .25 * (2 * u - 1))
@@ -372,8 +372,10 @@ class Medaille:
         self.coeur = {s: masque_coeur(s) for s in range(40, 74, 2)}
         self.blocs = []
         for i, nom in enumerate(noms):
-            t = next(t for t in range(96, 30, -2) if police(t).getlength(nom) <= 1.36 * R)
-            self.blocs.append(Bloc([(nom, t, 0)], t, .9, 40 + i, 1.1))
+            mots = nom.split()
+            cible = max(mots, key=len) if len(mots) > 1 else nom   # titre long : deux lignes dans la medaille, lisible
+            t = next(t for t in range(96, 10, -2) if police(t).getlength(cible) <= 1.36 * R)
+            self.blocs.append(Bloc([(m, t, 0) for m in mots], t, .9, 40 + i, 1.1))
         self.boite = (self.cx - R - 28, self.cy - R - 28, self.cx + R + 28, self.cy + R + 28)
 
     def dessiner(self, img, prog, t, ink, coup):

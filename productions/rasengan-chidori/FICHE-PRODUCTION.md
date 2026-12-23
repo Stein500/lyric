@@ -90,3 +90,28 @@ DOSSIER                  : productions/rasengan-chidori/
 - 3 alternatives 21–23 en `scenes/salve-c/` (propositions, `plans.json` inchangé par défaut).
 - Reste à faire : installation des dépendances du moteur, mesure des largeurs de vers (portes §7.0),
   frames témoins d'encre, rendus 9:16 + 4:5 + teaser 10 s, contrôles §12 et scanner §3.
+
+## Mise à jour tour 6 — Naruto uniquement, 5.5:7, vidéos livrées
+
+- Demande explicite : uniquement Naruto dans les vidéos ; le 4:5 est abandonné au profit du
+  **5.5:7 (1100×1400)**. La v2 Naruto/Sasuke/Kakashi est archivée (`archive-v2-naruto-sasuke-kakashi/`).
+- 10 nouvelles scènes Naruto solo générées ; jeu vidéo v3 = **17 scènes Naruto**
+  (7 réutilisées + 10 nouvelles), normalisées 1540×1960 (11:14 exact). **Scène 13 « voix »
+  défectueuse (tête dédoublée) exclue des plans** (`qa/defauts/`) : 16 scènes utilisées sur 54 plans.
+- Moteur adapté : format `5x7`, `SRC 1540x1960`, badge titre sur deux lignes (lisible),
+  encodage session `preset fast, crf 26, maxrate 5M` (chaque fichier < 51 Mo).
+- **Rendus** (`livrables/`) : clip 9:16 1080×1920 (5113 i, 170,433 s, 50 437 874 o),
+  clip 5.5:7 1100×1400 (5113 i, 170,433 s, 48 027 467 o), teaser 9:16 (300 i, 10,000 s, 3 352 331 o).
+  Audio réel mesuré : 165,419 s.
+- **Contrôles réels** (`qa/controle.json`, `scripts/controler.py`, code 0) : H.264/AAC, 30 i/s,
+  BT.709, faststart oui ; interdits = **0** sur les 3 fichiers, test à l'envers positif ;
+  noir standard (pix_th 0.10) = 0, noir strict (0.98) relevé (14/4/1 segments, scènes de nuit) ;
+  gels = 0 aux deux seuils ; LUFS -14,7 / LRA 5,7 / crête vraie -0,5 dB (teaser -14,2/0,4/-1,6) ;
+  cercle de progression mesuré conforme (±0,03).
+- Frames de contrôle (`qa/frames-finales/`) : intro = titre seul ; **aucun texte pendant les
+  passages de crédit parlé** (t=7 s et t=156 s) ; outro = « MERCI · WTBW · Rasengan Chidori ».
+- Largeurs de vers : max mesurée 740 px (portes §7.0) ; encre adaptée vérifiée sur témoins
+  (`qa/TEMOINS-5x7.jpg`, `qa/TEMOINS-9x16.jpg`). Médaille signalée « touche » sur plans 01/07
+  (chevauche les pointes de cheveux dans les boîtes provisoires, pas les visages sur les témoins).
+- **Non vérifié** : l'audio n'a pas été écouté ; les bornes du teaser (13,91 + 10 s, d'après le LRC)
+  et les départs de vers restent provisoires au sens du prompt.

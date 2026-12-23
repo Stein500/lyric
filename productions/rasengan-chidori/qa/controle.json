@@ -1,0 +1,164 @@
+{
+ "clip-naruto-5x7.mp4": {
+  "octets": 48027467,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1100x1400",
+  "images": 5113,
+  "duree": 170.433,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [
+   "VideoHandler",
+   "Lavc libx264",
+   "SoundHandler"
+  ],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pix098": 14,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -14.7,
+  "lra": 5.7,
+  "crete_vraie": -0.5,
+  "cercle": [
+   {
+    "t": 20,
+    "attendu": 0.121,
+    "mesure": 0.139
+   },
+   {
+    "t": 60,
+    "attendu": 0.363,
+    "mesure": 0.383
+   },
+   {
+    "t": 95,
+    "attendu": 0.574,
+    "mesure": 0.611
+   },
+   {
+    "t": 130,
+    "attendu": 0.786,
+    "mesure": 0.814
+   },
+   {
+    "t": 160,
+    "attendu": 0.967,
+    "mesure": 0.997
+   },
+   {
+    "t": 168,
+    "attendu": 1,
+    "mesure": 1.0
+   }
+  ]
+ },
+ "clip-naruto-9x16.mp4": {
+  "octets": 50437874,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1080x1920",
+  "images": 5113,
+  "duree": 170.433,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [
+   "VideoHandler",
+   "Lavc libx264",
+   "SoundHandler"
+  ],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pix098": 4,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -14.7,
+  "lra": 5.7,
+  "crete_vraie": -0.5,
+  "cercle": [
+   {
+    "t": 20,
+    "attendu": 0.121,
+    "mesure": 0.139
+   },
+   {
+    "t": 60,
+    "attendu": 0.363,
+    "mesure": 0.381
+   },
+   {
+    "t": 95,
+    "attendu": 0.574,
+    "mesure": 0.608
+   },
+   {
+    "t": 130,
+    "attendu": 0.786,
+    "mesure": 0.814
+   },
+   {
+    "t": 160,
+    "attendu": 0.967,
+    "mesure": 0.994
+   },
+   {
+    "t": 168,
+    "attendu": 1,
+    "mesure": 1.0
+   }
+  ]
+ },
+ "teaser-naruto-9x16.mp4": {
+  "octets": 3352331,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1080x1920",
+  "images": 300,
+  "duree": 10.0,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [
+   "VideoHandler",
+   "Lavc libx264",
+   "SoundHandler"
+  ],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pix098": 1,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -14.2,
+  "lra": 0.4,
+  "crete_vraie": -1.6,
+  "cercle": [
+   {
+    "t": 2.5,
+    "attendu": 0.25,
+    "mesure": 0.275
+   },
+   {
+    "t": 5,
+    "attendu": 0.5,
+    "mesure": 0.531
+   },
+   {
+    "t": 7.5,
+    "attendu": 0.75,
+    "mesure": 0.781
+   }
+  ]
+ }
+}

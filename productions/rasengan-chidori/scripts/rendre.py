@@ -1,4 +1,4 @@
-"""Rendu : rendre.py <9x16|4x5|teaser> <sortie.mp4>
+"""Rendu : rendre.py <9x16|5x7|teaser> <sortie.mp4>
 H.264 yuv420p BT.709, 30 i/s, faststart ; aucune métadonnée, aucun nom d'encodeur dans le fichier."""
 import json, pathlib, subprocess, sys, tempfile, time, wave
 import numpy as np
@@ -13,10 +13,11 @@ if quoi == 'teaser':
     e, s = int(.03 * SR), int(.18 * SR); pcm[:e] *= np.linspace(0, 1, e)[:, None]; pcm[-s:] *= np.linspace(1, 0, s)[:, None]
 wav = tempfile.mktemp('.wav')
 with wave.open(wav, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.astype(np.int16).tobytes())
+# reglage session : preset fast crf26 (plafond 5M) pour garder chaque livrable sous 100 Mo
 cmd = [FF, '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav,
        '-map', '0:v', '-map', '1:a', '-map_metadata', '-1', '-map_chapters', '-1',
        '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1',
-       '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '5M', '-bufsize', '10M', '-profile:v', 'high', '-threads', '2',
+       '-c:v', 'libx264', '-preset', 'fast', '-crf', '26', '-maxrate', '5M', '-bufsize', '10M', '-profile:v', 'high', '-threads', '2',
        '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
        '-bsf:v', 'filter_units=remove_types=6', '-c:a', 'aac', '-b:a', '256k', '-frames:v', str(n),
        '-fflags', '+bitexact', '-flags:v', '+bitexact', '-flags:a', '+bitexact',

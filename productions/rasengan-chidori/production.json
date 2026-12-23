@@ -11,18 +11,18 @@
  "duration_seconds_provisoire": 165.0,
  "moteur_source": "productions/wanyiyi (branche arena/c406c32a-lyric) - recette issue de Nes Pour Briller : halo opaque, encre P10/P90, badge anime",
  "scenes": {
-  "count": 20,
+  "count": 17,
   "salves": [
    10,
    10
   ],
-  "native_ratio": "4:5",
+  "native_ratio": "5.5:7 (11:14) - remplace le 4:5 sur demande explicite de l'artiste ; scenes normalisees 1540x1960",
   "size": [
    1080,
    1350
   ],
-  "anchor": "scenes/salve-a/scene-01-naruto-ancre.jpg (+ scene-02-sasuke-ancre.jpg, scene-03-kakashi-ancre.jpg)",
-  "statut": "v2 TERMINE : 20/20 images (salve A 10 + salve B 10 dont scene 13 au tour 5) + 3 alternatives 21-23 (salve-c, hors plans par defaut)",
+  "anchor": "scenes/salve-a/scene-01-naruto-ancre.jpg",
+  "statut": "v3 : 16 scenes Naruto utilisees dans les plans (scene 13 voix defectiveuse exclue : tete dupliquee, voir qa/defauts/) ; scene 05 visage au milieu",
   "tailles_generees": "salve A 912x1136, salve B 928x1152 (ratio ~0,80) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
  },
  "formats": {
@@ -30,9 +30,9 @@
    1080,
    1920
   ],
-  "4x5": [
-   1080,
-   1350
+  "5x7": [
+   1100,
+   1400
   ]
  },
  "fps": 30,
@@ -67,7 +67,7 @@
  },
  "version_moteur": "adaptee Rasengan : motif Rasengan*.ogg/.lrc, badge WTBW<->Rasengan Chidori, cartes intro/outro titre exact, teaser provisoire 13.91+10s (rendre.py)",
  "style": "anime Naruto en action (demande explicite de l'artiste, tour 3) : Naruto Rasengan spirale bleue, Sasuke Chidori foudre violette, Kakashi sensei masque ; village ninja, vallee de la cascade, aube ; visage haut, torse bas calme ; aucun texte ni logo",
- "personnages": "Naruto Uzumaki (Rasengan), Sasuke Uchiha (Chidori), Kakashi Hatake (sensei) - demande explicite de l'artiste au tour 3 ; la v1 heros fictif beninois est archivee dans archive-v1-fictif/ et n'est PAS livree",
+ "personnages": "Naruto uniquement dans les videos (demande explicite tour 6). Sasuke/Kakashi retires des plans video ; v2 archivee dans archive-v2-naruto-sasuke-kakashi/",
  "covers": {
   "nombre": 6,
   "verticale_1080x1350": [
@@ -81,5 +81,12 @@
    "covers/cover-carree-3-duel-mains.jpg"
   ],
   "texte": "100% genere dans l'image (titre Rasengan Chidori + Vent et Foudre + WTBW coin haut-gauche). Verifie a 1:1 sur zooms (qa/ZOOM-TEXTES-covers.jpg, qa/CONTACT-covers-v2.jpg) : orthographe conforme sur les 6"
- }
+ },
+ "statut": "LIVRE tour 6 : clips 9:16 + 5.5:7 et teaser 9:16 rendus et controles (qa/controle.json). Teaser source [13.91,23.91] provisoire (audio non ecoute).",
+ "livrables": {
+  "clip_9x16": "livrables/clip-naruto-9x16.mp4 50437874 o sha256:0841b8573b0c9e2ac5382ada44d08cd41aae62e1934275d596f14c422a9a8f07",
+  "clip_5x7": "livrables/clip-naruto-5x7.mp4 48027467 o sha256:961fd4f25b2a0ca9236805db09bc5a3b172836777ebc7019d7878b2ff0eb13b6",
+  "teaser_9x16": "livrables/teaser-naruto-9x16.mp4 3352331 o sha256:31ff7ff7ff973a28a146625bd0855cf42422927146490b208d6450d6532bc4c5"
+ },
+ "encodage_session": "libx264 preset fast crf26 maxrate5M (reglage session pour garder chaque fichier < 51 Mo)"
 }
