@@ -7,7 +7,8 @@
   "texte_affiche": null,
   "masque": "credit_technique",
   "refrain": false,
-  "id": "v01"
+  "id": "v01",
+  "debut_source": 6.26
  },
  {
   "lrc": 7.91,
@@ -19,7 +20,8 @@
   "traduction": "Je t'aime",
   "recale": false,
   "refrain": false,
-  "id": "v02"
+  "id": "v02",
+  "debut_source": 7.91
  },
  {
   "lrc": 12.66,
@@ -31,7 +33,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v03"
+  "id": "v03",
+  "debut_source": 12.66
  },
  {
   "lrc": 17.16,
@@ -43,7 +46,8 @@
   "traduction": "Toi, je t'aime",
   "recale": false,
   "refrain": false,
-  "id": "v04"
+  "id": "v04",
+  "debut_source": 17.16
  },
  {
   "lrc": 18.74,
@@ -55,7 +59,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v05"
+  "id": "v05",
+  "debut_source": 18.74
  },
  {
   "lrc": 20.37,
@@ -67,7 +72,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v06"
+  "id": "v06",
+  "debut_source": 20.37
  },
  {
   "lrc": 22.99,
@@ -79,7 +85,8 @@
   "traduction": "Je serai toujours à tes côtés",
   "recale": false,
   "refrain": false,
-  "id": "v07"
+  "id": "v07",
+  "debut_source": 22.99
  },
  {
   "lrc": 25.68,
@@ -91,7 +98,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v08"
+  "id": "v08",
+  "debut_source": 25.68
  },
  {
   "lrc": 27.89,
@@ -103,7 +111,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v09"
+  "id": "v09",
+  "debut_source": 27.89
  },
  {
   "lrc": 30.38,
@@ -115,7 +124,8 @@
   "traduction": "Je t'aime, tu le sais",
   "recale": false,
   "refrain": false,
-  "id": "v10"
+  "id": "v10",
+  "debut_source": 30.38
  },
  {
   "lrc": 32.58,
@@ -127,7 +137,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v11"
+  "id": "v11",
+  "debut_source": 32.58
  },
  {
   "lrc": 34.21,
@@ -139,7 +150,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v12"
+  "id": "v12",
+  "debut_source": 34.21
  },
  {
   "lrc": 35.94,
@@ -151,7 +163,8 @@
   "traduction": "Je t'aime, tu le sais, non ?",
   "recale": true,
   "refrain": true,
-  "id": "v13"
+  "id": "v13",
+  "debut_source": 35.94
  },
  {
   "lrc": 39.8,
@@ -163,7 +176,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v14"
+  "id": "v14",
+  "debut_source": 39.8
  },
  {
   "lrc": 41.48,
@@ -175,7 +189,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v15"
+  "id": "v15",
+  "debut_source": 41.48
  },
  {
   "lrc": 43.99,
@@ -187,7 +202,8 @@
   "traduction": "Même loin, je ne t'oublie pas",
   "recale": false,
   "refrain": true,
-  "id": "v16"
+  "id": "v16",
+  "debut_source": 43.99
  },
  {
   "lrc": 46.34,
@@ -199,7 +215,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v17"
+  "id": "v17",
+  "debut_source": 46.34
  },
  {
   "lrc": 48.04,
@@ -211,7 +228,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v18"
+  "id": "v18",
+  "debut_source": 48.04
  },
  {
   "lrc": 50.37,
@@ -223,7 +241,8 @@
   "traduction": "Je t'aime, je t'aime",
   "recale": false,
   "refrain": true,
-  "id": "v19"
+  "id": "v19",
+  "debut_source": 50.37
  },
  {
   "lrc": 52.39,
@@ -235,7 +254,8 @@
   "traduction": null,
   "recale": true,
   "refrain": true,
-  "id": "v20"
+  "id": "v20",
+  "debut_source": 52.39
  },
  {
   "lrc": 63.41,
@@ -247,7 +267,8 @@
   "traduction": "Je t'aime du fond du cœur",
   "recale": false,
   "refrain": false,
-  "id": "v21"
+  "id": "v21",
+  "debut_source": 63.41
  },
  {
   "lrc": 65.91,
@@ -259,7 +280,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v22"
+  "id": "v22",
+  "debut_source": 65.91
  },
  {
   "lrc": 68.11,
@@ -271,7 +293,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v23"
+  "id": "v23",
+  "debut_source": 68.11
  },
  {
   "lrc": 70.47,
@@ -283,7 +306,8 @@
   "traduction": "Serre-moi fort, ne me lâche pas",
   "recale": false,
   "refrain": false,
-  "id": "v24"
+  "id": "v24",
+  "debut_source": 70.47
  },
  {
   "lrc": 72.65,
@@ -295,7 +319,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v25"
+  "id": "v25",
+  "debut_source": 72.65
  },
  {
   "lrc": 74.82,
@@ -307,7 +332,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v26"
+  "id": "v26",
+  "debut_source": 74.82
  },
  {
   "lrc": 76.96,
@@ -319,7 +345,8 @@
   "traduction": "Merci pour tout, toujours",
   "recale": false,
   "refrain": false,
-  "id": "v27"
+  "id": "v27",
+  "debut_source": 76.96
  },
  {
   "lrc": 78.72,
@@ -331,7 +358,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v28"
+  "id": "v28",
+  "debut_source": 78.72
  },
  {
   "lrc": 81.39,
@@ -343,7 +371,8 @@
   "traduction": "Je t'aime, tu le sais, non ?",
   "recale": false,
   "refrain": true,
-  "id": "v29"
+  "id": "v29",
+  "debut_source": 81.39
  },
  {
   "lrc": 84.27,
@@ -355,7 +384,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v30"
+  "id": "v30",
+  "debut_source": 84.27
  },
  {
   "lrc": 85.97,
@@ -367,7 +397,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v31"
+  "id": "v31",
+  "debut_source": 85.97
  },
  {
   "lrc": 88.21,
@@ -379,7 +410,8 @@
   "traduction": "Même loin, je ne t'oublie pas",
   "recale": false,
   "refrain": true,
-  "id": "v32"
+  "id": "v32",
+  "debut_source": 88.21
  },
  {
   "lrc": 90.61,
@@ -391,7 +423,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v33"
+  "id": "v33",
+  "debut_source": 90.61
  },
  {
   "lrc": 92.61,
@@ -403,7 +436,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v34"
+  "id": "v34",
+  "debut_source": 92.61
  },
  {
   "lrc": 94.59,
@@ -415,7 +449,8 @@
   "traduction": "Je t'aime, je t'aime",
   "recale": false,
   "refrain": true,
-  "id": "v35"
+  "id": "v35",
+  "debut_source": 94.59
  },
  {
   "lrc": 97.36,
@@ -427,7 +462,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v36"
+  "id": "v36",
+  "debut_source": 97.36
  },
  {
   "lrc": 99.46,
@@ -439,7 +475,8 @@
   "traduction": "Tu es belle",
   "recale": false,
   "refrain": false,
-  "id": "v37"
+  "id": "v37",
+  "debut_source": 99.46
  },
  {
   "lrc": 101.41,
@@ -451,7 +488,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v38"
+  "id": "v38",
+  "debut_source": 101.41
  },
  {
   "lrc": 103.7,
@@ -463,7 +501,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v39"
+  "id": "v39",
+  "debut_source": 103.7
  },
  {
   "lrc": 105.77,
@@ -475,7 +514,8 @@
   "traduction": "Je crois en toi",
   "recale": false,
   "refrain": false,
-  "id": "v40"
+  "id": "v40",
+  "debut_source": 105.77
  },
  {
   "lrc": 108.07,
@@ -487,7 +527,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v41"
+  "id": "v41",
+  "debut_source": 108.07
  },
  {
   "lrc": 110.59,
@@ -499,7 +540,8 @@
   "traduction": null,
   "recale": false,
   "refrain": false,
-  "id": "v42"
+  "id": "v42",
+  "debut_source": 110.59
  },
  {
   "lrc": 117.05,
@@ -511,7 +553,8 @@
   "traduction": "Je t'aime, tu le sais, non ?",
   "recale": false,
   "refrain": true,
-  "id": "v43"
+  "id": "v43",
+  "debut_source": 117.05
  },
  {
   "lrc": 119.88,
@@ -523,7 +566,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v44"
+  "id": "v44",
+  "debut_source": 119.88
  },
  {
   "lrc": 121.45,
@@ -535,7 +579,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v45"
+  "id": "v45",
+  "debut_source": 121.45
  },
  {
   "lrc": 123.63,
@@ -547,7 +592,8 @@
   "traduction": "Même loin, je ne t'oublie pas",
   "recale": false,
   "refrain": true,
-  "id": "v46"
+  "id": "v46",
+  "debut_source": 123.63
  },
  {
   "lrc": 125.72,
@@ -559,7 +605,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v47"
+  "id": "v47",
+  "debut_source": 125.72
  },
  {
   "lrc": 128.02,
@@ -571,7 +618,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v48"
+  "id": "v48",
+  "debut_source": 128.02
  },
  {
   "lrc": 130.21,
@@ -583,7 +631,8 @@
   "traduction": "Je t'aime, je t'aime",
   "recale": false,
   "refrain": true,
-  "id": "v49"
+  "id": "v49",
+  "debut_source": 130.21
  },
  {
   "lrc": 132.96,
@@ -595,7 +644,8 @@
   "traduction": null,
   "recale": false,
   "refrain": true,
-  "id": "v50"
+  "id": "v50",
+  "debut_source": 132.96
  },
  {
   "lrc": 150.21,
@@ -605,7 +655,8 @@
   "texte_affiche": null,
   "masque": "credit_technique",
   "refrain": false,
-  "id": "v51"
+  "id": "v51",
+  "debut_source": 150.21
  },
  {
   "lrc": 156.17,
@@ -617,7 +668,8 @@
   "traduction": "Je t'aime",
   "recale": true,
   "refrain": false,
-  "id": "v52"
+  "id": "v52",
+  "debut_source": 156.17
  },
  {
   "lrc": 165.07,
@@ -629,7 +681,8 @@
   "traduction": null,
   "recale": true,
   "refrain": false,
-  "id": "v53"
+  "id": "v53",
+  "debut_source": 165.07
  },
  {
   "lrc": 168.35,
@@ -641,6 +694,7 @@
   "traduction": null,
   "recale": true,
   "refrain": false,
-  "id": "v54"
+  "id": "v54",
+  "debut_source": 168.35
  }
 ]

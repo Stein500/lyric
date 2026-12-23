@@ -42,7 +42,7 @@ for m, s, txt in re.findall(r'\[(\d+):([\d.]+)\](.*)', lrc):
 for i, v in enumerate(vers):
     v['fin'] = FIN.get(v['lrc'], vers[i + 1]['debut'] if i + 1 < len(vers) else v['debut'] + 3)
     v['refrain'] = any(a <= v['debut'] < b for a, b in REFRAINS)
-    v['id'] = f'v{i+1:02d}'
+    v['id'] = f'v{i+1:02d}'; v['debut_source'] = v['lrc']
 
 japonais = re.compile(r'aishiteru|zutto|suki da|hanaretemo|kokoro|dakishimete|arigatou|kirei|shinjiteru', re.I)
 manque = [v['id'] for v in vers if v['texte_affiche'] and japonais.search(v['texte_affiche']) and not v['traduction']]

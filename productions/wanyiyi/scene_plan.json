@@ -1,0 +1,218 @@
+{
+ "slug": "wanyiyi",
+ "title": "Wanyiyi (L'Amour)",
+ "style": "anime romantique Bénin x Japon, rose / or / indigo ; 4:5 ; aucun texte",
+ "scenes": [
+  {
+   "id": 1,
+   "anchor": true,
+   "image": "scenes/salve-a/scene-01-ancre.jpg",
+   "description": "Ancre : front contre front sous le cerisier, lagune au crépuscule",
+   "plans": [
+    0.0,
+    53.1,
+    113.8,
+    171.8
+   ]
+  },
+  {
+   "id": 2,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-02-pirogue.jpg",
+   "description": "Pirogue parmi les lanternes flottantes",
+   "plans": [
+    41.48,
+    121.45
+   ]
+  },
+  {
+   "id": 3,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-03-elle.jpg",
+   "description": "Portrait d'elle, mains sur le coeur",
+   "plans": [
+    7.91,
+    140.0
+   ]
+  },
+  {
+   "id": 4,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-04-lui.jpg",
+   "description": "Portrait de lui, main sur le coeur, sous la lune",
+   "plans": [
+    12.66,
+    63.41
+   ]
+  },
+  {
+   "id": 5,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-05-rue-porto-novo.jpg",
+   "description": "Main dans la main dans une rue de Porto-Novo",
+   "plans": [
+    27.89,
+    74.82,
+    103.7
+   ]
+  },
+  {
+   "id": 6,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-06-fleur.jpg",
+   "description": "Il pose une fleur de cerisier dans ses tresses",
+   "plans": [
+    17.16,
+    68.11,
+    161.0
+   ]
+  },
+  {
+   "id": 7,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-07-train.jpg",
+   "description": "Loin de lui, dans un train de nuit",
+   "plans": [
+    43.99,
+    123.63
+   ]
+  },
+  {
+   "id": 8,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-08-jetee.jpg",
+   "description": "Loin d'elle, une lettre à la main sur la jetée",
+   "plans": [
+    88.21,
+    125.72
+   ]
+  },
+  {
+   "id": 9,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-09-lune.jpg",
+   "description": "Devant la lune géante, reliés par le fil rouge",
+   "plans": [
+    20.37,
+    81.39,
+    148.0
+   ]
+  },
+  {
+   "id": 10,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-10-parapluie.jpg",
+   "description": "Un seul parapluie rouge sous la pluie",
+   "plans": [
+    30.38,
+    105.77
+   ]
+  },
+  {
+   "id": 11,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-11-etreinte.jpg",
+   "description": "Étreinte dans la nuit",
+   "plans": [
+    70.47,
+    130.21
+   ]
+  },
+  {
+   "id": 12,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-12-lanternes.jpg",
+   "description": "Ils lâchent une lanterne céleste",
+   "plans": [
+    48.04,
+    85.97,
+    128.02
+   ]
+  },
+  {
+   "id": 13,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-13-retrouvailles.jpg",
+   "description": "Retrouvailles sur le pont rouge",
+   "plans": [
+    36.95,
+    94.59,
+    156.8
+   ]
+  },
+  {
+   "id": 14,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-14-dos-a-dos.jpg",
+   "description": "Dos à dos sous la voie lactée",
+   "plans": [
+    22.99,
+    97.36,
+    144.0
+   ]
+  },
+  {
+   "id": 15,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-15-the.jpg",
+   "description": "Thé et repas partagés",
+   "plans": [
+    76.96
+   ]
+  },
+  {
+   "id": 16,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-16-danse.jpg",
+   "description": "Elle danse au coucher du soleil",
+   "plans": [
+    59.7,
+    99.46,
+    136.0
+   ]
+  },
+  {
+   "id": 17,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-17-fil-rouge.jpg",
+   "description": "Le fil rouge du destin entre leurs mains",
+   "plans": [
+    34.21,
+    92.61,
+    152.4
+   ]
+  },
+  {
+   "id": 18,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-18-coucher.jpg",
+   "description": "De dos, face au grand soleil",
+   "plans": [
+    6.2,
+    56.0,
+    110.59,
+    168.55
+   ]
+  },
+  {
+   "id": 19,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-19-feux.jpg",
+   "description": "Feux d'artifice, joue contre joue",
+   "plans": [
+    50.37,
+    117.05
+   ]
+  },
+  {
+   "id": 20,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-20-aube.jpg",
+   "description": "Aube finale en tenues de cérémonie blanc et or",
+   "plans": [
+    132.96,
+    165.7
+   ]
+  }
+ ]
+}

@@ -19,7 +19,7 @@ SRC_W, SRC_H = 1536, 1920
 
 FORMATS = {
     # haut/bas : zones sûres ; med : centre de la médaille ; R : rayon du cercle ; zoom : bornes
-    '9x16': dict(W=1080, H=1920, haut=144, bas=1574, med=(192, 292), R=112, zoom=(1.06, 1.10), vise=1120),
+    '9x16': dict(W=1080, H=1920, haut=144, bas=1574, med=(192, 292), R=112, zoom=(1.06, 1.10), vise=1090),
     '4x5': dict(W=1080, H=1350, haut=96, bas=1254, med=(172, 222), R=98, zoom=(1.00, 1.04), vise=880),
 }
 LARGEUR_MAX = 740
@@ -28,7 +28,8 @@ ECHELLE = [176, 160, 146, 132, 116, 100, 86, 74, 64, 56, 48]   # base demandée 
 CREME, NOIR, DORE = (255, 243, 218), (10, 8, 13), (255, 197, 66)
 HALO_SOMBRE, HALO_CLAIR = (4, 4, 8), (255, 250, 229)
 VERMILLON = (178, 24, 50)
-OPACITE_HALO, OPACITE_BADGE = 0.96, 0.78
+OPACITE_HALO, OPACITE_BADGE = 1.0, 0.78      # halo 100 % opaque, recette « Nés Pour Briller »
+DEFILEMENT = 110                              # px : les paroles montent pendant le vers
 
 
 # ---------------------------------------------------------------- couleurs et contrastes
@@ -137,7 +138,7 @@ class Bloc:
         self.bx0, self.bx1, self.by0, self.by1 = xs[0], xs[-1] + 1, ys[0], ys[-1] + 1   # glyphes au repos
         self.largeur, self.hauteur = int(self.bx1 - self.bx0), int(self.by1 - self.by0)
 
-    def masques(self, t, entree=1., echelle=1., rot=0.):
+    def masques(self, t, entree=1., echelle=1., rot=0., fx=0., fy=0.):
         """t=None : au repos. entree 0->1 : les lettres montent l'une après l'autre."""
         out = [np.zeros((self.h, self.w), np.uint8) for _ in range(2)]
         ca, sa = math.cos(math.radians(rot)), math.sin(math.radians(rot))
@@ -153,7 +154,7 @@ class Bloc:
             cx, cy = i['adv'] / 2, -.27 * i['t']                     # centre de rotation du glyphe
             X, Y = i['x'] + cx + wx, i['y'] + cy + wy
             X, Y = (X * ca - Y * sa) * echelle, (X * sa + Y * ca) * echelle
-            X, Y = X + self.ox, Y + self.oy
+            X, Y = X + self.ox + fx, Y + self.oy + fy
             a = math.radians(i['a'] + wa + rot); e = i['e'] * echelle; c_, s_ = math.cos(a) * e, math.sin(a) * e
             H, W = sp.shape; ray = int(math.hypot(W, H) / 2 * e) + 2
             x0, y0 = int(X) - ray, int(Y) - ray
@@ -168,16 +169,16 @@ class Bloc:
     def peindre(self, img, cx, cy, ink, t, alpha=1., entree=1., echelle=1., rot=0., halo=True, op=OPACITE_HALO):
         """(cx, cy) : centre des glyphes au repos."""
         if alpha <= .004: return
-        m = self.masques(t, entree, echelle, rot)
-        x = int(round(cx - self.ox - ((self.bx0 + self.bx1) / 2 - self.ox) * echelle))
-        y = int(round(cy - self.oy - ((self.by0 + self.by1) / 2 - self.oy) * echelle))
+        x = cx - self.ox - ((self.bx0 + self.bx1) / 2 - self.ox) * echelle; y = cy - self.oy - ((self.by0 + self.by1) / 2 - self.oy) * echelle
+        fx, fy = x - math.floor(x), y - math.floor(y); x, y = math.floor(x), math.floor(y)   # sous-pixel : défilement sans saccade
+        m = self.masques(t, entree, echelle, rot, fx, fy)
         if halo: poser(img, halo_solide(np.maximum(*m), self.taille * echelle), ink['halo'], x, y, alpha * op)
         poser(img, m[0], ink['encre'], x, y, alpha)            # remplissage PAR-DESSUS le halo
         if any(i['r'] for i in self.items): poser(img, m[1], ink['trad'], x, y, alpha)
 
 def couper(txt, taille, n):
     """Coupe équilibrée en n lignes ; None si un vers ne tient pas en largeur."""
-    mots = txt.split(' '); f = police(taille); lim = (LARGEUR_MAX - 28 * taille / 66) / 1.06
+    mots = txt.split(' '); f = police(taille); lim = LARGEUR_MAX - 16   # la largeur réelle des lettres tournées est re-mesurée ensuite (<= 740 px)
     best = None
     def rec(i, reste, acc):
         nonlocal best
@@ -265,7 +266,7 @@ class Scenes:
         e = base * z; lw, lh = W / e, H / e                           # fenêtre dans la source
         v = self.vis.get(p['scene'], [])
         c = (min(b[0] for b in v) + max(b[2] for b in v)) / 2 if v else .5
-        c = {'07': .50}.get(p['scene'], c) * SRC_W
+        c = {'07': .50, '11': .455, '12': .50, '13': .53}.get(p['scene'], c) * SRC_W
         amp = min(.05 * lw, (SRC_W - lw) / 2)
         c = float(np.clip(c, lw / 2 + amp, SRC_W - lw / 2 - amp))
         c += {'gauche': amp * (1 - 2 * u), 'droite': amp * (2 * u - 1)}.get(m, amp * .25 * (2 * u - 1))
@@ -441,7 +442,8 @@ class Film:
         r = []
         for t in np.linspace(a + .02, b - .02, 7):
             for k, p in enumerate(self.plans):
-                if p['debut'] - .24 <= t < p['fin'] + .24: r += self.S.visages(p, t)
+                g = 0 if p['scene'] == '17' else .24                 # 17 : des mains, pas de visage
+                if p['debut'] - g <= t < p['fin'] + g: r += self.S.visages(p, t)
         return max([v[3] for v in r], default=0), r
 
     def placer(self, b, bas_vis, bas):
@@ -461,11 +463,12 @@ class Film:
             if self.teaser and (a < self.t0 or a > self.t0 + self.duree - .6): continue
             menton, boites = self.bas_visages(a, b); bas = F['bas'] - 52
             bl = composer(v['texte_affiche'], v['traduction'], bas - menton - 46, v['refrain'], 1000 + i)
-            cy = self.placer(bl, menton, bas); ink = self.mesurer(bl, 540, cy, np.linspace(a + .1, b - .1, 3))
-            self.textes.append(dict(v=v, a=a, b=b, bl=bl, cx=540, cy=cy, ink=ink))
+            cy = self.placer(bl, menton, bas); ink = self.mesurer(bl, 540, cy + min(DEFILEMENT, max(0, bas - cy - bl.hauteur / 2)) / 2, np.linspace(a + .1, b - .1, 3))
+            defil = float(np.clip(bas - (cy + bl.hauteur / 2), 0, DEFILEMENT))
+            self.textes.append(dict(v=v, a=a, b=b, bl=bl, cx=540, cy=cy, ink=ink, defil=defil))
             self.rapport.append(dict(id=v['id'], texte=v['texte_affiche'], traduction=v['traduction'], taille=bl.taille,
                 taille_trad=max([k['t'] for k in bl.items if k['r']], default=None), largeur=bl.largeur, haut=round(cy - bl.hauteur / 2),
-                bas=round(cy + bl.hauteur / 2), menton=round(menton), encre=ink['nom'],
+                bas=round(cy + bl.hauteur / 2 + defil), defilement=round(defil), menton=round(menton), encre=ink['nom'],
                 **{k: round(ink[k], 3) for k in ('l_moy', 'l_p10', 'l_p25', 'l_p90', 'c_encre_halo', 'c_trad_halo', 'sep_p10', 'sep_p90', 'c_encre_fond_p25')}))
         # encre de la médaille, par plan
         d = self.M.disque > .5; ys, xs = np.nonzero(d); x0, y0 = self.M.cx - self.M.n // 2, self.M.cy - self.M.n // 2
@@ -491,7 +494,8 @@ class Film:
         a = x['a'] - .10; b = x['b'] - .10
         if not a <= t < b: return
         u = float(np.clip((t - a) / e, 0, 1)); al = float(lisse(u)) * float(1 - lisse((t - (b - s)) / s))
-        x['bl'].peindre(img, x['cx'] + 7 * math.sin(2 * math.pi * .09 * t), x['cy'], x['ink'], t, alpha=al, entree=float(np.clip((t - a) / (e * 1.5), 0, 1)))
+        monte = x.get('defil', 0) * (1 - (t - a) / (b - a))         # défilement ascendant, sans jamais toucher le visage
+        x['bl'].peindre(img, x['cx'] + 7 * math.sin(2 * math.pi * .09 * t), x['cy'] + monte, x['ink'], t, alpha=al, entree=float(np.clip((t - a) / (e * 1.5), 0, 1)))
 
     def image(self, i):
         t = self.t0 + i / FPS; k = min(int(round(t * FPS)), len(self.coup) - 1)

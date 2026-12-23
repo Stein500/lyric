@@ -1,0 +1,2079 @@
+{
+  "engine": "RapidOCR ONNX Runtime",
+  "constraint": "NO TEXT AT ALL on scene stills",
+  "scenes_checked": 20,
+  "scenes_verified_clean": 20,
+  "confirmed_text_regions": 0,
+  "requires_human_review": [
+    {
+      "scene": 1,
+      "image": "scenes/salve-a/scene-01-ancre.jpg",
+      "detections": [
+        {
+          "text": "G",
+          "score": 0.753,
+          "box": [
+            845,
+            1079,
+            863,
+            1110
+          ],
+          "recheck_4x": [
+            "G"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "eG",
+          "score": 0.521,
+          "box": [
+            829,
+            1133,
+            852,
+            1192
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.966,
+          "box": [
+            358,
+            1163,
+            377,
+            1189
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "nMin",
+          "score": 0.52,
+          "box": [
+            349,
+            1540,
+            424,
+            1572
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "囍",
+          "score": 0.87,
+          "box": [
+            485,
+            1662,
+            528,
+            1707
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "00",
+          "score": 0.72,
+          "box": [
+            523,
+            1876,
+            564,
+            1906
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "00",
+          "score": 0.972,
+          "box": [
+            592,
+            1891,
+            635,
+            1919
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "image": "scenes/salve-a/scene-02-pirogue.jpg",
+      "detections": [
+        {
+          "text": "b",
+          "score": 0.841,
+          "box": [
+            798,
+            908,
+            844,
+            955
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "以",
+          "score": 0.598,
+          "box": [
+            1412,
+            1229,
+            1496,
+            1295
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "image": "scenes/salve-a/scene-03-elle.jpg",
+      "detections": [
+        {
+          "text": "EAU",
+          "score": 0.559,
+          "box": [
+            1067,
+            1086,
+            1120,
+            1133
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.574,
+          "box": [
+            1152,
+            1165,
+            1165,
+            1179
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "nnO",
+          "score": 0.612,
+          "box": [
+            641,
+            1490,
+            727,
+            1539
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "image": "scenes/salve-a/scene-04-lui.jpg",
+      "detections": [
+        {
+          "text": "OG",
+          "score": 0.559,
+          "box": [
+            642,
+            1010,
+            749,
+            1105
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "?",
+          "score": 0.574,
+          "box": [
+            610,
+            1443,
+            629,
+            1472
+          ],
+          "recheck_4x": [
+            "e"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "3",
+          "score": 0.697,
+          "box": [
+            299,
+            1751,
+            354,
+            1804
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "image": "scenes/salve-a/scene-05-rue-porto-novo.jpg",
+      "detections": [
+        {
+          "text": "8",
+          "score": 0.544,
+          "box": [
+            483,
+            1667,
+            526,
+            1709
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "CRoA",
+          "score": 0.575,
+          "box": [
+            379,
+            1729,
+            435,
+            1754
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "囍",
+          "score": 0.621,
+          "box": [
+            329,
+            1808,
+            347,
+            1824
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "image": "scenes/salve-a/scene-06-fleur.jpg",
+      "detections": [
+        {
+          "text": "?",
+          "score": 0.543,
+          "box": [
+            655,
+            1090,
+            685,
+            1124
+          ],
+          "recheck_4x": [
+            "G"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "aina",
+          "score": 0.542,
+          "box": [
+            446,
+            1587,
+            479,
+            1651
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "image": "scenes/salve-a/scene-07-train.jpg",
+      "detections": [
+        {
+          "text": "福",
+          "score": 0.539,
+          "box": [
+            664,
+            1318,
+            695,
+            1349
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "oin",
+          "score": 0.611,
+          "box": [
+            447,
+            1588,
+            476,
+            1639
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "image": "scenes/salve-a/scene-08-jetee.jpg",
+      "detections": [
+        {
+          "text": "O",
+          "score": 0.523,
+          "box": [
+            804,
+            859,
+            889,
+            938
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "%",
+          "score": 0.563,
+          "box": [
+            546,
+            921,
+            606,
+            977
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "?",
+          "score": 0.671,
+          "box": [
+            588,
+            1524,
+            604,
+            1550
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "UG",
+          "score": 0.675,
+          "box": [
+            477,
+            1534,
+            553,
+            1577
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "image": "scenes/salve-a/scene-09-lune.jpg",
+      "detections": [
+        {
+          "text": "C",
+          "score": 0.513,
+          "box": [
+            396,
+            1094,
+            414,
+            1114
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.507,
+          "box": [
+            566,
+            1081,
+            603,
+            1121
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "0",
+          "score": 0.543,
+          "box": [
+            631,
+            1264,
+            655,
+            1282
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "83",
+          "score": 0.574,
+          "box": [
+            661,
+            1317,
+            698,
+            1352
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "cane",
+          "score": 0.501,
+          "box": [
+            378,
+            1729,
+            433,
+            1754
+          ],
+          "recheck_4x": [
+            "ano"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "image": "scenes/salve-a/scene-10-parapluie.jpg",
+      "detections": [
+        {
+          "text": "8",
+          "score": 0.555,
+          "box": [
+            473,
+            1103,
+            487,
+            1117
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "DSN",
+          "score": 0.568,
+          "box": [
+            368,
+            1673,
+            429,
+            1700
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 11,
+      "image": "scenes/salve-b/scene-11-etreinte.jpg",
+      "detections": [
+        {
+          "text": "O",
+          "score": 0.539,
+          "box": [
+            1289,
+            1411,
+            1317,
+            1445
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 13,
+      "image": "scenes/salve-b/scene-13-retrouvailles.jpg",
+      "detections": [
+        {
+          "text": "福",
+          "score": 0.7,
+          "box": [
+            627,
+            794,
+            644,
+            814
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.743,
+          "box": [
+            381,
+            1171,
+            417,
+            1198
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "A0VO",
+          "score": 0.615,
+          "box": [
+            424,
+            1204,
+            466,
+            1218
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.669,
+          "box": [
+            532,
+            1448,
+            552,
+            1466
+          ],
+          "recheck_4x": [
+            "00"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "CG",
+          "score": 0.66,
+          "box": [
+            784,
+            1575,
+            800,
+            1607
+          ],
+          "recheck_4x": [
+            "CG"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "60",
+          "score": 0.587,
+          "box": [
+            715,
+            1722,
+            757,
+            1755
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 15,
+      "image": "scenes/salve-b/scene-15-the.jpg",
+      "detections": [
+        {
+          "text": "福",
+          "score": 0.847,
+          "box": [
+            490,
+            1350,
+            526,
+            1392
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 16,
+      "image": "scenes/salve-b/scene-16-danse.jpg",
+      "detections": [
+        {
+          "text": "58",
+          "score": 0.78,
+          "box": [
+            328,
+            261,
+            354,
+            275
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "104",
+          "score": 0.665,
+          "box": [
+            200,
+            317,
+            230,
+            331
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "iao",
+          "score": 0.603,
+          "box": [
+            139,
+            566,
+            190,
+            592
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "000",
+          "score": 0.772,
+          "box": [
+            390,
+            701,
+            421,
+            720
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "Boigy",
+          "score": 0.661,
+          "box": [
+            332,
+            1256,
+            403,
+            1296
+          ],
+          "recheck_4x": [
+            "Booy"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.663,
+          "box": [
+            444,
+            1290,
+            467,
+            1313
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "010166",
+          "score": 0.511,
+          "box": [
+            476,
+            1362,
+            528,
+            1386
+          ],
+          "recheck_4x": [
+            "000"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "2060106",
+          "score": 0.571,
+          "box": [
+            845,
+            1460,
+            917,
+            1509
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.898,
+          "box": [
+            707,
+            1566,
+            732,
+            1594
+          ],
+          "recheck_4x": [
+            "福"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 17,
+      "image": "scenes/salve-b/scene-17-fil-rouge.jpg",
+      "detections": [
+        {
+          "text": "Suv",
+          "score": 0.523,
+          "box": [
+            121,
+            104,
+            229,
+            203
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.775,
+          "box": [
+            4,
+            129,
+            81,
+            208
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.962,
+          "box": [
+            167,
+            517,
+            242,
+            582
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "O",
+          "score": 0.512,
+          "box": [
+            1398,
+            531,
+            1425,
+            558
+          ],
+          "recheck_4x": [
+            "O"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 18,
+      "image": "scenes/salve-b/scene-18-coucher.jpg",
+      "detections": [
+        {
+          "text": "008",
+          "score": 0.726,
+          "box": [
+            917,
+            1546,
+            977,
+            1577
+          ],
+          "recheck_4x": [
+            "000"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.721,
+          "box": [
+            713,
+            1686,
+            742,
+            1711
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "00",
+          "score": 0.503,
+          "box": [
+            758,
+            1677,
+            776,
+            1693
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 19,
+      "image": "scenes/salve-b/scene-19-feux.jpg",
+      "detections": [
+        {
+          "text": "YT",
+          "score": 0.539,
+          "box": [
+            62,
+            410,
+            254,
+            598
+          ],
+          "recheck_4x": [
+            "八"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "ee",
+          "score": 0.525,
+          "box": [
+            953,
+            866,
+            1082,
+            973
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "aina",
+          "score": 0.668,
+          "box": [
+            447,
+            1587,
+            479,
+            1651
+          ],
+          "recheck_4x": [
+            "on"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "000",
+          "score": 0.562,
+          "box": [
+            509,
+            1881,
+            565,
+            1919
+          ],
+          "recheck_4x": [
+            "00"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    },
+    {
+      "scene": 20,
+      "image": "scenes/salve-b/scene-20-aube.jpg",
+      "detections": [
+        {
+          "text": "BSX",
+          "score": 0.639,
+          "box": [
+            514,
+            1006,
+            565,
+            1067
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "Q",
+          "score": 0.539,
+          "box": [
+            957,
+            1026,
+            972,
+            1046
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "G",
+          "score": 0.833,
+          "box": [
+            876,
+            1377,
+            893,
+            1395
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ]
+    }
+  ],
+  "note": "Low-confidence detections are re-read on a 4x crop; a region is confirmed only when the re-read agrees on the same reading. Unconfirmed regions are listed for human review.",
+  "rows": [
+    {
+      "scene": 1,
+      "image": "scenes/salve-a/scene-01-ancre.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "G",
+          "score": 0.753,
+          "box": [
+            845,
+            1079,
+            863,
+            1110
+          ],
+          "recheck_4x": [
+            "G"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "eG",
+          "score": 0.521,
+          "box": [
+            829,
+            1133,
+            852,
+            1192
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.966,
+          "box": [
+            358,
+            1163,
+            377,
+            1189
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "nMin",
+          "score": 0.52,
+          "box": [
+            349,
+            1540,
+            424,
+            1572
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "囍",
+          "score": 0.87,
+          "box": [
+            485,
+            1662,
+            528,
+            1707
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "00",
+          "score": 0.72,
+          "box": [
+            523,
+            1876,
+            564,
+            1906
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "00",
+          "score": 0.972,
+          "box": [
+            592,
+            1891,
+            635,
+            1919
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 2,
+      "image": "scenes/salve-a/scene-02-pirogue.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "b",
+          "score": 0.841,
+          "box": [
+            798,
+            908,
+            844,
+            955
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "以",
+          "score": 0.598,
+          "box": [
+            1412,
+            1229,
+            1496,
+            1295
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 3,
+      "image": "scenes/salve-a/scene-03-elle.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "EAU",
+          "score": 0.559,
+          "box": [
+            1067,
+            1086,
+            1120,
+            1133
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.574,
+          "box": [
+            1152,
+            1165,
+            1165,
+            1179
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "nnO",
+          "score": 0.612,
+          "box": [
+            641,
+            1490,
+            727,
+            1539
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 4,
+      "image": "scenes/salve-a/scene-04-lui.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "OG",
+          "score": 0.559,
+          "box": [
+            642,
+            1010,
+            749,
+            1105
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "?",
+          "score": 0.574,
+          "box": [
+            610,
+            1443,
+            629,
+            1472
+          ],
+          "recheck_4x": [
+            "e"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "3",
+          "score": 0.697,
+          "box": [
+            299,
+            1751,
+            354,
+            1804
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 5,
+      "image": "scenes/salve-a/scene-05-rue-porto-novo.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "8",
+          "score": 0.544,
+          "box": [
+            483,
+            1667,
+            526,
+            1709
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "CRoA",
+          "score": 0.575,
+          "box": [
+            379,
+            1729,
+            435,
+            1754
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "囍",
+          "score": 0.621,
+          "box": [
+            329,
+            1808,
+            347,
+            1824
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 6,
+      "image": "scenes/salve-a/scene-06-fleur.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "?",
+          "score": 0.543,
+          "box": [
+            655,
+            1090,
+            685,
+            1124
+          ],
+          "recheck_4x": [
+            "G"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "aina",
+          "score": 0.542,
+          "box": [
+            446,
+            1587,
+            479,
+            1651
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 7,
+      "image": "scenes/salve-a/scene-07-train.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "福",
+          "score": 0.539,
+          "box": [
+            664,
+            1318,
+            695,
+            1349
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "oin",
+          "score": 0.611,
+          "box": [
+            447,
+            1588,
+            476,
+            1639
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 8,
+      "image": "scenes/salve-a/scene-08-jetee.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "O",
+          "score": 0.523,
+          "box": [
+            804,
+            859,
+            889,
+            938
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "%",
+          "score": 0.563,
+          "box": [
+            546,
+            921,
+            606,
+            977
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "?",
+          "score": 0.671,
+          "box": [
+            588,
+            1524,
+            604,
+            1550
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "UG",
+          "score": 0.675,
+          "box": [
+            477,
+            1534,
+            553,
+            1577
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 9,
+      "image": "scenes/salve-a/scene-09-lune.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "C",
+          "score": 0.513,
+          "box": [
+            396,
+            1094,
+            414,
+            1114
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.507,
+          "box": [
+            566,
+            1081,
+            603,
+            1121
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "0",
+          "score": 0.543,
+          "box": [
+            631,
+            1264,
+            655,
+            1282
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "83",
+          "score": 0.574,
+          "box": [
+            661,
+            1317,
+            698,
+            1352
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "cane",
+          "score": 0.501,
+          "box": [
+            378,
+            1729,
+            433,
+            1754
+          ],
+          "recheck_4x": [
+            "ano"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 10,
+      "image": "scenes/salve-a/scene-10-parapluie.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "8",
+          "score": 0.555,
+          "box": [
+            473,
+            1103,
+            487,
+            1117
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "DSN",
+          "score": 0.568,
+          "box": [
+            368,
+            1673,
+            429,
+            1700
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 11,
+      "image": "scenes/salve-b/scene-11-etreinte.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "O",
+          "score": 0.539,
+          "box": [
+            1289,
+            1411,
+            1317,
+            1445
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 12,
+      "image": "scenes/salve-b/scene-12-lanternes.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 13,
+      "image": "scenes/salve-b/scene-13-retrouvailles.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "福",
+          "score": 0.7,
+          "box": [
+            627,
+            794,
+            644,
+            814
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.743,
+          "box": [
+            381,
+            1171,
+            417,
+            1198
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "A0VO",
+          "score": 0.615,
+          "box": [
+            424,
+            1204,
+            466,
+            1218
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.669,
+          "box": [
+            532,
+            1448,
+            552,
+            1466
+          ],
+          "recheck_4x": [
+            "00"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "CG",
+          "score": 0.66,
+          "box": [
+            784,
+            1575,
+            800,
+            1607
+          ],
+          "recheck_4x": [
+            "CG"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "60",
+          "score": 0.587,
+          "box": [
+            715,
+            1722,
+            757,
+            1755
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 14,
+      "image": "scenes/salve-b/scene-14-dos-a-dos.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [],
+      "verified_clean": true
+    },
+    {
+      "scene": 15,
+      "image": "scenes/salve-b/scene-15-the.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "福",
+          "score": 0.847,
+          "box": [
+            490,
+            1350,
+            526,
+            1392
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 16,
+      "image": "scenes/salve-b/scene-16-danse.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "58",
+          "score": 0.78,
+          "box": [
+            328,
+            261,
+            354,
+            275
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "104",
+          "score": 0.665,
+          "box": [
+            200,
+            317,
+            230,
+            331
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "iao",
+          "score": 0.603,
+          "box": [
+            139,
+            566,
+            190,
+            592
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "000",
+          "score": 0.772,
+          "box": [
+            390,
+            701,
+            421,
+            720
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "Boigy",
+          "score": 0.661,
+          "box": [
+            332,
+            1256,
+            403,
+            1296
+          ],
+          "recheck_4x": [
+            "Booy"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.663,
+          "box": [
+            444,
+            1290,
+            467,
+            1313
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "010166",
+          "score": 0.511,
+          "box": [
+            476,
+            1362,
+            528,
+            1386
+          ],
+          "recheck_4x": [
+            "000"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "2060106",
+          "score": 0.571,
+          "box": [
+            845,
+            1460,
+            917,
+            1509
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.898,
+          "box": [
+            707,
+            1566,
+            732,
+            1594
+          ],
+          "recheck_4x": [
+            "福"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 17,
+      "image": "scenes/salve-b/scene-17-fil-rouge.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "Suv",
+          "score": 0.523,
+          "box": [
+            121,
+            104,
+            229,
+            203
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.775,
+          "box": [
+            4,
+            129,
+            81,
+            208
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "8",
+          "score": 0.962,
+          "box": [
+            167,
+            517,
+            242,
+            582
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "O",
+          "score": 0.512,
+          "box": [
+            1398,
+            531,
+            1425,
+            558
+          ],
+          "recheck_4x": [
+            "O"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 18,
+      "image": "scenes/salve-b/scene-18-coucher.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "008",
+          "score": 0.726,
+          "box": [
+            917,
+            1546,
+            977,
+            1577
+          ],
+          "recheck_4x": [
+            "000"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "福",
+          "score": 0.721,
+          "box": [
+            713,
+            1686,
+            742,
+            1711
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "00",
+          "score": 0.503,
+          "box": [
+            758,
+            1677,
+            776,
+            1693
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 19,
+      "image": "scenes/salve-b/scene-19-feux.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "YT",
+          "score": 0.539,
+          "box": [
+            62,
+            410,
+            254,
+            598
+          ],
+          "recheck_4x": [
+            "八"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "ee",
+          "score": 0.525,
+          "box": [
+            953,
+            866,
+            1082,
+            973
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "aina",
+          "score": 0.668,
+          "box": [
+            447,
+            1587,
+            479,
+            1651
+          ],
+          "recheck_4x": [
+            "on"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "000",
+          "score": 0.562,
+          "box": [
+            509,
+            1881,
+            565,
+            1919
+          ],
+          "recheck_4x": [
+            "00"
+          ],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    },
+    {
+      "scene": 20,
+      "image": "scenes/salve-b/scene-20-aube.jpg",
+      "dimensions_px": [
+        1536,
+        1920
+      ],
+      "ratio_4_5": true,
+      "detections": [
+        {
+          "text": "BSX",
+          "score": 0.639,
+          "box": [
+            514,
+            1006,
+            565,
+            1067
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "Q",
+          "score": 0.539,
+          "box": [
+            957,
+            1026,
+            972,
+            1046
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        },
+        {
+          "text": "G",
+          "score": 0.833,
+          "box": [
+            876,
+            1377,
+            893,
+            1395
+          ],
+          "recheck_4x": [],
+          "confirmed": false,
+          "status": "unconfirmed_likely_false_positive"
+        }
+      ],
+      "verified_clean": true
+    }
+  ],
+  "passed": true
+}
