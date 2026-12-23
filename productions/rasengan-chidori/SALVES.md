@@ -31,7 +31,12 @@ Limite outil : 10 images par tour. **Salve A (01–10) livrée au tour 1.**
 
 Contrôle : planche `qa/CONTACT-salve-a.jpg` — personnage et tenue cohérents, visages hauts, aucun texte.
 
-## Salve B — prompts prêts (prochain tour)
+## Salve B — faite (2026-12-23, tour 2)
+
+Générées avec l'ancre en référence image, normalisées 1536×1920. Contrôle visuel :
+`qa/CONTACT-salve-b.jpg` — même héros, visages hauts, aucun texte. **20/20 images terminées.**
+
+Prompts utilisés :
 
 Référence pour chaque prompt : `scenes/salve-a/scene-01-ancre.jpg`
 (`images=[...]`), + charte ci-dessus.

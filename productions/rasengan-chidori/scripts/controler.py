@@ -4,7 +4,7 @@ import glob, json, math, pathlib, re, subprocess, sys
 import numpy as np
 from moteur import BASE, FF, FORMATS, RACINE
 
-lrc = pathlib.Path(glob.glob(str(RACINE / 'Wanyiyi*.lrc'))[0])
+lrc = pathlib.Path(glob.glob(str(RACINE / 'Rasengan*.lrc'))[0])
 credits = [l.split(']', 1)[1] for l in lrc.read_bytes().decode('cp1252').splitlines() if re.search(r'\bbeat\b', l, re.I)]
 INTERDITS = sorted({m.lower() for c in credits for m in re.findall(r'\w{4,}', c) if m.lower() != 'beat'} |
                    {'beat w'} | {lrc.stem.rsplit(' - ', 1)[-1].lower()})

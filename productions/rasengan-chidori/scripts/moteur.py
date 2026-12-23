@@ -1,4 +1,4 @@
-"""Moteur lyrics WTBW — Wanyiyi (L'Amour).
+"""Moteur lyrics WTBW — Rasengan Chidori (Vent et Foudre).
 
 Calques, du fond vers l'avant : scène en mouvement -> transition -> pétales, lucioles, vagues
 -> médaille (ensō de progression + badge) -> paroles et traduction.
@@ -215,7 +215,7 @@ def composer(txt, trad, hauteur, refrain, graine):
 
 # ---------------------------------------------------------------- audio
 def lire_audio():
-    src = glob.glob(str(RACINE / 'Wanyiyi*.ogg'))[0]          # source retrouvée par motif
+    src = glob.glob(str(RACINE / 'Rasengan*.ogg'))[0]          # source retrouvée par motif
     r = subprocess.run([FF, '-v', 'error', '-i', src, '-ar', str(SR), '-ac', '2', '-f', 's16le', '-'], capture_output=True)
     return np.frombuffer(r.stdout, np.int16).reshape(-1, 2)
 
@@ -353,7 +353,7 @@ class Decor:
 
 class Medaille:
     """Barre de progression circulaire : ensō tracé au pinceau + badge WTBW <-> titre, même halo que les paroles."""
-    def __init__(self, F, noms=('WTBW', 'Wanyiyi')):
+    def __init__(self, F, noms=('WTBW', 'Rasengan Chidori')):
         self.R, (self.cx, self.cy) = F['R'], F['med']; R = self.R; self.n = n = 2 * (R + 42)
         yy, xx = np.mgrid[:n, :n].astype(np.float32); yy -= n / 2 - .5; xx -= n / 2 - .5
         self.r = np.hypot(xx, yy); self.a = (np.arctan2(xx, -yy) / (2 * math.pi)) % 1.0; a = self.a; T = 2 * math.pi
@@ -480,9 +480,9 @@ class Film:
                     p['touche'] = p.get('touche', False) or (v[0] < c[2] and v[2] > c[0] and v[1] < c[3] and v[3] > c[1])
         if self.teaser: self.cartes = []; self.stickers = []; return
         fin = self.dur_audio
-        self.cartes = [self.carte([('Wanyiyi', 230, 0), ("(L'Amour)", 128, 1)], .55, 5.7, 71),
-                       self.carte([('MERCI', 176, 0), ('· WTBW ·', 150, 0), ("Wanyiyi (L'Amour)", 88, 1)], fin + .15, fin + OUTRO + 1, 72)]
-        self.stickers = [self.carte([('WTBW', 190, 0)], a, b, 80 + i) for i, (a, b) in enumerate(((57.3, 60.6), (138.2, 141.8)))]
+        self.cartes = [self.carte([('Rasengan', 230, 0), ('Chidori', 200, 0), ('Vent et Foudre', 118, 1)], .55, 5.7, 71),
+                       self.carte([('MERCI', 176, 0), ('· WTBW ·', 150, 0), ('Rasengan Chidori', 92, 1)], fin + .15, fin + OUTRO + 1, 72)]
+        self.stickers = [self.carte([('WTBW', 190, 0)], a, b, 80 + i) for i, (a, b) in enumerate(((33.04, 36.04), (82.5, 85.5)))]
         self.cloche = cloche(); self.dcl = halo_solide(np.pad(self.cloche, 40), 60)
 
     def carte(self, lignes, a, b, g):

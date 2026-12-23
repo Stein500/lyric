@@ -1,0 +1,326 @@
+[
+ {
+  "debut": 0.0,
+  "scene": "01",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 9.66,
+  "scene": "04",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 13.91,
+  "scene": "01",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 17.04,
+  "scene": "08",
+  "mouvement": "avance",
+  "transition": "iris"
+ },
+ {
+  "debut": 20.87,
+  "scene": "03",
+  "mouvement": "monte",
+  "transition": "fondu"
+ },
+ {
+  "debut": 23.4,
+  "scene": "02",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 26.77,
+  "scene": "07",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 33.04,
+  "scene": "19",
+  "mouvement": "recule",
+  "transition": "iris"
+ },
+ {
+  "debut": 40.87,
+  "scene": "02",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 42.53,
+  "scene": "05",
+  "mouvement": "avance",
+  "transition": "diagonale"
+ },
+ {
+  "debut": 44.13,
+  "scene": "09",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 45.78,
+  "scene": "06",
+  "mouvement": "monte",
+  "transition": "fondu"
+ },
+ {
+  "debut": 47.56,
+  "scene": "11",
+  "mouvement": "droite",
+  "transition": "diagonale"
+ },
+ {
+  "debut": 49.21,
+  "scene": "17",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 51.02,
+  "scene": "06",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 52.72,
+  "scene": "08",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 54.38,
+  "scene": "18",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 60.36,
+  "scene": "16",
+  "mouvement": "monte",
+  "transition": "iris"
+ },
+ {
+  "debut": 61.74,
+  "scene": "04",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 65.51,
+  "scene": "01",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 69.03,
+  "scene": "19",
+  "mouvement": "avance",
+  "transition": "iris"
+ },
+ {
+  "debut": 71.65,
+  "scene": "14",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 73.28,
+  "scene": "12",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 75.01,
+  "scene": "15",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 80.98,
+  "scene": "03",
+  "mouvement": "recule",
+  "transition": "iris"
+ },
+ {
+  "debut": 81.95,
+  "scene": "08",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 89.15,
+  "scene": "13",
+  "mouvement": "monte",
+  "transition": "fondu"
+ },
+ {
+  "debut": 90.53,
+  "scene": "10",
+  "mouvement": "gauche",
+  "transition": "diagonale"
+ },
+ {
+  "debut": 92.28,
+  "scene": "09",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 94.03,
+  "scene": "18",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 95.92,
+  "scene": "17",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 97.52,
+  "scene": "13",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 99.19,
+  "scene": "12",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 100.83,
+  "scene": "08",
+  "mouvement": "avance",
+  "transition": "iris"
+ },
+ {
+  "debut": 102.69,
+  "scene": "15",
+  "mouvement": "monte",
+  "transition": "fondu"
+ },
+ {
+  "debut": 107.69,
+  "scene": "14",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 110.83,
+  "scene": "04",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 112.6,
+  "scene": "14",
+  "mouvement": "recule",
+  "transition": "fondu"
+ },
+ {
+  "debut": 114.3,
+  "scene": "11",
+  "mouvement": "avance",
+  "transition": "diagonale"
+ },
+ {
+  "debut": 115.61,
+  "scene": "17",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 117.41,
+  "scene": "12",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 119.06,
+  "scene": "15",
+  "mouvement": "avance",
+  "transition": "iris"
+ },
+ {
+  "debut": 121.26,
+  "scene": "04",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 124.03,
+  "scene": "01",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 127.47,
+  "scene": "19",
+  "mouvement": "avance",
+  "transition": "iris"
+ },
+ {
+  "debut": 130.11,
+  "scene": "02",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 131.87,
+  "scene": "07",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 133.43,
+  "scene": "15",
+  "mouvement": "recule",
+  "transition": "fondu"
+ },
+ {
+  "debut": 140.69,
+  "scene": "03",
+  "mouvement": "monte",
+  "transition": "iris"
+ },
+ {
+  "debut": 146.06,
+  "scene": "19",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 155.4,
+  "scene": "20",
+  "mouvement": "avance",
+  "transition": "fondu"
+ },
+ {
+  "debut": 157.47,
+  "scene": "01",
+  "mouvement": "droite",
+  "transition": "fondu"
+ },
+ {
+  "debut": 158.78,
+  "scene": "08",
+  "mouvement": "gauche",
+  "transition": "fondu"
+ },
+ {
+  "debut": 160.3,
+  "scene": "19",
+  "mouvement": "recule",
+  "transition": "iris"
+ }
+]

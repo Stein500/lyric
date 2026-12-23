@@ -40,15 +40,17 @@ DOSSIER                  : productions/rasengan-chidori/
 - **Salve A livrée : scènes 01–10** (`scenes/salve-a/`), ancre comprise, normalisées 4:5 exact.
   Contrôle visuel sur planche-contact (`qa/CONTACT-salve-a.jpg`) : même personnage,
   même tenue, visages hauts, **aucun texte** dans les images.
-- **Salve B (scènes 11–20) : prompts prêts dans `SALVES.md`, génération au prochain tour**
-  (limite de 10 images par tour atteinte — jamais 9 sur 10 en silence, §1).
+- **Salve B livrée : scènes 11–20** (`scenes/salve-b/`), générées 928×1152 avec l'ancre en
+  référence, normalisées 4:5 exact. Contrôle visuel : `qa/CONTACT-salve-b.jpg` et
+  `qa/CONTACT-20-scenes.jpg` — même héros, visages hauts, **aucun texte**.
+- **20/20 images terminées.** Reste : covers 100 % IA (texte compris), puis rendus.
 
-## À adapter avant tout rendu (ne pas rendre en l'état)
+## Adaptations du moteur faites (tour 2)
 
 1. `moteur.py` : motif source `Rasengan*.ogg` ; badge `('WTBW', 'Rasengan Chidori')` ;
-   cartes intro/outro au titre exact ; `lire_audio` inchangé sinon.
-2. `construire_cartes.py` / `controler.py` : motif `Rasengan*.lrc`, plans calés sur
-   `scene_plan.json`, refrains provisoires ci-dessus, aucune traduction (vers béninois tels que chantés).
-3. `rendre.py` : bornes teaser à confirmer (provisoire 13,91 → 23,91).
-4. `visages.json` : boîtes provisoires 01–10 dans `visages.json`, à compléter pour 11–20
-   après génération, puis vérifiées sur frames.
+   cartes intro/outro au titre exact ; stickers WTBW recalés sur les silences du refrain.
+2. `construire_cartes.py` réécrit pour ce morceau + `controler.py` : motif `Rasengan*.lrc`,
+   54 plans calés sur les débuts de vers (aucune scène adjacente répétée), refrains provisoires,
+   aucune traduction. Exécuté : `verses_map.json`, `plans.json`, `CARTE-VERS.md` régénérés.
+3. `rendre.py` : teaser provisoire 13,91 + 10,00 s, à confirmer sur l'audio.
+4. `visages.json` : boîtes **provisoires** 01–20, à vérifier sur frames avant rendu.

@@ -22,8 +22,8 @@
    1350
   ],
   "anchor": "scenes/salve-a/scene-01-ancre.jpg",
-  "statut": "salve A (01-10) livree et normalisee 1536x1920 ; salve B (11-20) au prochain tour (limite 10 images/tour)",
-  "tailles_generees": "912x1136 (ratio 0,803) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
+  "statut": "20/20 images generees (salves A+B) et normalisees 1536x1920 4:5 exact ; reste : covers 100% IA, puis rendus",
+  "tailles_generees": "salve A 912x1136, salve B 928x1152 (ratio ~0,80) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
  },
  "formats": {
   "9x16": [
@@ -64,5 +64,6 @@
    "v01",
    "v55"
   ]
- }
+ },
+ "version_moteur": "adaptee Rasengan : motif Rasengan*.ogg/.lrc, badge WTBW<->Rasengan Chidori, cartes intro/outro titre exact, teaser provisoire 13.91+10s (rendre.py)"
 }

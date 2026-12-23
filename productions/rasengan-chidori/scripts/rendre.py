@@ -4,7 +4,7 @@ import json, pathlib, subprocess, sys, tempfile, time, wave
 import numpy as np
 from moteur import BASE, FF, FPS, SR, Film
 quoi, sortie = sys.argv[1:3]
-TEASER = (36.30, 10.0)
+TEASER = (13.91, 10.0)  # provisoire : refrain 1, a confirmer sur l'audio
 f = Film('9x16', *TEASER, teaser=True) if quoi == 'teaser' else Film(quoi)
 W, H, n = f.F['W'], f.F['H'], f.n
 ech = round(n * SR / FPS); a0 = round(f.t0 * SR); pcm = f.pcm[a0:a0 + ech].astype(np.float32)
