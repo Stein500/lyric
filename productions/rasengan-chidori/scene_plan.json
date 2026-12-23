@@ -1,0 +1,209 @@
+{
+ "slug": "rasengan-chidori",
+ "title": "Rasengan Chidori",
+ "subtitle": "Vent et Foudre",
+ "style": "anime cinematographique epique Bénin x tempete : spirale de vent cyan, foudre violette et or, lagune de Porto-Novo et savane ; visage haut, torse bas calme pour les paroles ; aucun texte",
+ "scenes": [
+  {
+   "id": 1,
+   "anchor": true,
+   "image": "scenes/salve-a/scene-01-ancre.jpg",
+   "description": "ANCRE : portrait du heros, spirale cyan dans une main, eclairs violets dans l'autre, lagune orageuse la nuit",
+   "plans": [
+    0.0,
+    13.91,
+    53.1,
+    121.0,
+    160.0
+   ]
+  },
+  {
+   "id": 2,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-02-spirale.jpg",
+   "description": "Il faconne une spirale de vent entre ses paumes, feuilles emportees dans une rue de Porto-Novo mouillée",
+   "plans": [
+    9.66,
+    40.87
+   ]
+  },
+  {
+   "id": 3,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-03-oiseaux.jpg",
+   "description": "Mille oiseaux de lumiere electrique autour de son poing charge de foudre, ciel nocturne",
+   "plans": [
+    20.87,
+    89.15
+   ]
+  },
+  {
+   "id": 4,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-04-vent-foudre.jpg",
+   "description": "Vent et foudre reunis : les deux energies fusionnent en une sphere tourbillonnante basse devant son torse",
+   "plans": [
+    12.86,
+    121.0,
+    150.83
+   ]
+  },
+  {
+   "id": 5,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-05-profil.jpg",
+   "description": "Profil determine, grand geste de spirale, tunique fermee indigo, vent dans les vetements",
+   "plans": [
+    42.53,
+    60.36
+   ]
+  },
+  {
+   "id": 6,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-06-releve.jpg",
+   "description": "A genoux apres la chute puis il se releve, l'eclair repond, aube sur la savane",
+   "plans": [
+    51.02,
+    54.38
+   ]
+  },
+  {
+   "id": 7,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-07-course.jpg",
+   "description": "Course dans la tempete, trainee de vent cyan derriere lui, pluie fine illuminee",
+   "plans": [
+    26.77,
+    115.01
+   ]
+  },
+  {
+   "id": 8,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-08-main.jpg",
+   "description": "Gros plan : paume crepitante d'eclairs violets et or, visage haut determine au-dessus",
+   "plans": [
+    17.04,
+    101.0
+   ]
+  },
+  {
+   "id": 9,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-09-duo.jpg",
+   "description": "Elle aux longues tresses perles d'or pose une main sur son epaule, encouragement avant l'orage, lagune",
+   "plans": [
+    47.56,
+    132.28
+   ]
+  },
+  {
+   "id": 10,
+   "anchor": false,
+   "image": "scenes/salve-a/scene-10-nuit.jpg",
+   "description": "L'eclair fend la nuit noire, heros de trois-quarts dos, sphere de vent lumineuse dans sa main basse",
+   "plans": [
+    30.0,
+    129.53
+   ]
+  },
+  {
+   "id": 11,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-11-obstacles.jpg",
+   "description": "Le tourbillon brise un mur de rochers, eclats et feuilles en spirale, energie contenue",
+   "plans": [
+    49.21
+   ]
+  },
+  {
+   "id": 12,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-12-concentre.jpg",
+   "description": "Concentre sur l'objectif : yeux fermes, anneaux de vent autour de la spirale devant sa poitrine",
+   "plans": [
+    117.0,
+    157.41
+   ]
+  },
+  {
+   "id": 13,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-13-etincelles.jpg",
+   "description": "Chaque etincelle trace sa route : pluie d'etincelles or et violettes, Voie lactee au-dessus de la savane",
+   "plans": [
+    97.52
+   ]
+  },
+  {
+   "id": 14,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-14-esprit.jpg",
+   "description": "Deux forces dans un esprit : meditation, orbite spirale cyan et orbite foudre violette autour de lui",
+   "plans": [
+    152.6
+   ]
+  },
+  {
+   "id": 15,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-15-victoire.jpg",
+   "description": "Victoire validee : poing leve vers le ciel, douce explosion de lumiere doree, large sourire",
+   "plans": [
+    119.06,
+    159.06
+   ]
+  },
+  {
+   "id": 16,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-16-voix.jpg",
+   "description": "Le vent repond a sa voix : ondes en spirale partant devant lui, oiseaux emportes dans le courant",
+   "plans": [
+    60.36
+   ]
+  },
+  {
+   "id": 17,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-17-lagune.jpg",
+   "description": "Debout sur la proue d'une pirogue, maisons sur pilotis, foudre lointaine sur la lagune, mains ouvertes",
+   "plans": [
+    95.92,
+    155.61
+   ]
+  },
+  {
+   "id": 18,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-18-aube.jpg",
+   "description": "Nouveau depart valide : aube, baobab, tenue claire blanc et or, spirale calme et douce",
+   "plans": [
+    54.38,
+    104.0
+   ]
+  },
+  {
+   "id": 19,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-19-boom.jpg",
+   "description": "Boom final : grande explosion controlee d'energie cyan et violette, joie, aucun dommage, ciel clair au-dessus",
+   "plans": [
+    140.0,
+    163.0
+   ]
+  },
+  {
+   "id": 20,
+   "anchor": false,
+   "image": "scenes/salve-b/scene-20-horizon.jpg",
+   "description": "Final : de dos face a l'horizon infini, vent et foudre reunis dans ses mains ouvertes, aube immense",
+   "plans": [
+    121.0,
+    154.3,
+    165.0
+   ]
+  }
+ ]
+}
