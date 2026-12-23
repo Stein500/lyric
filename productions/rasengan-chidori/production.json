@@ -21,8 +21,8 @@
    1080,
    1350
   ],
-  "anchor": "scenes/salve-a/scene-01-ancre.jpg",
-  "statut": "20/20 images generees (salves A+B) et normalisees 1536x1920 4:5 exact ; reste : covers 100% IA, puis rendus",
+  "anchor": "scenes/salve-a/scene-01-naruto-ancre.jpg (+ scene-02-sasuke-ancre.jpg, scene-03-kakashi-ancre.jpg)",
+  "statut": "v2 : salve A (01-10) livree et normalisee ; salve B (11-20) au prochain tour (limite 10 images/tour) ; plans.json inchange (numeros de scenes)",
   "tailles_generees": "salve A 912x1136, salve B 928x1152 (ratio ~0,80) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
  },
  "formats": {
@@ -65,5 +65,7 @@
    "v55"
   ]
  },
- "version_moteur": "adaptee Rasengan : motif Rasengan*.ogg/.lrc, badge WTBW<->Rasengan Chidori, cartes intro/outro titre exact, teaser provisoire 13.91+10s (rendre.py)"
+ "version_moteur": "adaptee Rasengan : motif Rasengan*.ogg/.lrc, badge WTBW<->Rasengan Chidori, cartes intro/outro titre exact, teaser provisoire 13.91+10s (rendre.py)",
+ "style": "anime Naruto en action (demande explicite de l'artiste, tour 3) : Naruto Rasengan spirale bleue, Sasuke Chidori foudre violette, Kakashi sensei masque ; village ninja, vallee de la cascade, aube ; visage haut, torse bas calme ; aucun texte ni logo",
+ "personnages": "Naruto Uzumaki (Rasengan), Sasuke Uchiha (Chidori), Kakashi Hatake (sensei) - demande explicite de l'artiste au tour 3 ; la v1 heros fictif beninois est archivee dans archive-v1-fictif/ et n'est PAS livree"
 }

@@ -11,17 +11,17 @@ CRÉDITS INTERDITS        : aucun à l'écran, dans les tags, les octets ou les 
 FORMAT DES SCÈNES        : 4:5 natif — générées ~912×1136, normalisées 1536×1920 sans étirement
 MODE                     : PAROLES DÉFILANTES ANIMÉES, ÉCRITURE CHAOTIQUE, ×2
 POLICE / TAILLE          : Caveat 700 — base 132 px, échelle 132→116→100→86→74→64→56→48, 5 lignes max, largeur ≤ 740 px
-IMAGES DE SCÈNES         : 20 (ancre comprise), en 2 salves de 10 — salve A faite, salve B au prochain tour
+IMAGES DE SCÈNES         : 20 (3 ancres comprises), en 2 salves de 10 — v2 salve A faite, salve B au prochain tour
 FORMATS DE LIVRAISON      : 9:16 (1080×1920) + 4:5 (1080×1350) — zones sûres du prompt v8.0 §6
 MOTEUR                    : réutilisé de productions/wanyiyi (branche arena/c406c32a-lyric),
                             lui-même issu de la recette « Nés Pour Briller » :
                             halo solide opaque, encre P10/P90, badge animé même habillage
-STYLE ET PALETTE         : anime cinématographique épique Bénin × tempête —
-                            spirale de vent cyan, foudre violette et or, lagune de Porto-Novo, savane, baobab
-PERSONNAGE / ANCRE       : homme béninois fictif ~30 ans, peau brune foncée, dégradé court, barbe nette,
-                            tunique fermée indigo broderie blanche/or, écharpe tissée ;
-                            femme (scène 09) : longues tresses perles d'or, tenue fermée indigo/or.
-                            Visage haut (menton < ~35–40 %), torse bas calme, coin haut-gauche calme.
+STYLE ET PALETTE         : v2 (tour 3, demande explicite) anime Naruto en action — Rasengan bleu,
+                            Chidori violet, village ninja, vallée des statues, aube et tempête
+PERSONNAGES / ANCRES     : v2 Naruto (Rasengan), Sasuke (Chidori), Kakashi (sensei masqué) — 3 ancres
+                            scènes 01-03. La v1 héros fictif est archivée (archive-v1-fictif/), non livrée.
+                            Visage haut (menton < ~35–40 %), énergie basse, coin haut-gauche calme.
+                            Note : personnages d'une œuvre sous droit d'auteur, fan-made à la demande de l'artiste.
 REFRAIN                  : [9,66–33,69], [60,36–81,95], [121,0–146,0] provisoires (d'après le LRC)
 TEASER (1 seul, 10,00 s) : 9:16 — provisoire source [13,91–23,91], à confirmer après les images
 COUVERTURES              : ≥ 2, 100 % IA texte compris — à générer après les scènes
@@ -54,3 +54,16 @@ DOSSIER                  : productions/rasengan-chidori/
    aucune traduction. Exécuté : `verses_map.json`, `plans.json`, `CARTE-VERS.md` régénérés.
 3. `rendre.py` : teaser provisoire 13,91 + 10,00 s, à confirmer sur l'audio.
 4. `visages.json` : boîtes **provisoires** 01–20, à vérifier sur frames avant rendu.
+
+## Mise à jour tour 3 — Naruto / Sasuke / Kakashi
+
+- Demande explicite de l'artiste : « de vraies images générées de Naruto et Sasuke en action,
+  Kakashi, les utilisateurs du Rasengan et du Chidori ».
+- Les 20 images v1 (héros fictif) sont déplacées dans `archive-v1-fictif/` (`git mv`), **non livrées**.
+- **Salve A v2 générée (01–10)** avec les ancres 01 Naruto / 02 Sasuke / 03 Kakashi en référence
+  pour les scènes correspondantes, normalisées 1536×1920. Contrôle `qa/CONTACT-salve-a-v2-naruto.jpg` :
+  personnages reconnaissables, aucun texte détecté visuellement. Point faible signalé : scène 07,
+  têtes plus basses — le moteur placera les paroles sous les mentons.
+- `scene_plan.json`, `prompts_scenes.json`, `visages.json`, `production.json` mis à jour (v2).
+  `plans.json` inchangé (mêmes numéros de scènes).
+- **Salve B v2 (11–20) au prochain tour** (limite 10 images/tour atteinte) : prompts dans `SALVES.md`.
