@@ -3,7 +3,7 @@
   "forbidden_rule_id": "technical_credit_terms_from_source",
   "term_count": 2,
   "terms_redacted_from_report": true,
-  "scanned_file_count": 64,
+  "scanned_file_count": 65,
   "forbidden_total_occurrences": 0,
   "metadata_check_errors": 0,
   "synthetic_reverse_tests": {
@@ -34,7 +34,7 @@
     },
     {
       "file": "CAPTIONS.md",
-      "size_bytes": 413,
+      "size_bytes": 421,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -46,6 +46,17 @@
     {
       "file": "CARTE-VERS.md",
       "size_bytes": 3440,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "COMMANDES-TERMUX.txt",
+      "size_bytes": 1347,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,
@@ -320,7 +331,7 @@
     },
     {
       "file": "requirements.txt",
-      "size_bytes": 51,
+      "size_bytes": 188,
       "forbidden_rule": "technical_credit_terms_from_source",
       "term_occurrences": {
         "term_1": 0,

@@ -1,0 +1,36 @@
+# WANYIYI (L'AMOUR) — téléchargement Termux avec reprise. Commit figé : d4146479006da4e35d4c816a9a106eaa2b2ce3ae
+# Coupure réseau : curl reprend là où il s'est arrêté. Les covers seront ajoutées après leur création.
+
+# 1) une seule fois
+pkg install -y curl
+termux-setup-storage
+
+# 2) réglages
+B=https://raw.githubusercontent.com/Stein500/lyric/d4146479006da4e35d4c816a9a106eaa2b2ce3ae/productions/wanyiyi
+D=/storage/emulated/0/Download/wanyiyi
+mkdir -p "$D"
+
+# 3) fonction avec reprise
+dl() {
+  mkdir -p "$D/$(dirname "$1")"
+  n=0
+  until curl -fL -C - --retry 5 --retry-delay 2 --speed-time 20 --speed-limit 1024 -o "$D/$1" "$B/$1"; do
+    n=$((n+1)); [ $n -ge 20 ] && { echo "ECHEC : $1"; return 1; }
+    echo ">> coupure sur $1, reprise dans 3 s"; sleep 3
+  done
+}
+
+# 4) fichiers
+dl livrables/clip-wanyiyi-9x16.mp4
+dl livrables/clip-wanyiyi-4x5.mp4
+dl livrables/teaser-wanyiyi-9x16.mp4
+dl CAPTIONS.md
+dl FICHE-PRODUCTION.md
+dl PROMPT_UNIVERSEL_v8.1.md
+
+# 5) empreintes : chaque ligne doit finir par OK (ou « Réussi »)
+cd "$D/livrables" && sha256sum -c <<FIN
+69f1bd8c8fa0c5526c20416419769a749f208992884bc758345150d1793983d6  clip-wanyiyi-4x5.mp4
+8472e7464fd134d065c5e7a185e0acc5a87b1ad22eb477a310b6bd4c2eaa233e  clip-wanyiyi-9x16.mp4
+53cf0b0b29d2e87d0e0b4cdcb2ade32c25eb5765e963f8b42ec657a48ef12933  teaser-wanyiyi-9x16.mp4
+FIN
