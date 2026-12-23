@@ -31,7 +31,7 @@ def main() -> None:
     cfg = json.loads((PROD / "production.json").read_text(encoding="utf-8"))
     raw = json.loads((PROD / "verses_map.json").read_text(encoding="utf-8"))
     verses = raw["rows"] if isinstance(raw, dict) else raw
-    clip = PROD / "livrables/clip-nes-pour-briller.mp4"
+    clip = PROD / "livrables" / (sys.argv[1] if len(sys.argv) > 1 else "clip-wanyiyi-9x16.mp4")
     work = PROD / "work" / "frame-ocr"
     work.mkdir(parents=True, exist_ok=True)
     terms = [t.casefold() for t in source_terms()]
@@ -40,9 +40,8 @@ def main() -> None:
     masked = [v["debut_source"] for v in timed if v.get("masque") == "credit_technique"]
     credit_start = masked[0] if masked else None
     credit_end = next((v["debut_source"] for v in timed if v["debut_source"] > (credit_start or 0) and not v.get("masque")), None)
-    from render_video import ogg_opus_duration, only_match
-    duration = ogg_opus_duration(only_match(cfg["source_audio_pattern"]))
-    samples = [1.0, 22.0, 54.0, 86.0, 108.0, round(duration * 0.85, 2), round(duration - 2.0, 2), round(duration + 2.0, 2), round(duration + 4.0, 2)]
+    duration = float(cfg["duration_seconds"])
+    samples = [2.0, 9.0, 24.0, 38.5, 54.0, 72.0, 80.0, 100.5, 112.0, 126.5, 153.5, 155.0, round(duration + 2.0, 2), round(duration + 4.0, 2)]
     if credit_start is not None:
         samples.append(round(credit_start + 1.0, 2))
     rows = []
@@ -91,7 +90,7 @@ def main() -> None:
         "forbidden_terms_read": forbidden_hits,
         "passed": (credit_row is not None and not credit_row["texts"] and not forbidden_hits),
     }
-    out = PROD / "livrables/frame-ocr-report.json"
+    out = PROD / f"livrables/frame-ocr-{clip.stem}.json"
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k: report[k] for k in ("credit_window", "final_card_title_read", "forbidden_terms_read", "passed")}, ensure_ascii=False))
 

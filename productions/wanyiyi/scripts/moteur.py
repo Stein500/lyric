@@ -376,7 +376,7 @@ class Medaille:
             self.blocs.append(Bloc([(nom, t, 0)], t, .9, 40 + i, 1.1))
         self.boite = (self.cx - R - 28, self.cy - R - 28, self.cx + R + 28, self.cy + R + 28)
 
-    def dessiner(self, img, prog, t, ink, coup):
+    def dessiner(self, img, prog, t, ink, coup, badge=1.):
         n, x, y = self.n, self.cx - self.n // 2, self.cy - self.n // 2
         poser(img, self.disque.astype(np.float32), ink['halo'], x, y, OPACITE_HALO)
         poser(img, self.piste.astype(np.float32), ink['encre'], x, y)
@@ -386,7 +386,7 @@ class Medaille:
         # badge au centre : un seul nom visible à la fois, fondu, jamais superposé
         per = 4.0; k = int(t // per); u = t % per; al = min(lisse(u, .05, .55), 1 - lisse(u, per - .55, per - .05))
         b = self.blocs[k % len(self.blocs)]
-        b.peindre(img, self.cx + 2.5 * math.sin(2 * math.pi * .11 * t), self.cy + 2, ink, t, alpha=float(al) * OPACITE_BADGE, halo=False)
+        b.peindre(img, self.cx + 2.5 * math.sin(2 * math.pi * .11 * t), self.cy + 2, ink, t, alpha=float(al) * OPACITE_BADGE * badge, halo=False)
         # tête de lecture : un cœur qui bat avec la musique
         s = int(44 + 18 * coup) // 2 * 2; a = 2 * math.pi * min(prog, 1.)
         hx, hy = self.cx + self.R * math.sin(a), self.cy - self.R * math.cos(a)
@@ -478,9 +478,12 @@ class Film:
                 for v in self.S.visages(p, t):
                     c = self.M.boite
                     p['touche'] = p.get('touche', False) or (v[0] < c[2] and v[2] > c[0] and v[1] < c[3] and v[3] > c[1])
+        src = json.load(open(BASE / 'verses_map.json')); src = src if isinstance(src, list) else src.get('vers') or src['verses']
+        self.muet = min(v['debut'] for v in src if v.get('texte_affiche')) - .10 if src[0].get('masque') else 0
         if self.teaser: self.cartes = []; self.stickers = []; return
         fin = self.dur_audio
-        self.cartes = [self.carte([('Wanyiyi', 230, 0), ("(L'Amour)", 128, 1)], .55, 5.7, 71),
+        # intro muette quand l'audio s'ouvre sur un crédit parlé : aucun texte avant le premier vers, badge compris
+        self.cartes = ([] if self.muet else [self.carte([('Wanyiyi', 230, 0), ("(L'Amour)", 128, 1)], .55, 5.7, 71)]) + [
                        self.carte([('MERCI', 176, 0), ('· WTBW ·', 150, 0), ("Wanyiyi (L'Amour)", 88, 1)], fin + .15, fin + OUTRO + 1, 72)]
         self.stickers = [self.carte([('WTBW', 190, 0)], a, b, 80 + i) for i, (a, b) in enumerate(((57.3, 60.6), (138.2, 141.8)))]
         self.cloche = cloche(); self.dcl = halo_solide(np.pad(self.cloche, 40), 60)
@@ -501,7 +504,7 @@ class Film:
         t = self.t0 + i / FPS; k = min(int(round(t * FPS)), len(self.coup) - 1)
         img = self.scene(t); self.D.dessiner(img, t, float(self.niveau[k]), float(self.coup[k]), self.visages_a_lecran(t))
         prog = (i / FPS) / (self.duree - 1 / FPS) if self.teaser else t / self.dur_audio
-        self.M.dessiner(img, float(np.clip(prog, 0, 1)), t, self.plan(t)[1]['ink'], float(self.coup[k]))
+        self.M.dessiner(img, float(np.clip(prog, 0, 1)), t, self.plan(t)[1]['ink'], float(self.coup[k]), float(lisse((t - self.muet) / .4)) if self.muet else 1.)
         for x in self.stickers:
             if x['a'] <= t < x['b']:
                 q = t - x['a']; f = x['b'] - t
