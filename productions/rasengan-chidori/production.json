@@ -22,7 +22,7 @@
    1350
   ],
   "anchor": "scenes/salve-a/scene-01-naruto-ancre.jpg (+ scene-02-sasuke-ancre.jpg, scene-03-kakashi-ancre.jpg)",
-  "statut": "v2 : salve A (01-10) livree et normalisee ; salve B (11-20) au prochain tour (limite 10 images/tour) ; plans.json inchange (numeros de scenes)",
+  "statut": "v2 : salve A 10/10 + salve B 9/10 (scene 13 Narurto etincelles : generation echouee puis limite 10 images/tour atteinte au retry) = 19/20 images ; scene 13 en premier au prochain tour, puis covers",
   "tailles_generees": "salve A 912x1136, salve B 928x1152 (ratio ~0,80) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
  },
  "formats": {

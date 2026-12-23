@@ -5,7 +5,7 @@ images générées de Naruto et Sasuke en action, Kakashi, les utilisateurs du R
 La v1 (héros fictif béninois, 20 images) est archivée dans `archive-v1-fictif/` et **n'est pas livrée**.
 
 20 images au total, 2 salves de 10. **Salve A v2 (01–10) livrée au tour 3.**
-**Salve B v2 (11–20) au prochain tour** (limite : 10 images par tour).
+**Salve B v2 : 9/10 livrées au tour 4** — scène 13 en échec transitoire puis limite de 10 images/tour atteinte au réessai : **scène 13 en premier au prochain tour**.
 
 ## Charte commune v2
 
@@ -36,7 +36,10 @@ Contrôle : `qa/CONTACT-salve-a-v2-naruto.jpg` — les 3 personnages reconnaissa
 Références par scène : 01 Naruto, 02 Sasuke, 03 Kakashi, 04 Naruto+Sasuke, 05 Naruto,
 06 Sasuke, 07 Kakashi+Naruto, 08 Naruto, 09 Sasuke, 10 Kakashi.
 
-## Salve B v2 — prompts prêts (prochain tour)
+## Salve B v2 — 9/10 faites (tour 4), scène 13 restante
+
+Contrôle visuel : `qa/CONTACT-salve-b-v2-naruto.jpg` et `qa/CONTACT-19-scenes-v2.jpg` —
+Naruto/Sasuke/Kakashi cohérents, aucun texte. Scène 20 : trio de dos petit, paysage dominant (fond de carte finale).
 
 | # | Fichier cible | Référence | Sujet |
 |---|---|---|---|
@@ -51,4 +54,5 @@ Références par scène : 01 Naruto, 02 Sasuke, 03 Kakashi, 04 Naruto+Sasuke, 05
 | 19 | `scene-19-final-boom.jpg` | Naruto+Sasuke | Boom final : Rasengan contre Chidori, explosion contrôlée |
 | 20 | `scene-20-trio-horizon.jpg` | les 3 ancres | Final : trio de dos face à l'horizon, Rasengan à gauche, Chidori à droite |
 
-Après génération : normaliser 1536×1920, planche-contact, boîtes `visages.json` 11–20.
+Scène 13 restante : prompt prêt ci-dessus (référence Naruto) — à générer en premier au prochain tour,
+puis normaliser 1536×1920, planche-contact, boîte `visages.json` « 13 ».

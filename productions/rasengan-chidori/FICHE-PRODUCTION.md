@@ -67,3 +67,14 @@ DOSSIER                  : productions/rasengan-chidori/
 - `scene_plan.json`, `prompts_scenes.json`, `visages.json`, `production.json` mis à jour (v2).
   `plans.json` inchangé (mêmes numéros de scènes).
 - **Salve B v2 (11–20) au prochain tour** (limite 10 images/tour atteinte) : prompts dans `SALVES.md`.
+
+## Mise à jour tour 4 — salve B v2 (9/10)
+
+- L'artiste a réaffirmé la même demande Naruto/Sasuke/Kakashi : la salve A v2 du tour 3
+  n'a **pas** été régénérée, la salve B v2 a été générée dans la continuité.
+- **9 images livrées (11, 12, 14–20)**, normalisées 1536×1920, contrôle
+  `qa/CONTACT-salve-b-v2-naruto.jpg` / `qa/CONTACT-19-scenes-v2.jpg` : aucun texte.
+- **Scène 13 (Naruto, étincelles/Voie lactée) : génération en échec transitoire, puis limite de
+  10 images/tour atteinte lors du réessai** — elle sera la **première image du prochain tour**.
+  Total actuel : **19/20 images v2**.
+- `visages.json` : boîtes provisoires des scènes générées ajoutées (11, 12, 14–20).
