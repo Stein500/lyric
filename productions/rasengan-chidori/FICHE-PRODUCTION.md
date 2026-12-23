@@ -78,3 +78,15 @@ DOSSIER                  : productions/rasengan-chidori/
   10 images/tour atteinte lors du réessai** — elle sera la **première image du prochain tour**.
   Total actuel : **19/20 images v2**.
 - `visages.json` : boîtes provisoires des scènes générées ajoutées (11, 12, 14–20).
+
+## Mise à jour tour 5 — scène 13, covers, alternatives
+
+- Scène 13 enfin générée (1re image du tour) : **20/20 scènes v2 terminées**, normalisées 1536×1920.
+  Faiblesse signalée : visage au milieu (regard vers le ciel), menton ~58 %.
+- **6 covers 100 % IA, texte généré dans l'image** : 3 verticales 1080×1350 + 3 carrées 1080×1080.
+  Vérification à 1:1 (`qa/ZOOM-TEXTES-covers.jpg`, `qa/CONTACT-covers-v2.jpg`) : titre, sous-titre
+  et « WTBW » correctement orthographiés sur les 6, visages dégagés. Choix provisoire de l'artiste
+  à faire parmi les 6 (défaut proposé : verticale-1-duel + carrée-1-duel).
+- 3 alternatives 21–23 en `scenes/salve-c/` (propositions, `plans.json` inchangé par défaut).
+- Reste à faire : installation des dépendances du moteur, mesure des largeurs de vers (portes §7.0),
+  frames témoins d'encre, rendus 9:16 + 4:5 + teaser 10 s, contrôles §12 et scanner §3.

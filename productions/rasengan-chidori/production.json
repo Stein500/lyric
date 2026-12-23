@@ -22,7 +22,7 @@
    1350
   ],
   "anchor": "scenes/salve-a/scene-01-naruto-ancre.jpg (+ scene-02-sasuke-ancre.jpg, scene-03-kakashi-ancre.jpg)",
-  "statut": "v2 : salve A 10/10 + salve B 9/10 (scene 13 Narurto etincelles : generation echouee puis limite 10 images/tour atteinte au retry) = 19/20 images ; scene 13 en premier au prochain tour, puis covers",
+  "statut": "v2 TERMINE : 20/20 images (salve A 10 + salve B 10 dont scene 13 au tour 5) + 3 alternatives 21-23 (salve-c, hors plans par defaut)",
   "tailles_generees": "salve A 912x1136, salve B 928x1152 (ratio ~0,80) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
  },
  "formats": {
@@ -67,5 +67,19 @@
  },
  "version_moteur": "adaptee Rasengan : motif Rasengan*.ogg/.lrc, badge WTBW<->Rasengan Chidori, cartes intro/outro titre exact, teaser provisoire 13.91+10s (rendre.py)",
  "style": "anime Naruto en action (demande explicite de l'artiste, tour 3) : Naruto Rasengan spirale bleue, Sasuke Chidori foudre violette, Kakashi sensei masque ; village ninja, vallee de la cascade, aube ; visage haut, torse bas calme ; aucun texte ni logo",
- "personnages": "Naruto Uzumaki (Rasengan), Sasuke Uchiha (Chidori), Kakashi Hatake (sensei) - demande explicite de l'artiste au tour 3 ; la v1 heros fictif beninois est archivee dans archive-v1-fictif/ et n'est PAS livree"
+ "personnages": "Naruto Uzumaki (Rasengan), Sasuke Uchiha (Chidori), Kakashi Hatake (sensei) - demande explicite de l'artiste au tour 3 ; la v1 heros fictif beninois est archivee dans archive-v1-fictif/ et n'est PAS livree",
+ "covers": {
+  "nombre": 6,
+  "verticale_1080x1350": [
+   "covers/cover-verticale-1-duel.jpg",
+   "covers/cover-verticale-2-trio.jpg",
+   "covers/cover-verticale-3-sasuke.jpg"
+  ],
+  "carree_1080x1080": [
+   "covers/cover-carree-1-duel.jpg",
+   "covers/cover-carree-2-naruto.jpg",
+   "covers/cover-carree-3-duel-mains.jpg"
+  ],
+  "texte": "100% genere dans l'image (titre Rasengan Chidori + Vent et Foudre + WTBW coin haut-gauche). Verifie a 1:1 sur zooms (qa/ZOOM-TEXTES-covers.jpg, qa/CONTACT-covers-v2.jpg) : orthographe conforme sur les 6"
+ }
 }

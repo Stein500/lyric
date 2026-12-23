@@ -56,3 +56,17 @@ Naruto/Sasuke/Kakashi cohérents, aucun texte. Scène 20 : trio de dos petit, pa
 
 Scène 13 restante : prompt prêt ci-dessus (référence Naruto) — à générer en premier au prochain tour,
 puis normaliser 1536×1920, planche-contact, boîte `visages.json` « 13 ».
+
+## Salve C — tour 5 (10 images demandées par l'artiste)
+
+1. **Scène 13 livrée** (`scenes/salve-b/scene-13-naruto-etincelles.jpg`) : Naruto regardant la
+   Voie lactée, traînée d'étincelles en spirale. Point faible signalé : visage au milieu du cadre
+   (menton ~58 %), pas haut — les paroles seront placées sous le menton par le moteur.
+2. **6 covers 100 % générées dans l'image** (`covers/`, normalisées 1080×1350 / 1080×1080) :
+   verticale duel, verticale trio, verticale Sasuke, carrée duel, carrée Naruto, carrée duel-mains.
+   Lettrage vérifié en zoom : « Rasengan Chidori », « Vent et Foudre », « WTBW » — **conforme sur les 6**.
+3. **3 scènes alternatives** (`scenes/salve-c/`, hors `plans.json` par défaut, au choix) :
+   21 = alt-07 maître (têtes plus hautes), 22 = alt-19 duel (visages grands en haut),
+   23 = alt-20 trio proche (de dos, gros plan ; le symbole au dos de Kakashi est celui du costume).
+
+**Total v2 : 20/20 scènes + 3 alternatives + 6 covers.**
