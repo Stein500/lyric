@@ -89,5 +89,5 @@
   "teaser_9x16": "livrables/teaser-naruto-9x16.mp4 3352331 o sha256:31ff7ff7ff973a28a146625bd0855cf42422927146490b208d6450d6532bc4c5"
  },
  "encodage_session": "libx264 preset fast crf26 maxrate5M (reglage session pour garder chaque fichier < 51 Mo)",
- "prompt": "PROMPT_UNIVERSEL_v8.2.md racine du depot (5.5:7 remplace le 4:5, demande artiste 2026-12-23) ; copie dans ce dossier"
+ "prompt": "PROMPT_UNIVERSEL_v8.3.md racine du depot (v8.3 : chercher d'abord le depot GitHub §15 + progression circulaire obligatoire §10 ; 5.5:7 depuis v8.2) ; copie dans ce dossier"
 }
