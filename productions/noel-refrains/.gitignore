@@ -1,0 +1,12 @@
+scenes/
+scenes_5x9/
+work/
+__pycache__/
+*.pyc
+livrables/*.mp4
+livrables/*.mov
+livrables/*.jpg
+livrables/*.png
+qa/*.jpg
+qa/*.png
+qa/temoins/
