@@ -33,7 +33,7 @@ def comparer_son(f, t0, n):
     ogg = glob.glob(str(RACINE / 'Metal Alchemist*.ogg'))[0]
     lire = lambda *a: np.frombuffer(subprocess.run([FF, '-v', 'error', *a, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'], capture_output=True).stdout, np.int16).astype(float)
     a = lire('-i', ogg)[int(t0 * 8000):]; b = lire('-i', str(f)); pire = (2., 0)
-    for t in ([10, 60, 110, 165] if n > 400 else [1, 5]):
+    for t in [t for t in ([10, 60, 110, 165] if n > 400 else [1, 5]) if len(b) > (t + 4) * 8000]:   # jamais au-delà de la fin du clip
         x = b[t * 8000:(t + 4) * 8000]; best = (-1., 0)
         for d in range(-800, 801):
             i = t * 8000 + d; y = a[i:i + len(x)]; best = max(best, (float(np.corrcoef(x, y)[0, 1]), d))
