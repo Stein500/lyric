@@ -1,0 +1,146 @@
+{
+  "bells-of-joy": [
+    {
+      "debut": 52.17,
+      "fin": 54.698,
+      "scene": "01",
+      "mouvement": "avance",
+      "transition": "fondu"
+    },
+    {
+      "debut": 54.698,
+      "fin": 57.226,
+      "scene": "02",
+      "mouvement": "recule",
+      "transition": "iris"
+    },
+    {
+      "debut": 57.226,
+      "fin": 59.754,
+      "scene": "03",
+      "mouvement": "gauche",
+      "transition": "diagonale"
+    },
+    {
+      "debut": 59.754,
+      "fin": 62.282,
+      "scene": "04",
+      "mouvement": "droite",
+      "transition": "fondu"
+    },
+    {
+      "debut": 62.282,
+      "fin": 64.81,
+      "scene": "05",
+      "mouvement": "monte",
+      "transition": "iris"
+    },
+    {
+      "debut": 64.81,
+      "fin": 67.338,
+      "scene": "06",
+      "mouvement": "descend",
+      "transition": "diagonale"
+    },
+    {
+      "debut": 67.338,
+      "fin": 69.866,
+      "scene": "07",
+      "mouvement": "diagonale",
+      "transition": "fondu"
+    },
+    {
+      "debut": 69.866,
+      "fin": 72.394,
+      "scene": "08",
+      "mouvement": "avance",
+      "transition": "iris"
+    },
+    {
+      "debut": 72.394,
+      "fin": 74.922,
+      "scene": "09",
+      "mouvement": "recule",
+      "transition": "diagonale"
+    },
+    {
+      "debut": 74.922,
+      "fin": 77.45,
+      "scene": "10",
+      "mouvement": "gauche",
+      "transition": "fondu"
+    }
+  ],
+  "beat-we-ce-soir": [
+    {
+      "debut": 3.51,
+      "fin": 5.55,
+      "scene": "01",
+      "mouvement": "avance",
+      "transition": "fondu"
+    },
+    {
+      "debut": 5.55,
+      "fin": 7.59,
+      "scene": "02",
+      "mouvement": "recule",
+      "transition": "iris"
+    },
+    {
+      "debut": 7.59,
+      "fin": 9.63,
+      "scene": "03",
+      "mouvement": "gauche",
+      "transition": "diagonale"
+    },
+    {
+      "debut": 9.63,
+      "fin": 11.67,
+      "scene": "04",
+      "mouvement": "droite",
+      "transition": "fondu"
+    },
+    {
+      "debut": 11.67,
+      "fin": 13.71,
+      "scene": "05",
+      "mouvement": "monte",
+      "transition": "iris"
+    },
+    {
+      "debut": 13.71,
+      "fin": 15.75,
+      "scene": "06",
+      "mouvement": "descend",
+      "transition": "diagonale"
+    },
+    {
+      "debut": 15.75,
+      "fin": 17.79,
+      "scene": "07",
+      "mouvement": "diagonale",
+      "transition": "fondu"
+    },
+    {
+      "debut": 17.79,
+      "fin": 19.83,
+      "scene": "08",
+      "mouvement": "avance",
+      "transition": "iris"
+    },
+    {
+      "debut": 19.83,
+      "fin": 21.87,
+      "scene": "09",
+      "mouvement": "recule",
+      "transition": "diagonale"
+    },
+    {
+      "debut": 21.87,
+      "fin": 23.91,
+      "scene": "10",
+      "mouvement": "gauche",
+      "transition": "fondu"
+    }
+  ]
+}

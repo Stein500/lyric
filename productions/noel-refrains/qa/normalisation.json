@@ -1,0 +1,384 @@
+{
+  "format": "5:9",
+  "output": [
+    1080,
+    1944
+  ],
+  "songs": {
+    "bells-of-joy": {
+      "expected": 10,
+      "found": 10,
+      "complete": true,
+      "images": [
+        {
+          "file": "scene-01.jpg",
+          "source_size": [
+            720,
+            1280
+          ],
+          "crop_box": [
+            4,
+            0,
+            715,
+            1280
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-02.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-03.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-04.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-05.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-06.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-07.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-08.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-09.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-10.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        }
+      ]
+    },
+    "beat-we-ce-soir": {
+      "expected": 10,
+      "found": 10,
+      "complete": true,
+      "images": [
+        {
+          "file": "scene-01.jpg",
+          "source_size": [
+            720,
+            1280
+          ],
+          "crop_box": [
+            4,
+            0,
+            715,
+            1280
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-02.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-03.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-04.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-05.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-06.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-07.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-08.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-09.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        },
+        {
+          "file": "scene-10.jpg",
+          "source_size": [
+            768,
+            1392
+          ],
+          "crop_box": [
+            0,
+            5,
+            768,
+            1387
+          ],
+          "output_size": [
+            1080,
+            1944
+          ],
+          "ratio_error": 0.0
+        }
+      ]
+    }
+  },
+  "partial_allowed": false
+}

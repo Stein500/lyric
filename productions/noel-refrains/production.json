@@ -1,0 +1,79 @@
+{
+  "slug": "noel-refrains",
+  "songs": [
+    {
+      "slug": "bells-of-joy",
+      "title": "Bells of Joy",
+      "artist": null,
+      "artist_status": "non confirmé ; badge WTBW <-> titre, aucun nom inventé",
+      "languages": "français, anglais, langue béninoise",
+      "source_audio_pattern": "*- Bells of Joy - *.ogg",
+      "source_lrc_pattern": "*- Bells of Joy - *.lrc",
+      "source_lrc_encoding": "Windows-1252",
+      "refrain": {
+        "debut": 52.17,
+        "fin": 77.45,
+        "identification": "premier refrain complet ; fin au début du couplet suivant"
+      },
+      "scenes": {
+        "count": 10,
+        "raw_folder": "scenes/bells-of-joy",
+        "normalized_folder": "scenes_5x9/bells-of-joy",
+        "native_ratio": "5:9",
+        "size": [1080, 1944]
+      },
+      "refrain_scene_substitutions": {
+        "03": "02",
+        "05": "02"
+      }
+    },
+    {
+      "slug": "beat-we-ce-soir",
+      "title": "Beat wê ce soir",
+      "artist": null,
+      "artist_status": "non confirmé ; badge WTBW <-> titre, aucun nom inventé",
+      "languages": "français, anglais, langue béninoise",
+      "source_audio_pattern": "*- Beat wê ce soir - *.ogg",
+      "source_lrc_pattern": "*- Beat wê ce soir - *.lrc",
+      "source_lrc_encoding": "Windows-1252",
+      "refrain": {
+        "debut": 3.51,
+        "fin": 23.91,
+        "identification": "premier refrain complet ; fin au début du couplet suivant"
+      },
+      "scenes": {
+        "count": 10,
+        "raw_folder": "scenes/beat-we-ce-soir",
+        "normalized_folder": "scenes_5x9/beat-we-ce-soir",
+        "native_ratio": "5:9",
+        "size": [1080, 1944]
+      }
+    }
+  ],
+  "formats": {
+    "5x9": [1080, 1944]
+  },
+  "fps": 30,
+  "clip_outro_seconds": 5.0,
+  "lyrics": {
+    "police": "Caveat 700",
+    "base_px": 132,
+    "tailles": "176 -> 48 px, largeur réelle <= 740 px, 5 lignes maximum",
+    "halo": "dilatation, flou large, seuil dur, opaque ; remplissage par-dessus",
+    "encre": "choix par vers sur les percentiles P10/P90 du fond sous les glyphes",
+    "traduction": "français sous les vers étrangers quand le sens est confirmé ; les mots béninois non confirmés restent tels que chantés"
+  },
+  "progression": "médaille ensō, arc proportionnel au refrain, cœur battant, badge WTBW <-> titre",
+  "livraison": {
+    "refrains_seuls": true,
+    "clips_complets": true,
+    "teasers": "un teaser unique par chanson contenant le refrain entièrement, après les refrains et les clips complets"
+  },
+  "options": {
+    "MP3_DELIVERY": false,
+    "REFRAIN_GIF": false,
+    "MAKING_OF": false,
+    "ALT_GRADE": false,
+    "MOTION_COVER": false
+  }
+}

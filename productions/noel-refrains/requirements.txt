@@ -1,0 +1,5 @@
+pillow>=13
+numpy>=2
+opencv-python-headless==4.10.0.84
+mutagen>=1.48
+imageio-ffmpeg>=0.8

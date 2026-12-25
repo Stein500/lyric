@@ -1,4 +1,10 @@
-# PROMPT UNIVERSEL DE PRODUCTION LYRICS — v6.3
+> **VERSION COURANTE : v8.3 — Noël 5:9, refrains puis clips complets.**
+> Le prompt autonome à utiliser est **[PROMPT_UNIVERSEL_v8.3.md](PROMPT_UNIVERSEL_v8.3.md)**.
+> Les versions v6.3 à v7.0 ci-dessous sont conservées comme historique ; elles ne définissent plus le format de cette production.
+
+---
+
+# Archive — PROMPT UNIVERSEL DE PRODUCTION LYRICS — v6.3
 ## « WTBW SALUT & STICKERS DOUX — ÇA BOUGE, SANS VOILER LA PAROLE »
 > Remplace la v6.2. Trois apports mesurés : **badge clignotant DSKY ↔ WTBW**, **couverture TikTok**, et le
 > **lettrage peint corrigé** (contour par dilatation, halo serré, décalage par plan). Tout le reste est conservé
