@@ -7,7 +7,7 @@ from moteur import BASE
 
 # Mesures manuelles sur les planches salve-a/salve-b (tuiles 275x440) ; [] = aucun visage humain net.
 BOITES = {
- '01': [0.07, 0.10, 0.32, 0.28],   # héros de dos, tête haut-gauche
+ '01': [0.66, 0.11, 0.94, 0.28],   # héros à droite face à la forge
  '02': [0.41, 0.15, 0.61, 0.31],   # marteau levé, tête sous la gerbe
  '03': [0.42, 0.08, 0.95, 0.66],   # gros plan visage moitié droite, menton bas
  '04': [0.55, 0.08, 0.80, 0.26],   # accoudé à l'enclume, tête à droite
@@ -17,18 +17,18 @@ BOITES = {
  '08': [0.38, 0.10, 0.57, 0.26],   # aura centrée
  '09': [],                          # gemme
  '10': [],                          # capuchons, visages dans l'ombre
- '11': [0.25, 0.22, 0.44, 0.36],   # agenouillé, tête gauche-basse
+ '11': [0.58, 0.10, 0.80, 0.27],   # relevé à droite, silhouettes à gauche
  '12': [],                          # forge noire, yeux seuls
  '13': [0.36, 0.23, 0.57, 0.38],   # lame vers l'aube, tête centre
  '14': [0.44, 0.22, 0.63, 0.38],   # cadence
  '15': [],                          # capuchons
  '16': [],                          # couronne
- '17': [0.15, 0.09, 0.43, 0.37],   # chant, tête haut-gauche
+ '17': [0.55, 0.04, 0.82, 0.22],   # chant, tête haut-droite
  '18': [],                          # cœur-machine
  '19': [0.42, 0.03, 0.68, 0.24],   # compas, tête haut-centre
  '20': [],                          # silhouette lointaine
- '21': [0.38, 0.10, 0.60, 0.30],
- '22': [0.38, 0.10, 0.60, 0.30],
+ '21': [0.50, 0.26, 0.68, 0.42],   # héros dansant centre-bas
+ '22': [0.60, 0.09, 0.82, 0.28],   # marche vers la porte, tête à droite
  '23': [],                          # halle-forge seule
  '24': [],                          # mains + cœur
 }
