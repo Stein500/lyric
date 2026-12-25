@@ -3,9 +3,9 @@ ou si un clip n'est pas conforme (dimensions, images, noir, gel, cercle, son).
 Les mots interdits sont lus dans la source au moment du contrôle : ils ne sont écrits nulle part ici."""
 import glob, json, math, pathlib, re, subprocess, sys
 import cv2, numpy as np
-from moteur import BASE, FF, FORMATS, RACINE, masque_coeur
+from moteur import BASE, FF, FPS, OUTRO, FORMATS, RACINE, masque_coeur, lire_audio
 
-lrc = pathlib.Path(glob.glob(str(RACINE / 'Wanyiyi*.lrc'))[0])
+lrc = pathlib.Path(glob.glob(str(RACINE / 'Metal Alchemist*.lrc'))[0])
 credits = [l.split(']', 1)[1] for l in lrc.read_bytes().decode('cp1252').splitlines() if re.search(r'\bbeat\b', l, re.I)]
 INTERDITS = sorted({m.lower() for c in credits for m in re.findall(r'\w{4,}', c) if m.lower() != 'beat'} |
                    {'beat w'} | {lrc.stem.rsplit(' - ', 1)[-1].lower()})
@@ -30,7 +30,7 @@ def angle_cercle(im, F):
 
 def comparer_son(f, t0, n):
     """Le son du clip est-il bien celui du maître, au bon endroit ? Corrélation et décalage, sans écoute."""
-    ogg = glob.glob(str(RACINE / 'Wanyiyi*.ogg'))[0]
+    ogg = glob.glob(str(RACINE / 'Metal Alchemist*.ogg'))[0]
     lire = lambda *a: np.frombuffer(subprocess.run([FF, '-v', 'error', *a, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'], capture_output=True).stdout, np.int16).astype(float)
     a = lire('-i', ogg)[int(t0 * 8000):]; b = lire('-i', str(f)); pire = (2., 0)
     for t in ([10, 60, 110, 165] if n > 400 else [1, 5]):
@@ -40,6 +40,10 @@ def comparer_son(f, t0, n):
         pire = min(pire, best)
     return dict(correlation=round(pire[0], 4), decalage_ms=round(-pire[1] / 8, 2))
 
+DUR_AUDIO = len(lire_audio()) / 48000                      # 92,93 s (maître opus)
+T0_TEASER = 37.77                                          # début du teaser (refrain, d'après le LRC)
+ATT = {'teaser': (1100, 1760, 300), 'clip': (1100, 1760, math.ceil((DUR_AUDIO + OUTRO) * FPS - 1e-6))}
+
 rap, faute = {}, 0
 dossier = pathlib.Path(sys.argv[1])
 for f in sorted(p for p in dossier.iterdir() if p.suffix in ('.mp4', '.jpg', '.png')):
@@ -48,20 +52,22 @@ for f in sorted(p for p in dossier.iterdir() if p.suffix in ('.mp4', '.jpg', '.p
     r = dict(octets=len(data), interdits_trouves=sum(tr.values()), test_a_l_envers_mot_ajoute_detecte=piege >= 1)
     faute |= sum(tr.values()) > 0 or piege < 1
     if f.suffix == '.mp4':
+        genre = 'teaser' if f.stem.startswith('teaser') else 'clip'; W, H, n_att = ATT[genre]
         info = ff('-i', str(f)); w, h = map(int, re.search(r', (\d{3,4})x(\d{3,4})', info).groups())
         plein = ff('-i', str(f), '-vf', 'blackdetect=d=0.05:pix_th=0.10,freezedetect=n=-70dB:d=0.5', '-af', 'ebur128=peak=true', '-f', 'null', '-')
         strict = ff('-i', str(f), '-an', '-vf', 'blackdetect=d=0.05:pic_th=0.98:pix_th=0.10,freezedetect', '-f', 'null', '-')
         n = int(re.findall(r'frame=\s*(\d+)', plein)[-1]); s = plein[plein.rfind('Summary:'):]
+        D = DUR_AUDIO + OUTRO if genre == 'clip' else 10     # progression cercle : t/dur_audio (clip) ou t/(duree-1/30) (teaser)
+        attendu = (lambda t: min(1, t / (D - 1 / FPS))) if genre == 'teaser' else (lambda t: min(1, t / DUR_AUDIO))
         r.update(dimensions=f'{w}x{h}', images=n, duree=round(n / 30, 3), codec=re.findall(r'(?:Video|Audio): (\w+)', info)[:2],
                  cadence=re.search(r'([\d.]+) fps', info).group(1), couleur=bool(re.search(r'\(tv, bt709[,)]', info)), metadonnees=re.findall(r'(?:encoder|title|artist|comment|handler_name)\s*:\s*(.*)', info),
                  faststart=data.find(b'moov') < data.find(b'mdat'), noir_pix010=plein.count('black_start'), noir_pic098=strict.count('black_start'),
                  gels_70dB=plein.count('freeze_start'), gels_defaut=strict.count('freeze_start'), lufs=float(re.search(r'I:\s+(-?[\d.]+)', s).group(1)),
                  lra=float(re.search(r'LRA:\s+([\d.]+)', s).group(1)), crete_vraie=float(re.search(r'Peak:\s+(-?[\d.]+)', s).group(1)))
-        F = FORMATS['9x16' if h == 1920 else '4x5']; D = 174.29 if n > 400 else 10
-        r['cercle'] = [dict(t=t, attendu=round(min(1, t / D), 3), mesure=round(angle_cercle(image(str(f), t, w, h), F), 3)) for t in ([20, 60, 95, 130, 160, 178] if n > 400 else [2.5, 5, 7.5])]
-        ATT = {'clip-wanyiyi-9x16': (1080, 1920, 5379), 'clip-wanyiyi-4x5': (1080, 1350, 5379), 'teaser-wanyiyi-9x16': (1080, 1920, 300)}[f.stem]
-        r['son'] = comparer_son(f, 36.30 if n <= 400 else 0., n)
-        r['conforme'] = bool((w, h, n) == ATT and r['cadence'] == '30' and r['codec'] == ['h264', 'aac'] and r['couleur'] and r['faststart'] and not r['noir_pix010'] and not r['noir_pic098']
+        F = FORMATS['5x8']
+        r['cercle'] = [dict(t=t, attendu=round(attendu(t), 3), mesure=round(angle_cercle(image(str(f), t, w, h), F), 3)) for t in ([15, 40, 65, 90] if genre == 'clip' else [2.5, 5, 7.5])]
+        r['son'] = comparer_son(f, 0. if genre == 'clip' else T0_TEASER, n)
+        r['conforme'] = bool((w, h, n) == (W, H, n_att) and r['cadence'] == '30' and r['codec'] == ['h264', 'aac'] and r['couleur'] and r['faststart'] and not r['noir_pix010'] and not r['noir_pic098']
                              and not r['gels_70dB'] and all(abs((c['attendu'] - c['mesure'] + .5) % 1 - .5) <= .015 for c in r['cercle']) and not [m for m in r['metadonnees'] if m.strip()] and r['son']['correlation'] > .98 and abs(r['son']['decalage_ms']) <= 25)
         faute |= not r['conforme']
     rap[f.name] = r

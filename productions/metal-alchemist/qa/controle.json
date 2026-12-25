@@ -1,0 +1,47 @@
+{
+ "teaser-metal-alchemist-5x8.mp4": {
+  "octets": 5230377,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1100x1760",
+  "images": 300,
+  "duree": 10.0,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pic098": 0,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -13.0,
+  "lra": 1.0,
+  "crete_vraie": -1.2,
+  "cercle": [
+   {
+    "t": 2.5,
+    "attendu": 0.251,
+    "mesure": 0.25
+   },
+   {
+    "t": 5,
+    "attendu": 0.502,
+    "mesure": 0.503
+   },
+   {
+    "t": 7.5,
+    "attendu": 0.753,
+    "mesure": 0.753
+   }
+  ],
+  "son": {
+   "correlation": 0.9999,
+   "decalage_ms": 0.0
+  },
+  "conforme": true
+ }
+}
