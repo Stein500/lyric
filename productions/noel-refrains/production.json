@@ -66,8 +66,8 @@
   "progression": "médaille ensō, arc proportionnel au refrain, cœur battant, badge WTBW <-> titre",
   "livraison": {
     "refrains_seuls": true,
-    "clips_complets": false,
-    "teasers": "un teaser unique par chanson contenant le refrain entièrement, après les refrains"
+    "clips_complets": true,
+    "teasers": "un teaser unique par chanson contenant le refrain entièrement, après les refrains et les clips complets"
   },
   "options": {
     "MP3_DELIVERY": false,

@@ -6,9 +6,12 @@ __pycache__/
 livrables/*.mp4
 !livrables/refrain-bells-of-joy-5x9.mp4
 !livrables/refrain-beat-we-ce-soir-5x9.mp4
+!livrables/clip-bells-of-joy-5x9.mp4
+!livrables/clip-beat-we-ce-soir-5x9.mp4
 livrables/*.mov
 livrables/*.jpg
 livrables/*.png
 qa/*.jpg
 qa/*.png
 qa/temoins/
+qa/temoins-clips/

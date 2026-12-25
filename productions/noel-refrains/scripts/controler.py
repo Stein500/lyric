@@ -215,6 +215,7 @@ def control_video(song: dict, mode: str = "refrains") -> dict:
         and not row["gels_70dB"]
         and circle_ok
         and sound["correlation"] > .95
+        and sound["decalage_ms"] is not None
         and abs(sound["decalage_ms"]) <= 50
         and not collisions
     )

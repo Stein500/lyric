@@ -1,0 +1,128 @@
+{
+  "bells-of-joy": {
+    "fichier": "clip-bells-of-joy-5x9.mp4",
+    "kind": "clip_complet",
+    "audio_duree_decodee": 138.623146,
+    "duree_attendue": 143.623146,
+    "octets": 37798822,
+    "dimensions": "1080x1944",
+    "images": 4309,
+    "images_attendues": 4309,
+    "duree": 143.633,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "cadence": 30.0,
+    "couleur_bt709": true,
+    "metadonnees": [],
+    "faststart": true,
+    "noir_pix010": 0,
+    "noir_pic098": 0,
+    "gels_70dB": 0,
+    "gels_defaut": 0,
+    "lufs": -13.9,
+    "lra": 11.1,
+    "crete_vraie": -0.5,
+    "cercle": [
+      {
+        "t": 5.0,
+        "attendu": 0.035,
+        "mesure": 0.032
+      },
+      {
+        "t": 30.0,
+        "attendu": 0.209,
+        "mesure": 0.207
+      },
+      {
+        "t": 60.0,
+        "attendu": 0.418,
+        "mesure": 0.418
+      },
+      {
+        "t": 90.0,
+        "attendu": 0.627,
+        "mesure": 0.629
+      },
+      {
+        "t": 120.0,
+        "attendu": 0.835,
+        "mesure": 0.836
+      }
+    ],
+    "son": {
+      "correlation": 0.9994,
+      "decalage_ms": 0.0,
+      "fenetres_valides": 6,
+      "methode": "corrélation à 2000 Hz, fenêtres de 2 s, décalage ±100 ms"
+    },
+    "medaille_touche_visage": [],
+    "ocr": "non mesuré",
+    "ecoute_humaine": "non mesurée",
+    "conforme": true
+  },
+  "beat-we-ce-soir": {
+    "fichier": "clip-beat-we-ce-soir-5x9.mp4",
+    "kind": "clip_complet",
+    "audio_duree_decodee": 168.019604,
+    "duree_attendue": 173.019604,
+    "octets": 52862262,
+    "dimensions": "1080x1944",
+    "images": 5191,
+    "images_attendues": 5191,
+    "duree": 173.033,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "cadence": 30.0,
+    "couleur_bt709": true,
+    "metadonnees": [],
+    "faststart": true,
+    "noir_pix010": 0,
+    "noir_pic098": 0,
+    "gels_70dB": 0,
+    "gels_defaut": 0,
+    "lufs": -14.2,
+    "lra": 7.6,
+    "crete_vraie": -1.1,
+    "cercle": [
+      {
+        "t": 5.0,
+        "attendu": 0.029,
+        "mesure": 0.028
+      },
+      {
+        "t": 30.0,
+        "attendu": 0.173,
+        "mesure": 0.172
+      },
+      {
+        "t": 60.0,
+        "attendu": 0.347,
+        "mesure": 0.346
+      },
+      {
+        "t": 90.0,
+        "attendu": 0.52,
+        "mesure": 0.523
+      },
+      {
+        "t": 120.0,
+        "attendu": 0.694,
+        "mesure": 0.695
+      }
+    ],
+    "son": {
+      "correlation": 0.9999,
+      "decalage_ms": 0.0,
+      "fenetres_valides": 6,
+      "methode": "corrélation à 2000 Hz, fenêtres de 2 s, décalage ±100 ms"
+    },
+    "medaille_touche_visage": [],
+    "ocr": "non mesuré",
+    "ecoute_humaine": "non mesurée",
+    "conforme": true
+  }
+}
