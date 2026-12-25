@@ -203,7 +203,7 @@ def composer(txt, trad, hauteur, refrain, graine):
             lignes = [(s, t, 0) for s in l1]
             if trad:
                 l2 = None
-                for t2 in [x for x in (112, 104, 96, 88, 80, 74, 66, 60) if x <= t * .68]:
+                for t2 in [x for x in (112, 104, 96, 88, 80, 74, 66, 60, 54, 48, 42, 36, 32, 28, 24) if x <= t * .68]:
                     l2 = next((r for n in (1, 2) if (r := couper(trad, t2, n))), None)
                     if l2: break
                 if not l2: continue

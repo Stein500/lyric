@@ -1,3 +1,5 @@
+> **Archive v4.2.** Pour la production Noël actuelle, utiliser le prompt autonome **[PROMPT_UNIVERSEL_v8.3.md](PROMPT_UNIVERSEL_v8.3.md)**.
+
 # 🎬 PROMPT UNIVERSEL DE PRODUCTION LYRICS — v4.2 (FINALE RIGOUREUSE)
 
 **Artiste de référence :** Daïsky  

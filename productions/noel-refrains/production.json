@@ -54,6 +54,7 @@
     "5x9": [1080, 1944]
   },
   "fps": 30,
+  "clip_outro_seconds": 5.0,
   "lyrics": {
     "police": "Caveat 700",
     "base_px": 132,

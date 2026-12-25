@@ -262,9 +262,14 @@ class RefrainFilm:
             menton = self.menton_for(a, b)
             defil = 70.0
             available = F["bas"] - menton - 46 - defil
+            # Sur les plans complets, certains visages sont bas : on supprime le
+            # défilement plutôt que de faire passer les lettres sur un visage.
             if available < 180:
+                defil = 0.0
+                available = F["bas"] - menton - 46
+            if available < 120:
                 raise RuntimeError(f"Zone paroles trop petite pour {v['id']} : {available:.0f} px")
-            block = moteur.composer(v["texte_affiche"], v.get("traduction"), available, True, 1000 + i)
+            block = moteur.composer(v["texte_affiche"], v.get("traduction"), available, v.get("refrain", True), 1000 + i)
             cy = min(
                 max(menton + 46 + block.hauteur / 2, F["vise"]),
                 F["bas"] - defil - block.hauteur / 2,
