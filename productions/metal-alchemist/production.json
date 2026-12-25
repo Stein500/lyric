@@ -8,12 +8,13 @@
  "source_lrc_pattern": "Metal Alchemist*.lrc",
  "source_lrc_encoding": "Windows-1252",
  "duration_seconds": 92.93,
- "regle_format": "OBLIGATOIRE (demande artiste) : vidéo + teaser en 5:8 uniquement, plus de 9:16 ; une seule cover. À intégrer au prompt universel.",
+ "regle_format": "OBLIGATOIRE (demande artiste) : vidéo + teaser en 5:8 uniquement, plus de 9:16 ; une seule cover. Intégrée au prompt universel (PROMPT_UNIVERSEL_v8.4.md, §0.3).",
  "scenes": {
   "count": 24,
   "salves": [
-   12,
-   12
+   10,
+   10,
+   4
   ],
   "native_ratio": "5:8",
   "size": [
@@ -47,9 +48,11 @@
  },
  "covers": {
   "count": 1,
-  "format": "verticale 5:8 (1100x1760), 100% IA texte compris"
+  "format": "verticale 5:8 (1100x1760), 100% IA texte compris",
+  "fichier": "livrables/cover-metal-alchemist-5x8.jpg",
+  "texte": "sans texte (artiste à l'écran non confirmé ; 100 % IA)"
  },
- "style": "Forge & alchimie : forgeron-alchimiste puissant, métal en fusion, étincelles, or et noir profond, énergie boom boom. Palette : noir profond, or/ambre en fusion, orange braise, acier.",
+ "style": "Anime alchimie (carte blanche artiste, consignée avant génération) : cel-shading TV 2000s, contours d'encre nets, aplats francs, cercles de transmutation bleu-blanc gravés, forge noir/or/braise ; casting = héros forgeron-alchimiste ouest-africain + antagonistes encapuchonnés à l'ouroboros + porte monumentale gravée + gemme rouge.",
  "options": {
   "MP3_DELIVERY": false,
   "REFRAIN_GIF": false,
