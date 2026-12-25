@@ -1,0 +1,10 @@
+numpy
+opencv-python-headless
+pillow
+imageio-ffmpeg
+mutagen
+# relecture OCR : pip install --no-deps rapidocr-onnxruntime==1.4.4 puis ces quatre paquets
+onnxruntime
+pyclipper
+shapely
+pyyaml

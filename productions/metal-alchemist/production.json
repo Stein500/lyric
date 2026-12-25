@@ -1,0 +1,60 @@
+{
+ "slug": "metal-alchemist",
+ "title": "Metal Alchemist",
+ "artist": null,
+ "artist_status": "non confirmé ; badge WTBW <-> titre, aucun nom inventé (le nom du fichier source est un crédit technique, jamais affiché)",
+ "language": "français, fon (langue béninoise)",
+ "source_audio_pattern": "Metal Alchemist*.ogg",
+ "source_lrc_pattern": "Metal Alchemist*.lrc",
+ "source_lrc_encoding": "Windows-1252",
+ "duration_seconds": 92.93,
+ "regle_format": "OBLIGATOIRE (demande artiste) : vidéo + teaser en 5:8 uniquement, plus de 9:16 ; une seule cover. À intégrer au prompt universel.",
+ "scenes": {
+  "count": 24,
+  "salves": [
+   12,
+   12
+  ],
+  "native_ratio": "5:8",
+  "size": [
+   1375,
+   2200
+  ],
+  "anchor": "scenes/salve-a/scene-01-ancre.jpg"
+ },
+ "formats": {
+  "5x8": [
+   1100,
+   1760
+  ]
+ },
+ "fps": 30,
+ "lyrics": {
+  "police": "Caveat 700",
+  "base_px": 132,
+  "tailles": "132 px de base, jusqu'à 176 px pour les vers courts",
+  "traduction": "vers en fon traduits en français dessous (or ou vermillon) quand le sens est confirmé ; sinon signalés",
+  "halo": "recette de Nés Pour Briller : dilatation 15 px, flou 0,24 x taille, seuil 12, opaque"
+ },
+ "progression": "cercle ensō proportionnel, coeur qui bat, badge WTBW <-> Metal Alchemist au centre",
+ "teaser": {
+  "count": 1,
+  "source_start": 37.77,
+  "source_end": 47.77,
+  "duration_seconds": 10.0,
+  "frames": 300,
+  "format": "5:8"
+ },
+ "covers": {
+  "count": 1,
+  "format": "verticale 5:8 (1100x1760), 100% IA texte compris"
+ },
+ "style": "Forge & alchimie : forgeron-alchimiste puissant, métal en fusion, étincelles, or et noir profond, énergie boom boom. Palette : noir profond, or/ambre en fusion, orange braise, acier.",
+ "options": {
+  "MP3_DELIVERY": false,
+  "REFRAIN_GIF": false,
+  "MAKING_OF": false,
+  "ALT_GRADE": false,
+  "MOTION_COVER": false
+ }
+}
