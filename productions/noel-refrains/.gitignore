@@ -4,6 +4,8 @@ work/
 __pycache__/
 *.pyc
 livrables/*.mp4
+!livrables/refrain-bells-of-joy-5x9.mp4
+!livrables/refrain-beat-we-ce-soir-5x9.mp4
 livrables/*.mov
 livrables/*.jpg
 livrables/*.png
