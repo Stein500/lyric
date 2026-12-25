@@ -1,0 +1,1312 @@
+{
+  "scan_scope": "all production-folder files except this generated report and work caches",
+  "forbidden_rule_id": "technical_credit_terms_from_source",
+  "term_count": 4,
+  "terms_redacted_from_report": true,
+  "scanned_file_count": 98,
+  "forbidden_total_occurrences": 0,
+  "metadata_check_errors": 0,
+  "synthetic_reverse_tests": {
+    "term_1": {
+      "method": "synthetic in-memory insertion through the same byte/filename/metadata counter; nothing persisted",
+      "detected_occurrences": 3,
+      "expected": 3,
+      "passed": true
+    },
+    "term_2": {
+      "method": "synthetic in-memory insertion through the same byte/filename/metadata counter; nothing persisted",
+      "detected_occurrences": 3,
+      "expected": 3,
+      "passed": true
+    },
+    "term_3": {
+      "method": "synthetic in-memory insertion through the same byte/filename/metadata counter; nothing persisted",
+      "detected_occurrences": 3,
+      "expected": 3,
+      "passed": true
+    },
+    "term_4": {
+      "method": "synthetic in-memory insertion through the same byte/filename/metadata counter; nothing persisted",
+      "detected_occurrences": 3,
+      "expected": 3,
+      "passed": true
+    }
+  },
+  "files": [
+    {
+      "file": ".gitignore",
+      "size_bytes": 139,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "CAPTIONS.md",
+      "size_bytes": 383,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "CARTE-VERS.md",
+      "size_bytes": 1223,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "FICHE-PRODUCTION.md",
+      "size_bytes": 2774,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "assets/fonts/Caveat-700.ttf",
+      "size_bytes": 112788,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "assets/fonts/OFL.txt",
+      "size_bytes": 4385,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "livrables/refrain-beat-we-ce-soir-5x9.mp4",
+      "size_bytes": 7379984,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "livrables/refrain-bells-of-joy-5x9.mp4",
+      "size_bytes": 7478163,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_ffmpeg_container_metadata"
+    },
+    {
+      "file": "plans.json",
+      "size_bytes": 2747,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "production.json",
+      "size_bytes": 2625,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/controle.json",
+      "size_bytes": 2242,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/final-beat-we-ce-soir-01.jpg",
+      "size_bytes": 154971,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-beat-we-ce-soir-02.jpg",
+      "size_bytes": 142240,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-beat-we-ce-soir-03.jpg",
+      "size_bytes": 152604,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-beat-we-ce-soir-04.jpg",
+      "size_bytes": 157471,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-beat-we-ce-soir-05.jpg",
+      "size_bytes": 165865,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-beat-we-ce-soir-06.jpg",
+      "size_bytes": 163714,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-bells-of-joy-01.jpg",
+      "size_bytes": 161858,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-bells-of-joy-02.jpg",
+      "size_bytes": 124734,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-bells-of-joy-03.jpg",
+      "size_bytes": 155755,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-bells-of-joy-04.jpg",
+      "size_bytes": 120634,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-bells-of-joy-05.jpg",
+      "size_bytes": 167449,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/final-bells-of-joy-06.jpg",
+      "size_bytes": 121428,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/grille-visages.jpg",
+      "size_bytes": 589208,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/lisibilite-beat-we-ce-soir-temoins.json",
+      "size_bytes": 4282,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/lisibilite-beat-we-ce-soir.json",
+      "size_bytes": 4274,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/lisibilite-bells-of-joy-temoins.json",
+      "size_bytes": 4254,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/lisibilite-bells-of-joy.json",
+      "size_bytes": 4246,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/normalisation.json",
+      "size_bytes": 7026,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/planche-beat.jpg",
+      "size_bytes": 607345,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-bells.jpg",
+      "size_bytes": 583081,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-final-beat-we-ce-soir.jpg",
+      "size_bytes": 568815,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-final-bells-of-joy.jpg",
+      "size_bytes": 527406,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-intermediaire.jpg",
+      "size_bytes": 326094,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/planche-temoins.jpg",
+      "size_bytes": 735570,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/scan-initial.json",
+      "size_bytes": 21239,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "qa/temoins/beat-we-ce-soir/beat-we-ce-soir-v01.jpg",
+      "size_bytes": 545410,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/beat-we-ce-soir/beat-we-ce-soir-v02.jpg",
+      "size_bytes": 527002,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/beat-we-ce-soir/beat-we-ce-soir-v03.jpg",
+      "size_bytes": 553505,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/beat-we-ce-soir/beat-we-ce-soir-v04.jpg",
+      "size_bytes": 556327,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/beat-we-ce-soir/beat-we-ce-soir-v05.jpg",
+      "size_bytes": 575754,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/beat-we-ce-soir/beat-we-ce-soir-v06.jpg",
+      "size_bytes": 720607,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/bells-of-joy/bells-of-joy-v09.jpg",
+      "size_bytes": 559433,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/bells-of-joy/bells-of-joy-v10.jpg",
+      "size_bytes": 461442,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/bells-of-joy/bells-of-joy-v11.jpg",
+      "size_bytes": 484385,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/bells-of-joy/bells-of-joy-v12.jpg",
+      "size_bytes": 402900,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/bells-of-joy/bells-of-joy-v13.jpg",
+      "size_bytes": 571225,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "qa/temoins/bells-of-joy/bells-of-joy-v14.jpg",
+      "size_bytes": 606982,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "requirements.txt",
+      "size_bytes": 88,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-01-ancre.jpg",
+      "size_bytes": 219126,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-02-tambours.jpg",
+      "size_bytes": 245666,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-03-cloches-enfants.jpg",
+      "size_bytes": 241080,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-04-paix-amour.jpg",
+      "size_bytes": 248252,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-05-etoiles.jpg",
+      "size_bytes": 262295,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-06-fete.jpg",
+      "size_bytes": 254218,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-07-repas.jpg",
+      "size_bytes": 257952,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-08-cadeaux.jpg",
+      "size_bytes": 245701,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-09-famille.jpg",
+      "size_bytes": 336276,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/beat-we-ce-soir/scene-10-final.jpg",
+      "size_bytes": 251971,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-01-ancre.jpg",
+      "size_bytes": 232403,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-02-cloches.jpg",
+      "size_bytes": 214724,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-03-enfants.jpg",
+      "size_bytes": 231737,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-04-repas.jpg",
+      "size_bytes": 257783,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-05-etoiles.jpg",
+      "size_bytes": 230809,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-06-paix-espoir.jpg",
+      "size_bytes": 160895,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-07-fete.jpg",
+      "size_bytes": 260386,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-08-cadeaux.jpg",
+      "size_bytes": 271632,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-09-famille.jpg",
+      "size_bytes": 273427,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes/bells-of-joy/scene-10-aube.jpg",
+      "size_bytes": 184662,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-01.jpg",
+      "size_bytes": 843505,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-02.jpg",
+      "size_bytes": 847926,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-03.jpg",
+      "size_bytes": 843650,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-04.jpg",
+      "size_bytes": 864072,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-05.jpg",
+      "size_bytes": 921130,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-06.jpg",
+      "size_bytes": 890238,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-07.jpg",
+      "size_bytes": 897182,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-08.jpg",
+      "size_bytes": 857940,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-09.jpg",
+      "size_bytes": 1189382,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/beat-we-ce-soir/scene-10.jpg",
+      "size_bytes": 883996,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-01.jpg",
+      "size_bytes": 899838,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-02.jpg",
+      "size_bytes": 744514,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-03.jpg",
+      "size_bytes": 807740,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-04.jpg",
+      "size_bytes": 899724,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-05.jpg",
+      "size_bytes": 820605,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-06.jpg",
+      "size_bytes": 570632,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-07.jpg",
+      "size_bytes": 905012,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-08.jpg",
+      "size_bytes": 944982,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-09.jpg",
+      "size_bytes": 947327,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scenes_5x9/bells-of-joy/scene-10.jpg",
+      "size_bytes": 641202,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "checked_image_info_exif"
+    },
+    {
+      "file": "scripts/construire_cartes.py",
+      "size_bytes": 4823,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/controler.py",
+      "size_bytes": 7873,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/finaliser.py",
+      "size_bytes": 835,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/moteur.py",
+      "size_bytes": 33023,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/normaliser_scenes.py",
+      "size_bytes": 3261,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/rendre_refrains.py",
+      "size_bytes": 19333,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "scripts/scan_deliverables.py",
+      "size_bytes": 9009,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "verses_map.json",
+      "size_bytes": 26375,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    },
+    {
+      "file": "visages.json",
+      "size_bytes": 2989,
+      "forbidden_rule": "technical_credit_terms_from_source",
+      "term_occurrences": {
+        "term_1": 0,
+        "term_2": 0,
+        "term_3": 0,
+        "term_4": 0
+      },
+      "total_occurrences": 0,
+      "metadata_status": "not_applicable"
+    }
+  ],
+  "passed": true
+}

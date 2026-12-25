@@ -19,13 +19,14 @@
 - Paroles ajoutées par le moteur : Caveat 700, halo opaque, encre adaptative, médaille ensō.
 - Les images peuvent être réutilisées. Pour le refrain de **Bells of Joy**, les plans 03 et 05 sont substitués à la scène 02 afin de ne pas couvrir les visages bas ; ce choix est consigné dans `production.json` et les rapports QA.
 
-## État au tour de préparation
+## Livrables des refrains
 
-- Limite de l’outil : 10 images IA par tour.
-- Images IA déjà générées : 6 pour Bells of Joy et 4 pour Beat wê ce soir.
-- Les images témoins et les rapports de lisibilité sont des QA partiels, pas des clips livrés.
-- Aucun clip final n’est déclaré tant que chaque salve n’a pas 10 images normalisées.
-- OCR et écoute humaine : non mesurés.
+- `livrables/refrain-bells-of-joy-5x9.mp4` : 25,300 s, 759 images, 7 478 163 octets ; SHA-256 `096c78cf4eda6bcac9c5d0663c67459f3786dd8d62dffd417a9b8a91c01909aa`.
+- `livrables/refrain-beat-we-ce-soir-5x9.mp4` : 20,400 s, 612 images, 7 379 984 octets ; SHA-256 `d2de8e3a0904646e56df1d27b7100cd31dde64868155b5edd103193003cd884b`.
+- Les 20 images IA sont normalisées en 5:9. Les deux MP4 sont des refrains seuls, pas les clips complets.
+- Contrôles `qa/controle.json` : dimensions, images, cadence, codecs, BT.709, faststart, noir, gel, son et cercle : **conformes pour les deux fichiers**.
+- Scanner `livrables/scan-report.json` : 0 occurrence de crédit interdit ; les 4 tests à l’envers détectent chacun 3 occurrences injectées.
+- OCR et écoute humaine : non mesurés. La corrélation audio avec le maître est mesurée à 1,0 avec décalage 0 ms.
 
 ## Commandes
 
