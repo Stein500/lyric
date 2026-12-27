@@ -55,61 +55,61 @@
  },
  {
   "debut": 53.05,
-  "scene": "04",
+  "scene": "11",
   "mouvement": "avance",
   "transition": "fondu"
  },
  {
   "debut": 58.48,
-  "scene": "05",
+  "scene": "12",
   "mouvement": "recule",
   "transition": "fondu"
  },
  {
   "debut": 65.97,
-  "scene": "08",
+  "scene": "13",
   "mouvement": "droite",
   "transition": "diagonale"
  },
  {
   "debut": 73.04,
-  "scene": "06",
+  "scene": "14",
   "mouvement": "gauche",
   "transition": "fondu"
  },
  {
   "debut": 74.3,
-  "scene": "09",
+  "scene": "15",
   "mouvement": "monte",
   "transition": "fondu"
  },
  {
   "debut": 78.27,
-  "scene": "11",
+  "scene": "16",
   "mouvement": "avance",
   "transition": "iris"
  },
  {
   "debut": 79.06,
-  "scene": "12",
+  "scene": "17",
   "mouvement": "droite",
   "transition": "fondu"
  },
  {
   "debut": 81.53,
-  "scene": "01",
+  "scene": "18",
   "mouvement": "gauche",
   "transition": "fondu"
  },
  {
   "debut": 85.02,
-  "scene": "10",
+  "scene": "19",
   "mouvement": "avance",
   "transition": "iris"
  },
  {
   "debut": 93.21,
-  "scene": "12",
+  "scene": "20",
   "mouvement": "recule",
   "transition": "fondu"
  }

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "11",
+    "image": "scenes/salve-b/scene-11-mainlumiere.jpg",
+    "description": "Main de lumière rejoignant la main humaine en prière",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: a glowing hand of light descending from above to join a human hand raised in prayer, the two hands meeting in the dark with a burst of warm golden light, heavy cinematic atmosphere, dark moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "12",
+    "image": "scenes/salve-b/scene-12-aube.jpg",
+    "description": "Aube, croix lumineuse sur la colline, victoire",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic scene: sunrise over dark hills, a glowing cross of light standing on a hilltop, warm golden dawn light breaking through heavy dark clouds, victorious atmosphere, heavy cinematic moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "13",
+    "image": "scenes/salve-b/scene-13-pluie.jpg",
+    "description": "Pluie de lumière sur le visage en prière",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: a face in prayer lifted upward, warm golden rain of light falling onto the face from above in deep darkness, eyes closed, heavy cinematic atmosphere, dark moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "14",
+    "image": "scenes/salve-b/scene-14-flamme2.jpg",
+    "description": "Flamme protégée entre les mains dans l'obscurité",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: a bright flame of faith burning in cupped hands in deep darkness, warm golden firelight glowing, hands cupped around the flame protecting it, heavy cinematic atmosphere, dark moody background, warm gold glow, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "15",
+    "image": "scenes/salve-b/scene-15-dos.jpg",
+    "description": "Dos face à un croisement de rayons lumineux",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: the back view of a person standing in prayer, silhouette facing a cross of light formed by intersecting golden light rays in the dark, heavy cinematic atmosphere, dark moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "16",
+    "image": "scenes/salve-b/scene-16-aube2.jpg",
+    "description": "Aube, fenêtre de lumière dans une chambre sombre",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: dawn light streaming through a window into a dark room, warm golden rays cutting across the darkness, a serene atmosphere, heavy cinematic moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "17",
+    "image": "scenes/salve-b/scene-17-mains2.jpg",
+    "description": "Mains jointes avec rayon doré filtrant",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: two hands pressed together in prayer in deep darkness, a warm golden ray of light filtering down onto the joined hands, heavy cinematic atmosphere, dark moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "18",
+    "image": "scenes/salve-b/scene-18-croix.jpg",
+    "description": "Croix lumineuse dans la nuit, étoiles",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: a glowing golden cross of light standing in the night sky, stars around it, deep darkness, heavy cinematic atmosphere, dark moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "19",
+    "image": "scenes/salve-b/scene-19-rayon.jpg",
+    "description": "Prieur debout, rayons en éventail (hook)",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic dark scene: a person standing in prayer with arms slightly open, golden light rays spreading out in a fan from above, heavy cinematic atmosphere, dark moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  },
+  {
+    "id": "20",
+    "image": "scenes/salve-b/scene-20-horizon.jpg",
+    "description": "Horizon : mains jointes vers l'aube, fin",
+    "prompt": "Vertical 11:14 portrait format (5.5:7), cinematic scene: hands joined in prayer against a bright dawn horizon, warm golden sunrise behind, peaceful victorious ending atmosphere, heavy cinematic moody tones with warm gold, ultra detailed, photorealistic, no text at all, no words, no letters, no watermark, no logo, no signature"
+  }
+]

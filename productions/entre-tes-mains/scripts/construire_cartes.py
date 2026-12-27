@@ -42,8 +42,8 @@ for i, v in enumerate(vers):
     v['refrain'] = any(a <= v['debut'] < b for a, b in REFRAINS)
     v['id'] = f'v{i+1:02d}'; v['debut_source'] = v['lrc']
 
-# (debut, scene, mouvement, transition) — coupes sur les débuts de vers.
-P = """0 01 avance fondu|5.14 02 droite fondu|10.03 03 monte iris|15.81 04 avance fondu|20.40 05 droite diagonale|28.6 06 avance fondu|33.31 07 gauche fondu|41.78 08 monte fondu|44.69 09 droite iris|53.05 04 avance fondu|58.48 05 recule fondu|65.97 08 droite diagonale|73.04 06 gauche fondu|74.3 09 monte fondu|78.27 11 avance iris|79.06 12 droite fondu|81.53 01 gauche fondu|85.02 10 avance iris|93.21 12 recule fondu"""
+# (debut, scene, mouvement, transition) — coupes sur les débuts de vers. 20 scènes.
+P = """0 01 avance fondu|5.14 02 droite fondu|10.03 03 monte iris|15.81 04 avance fondu|20.40 05 droite diagonale|28.6 06 avance fondu|33.31 07 gauche fondu|41.78 08 monte fondu|44.69 09 droite iris|53.05 11 avance fondu|58.48 12 recule fondu|65.97 13 droite diagonale|73.04 14 gauche fondu|74.3 15 monte fondu|78.27 16 avance iris|79.06 17 droite fondu|81.53 18 gauche fondu|85.02 19 avance iris|93.21 20 recule fondu"""
 plans = [dict(debut=float(a), scene=f'{int(b):02d}', mouvement=c, transition=d)
          for a, b, c, d in (x.split() for x in re.split(r'[|\n]', P))]
 json.dump(vers, open(BASE / 'verses_map.json', 'w'), ensure_ascii=False, indent=1)

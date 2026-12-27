@@ -1,93 +1,65 @@
 {
- "slug": "rasengan-chidori",
- "title": "Rasengan Chidori",
- "subtitle": "Vent et Foudre",
- "artist": null,
- "artist_status": "non confirme ; badge WTBW <-> titre, aucun nom invente",
- "language": "francais, langue beninoise",
- "source_audio_pattern": "Rasengan*.ogg",
- "source_lrc_pattern": "Rasengan*.lrc",
- "source_lrc_encoding": "cp1252",
- "duration_seconds_provisoire": 165.0,
- "moteur_source": "productions/wanyiyi (branche arena/c406c32a-lyric) - recette issue de Nes Pour Briller : halo opaque, encre P10/P90, badge anime",
- "scenes": {
-  "count": 17,
-  "salves": [
-   10,
-   10
-  ],
-  "native_ratio": "5.5:7 (11:14) - remplace le 4:5 sur demande explicite de l'artiste ; scenes normalisees 1540x1960",
-  "size": [
-   1080,
-   1350
-  ],
-  "anchor": "scenes/salve-a/scene-01-naruto-ancre.jpg",
-  "statut": "v3 : 16 scenes Naruto utilisees dans les plans (scene 13 voix defectiveuse exclue : tete dupliquee, voir qa/defauts/) ; scene 05 visage au milieu",
-  "tailles_generees": "salve A 912x1136, salve B 928x1152 (ratio ~0,80) -> recadrage 4:5 exact puis 1536x1920 Lanczos + UnsharpMask"
- },
- "formats": {
-  "9x16": [
-   1080,
-   1920
-  ],
-  "5x7": [
-   1100,
-   1400
-  ]
- },
- "fps": 30,
- "lyrics": {
-  "police": "Caveat 700",
-  "base_px": 132,
-  "tailles": "132->116->100->86->74->64->56->48 px, 5 lignes max, largeur <=740 px",
-  "halo": "solide opaque : dilatation 15 px, flou 0,24 x taille, seuil 12"
- },
- "teaser": {
-  "count": 1,
-  "source_start": 13.91,
-  "source_end": 23.91,
-  "duration_seconds": 10.0,
-  "frames": 300,
-  "format": "9:16",
-  "statut": "a confirmer apres images"
- },
- "options": {
-  "MP3_DELIVERY": false,
-  "REFRAIN_GIF": false,
-  "MAKING_OF": false,
-  "ALT_GRADE": false,
-  "MOTION_COVER": false
- },
- "credits_techniques": {
-  "regle": "aucun, nulle part (ecran, tags, octets, noms de fichiers)",
-  "vers_masques": [
-   "v01",
-   "v55"
-  ]
- },
- "version_moteur": "adaptee Rasengan : motif Rasengan*.ogg/.lrc, badge WTBW<->Rasengan Chidori, cartes intro/outro titre exact, teaser provisoire 13.91+10s (rendre.py)",
- "style": "anime Naruto en action (demande explicite de l'artiste, tour 3) : Naruto Rasengan spirale bleue, Sasuke Chidori foudre violette, Kakashi sensei masque ; village ninja, vallee de la cascade, aube ; visage haut, torse bas calme ; aucun texte ni logo",
- "personnages": "Naruto uniquement dans les videos (demande explicite tour 6). Sasuke/Kakashi retires des plans video ; v2 archivee dans archive-v2-naruto-sasuke-kakashi/",
- "covers": {
-  "nombre": 6,
-  "verticale_1080x1350": [
-   "covers/cover-verticale-1-duel.jpg",
-   "covers/cover-verticale-2-trio.jpg",
-   "covers/cover-verticale-3-sasuke.jpg"
-  ],
-  "carree_1080x1080": [
-   "covers/cover-carree-1-duel.jpg",
-   "covers/cover-carree-2-naruto.jpg",
-   "covers/cover-carree-3-duel-mains.jpg"
-  ],
-  "texte": "100% genere dans l'image (titre Rasengan Chidori + Vent et Foudre + WTBW coin haut-gauche). Verifie a 1:1 sur zooms (qa/ZOOM-TEXTES-covers.jpg, qa/CONTACT-covers-v2.jpg) : orthographe conforme sur les 6"
- },
- "statut": "LIVRE tour 6 : clips 9:16 + 5.5:7 et teaser 9:16 rendus et controles (qa/controle.json). Teaser source [13.91,23.91] provisoire (audio non ecoute).",
- "livrables": {
-  "clip_9x16": "livrables/clip-naruto-9x16.mp4 50437874 o sha256:0841b8573b0c9e2ac5382ada44d08cd41aae62e1934275d596f14c422a9a8f07",
-  "clip_5x7": "livrables/clip-naruto-5x7.mp4 48027467 o sha256:961fd4f25b2a0ca9236805db09bc5a3b172836777ebc7019d7878b2ff0eb13b6",
-  "teaser_9x16": "livrables/teaser-naruto-9x16.mp4 3352331 o sha256:31ff7ff7ff973a28a146625bd0855cf42422927146490b208d6450d6532bc4c5"
- },
- "encodage_session": "libx264 preset fast crf26 maxrate5M (reglage session pour garder chaque fichier < 51 Mo)",
- "prompt": "PROMPT_UNIVERSEL_v8.3.md racine du depot (v8.3 : chercher d'abord le depot GitHub §15 + progression circulaire obligatoire §10 ; 5.5:7 depuis v8.2) ; copie dans ce dossier"
+  "slug": "entre-tes-mains",
+  "title": "Entre tes mains",
+  "subtitle": "La prière",
+  "artist": "TechStein",
+  "artist_status": "confirme : intro parle « C'est Techstein » ; badge TechStein <-> WTBW",
+  "language": "francais",
+  "source_audio_pattern": "master-entre-tes-mains*.wav (mix prière + instrumental, par motif)",
+  "source_lrc_pattern": "Entre tes mains.txt",
+  "source_lrc_encoding": "utf-8",
+  "duration_seconds": 107.08,
+  "mix": {
+    "priere": "Entre tes mains.mp3 (107,08 s)",
+    "instrumental": "T.I. - Whatever You Like Instrumental Remake (trouve par motif, nom non recopié)",
+    "reglages": "lourd : voix high-pass 100 Hz, instrumental sidechaine sous la voix, plaque de basse 58/110 Hz, normalisation -13 LUFS, plafond -1,2 dBFS",
+    "master": "audio/master-entre-tes-mains.wav -13,2 LUFS / -1,0 dBTP / 107,08 s"
+  },
+  "moteur_source": "productions/rasengan-chidori (branche arena/e0ab9cd3-lyric) - v8.3 : halo opaque, encre P10/P90, badge anime, progression circulaire ensō",
+  "scenes": {
+    "count": 20,
+    "salves": [10, 10],
+    "native_ratio": "5.5:7 (11:14) - 1540x1960",
+    "statut": "salve A (01-10) livrée + normalisee ; salve B (11-20) a generer (limite 10 images/tour)",
+    "style": "hybride : obscurité lourde + lueur sacrée (or, prière)"
+  },
+  "formats": {
+    "9x16": [1080, 1920],
+    "5x7": [1100, 1400]
+  },
+  "fps": 30,
+  "lyrics": {
+    "police": "Caveat 700",
+    "base_px": 132,
+    "tailles": "132->116->100->86->74->64->56->48 px, 5 lignes max, largeur <=740 px",
+    "halo": "solide opaque : dilatation 15 px, flou 0,24 x taille, seuil 12"
+  },
+  "teaser": {
+    "count": 1,
+    "source_start": 85.02,
+    "source_end": 95.02,
+    "duration_seconds": 10.0,
+    "frames": 300,
+    "format": "9:16",
+    "statut": "a confirmer : extrait du hook « Entre Tes mains, je remets tout »"
+  },
+  "options": {
+    "MP3_DELIVERY": false,
+    "REFRAIN_GIF": false,
+    "MAKING_OF": false,
+    "ALT_GRADE": false,
+    "MOTION_COVER": false
+  },
+  "credits_techniques": {
+    "regle": "aucun, nulle part (ecran, tags, octets, noms de fichiers)",
+    "vers_masques": ["v01"],
+    "note": "le credit parle « C'est Techstein » est masque (intro muette, badge compris)"
+  },
+  "version_moteur": "adaptee Entre tes mains : motif master-entre-tes-mains*.wav, badge TechStein<->WTBW, carte finale titre exact, intro muette",
+  "covers": {
+    "nombre": 2,
+    "statut": "a generer (prompts_covers.json)"
+  },
+  "statut": "EN COURS : mix valide, moteur valide (mise-en-page OK), salve A prete ; salve B + covers a generer",
+  "prompt": "PROMPT_UNIVERSEL_v8.3 (copie dans ce dossier)"
 }

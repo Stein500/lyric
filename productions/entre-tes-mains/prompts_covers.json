@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cover-verticale",
+    "image": "covers/cover-verticale-1-entre-tes-mains.jpg",
+    "taille": [1100, 1400],
+    "description": "Cover verticale 5.5:7, lettrage généré dans l'image",
+    "prompt": "Vertical 11:14 portrait format (5.5:7) album cover art, dark cinematic scene of hands joined in prayer with a warm golden glow of sacred light in deep darkness, heavy moody atmosphere, in the upper area the handwritten title text « Entre tes mains » in elegant golden calligraphy, below it the artist name « TechStein » in smaller golden letters, and the text « WTBW » in a corner, all text clearly readable and correctly spelled, no other text, no watermark, no logo, no signature, ultra detailed, photorealistic"
+  },
+  {
+    "id": "cover-carree",
+    "image": "covers/cover-carree-1-entre-tes-mains.jpg",
+    "taille": [1080, 1080],
+    "description": "Cover carrée 1:1, lettrage généré dans l'image",
+    "prompt": "Square 1:1 album cover art, dark cinematic scene of a face in prayer illuminated by a warm golden sacred light in deep darkness, heavy moody atmosphere, in the upper area the handwritten title text « Entre tes mains » in elegant golden calligraphy, below it the artist name « TechStein » in smaller golden letters, and the text « WTBW » in a corner, all text clearly readable and correctly spelled, no other text, no watermark, no logo, no signature, ultra detailed, photorealistic"
+  }
+]

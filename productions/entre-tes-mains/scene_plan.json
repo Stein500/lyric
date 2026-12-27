@@ -1,89 +1,29 @@
 {
- "slug": "rasengan-chidori",
- "title": "Rasengan Chidori",
- "subtitle": "Vent et Foudre",
- "version": "v3 Naruto uniquement, formats 9:16 + 5.5:7 (tour 6, demande explicite)",
- "style": "Naruto seul en action (Rasengan spirale bleue) ; village ninja, foret, cascade, aube ; visage haut ; aucun texte ni autre personnage",
- "scenes": [
-  {
-   "id": 1,
-   "image": "scenes/salve-a/scene-01-naruto-ancre.jpg",
-   "description": "Naruto ancre, Rasengan bas, roc des Hokage au crépuscule"
-  },
-  {
-   "id": 2,
-   "image": "scenes/salve-a/scene-02-naruto-spirale.jpg",
-   "description": "Naruto façonne le Rasengan entre ses mains, forêt dorée"
-  },
-  {
-   "id": 3,
-   "image": "scenes/salve-a/scene-03-naruto-course.jpg",
-   "description": "Naruto court dans le village, traînée de vent en spirale"
-  },
-  {
-   "id": 4,
-   "image": "scenes/salve-a/scene-04-naruto-rochers.jpg",
-   "description": "Naruto : le tourbillon du Rasengan brise un mur de rochers"
-  },
-  {
-   "id": 5,
-   "image": "scenes/salve-a/scene-05-naruto-etincelles.jpg",
-   "description": "Naruto : chaque étincelle trace sa route, Voie lactée (visage au milieu, regard vers le ciel)"
-  },
-  {
-   "id": 6,
-   "image": "scenes/salve-a/scene-06-naruto-victoire.jpg",
-   "description": "Naruto victoire validée, poing levé, coucher de soleil"
-  },
-  {
-   "id": 7,
-   "image": "scenes/salve-a/scene-07-naruto-aube.jpg",
-   "description": "Naruto nouveau départ validé, aube au roc des Hokage"
-  },
-  {
-   "id": 8,
-   "image": "scenes/salve-a/scene-08-naruto-profil.jpg",
-   "description": "Naruto de profil déterminé, grand geste en spirale"
-  },
-  {
-   "id": 9,
-   "image": "scenes/salve-a/scene-09-naruto-releve.jpg",
-   "description": "Naruto se relève après la chute, foudre d'aube"
-  },
-  {
-   "id": 10,
-   "image": "scenes/salve-b/scene-10-naruto-pluie.jpg",
-   "description": "Naruto court sous la pluie dans le village, traînée de vent"
-  },
-  {
-   "id": 11,
-   "image": "scenes/salve-b/scene-11-naruto-paume.jpg",
-   "description": "Naruto gros plan : paume avec Rasengan, visage haut déterminé"
-  },
-  {
-   "id": 12,
-   "image": "scenes/salve-b/scene-12-naruto-concentre.jpg",
-   "description": "Naruto concentré, yeux fermés, anneaux autour du Rasengan"
-  },
-  {
-   "id": 14,
-   "image": "scenes/salve-b/scene-14-naruto-meditation.jpg",
-   "description": "Naruto en méditation, orbite de vent en anneaux pacifiques"
-  },
-  {
-   "id": 15,
-   "image": "scenes/salve-b/scene-15-naruto-toit.jpg",
-   "description": "Naruto sur les toits du village à l'aube"
-  },
-  {
-   "id": 16,
-   "image": "scenes/salve-b/scene-16-naruto-proue.jpg",
-   "description": "Naruto debout sur la proue d'un bateau, vallée de la cascade"
-  },
-  {
-   "id": 17,
-   "image": "scenes/salve-b/scene-17-naruto-boom.jpg",
-   "description": "Naruto boom final solo : explosion contrôlée d'énergie de vent, joie"
-  }
- ]
+  "slug": "entre-tes-mains",
+  "title": "Entre tes mains",
+  "artist": "TechStein",
+  "version": "20 scènes, 2 salves de 10, format 5.5:7 (1540x1960)",
+  "style": "hybride : obscurité lourde + lueur sacrée (or, prière), cinématique sombre (demande explicite de l'artiste)",
+  "scenes": [
+    { "id": 1, "image": "scenes/salve-a/scene-01-ancre.jpg", "description": "Silhouette en prière devant une croix lumineuse dans l'obscurité" },
+    { "id": 2, "image": "scenes/salve-a/scene-02-mains.jpg", "description": "Mains jointes en gros plan, lueur dorée dans le noir" },
+    { "id": 3, "image": "scenes/salve-a/scene-03-visage.jpg", "description": "Visage en prière, yeux fermés, lumière dramatique" },
+    { "id": 4, "image": "scenes/salve-a/scene-04-ciel.jpg", "description": "Bras ouverts vers le ciel, rayon de lumière descendant" },
+    { "id": 5, "image": "scenes/salve-a/scene-05-homme.jpg", "description": "Homme debout dans l'obscurité face à une croix lointaine, pluie" },
+    { "id": 6, "image": "scenes/salve-a/scene-06-famille.jpg", "description": "Famille en prière autour d'une bougie dans le noir" },
+    { "id": 7, "image": "scenes/salve-a/scene-07-livre.jpg", "description": "Livre rayonnant, mains en prière sur la page" },
+    { "id": 8, "image": "scenes/salve-a/scene-08-chemin.jpg", "description": "Chemin de lumière traversant l'obscurité" },
+    { "id": 9, "image": "scenes/salve-a/scene-09-flamme.jpg", "description": "Flamme de foi entre les mains dans l'obscurité" },
+    { "id": 10, "image": "scenes/salve-a/scene-10-levant.jpg", "description": "Tête levée vers la lumière dorée au-dessus" },
+    { "id": 11, "image": "scenes/salve-b/scene-11-mainlumiere.jpg", "description": "Main de lumière rejoignant la main humaine en prière" },
+    { "id": 12, "image": "scenes/salve-b/scene-12-aube.jpg", "description": "Aube, croix lumineuse sur la colline, victoire" },
+    { "id": 13, "image": "scenes/salve-b/scene-13-pluie.jpg", "description": "Pluie de lumière sur le visage en prière" },
+    { "id": 14, "image": "scenes/salve-b/scene-14-flamme2.jpg", "description": "Flamme protégée entre les mains dans l'obscurité" },
+    { "id": 15, "image": "scenes/salve-b/scene-15-dos.jpg", "description": "Dos face à un croisement de rayons lumineux" },
+    { "id": 16, "image": "scenes/salve-b/scene-16-aube2.jpg", "description": "Aube, fenêtre de lumière dans une chambre sombre" },
+    { "id": 17, "image": "scenes/salve-b/scene-17-mains2.jpg", "description": "Mains jointes avec rayon doré filtrant" },
+    { "id": 18, "image": "scenes/salve-b/scene-18-croix.jpg", "description": "Croix lumineuse dans la nuit, étoiles" },
+    { "id": 19, "image": "scenes/salve-b/scene-19-rayon.jpg", "description": "Prieur debout, rayons en éventail (hook)" },
+    { "id": 20, "image": "scenes/salve-b/scene-20-horizon.jpg", "description": "Horizon : mains jointes vers l'aube, fin" }
+  ]
 }
