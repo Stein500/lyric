@@ -1,0 +1,428 @@
+{
+ "clip": "clip-entre-tes-mains-5x7.mp4",
+ "samples": [
+  {
+   "t": 3.39,
+   "texts": [],
+   "forbidden_read": []
+  },
+  {
+   "t": 7.58,
+   "texts": [
+    "TechStein",
+    "Seigneur, en ce",
+    "debut de semaine,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 12.92,
+   "texts": [
+    "TechStein",
+    "Je viens a Toi,",
+    "caeur humble",
+    "e",
+    "et serein."
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 18.11,
+   "texts": [
+    "WTBW",
+    "Merci pour la",
+    "grace de ce jour,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 24.5,
+   "texts": [
+    "WTBW",
+    "Merci pour",
+    "Ta force et",
+    "Ton amour."
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 30.96,
+   "texts": [
+    "TechStein",
+    "Pour les jours",
+    "qui viennent,",
+    "je Te demande,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 37.55,
+   "texts": [
+    "TechStein",
+    "Ta protection",
+    "sur ma vie et",
+    "Famille.",
+    "sur ma"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 43.23,
+   "texts": [
+    "WTBW",
+    "Donne-moi la",
+    "dans",
+    "choix,",
+    "mes"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 48.87,
+   "texts": [
+    "WTBW",
+    "La paix dans",
+    "l'esprit, le courage",
+    "dans les combats."
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 55.77,
+   "texts": [
+    "TechStein",
+    "Que Ta volonte",
+    "soit faite en moi"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 62.22,
+   "texts": [
+    "TechStein",
+    "Garde",
+    "e mes pas",
+    "loin des pieges",
+    "faux pas.",
+    "et des"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 69.5,
+   "texts": [
+    "TechStein",
+    "Remplis",
+    "mon",
+    ": de foi et",
+    "coeur ",
+    "de patience,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 73.67,
+   "texts": [
+    "WTBW",
+    "D'amour",
+    "sincere et de",
+    "reconhaissance."
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 76.28,
+   "texts": [
+    "TechStein",
+    "Je Te confie",
+    "mes projets",
+    "et mes reves,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 78.66,
+   "texts": [
+    "TechStein",
+    "Que cette semaine",
+    "soit benie,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 80.3,
+   "texts": [
+    "WTBW",
+    "Mes combats",
+    "secrets et",
+    "treves.",
+    "mes t"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 83.28,
+   "texts": [
+    "WTBW",
+    "Une semaine de",
+    "victoires et de vie."
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 89.11,
+   "texts": [
+    "WTBW",
+    "Entre Tes mains,",
+    "je remets tout,"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 94.71,
+   "texts": [
+    "TechStein",
+    "Au nom de Jesus,",
+    "Amen,",
+    "debout."
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 109.08,
+   "texts": [
+    "TechStein",
+    "MERCI",
+    "WTBW",
+    "Entre tes mains"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 111.08,
+   "texts": [
+    "TechStein",
+    "MERCI",
+    "WTBW.",
+    "Entre tes mains"
+   ],
+   "forbidden_read": []
+  }
+ ],
+ "credit_window_text_free": true,
+ "final_card_title_read": true,
+ "final_card_texts": [
+  "TechStein",
+  "MERCI",
+  "WTBW",
+  "Entre tes mains",
+  "TechStein",
+  "MERCI",
+  "WTBW.",
+  "Entre tes mains"
+ ],
+ "forbidden_terms_read": [],
+ "verses": [
+  {
+   "id": "v02",
+   "attendu": "Seigneur, en ce début de semaine,",
+   "lu": [
+    "TechStein",
+    "Seigneur, en ce",
+    "debut de semaine,"
+   ],
+   "distance_min": 12
+  },
+  {
+   "id": "v03",
+   "attendu": "Je viens à Toi, le cœur humble et serein.",
+   "lu": [
+    "TechStein",
+    "Je viens a Toi,",
+    "caeur humble",
+    "e",
+    "et serein."
+   ],
+   "distance_min": 20
+  },
+  {
+   "id": "v04",
+   "attendu": "Merci pour la grâce de ce jour,",
+   "lu": [
+    "WTBW",
+    "Merci pour la",
+    "grace de ce jour,"
+   ],
+   "distance_min": 11
+  },
+  {
+   "id": "v05",
+   "attendu": "Merci pour Ta force et Ton amour.",
+   "lu": [
+    "WTBW",
+    "Merci pour",
+    "Ta force et",
+    "Ton amour."
+   ],
+   "distance_min": 17
+  },
+  {
+   "id": "v06",
+   "attendu": "Pour les jours qui viennent, je Te demande,",
+   "lu": [
+    "TechStein",
+    "Pour les jours",
+    "qui viennent,",
+    "je Te demande,"
+   ],
+   "distance_min": 22
+  },
+  {
+   "id": "v07",
+   "attendu": "Ta protection sur ma vie et sur ma famille.",
+   "lu": [
+    "TechStein",
+    "Ta protection",
+    "sur ma vie et",
+    "Famille.",
+    "sur ma"
+   ],
+   "distance_min": 22
+  },
+  {
+   "id": "v08",
+   "attendu": "Donne-moi la sagesse dans mes choix,",
+   "lu": [
+    "WTBW",
+    "Donne-moi la",
+    "dans",
+    "choix,",
+    "mes"
+   ],
+   "distance_min": 19
+  },
+  {
+   "id": "v09",
+   "attendu": "La paix dans l'esprit, le courage dans les combats.",
+   "lu": [
+    "WTBW",
+    "La paix dans",
+    "l'esprit, le courage",
+    "dans les combats."
+   ],
+   "distance_min": 24
+  },
+  {
+   "id": "v10",
+   "attendu": "Que Ta volonté soit faite en moi,",
+   "lu": [
+    "TechStein",
+    "Que Ta volonte",
+    "soit faite en moi"
+   ],
+   "distance_min": 12
+  },
+  {
+   "id": "v11",
+   "attendu": "Garde mes pas loin des pièges et des faux pas.",
+   "lu": [
+    "TechStein",
+    "Garde",
+    "e mes pas",
+    "loin des pieges",
+    "faux pas.",
+    "et des"
+   ],
+   "distance_min": 23
+  },
+  {
+   "id": "v12",
+   "attendu": "Remplis mon cœur de foi et de patience,",
+   "lu": [
+    "TechStein",
+    "Remplis",
+    "mon",
+    ": de foi et",
+    "coeur ",
+    "de patience,"
+   ],
+   "distance_min": 21
+  },
+  {
+   "id": "v13",
+   "attendu": "D'amour sincère et de reconnaissance.",
+   "lu": [
+    "WTBW",
+    "D'amour",
+    "sincere et de",
+    "reconhaissance."
+   ],
+   "distance_min": 18
+  },
+  {
+   "id": "v14",
+   "attendu": "Je Te confie mes projets et mes rêves,",
+   "lu": [
+    "TechStein",
+    "Je Te confie",
+    "mes projets",
+    "et mes reves,"
+   ],
+   "distance_min": 20
+  },
+  {
+   "id": "v15",
+   "attendu": "Que cette semaine soit bénie,",
+   "lu": [
+    "TechStein",
+    "Que cette semaine",
+    "soit benie,"
+   ],
+   "distance_min": 9
+  },
+  {
+   "id": "v16",
+   "attendu": "Mes combats secrets et mes trêves.",
+   "lu": [
+    "WTBW",
+    "Mes combats",
+    "secrets et",
+    "treves.",
+    "mes t"
+   ],
+   "distance_min": 18
+  },
+  {
+   "id": "v17",
+   "attendu": "Une semaine de victoires et de vie.",
+   "lu": [
+    "WTBW",
+    "Une semaine de",
+    "victoires et de vie."
+   ],
+   "distance_min": 12
+  },
+  {
+   "id": "v18",
+   "attendu": "Entre Tes mains, je remets tout,",
+   "lu": [
+    "WTBW",
+    "Entre Tes mains,",
+    "je remets tout,"
+   ],
+   "distance_min": 12
+  },
+  {
+   "id": "v19",
+   "attendu": "Au nom de Jésus, Amen, debout.",
+   "lu": [
+    "TechStein",
+    "Au nom de Jesus,",
+    "Amen,",
+    "debout."
+   ],
+   "distance_min": 10
+  }
+ ],
+ "passed": true
+}

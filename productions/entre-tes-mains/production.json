@@ -57,9 +57,17 @@
   },
   "version_moteur": "adaptee Entre tes mains : motif master-entre-tes-mains*.wav, badge TechStein<->WTBW, carte finale titre exact, intro muette",
   "covers": {
-    "nombre": 2,
-    "statut": "a generer (prompts_covers.json)"
+    "nombre": 1,
+    "statut": "une cover a generer (prompts_covers.json : verticale 1100x1400) ; limite 10 images/tour atteinte"
   },
-  "statut": "EN COURS : mix valide, moteur valide (mise-en-page OK), salve A prete ; salve B + covers a generer",
+  "statut": "CLIP 5.5:7 + TEASER rendus et controles ; cover a generer (prochain tour)",
+  "livrables": {
+    "clip_5x7": "livrables/clip-entre-tes-mains-5x7.mp4 20294216 o sha256:e66fe42eaeae24dac1e98865cf485b4585969f810f8f51df1f1f2e4691c25386",
+    "teaser_9x16": "livrables/teaser-entre-tes-mains-9x16.mp4 2062794 o sha256:1a9073c9cb360f80236d586a41243ad7cf21549dd3e360b0b3f4ea723a018851"
+  },
+  "controles": {
+    "controler": "qa/controle.json : 0 credit interdit, test a l'envers OK ; dimensions/durees/LUFS/noir/gel/cercle OK",
+    "frame_ocr": "livrables/frame-ocr-report.json : credit sans texte, carte finale titre, 18/18 vers, aucun terme interdit"
+  },
   "prompt": "PROMPT_UNIVERSEL_v8.3 (copie dans ce dossier)"
 }

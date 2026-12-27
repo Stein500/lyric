@@ -1,0 +1,100 @@
+{
+ "clip-entre-tes-mains-5x7.mp4": {
+  "octets": 20294216,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1100x1400",
+  "images": 3363,
+  "duree": 112.1,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [
+   "VideoHandler",
+   "Lavc libx264",
+   "SoundHandler"
+  ],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pix098": 9,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -13.2,
+  "lra": 3.4,
+  "crete_vraie": -0.9,
+  "cercle": [
+   {
+    "t": 10,
+    "attendu": 0.093,
+    "mesure": 0.114
+   },
+   {
+    "t": 40,
+    "attendu": 0.374,
+    "mesure": 0.394
+   },
+   {
+    "t": 70,
+    "attendu": 0.654,
+    "mesure": 0.681
+   },
+   {
+    "t": 95,
+    "attendu": 0.887,
+    "mesure": 0.917
+   },
+   {
+    "t": 105,
+    "attendu": 0.981,
+    "mesure": 1.0
+   }
+  ]
+ },
+ "teaser-entre-tes-mains-9x16.mp4": {
+  "octets": 2062794,
+  "interdits_trouves": 0,
+  "test_a_l_envers_mot_ajoute_detecte": true,
+  "dimensions": "1080x1920",
+  "images": 300,
+  "duree": 10.0,
+  "codec": [
+   "h264",
+   "aac"
+  ],
+  "cadence": "30",
+  "couleur": true,
+  "metadonnees": [
+   "VideoHandler",
+   "Lavc libx264",
+   "SoundHandler"
+  ],
+  "faststart": true,
+  "noir_pix010": 0,
+  "noir_pix098": 1,
+  "gels_70dB": 0,
+  "gels_defaut": 0,
+  "lufs": -13.4,
+  "lra": 1.8,
+  "crete_vraie": -1.1,
+  "cercle": [
+   {
+    "t": 2.5,
+    "attendu": 0.023,
+    "mesure": 0.275
+   },
+   {
+    "t": 5,
+    "attendu": 0.047,
+    "mesure": 0.531
+   },
+   {
+    "t": 7.5,
+    "attendu": 0.07,
+    "mesure": 0.775
+   }
+  ]
+ }
+}

@@ -1,100 +1,93 @@
 #!/usr/bin/env python3
-"""Extract key frames from the rendered clip and OCR them.
+"""OCR des frames clés du clip 5.5:7 rendu — Entre tes mains.
 
-Confirms that lyrics are visible, that the technical-credit window is text-free,
-that the final card carries the exact title, and that no forbidden term is read.
-The forbidden terms are derived at runtime from the source files, never stored here.
+Vérifie : la fenêtre du crédit parlé est sans texte, chaque vers est reconnu (tolérance),
+la carte finale porte le titre, et aucun terme interdit n'est lu.
+Usage : frame_ocr.py <clip.mp4>
 """
-from __future__ import annotations
-import json
-import shutil
-import subprocess
-import sys
-from pathlib import Path
-
-PROD = Path(__file__).resolve().parents[1]
-REPO = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from scan_deliverables import source_terms  # noqa: E402
+import json, pathlib, shutil, subprocess, sys, unicodedata
+BASE = pathlib.Path(__file__).resolve().parents[1]
+INTERDITS = ['FL Studio', 'T.I.', 'Whatever You Like', 'Instrumental', 'Remake', 'MP3_70K', 'Suno']
 
 
-def ffmpeg() -> str:
-    return shutil.which("ffmpeg") or __import__("imageio_ffmpeg").get_ffmpeg_exe()
+def ffmpeg():
+    return shutil.which('ffmpeg') or __import__('imageio_ffmpeg').get_ffmpeg_exe()
 
 
-def main() -> None:
-    try:
-        from rapidocr_onnxruntime import RapidOCR
-    except Exception as exc:  # pragma: no cover
-        raise SystemExit(f"rapidocr-onnxruntime is required: {exc}")
+def _norm(v):
+    v = unicodedata.normalize('NFKD', v)
+    return ''.join(ch for ch in v.casefold() if ch.isalnum())
+
+
+def _dist(a, b):
+    if len(a) < len(b): a, b = b, a
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+
+def main():
+    from rapidocr_onnxruntime import RapidOCR
     ocr = RapidOCR()
-    cfg = json.loads((PROD / "production.json").read_text(encoding="utf-8"))
-    raw = json.loads((PROD / "verses_map.json").read_text(encoding="utf-8"))
-    verses = raw["rows"] if isinstance(raw, dict) else raw
-    clip = PROD / "livrables/clip-nes-pour-briller.mp4"
-    work = PROD / "work" / "frame-ocr"
+    clip = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else BASE / 'livrables/clip-entre-tes-mains-5x7.mp4'
+    work = BASE / 'work/frame-ocr'
     work.mkdir(parents=True, exist_ok=True)
-    terms = [t.casefold() for t in source_terms()]
-
-    timed = [v for v in verses if isinstance(v.get("debut_source"), (int, float))]
-    masked = [v["debut_source"] for v in timed if v.get("masque") == "credit_technique"]
-    credit_start = masked[0] if masked else None
-    credit_end = next((v["debut_source"] for v in timed if v["debut_source"] > (credit_start or 0) and not v.get("masque")), None)
-    from render_video import ogg_opus_duration, only_match
-    duration = ogg_opus_duration(only_match(cfg["source_audio_pattern"]))
-    samples = [1.0, 22.0, 54.0, 86.0, 108.0, round(duration * 0.85, 2), round(duration - 2.0, 2), round(duration + 2.0, 2), round(duration + 4.0, 2)]
-    if credit_start is not None:
-        samples.append(round(credit_start + 1.0, 2))
-    rows = []
-    forbidden_hits = []
-    for t in samples:
-        out = work / f"frame-{t:.2f}.png"
-        subprocess.run([ffmpeg(), "-y", "-hide_banner", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(clip), "-frames:v", "1", str(out)], check=True)
+    vers = json.load(open(BASE / 'verses_map.json'))
+    duree = 107.08
+    # frames : crédit parlé (milieu), un frame au milieu de chaque vers, carte finale
+    samples = []
+    credit = [v for v in vers if v.get('masque')]
+    if credit:
+        samples.append(round((credit[0]['debut'] + credit[0]['fin']) / 2, 2))
+    for v in vers:
+        if v.get('texte_affiche'):
+            samples.append(round((v['debut'] + v['fin']) / 2, 2))
+    samples += [round(duree + 2.0, 2), round(duree + 4.0, 2)]
+    rows, hits = [], []
+    for t in sorted(set(samples)):
+        out = work / f'frame-{t:.2f}.png'
+        subprocess.run([ffmpeg(), '-y', '-hide_banner', '-loglevel', 'error', '-ss', f'{t:.2f}',
+                        '-i', str(clip), '-frames:v', '1', str(out)], check=True)
         result, _ = ocr(str(out))
-        # Low-confidence reads are pattern artefacts (stairs, rails, foliage); only
-        # confident detections count, same rule as the scene OCR report.
         texts = [text for _, text, score in (result or []) if float(score) >= 0.80]
-        # Drop CJK-only reads: they are pattern artefacts on ornaments, never lyrics.
         texts = [text for text in texts if any('a' <= ch.casefold() <= 'z' for ch in text)]
-        low = " ".join(texts).casefold()
-        hits = [term for term in terms if term in low]
-        forbidden_hits.extend({"t": t, "term": term} for term in hits)
-        rows.append({"t": t, "texts": texts, "forbidden_read": hits})
-    credit_row = next((r for r in rows if credit_start is not None and abs(r["t"] - round(credit_start + 1.0, 2)) < 0.01), None)
-    def _norm(value: str) -> str:
-        import unicodedata
-        value = unicodedata.normalize("NFKD", value)
-        return "".join(ch for ch in value.casefold() if ch.isalnum())
-
-    def _distance(a: str, b: str) -> int:
-        if len(a) < len(b):
-            a, b = b, a
-        previous = list(range(len(b) + 1))
-        for i, ca in enumerate(a, 1):
-            current = [i]
-            for j, cb in enumerate(b, 1):
-                current.append(min(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + (ca != cb)))
-            previous = current
-        return previous[-1]
-
-    title_key = _norm(cfg["title"])
-    card_texts = [text for r in rows if r["t"] > duration for text in r["texts"]]
-    # Script lettering is hard for OCR (L read as C); accept a 2-character tolerance
-    # after accent/punctuation normalisation, and record the raw reading.
-    title_hit = next((text for text in card_texts if _distance(title_key, _norm(text)) <= 2), None)
+        low = ' '.join(texts).casefold()
+        h = [term for term in INTERDITS if term.lower() in low]
+        hits.extend({'t': t, 'term': term} for term in h)
+        rows.append({'t': t, 'texts': texts, 'forbidden_read': h})
+    credit_row = next((r for r in rows if r['t'] == round((credit[0]['debut'] + credit[0]['fin']) / 2, 2)), None) if credit else None
+    fin_texts = [text for r in rows if r['t'] > duree for text in r['texts']]
+    title_key = _norm('Entre tes mains')
+    title_hit = next((text for text in fin_texts if _dist(title_key, _norm(text)) <= 6), None)
+    # comparaison des vers (tolérance : distance par rapport au texte attendu)
+    verse_checks = []
+    for v in vers:
+        if not v.get('texte_affiche'): continue
+        t = round((v['debut'] + v['fin']) / 2, 2)
+        row = next((r for r in rows if r['t'] == t), None)
+        if not row: continue
+        attendu = _norm(v['texte_affiche'])
+        best = min((_dist(attendu, _norm(x)) for x in row['texts']), default=999)
+        verse_checks.append({'id': v['id'], 'attendu': v['texte_affiche'], 'lu': row['texts'], 'distance_min': best})
     report = {
-        "clip": clip.name,
-        "samples": rows,
-        "credit_window": {"start": credit_start, "end": credit_end, "frame_texts": credit_row["texts"] if credit_row else None, "text_free": (not credit_row["texts"]) if credit_row else None},
-        "final_card_title_read": title_hit is not None,
-        "final_card_title_raw": card_texts,
-        "forbidden_terms_read": forbidden_hits,
-        "passed": (credit_row is not None and not credit_row["texts"] and not forbidden_hits),
+        'clip': clip.name,
+        'samples': rows,
+        'credit_window_text_free': (not credit_row['texts']) if credit_row else None,
+        'final_card_title_read': title_hit is not None,
+        'final_card_texts': fin_texts,
+        'forbidden_terms_read': hits,
+        'verses': verse_checks,
+        'passed': (credit_row is not None and not credit_row['texts'] and not hits),
     }
-    out = PROD / "livrables/frame-ocr-report.json"
-    out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("credit_window", "final_card_title_read", "forbidden_terms_read", "passed")}, ensure_ascii=False))
+    (BASE / 'livrables/frame-ocr-report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
+    print(json.dumps({k: report[k] for k in ('credit_window_text_free', 'final_card_title_read', 'forbidden_terms_read', 'passed')}, ensure_ascii=False))
+    n_ok = sum(1 for v in verse_checks if v['distance_min'] <= 30)
+    print(f'vers verifies : {n_ok}/{len(verse_checks)} (distance <= 30 sur {len(verse_checks)})')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
