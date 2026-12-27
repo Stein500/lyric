@@ -1,0 +1,23 @@
+# Rasengan Chidori — Vent et Foudre (Naruto uniquement, formats 9:16 + 5.5:7)
+# Installation (une seule fois) :
+pkg install -y curl && termux-setup-storage
+mkdir -p /storage/emulated/0/Download/rasengan-chidori
+dl(){ curl -C - -L --fail -o "/storage/emulated/0/Download/rasengan-chidori/$2" "$1"; }
+SHA=fd15c03bb4edcfb6ccf20f28a143ddcc824623ed
+B=https://raw.githubusercontent.com/Stein500/lyric/$SHA/productions/rasengan-chidori
+dl "$B/livrables/clip-naruto-9x16.mp4" "clip-naruto-9x16.mp4"
+dl "$B/livrables/clip-naruto-5x7.mp4" "clip-naruto-5x7.mp4"
+dl "$B/livrables/teaser-naruto-9x16.mp4" "teaser-naruto-9x16.mp4"
+dl "$B/covers/cover-verticale-1-duel.jpg" "cover-verticale-1-duel.jpg"
+dl "$B/covers/cover-carree-1-duel.jpg" "cover-carree-1-duel.jpg"
+dl "$B/covers/cover-verticale-2-trio.jpg" "cover-verticale-2-trio.jpg"
+dl "$B/covers/cover-carree-2-naruto.jpg" "cover-carree-2-naruto.jpg"
+dl "$B/covers/cover-verticale-3-sasuke.jpg" "cover-verticale-3-sasuke.jpg"
+dl "$B/covers/cover-carree-3-duel-mains.jpg" "cover-carree-3-duel-mains.jpg"
+# Verification apres telechargement (empreintes attendues) :
+# sha256 clip-naruto-9x16.mp4   = 0841b8573b0c9e2ac5382ada44d08cd41aae62e1934275d596f14c422a9a8f07
+# sha256 clip-naruto-5x7.mp4    = 961fd4f25b2a0ca9236805db09bc5a3b172836777ebc7019d7878b2ff0eb13b6
+# sha256 teaser-naruto-9x16.mp4 = 31ff7ff7ff973a28a146625bd0855cf42422927146490b208d6450d6532bc4c5
+# sha256 cover-verticale-1-duel.jpg = b809b5ad8fb41e3bb9df6c40dc04c46f303bcb6005c9fe11d7e06ae3c599f6a3
+# sha256 cover-carree-1-duel.jpg    = de93c65664f50528b157e0d2d34e07b6297369c8aea1a8915699424fde7e2cc2
+# Tailles attendues : 50437874 / 48027467 / 3352331 octets (videos)

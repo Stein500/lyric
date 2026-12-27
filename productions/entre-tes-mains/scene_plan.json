@@ -1,0 +1,89 @@
+{
+ "slug": "rasengan-chidori",
+ "title": "Rasengan Chidori",
+ "subtitle": "Vent et Foudre",
+ "version": "v3 Naruto uniquement, formats 9:16 + 5.5:7 (tour 6, demande explicite)",
+ "style": "Naruto seul en action (Rasengan spirale bleue) ; village ninja, foret, cascade, aube ; visage haut ; aucun texte ni autre personnage",
+ "scenes": [
+  {
+   "id": 1,
+   "image": "scenes/salve-a/scene-01-naruto-ancre.jpg",
+   "description": "Naruto ancre, Rasengan bas, roc des Hokage au crépuscule"
+  },
+  {
+   "id": 2,
+   "image": "scenes/salve-a/scene-02-naruto-spirale.jpg",
+   "description": "Naruto façonne le Rasengan entre ses mains, forêt dorée"
+  },
+  {
+   "id": 3,
+   "image": "scenes/salve-a/scene-03-naruto-course.jpg",
+   "description": "Naruto court dans le village, traînée de vent en spirale"
+  },
+  {
+   "id": 4,
+   "image": "scenes/salve-a/scene-04-naruto-rochers.jpg",
+   "description": "Naruto : le tourbillon du Rasengan brise un mur de rochers"
+  },
+  {
+   "id": 5,
+   "image": "scenes/salve-a/scene-05-naruto-etincelles.jpg",
+   "description": "Naruto : chaque étincelle trace sa route, Voie lactée (visage au milieu, regard vers le ciel)"
+  },
+  {
+   "id": 6,
+   "image": "scenes/salve-a/scene-06-naruto-victoire.jpg",
+   "description": "Naruto victoire validée, poing levé, coucher de soleil"
+  },
+  {
+   "id": 7,
+   "image": "scenes/salve-a/scene-07-naruto-aube.jpg",
+   "description": "Naruto nouveau départ validé, aube au roc des Hokage"
+  },
+  {
+   "id": 8,
+   "image": "scenes/salve-a/scene-08-naruto-profil.jpg",
+   "description": "Naruto de profil déterminé, grand geste en spirale"
+  },
+  {
+   "id": 9,
+   "image": "scenes/salve-a/scene-09-naruto-releve.jpg",
+   "description": "Naruto se relève après la chute, foudre d'aube"
+  },
+  {
+   "id": 10,
+   "image": "scenes/salve-b/scene-10-naruto-pluie.jpg",
+   "description": "Naruto court sous la pluie dans le village, traînée de vent"
+  },
+  {
+   "id": 11,
+   "image": "scenes/salve-b/scene-11-naruto-paume.jpg",
+   "description": "Naruto gros plan : paume avec Rasengan, visage haut déterminé"
+  },
+  {
+   "id": 12,
+   "image": "scenes/salve-b/scene-12-naruto-concentre.jpg",
+   "description": "Naruto concentré, yeux fermés, anneaux autour du Rasengan"
+  },
+  {
+   "id": 14,
+   "image": "scenes/salve-b/scene-14-naruto-meditation.jpg",
+   "description": "Naruto en méditation, orbite de vent en anneaux pacifiques"
+  },
+  {
+   "id": 15,
+   "image": "scenes/salve-b/scene-15-naruto-toit.jpg",
+   "description": "Naruto sur les toits du village à l'aube"
+  },
+  {
+   "id": 16,
+   "image": "scenes/salve-b/scene-16-naruto-proue.jpg",
+   "description": "Naruto debout sur la proue d'un bateau, vallée de la cascade"
+  },
+  {
+   "id": 17,
+   "image": "scenes/salve-b/scene-17-naruto-boom.jpg",
+   "description": "Naruto boom final solo : explosion contrôlée d'énergie de vent, joie"
+  }
+ ]
+}
