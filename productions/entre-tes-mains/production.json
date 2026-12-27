@@ -20,7 +20,7 @@
     "count": 20,
     "salves": [10, 10],
     "native_ratio": "5.5:7 (11:14) - 1540x1960",
-    "statut": "salve A (01-10) livrée + normalisee ; salve B (11-20) a generer (limite 10 images/tour)",
+    "statut": "salve A (01-10) + salve B (11-20) livrées et normalisées 1540x1960",
     "style": "hybride : obscurité lourde + lueur sacrée (or, prière)"
   },
   "formats": {
@@ -58,16 +58,27 @@
   "version_moteur": "adaptee Entre tes mains : motif master-entre-tes-mains*.wav, badge TechStein<->WTBW, carte finale titre exact, intro muette",
   "covers": {
     "nombre": 1,
-    "statut": "une cover a generer (prompts_covers.json : verticale 1100x1400) ; limite 10 images/tour atteinte"
+    "statut": "une cover livrée et normalisée (covers/cover-verticale-1-entre-tes-mains.jpg 1100x1400)"
   },
-  "statut": "CLIP 5.5:7 + TEASER rendus et controles ; cover a generer (prochain tour)",
+  "statut": "CLIP 5.5:7 + TEASER + COVER livrés et contrôles ; DEUX VIDEOS ANNEE 2027 (v1/v2) rendues et contrôles",
   "livrables": {
     "clip_5x7": "livrables/clip-entre-tes-mains-5x7.mp4 20294216 o sha256:e66fe42eaeae24dac1e98865cf485b4585969f810f8f51df1f1f2e4691c25386",
-    "teaser_9x16": "livrables/teaser-entre-tes-mains-9x16.mp4 2062794 o sha256:1a9073c9cb360f80236d586a41243ad7cf21549dd3e360b0b3f4ea723a018851"
+    "teaser_9x16": "livrables/teaser-entre-tes-mains-9x16.mp4 2062794 o sha256:1a9073c9cb360f80236d586a41243ad7cf21549dd3e360b0b3f4ea723a018851",
+    "annee2027_v1_5x7": "livrables/annee2027-v1-5x7.mp4 20580746 o sha256:75700a3b064750fbe2b6dc1e77a9e8bec559bb9a227b0a1164467a65f182f06f",
+    "annee2027_v2_5x7": "livrables/annee2027-v2-5x7.mp4 20525756 o sha256:b857aa527ae9c343aeab012b07e6ce12bbc9baa9068ffc3869214482c154ee59"
+  },
+  "annee_2027": {
+    "demande": "deux videos, paroles variant pour souhaiter bonne et heureuse année 2027, effets « oufff »",
+    "variantes": ["v1 (verses_map_annee_v1.json)", "v2 (verses_map_annee_v2.json)"],
+    "decor": "oufff : etincelles x1,7, eclats/flashs synchronises au coup, lumiere x1,45",
+    "audio": "master-entre-tes-mains.wav (mix commun)",
+    "format": "5.5:7 1100x1400, 30 i/s, 112,10 s, -13,2 LUFS"
   },
   "controles": {
     "controler": "qa/controle.json : 0 credit interdit, test a l'envers OK ; dimensions/durees/LUFS/noir/gel/cercle OK",
-    "frame_ocr": "livrables/frame-ocr-report.json : credit sans texte, carte finale titre, 18/18 vers, aucun terme interdit"
+    "frame_ocr": "livrables/frame-ocr-report.json : credit sans texte, carte finale titre, 18/18 vers, aucun terme interdit",
+    "controler_annee": "qa/controle-annee.json : v1/v2 1100x1400 DAR 11:14, h264/aac, 112,10 s, 0 credit interdit, OK=true",
+    "frame_ocr_annee": "livrables/frame-ocr-annee-verses_map_annee_v1.json / _v2.json : carte finale titre, 9/9 vers, 0 terme interdit"
   },
   "prompt": "PROMPT_UNIVERSEL_v8.3 (copie dans ce dossier)"
 }

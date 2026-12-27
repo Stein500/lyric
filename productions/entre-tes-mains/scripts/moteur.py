@@ -315,8 +315,9 @@ def masque_coeur(t):
     return np.array(im.resize((t, t), Image.LANCZOS))
 
 class Decor:
-    def __init__(self, F, graine=7):
-        self.F = F; r = np.random.default_rng(graine); self.pet = sprite_petale(); W, H = F['W'], F['H']
+    def __init__(self, F, graine=7, decor='normal'):
+        self.F = F; self.decor = decor
+        r = np.random.default_rng(graine); self.pet = sprite_petale(); W, H = F['W'], F['H']
         self.p = [dict(x=r.uniform(-60, W + 60), y=r.uniform(0, H + 120), v=r.uniform(46, 120), d=r.uniform(-34, 22), t=int(r.choice([0, 0, 1, 1, 2, 2, 3])),
                        f=r.uniform(0, 6.3), w=r.uniform(.25, .6), r=r.uniform(3, 8) * r.choice([-1, 1]),
                        c=[(255, 214, 226), (255, 188, 208), (250, 160, 190)][r.integers(3)]) for _ in range(30)]
@@ -326,6 +327,9 @@ class Decor:
         for s in (13, 23, 41):
             g = np.exp(-((np.mgrid[:s, :s] - s // 2) ** 2).sum(0) / (2 * (s / 6.5) ** 2))[..., None]
             self.lum.append((g * np.array([255, 205, 120])).astype(np.float32))
+        # éclats « oufff » : flashs de lumière synchronisés au coup (éclats ponctuels)
+        self.eclats = [dict(x=r.uniform(.2, .8) * W, y=r.uniform(.2, .8) * H, f=r.uniform(0, 6.3),
+                            w=r.uniform(.06, .14), r=int(r.integers(80, 160))) for _ in range(12)] if decor == 'oufff' else []
 
     def dessiner(self, img, t, niveau, coup, visages=()):
         W, H = self.F['W'], self.F['H']
@@ -335,12 +339,19 @@ class Decor:
             y = (H - y0) * (.42 + .20 * k) + (15 + 30 * niveau) * np.sin(2 * math.pi * (f * xs / W + v * t) + k) * (.65 + .35 * np.sin(2 * math.pi * (xs / W * .7 - .05 * t) + 2 * k))
             cv2.polylines(c, [np.stack([xs, y], 1).round().astype(np.int32)], False, g, 4, cv2.LINE_AA)
         c = cv2.max(c, cv2.GaussianBlur(c, (0, 0), 7)).astype(np.float32)[..., None] / 255
-        z = img[y0:]; img[y0:] = np.clip(z + c * np.array([255, 190, 110]) * .62, 0, 255).astype(np.uint8)
+        z = img[y0:]; img[y0:] = np.clip(z + c * np.array([255, 190, 110]) * (.62 * (1.45 if self.decor == 'oufff' else 1.0)), 0, 255).astype(np.uint8)
         for l in self.l:                                             # étincelles
             b = max(0., math.sin(2 * math.pi * l['w'] * 3 * t + l['f'])) ** 2 * (.45 + .55 * coup)
-            if b < .03: continue
+            b *= 1.7 if self.decor == 'oufff' else 1.0
+            if b < .02: continue
             x = l['x'] + l['a'] * math.sin(2 * math.pi * l['w'] * t + l['f']); y = (l['y'] - 18 * l['s'] * t) % H
             s = self.lum[l['t']]; ajouter(img, s, int(x) - s.shape[0] // 2, int(y) - s.shape[0] // 2, b)
+        if self.decor == 'oufff':                                     # éclats « oufff » : flashs de lumière synchronisés au coup
+            for e in self.eclats:
+                q = max(0., math.sin(2 * math.pi * e['w'] * t + e['f'])) ** 2 * coup
+                if q < .12: continue
+                s = cv2.resize(self.lum[1], (e['r'], e['r']), interpolation=cv2.INTER_LINEAR)
+                ajouter(img, s * 1.5, int(e['x'] - e['r'] / 2), int(e['y'] - e['r'] / 2), q)
         for p in self.p:                                             # pétales
             y = (p['y'] + p['v'] * t) % (H + 160) - 80
             x = (p['x'] + p['d'] * t + 38 * math.sin(2 * math.pi * p['w'] * t + p['f'])) % (W + 160) - 80
@@ -410,17 +421,19 @@ def cloche(n=120):
 
 # ---------------------------------------------------------------- film
 class Film:
-    def __init__(self, fmt, t0=0., duree=None, teaser=False):
+    def __init__(self, fmt, t0=0., duree=None, teaser=False, verses_fichier=None, decor='normal',
+                 titre_intro=None, titre_outro=None, muet=5.14):
         self.F = F = FORMATS[fmt]; self.fmt = fmt; self.teaser = teaser
         self.pcm = lire_audio(); self.dur_audio = len(self.pcm) / SR
         self.t0 = t0; self.duree = duree or self.dur_audio + OUTRO
         self.n = math.ceil(self.duree * FPS - 1e-6)
         self.niveau, self.coup = enveloppe(self.pcm, math.ceil((self.dur_audio + OUTRO + 1) * FPS))
         self.S = Scenes(F); self.plans = self.S.plans(self.dur_audio + OUTRO)
-        self.D = Decor(F); self.M = Medaille(F, muet=5.14)   # crédit parlé « C'est Techstein » : intro muette jusqu'au premier vers
+        self.D = Decor(F, decor=decor); self.M = Medaille(F, muet=muet)
+        self.titre_intro, self.titre_outro = titre_intro, titre_outro
         yy, xx = np.mgrid[:F['H'] // 4, :F['W'] // 4].astype(np.float32)
         self.iris = np.hypot(xx - F['W'] / 8, yy - F['H'] * .36 / 4) * 4; self.diag = (xx * .8 + yy) * 4 / (F['W'] * .8 + F['H'])
-        self.vers = [v for v in json.load(open(BASE / 'verses_map.json')) if v['texte_affiche']]   # crédit filtré AU RENDU
+        self.vers = [v for v in json.load(open(verses_fichier or BASE / 'verses_map.json')) if v['texte_affiche']]   # crédit filtré AU RENDU
         self.preparer()
 
     def plan(self, t):
@@ -485,8 +498,10 @@ class Film:
                     p['touche'] = p.get('touche', False) or (v[0] < c[2] and v[2] > c[0] and v[1] < c[3] and v[3] > c[1])
         if self.teaser: self.cartes = []; self.stickers = []; return
         fin = self.dur_audio
-        # intro muette (crédit parlé) : pas de carte titre avant le premier vers ; titre sur la carte finale
-        self.cartes = [self.carte([('MERCI', 176, 0), ('· WTBW ·', 150, 0), ('Entre tes mains', 92, 1)], fin + .15, fin + OUTRO + 1, 72)]
+        cartes = [self.carte([('MERCI', 176, 0), ('· WTBW ·', 150, 0), (self.titre_outro or 'Entre tes mains', 92, 1)], fin + .15, fin + OUTRO + 1, 72)]
+        if self.titre_intro:
+            cartes.insert(0, self.carte(self.titre_intro, .4, 5.6, 71))
+        self.cartes = cartes
         self.stickers = [self.carte([('WTBW', 190, 0)], a, b, 80 + i) for i, (a, b) in enumerate(((53.05, 56.05), (85.02, 88.02)))]
         self.cloche = cloche(); self.dcl = halo_solide(np.pad(self.cloche, 40), 60)
 

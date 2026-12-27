@@ -1,0 +1,20 @@
+{
+  "v1": {
+    "fichier": "/home/user/lyric/productions/entre-tes-mains/livrables/annee2027-v1-5x7.mp4",
+    "octets": 20580746,
+    "duration_s": 112.1,
+    "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1100x1400 [SAR 1:1 DAR 11:14], 1208 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 251 kb/s (default)",
+    "credits_interdits": [],
+    "ok": true
+  },
+  "v2": {
+    "fichier": "/home/user/lyric/productions/entre-tes-mains/livrables/annee2027-v2-5x7.mp4",
+    "octets": 20525756,
+    "duration_s": 112.1,
+    "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1100x1400 [SAR 1:1 DAR 11:14], 1204 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 251 kb/s (default)",
+    "credits_interdits": [],
+    "ok": true
+  }
+}

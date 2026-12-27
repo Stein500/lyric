@@ -1,0 +1,213 @@
+{
+ "clip": "annee2027-v2-5x7.mp4",
+ "verses_fichier": "verses_map_annee_v2.json",
+ "titre_attendu": "Bonne et heureuse année 2027",
+ "samples": [
+  {
+   "t": 7.5,
+   "texts": [
+    "TechStein",
+    "2027 hous",
+    "est arrivée"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 18.5,
+   "texts": [
+    "WTBW",
+    "Bonne et",
+    "heureuse annee"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 29.5,
+   "texts": [
+    "TechStein",
+    "Que la lumiere",
+    "guide vos pas"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 40.5,
+   "texts": [
+    "WTBW",
+    "Annee",
+    "annee de feu"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 51.5,
+   "texts": [
+    "WTBW",
+    "Souhaits",
+    "de bonheur"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 62.5,
+   "texts": [
+    "TechStein",
+    "Heureuse ahnee,",
+    "bonne ahnee"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 73.5,
+   "texts": [
+    "WTBW",
+    "Que 2027 soit",
+    "de victoire"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 84.5,
+   "texts": [
+    "TechStein",
+    "Tous nos voeux",
+    "de lumiere"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 95.0,
+   "texts": [
+    "TechStein",
+    "Bonne et heureuse",
+    "annee 2027"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 109.1,
+   "texts": [
+    "TechStein",
+    "MERCI",
+    "WTBW.",
+    "Bonne et heureuse annee 2027"
+   ],
+   "forbidden_read": []
+  },
+  {
+   "t": 110.6,
+   "texts": [
+    "TechStein",
+    "MERCI",
+    "WTBW",
+    "Bonne et heureuse annee 2027"
+   ],
+   "forbidden_read": []
+  }
+ ],
+ "final_card_title_read": true,
+ "final_card_texts": [
+  "TechStein",
+  "MERCI",
+  "WTBW.",
+  "Bonne et heureuse annee 2027",
+  "TechStein",
+  "MERCI",
+  "WTBW",
+  "Bonne et heureuse annee 2027"
+ ],
+ "forbidden_terms_read": [],
+ "verses": [
+  {
+   "id": "v01",
+   "attendu": "2027 nous est arrivée",
+   "lu": [
+    "TechStein",
+    "2027 hous",
+    "est arrivée"
+   ],
+   "distance_min": 8
+  },
+  {
+   "id": "v02",
+   "attendu": "Bonne et heureuse année",
+   "lu": [
+    "WTBW",
+    "Bonne et",
+    "heureuse annee"
+   ],
+   "distance_min": 7
+  },
+  {
+   "id": "v03",
+   "attendu": "Que la lumière guide vos pas",
+   "lu": [
+    "TechStein",
+    "Que la lumiere",
+    "guide vos pas"
+   ],
+   "distance_min": 11
+  },
+  {
+   "id": "v04",
+   "attendu": "Année 2027, année de feu",
+   "lu": [
+    "WTBW",
+    "Annee",
+    "annee de feu"
+   ],
+   "distance_min": 9
+  },
+  {
+   "id": "v05",
+   "attendu": "Souhaits de bonheur et de paix",
+   "lu": [
+    "WTBW",
+    "Souhaits",
+    "de bonheur"
+   ],
+   "distance_min": 16
+  },
+  {
+   "id": "v06",
+   "attendu": "Heureuse année, bonne année",
+   "lu": [
+    "TechStein",
+    "Heureuse ahnee,",
+    "bonne ahnee"
+   ],
+   "distance_min": 11
+  },
+  {
+   "id": "v07",
+   "attendu": "Que 2027 soit de victoire",
+   "lu": [
+    "WTBW",
+    "Que 2027 soit",
+    "de victoire"
+   ],
+   "distance_min": 10
+  },
+  {
+   "id": "v08",
+   "attendu": "Tous nos vœux de lumière",
+   "lu": [
+    "TechStein",
+    "Tous nos voeux",
+    "de lumiere"
+   ],
+   "distance_min": 10
+  },
+  {
+   "id": "v09",
+   "attendu": "Bonne et heureuse année 2027",
+   "lu": [
+    "TechStein",
+    "Bonne et heureuse",
+    "annee 2027"
+   ],
+   "distance_min": 9
+  }
+ ],
+ "passed": true
+}
