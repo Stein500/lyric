@@ -1,0 +1,45 @@
+{
+  "titre": "I'm not afraid",
+  "artiste_ecran": "Daïsky",
+  "langues": "anglais / français",
+  "audio_maitre": "source conservée, jamais générée ; fichier designe par motif \"I'm not afraid- Daïsky.mp3\" (motif : *I'm not afraid*.mp3)",
+  "paroles_source": "document fourni par l'artiste (12 scènes, minutage, paroles + traductions)",
+  "encodage_lrc": "n/a — carte verses_map.json produite à partir du document de l'artiste",
+  "credits_interdits": ["techstein", "wolof techstein", "beat wê", "prod. techstein", "producteur", "beatmaker"],
+  "format_scenes": "5:8 — 1375x2200 natif",
+  "mode": "PAROLES DEFILEES ANIMEES, ECRITURE CHAOTIQUE, x2",
+  "police_taille": "Caveat 700 (variable, axis 700) — base 132 px (SIZE_GAIN 2.0), 5 lignes max, largeur mesurée <= 740 px",
+  "images_scenes": {"nombre": 12, "salves": "salve A = 10 (scenes 1-10), salve B = 2 (scenes 11-12)"},
+  "format_livraison": "5:8 (1100x1760) UNIQUEMENT — zones sures : haut y<110, bas y>1660, quadrant haut-gauche medaille (cx=176, cy=230, r=100)",
+  "style": {
+    "choisi_par": "artiste (document fourni)",
+    "univers": "phenix stylisee aux couleurs du drapeau beninois (ailes vert / jaune-or / rouge), flammes et fumee animees sur fond noir profond, grain cinematique",
+    "arc_de_couleur": "desature sombre couplets -> chaleur pre-refrains -> explosion couleur refrains -> ralenti dore pont -> saturation maximale refrain final",
+    "typographie_artiste": "brush/graffiti kinetic type",
+    "typographie_appliquee": "Caveat 700 gestuelle (règle §7.1) — l'ecriture 'brush' est rendue par la ecriture chaotique gestuelle Caveat ; decision consignee",
+    "constant_sur_toutes_scenes": true
+  },
+  "innovation": {
+    "signature_teaser": "typographie curviligne : dans le teaser, les mots du refrain se gravent sur la courbe du cercle ensō du badge, qui tourne a l'envers des aiguilles d'une montre ; l'ensō se referme sur le dernier mot du refrain. Element present UNIQUEMENT dans le teaser (ni dans le clip, ni dans la cover). Annoncee avant generation (INNOVATION.md).",
+    "statut_annonce": "annoncée — avant génération"
+  },
+  "animations_paroles": "ondulation sinusoidale, derive horizontale, fondu entree 12% / sortie 10%, halo solide (dilatation + flou large + seuil dur)",
+  "badge": "alternance Daïsky <-> WTBW fondue croisee, meme police Caveat 700, encre adaptative P10/P90, halo solide",
+  "personnage_ancre": "phenix beninois (fragments filigrane debut -> plein vol refrain final) ; medaille ensō en haut a gauche",
+  "refrain": {
+    "occurrence_1": {"debut": 89.9, "fin": 106.8, "scene": 6, "contigu": true},
+    "occurrence_2": {"debut": 160.0, "fin": 177.0, "scene": 10, "contigu": true},
+    "choix_teaser": "bloc le plus long contigu = occurrence 1 (scene 6). L'occurrence 2 est plus courte. Choix signale."
+  },
+  "teaser": {
+    "format": "5:8 1100x1760 30i/s",
+    "bornes": [89.9, 106.8],
+    "images": "ceil(16.9 * 30) = 507",
+    "signature": "typographie curviligne gravee sur l'ensō",
+    "statut": "a générer"
+  },
+  "cover": {"une_seule": true, "format": "5:8 1100x1760", "lettrage": "a lettrage (texte explicite demande dans le prompt)", "statut": "a generer"},
+  "mp3": {"MP3_DELIVERY": false},
+  "options": {"REFRAIN_GIF": false, "MAKING_OF": false, "ALT_GRADE": false, "MOTION_COVER": false},
+  "dossier": "productions/im-not-afraid/"
+}
