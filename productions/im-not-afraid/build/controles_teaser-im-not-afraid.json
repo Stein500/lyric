@@ -1,0 +1,127 @@
+{
+ "fichier": "/home/user/lyric/productions/im-not-afraid/build/teaser-im-not-afraid.mp4",
+ "controles": {
+  "ffmpeg_i": [
+   "      handler_name    : VideoHandler",
+   "      encoder         : Lavc libx264",
+   "  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s (default)",
+   "    Metadata:",
+   "      handler_name    : SoundHandler",
+   "At least one output file must be specified"
+  ],
+  "duree": "Duration: 00:00:16.90, start: 0.000000, bitrate: 2015 kb/s",
+  "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1100x1760, 1749 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+  "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s (default)",
+  "frames_video": 507,
+  "blackdetect_pix0.10": [],
+  "blackdetect_pic0.98": [],
+  "freezedetect_def": [],
+  "freezedetect_-70dB": [],
+  "ebur128": [
+   "[Parsed_ebur128_0 @ 0x7f2334001b80] t: 16.899979  TARGET:-23 LUFS    M: -32.5 S: -14.2     I: -12.3 LUFS       LRA:   0.9 LU  FTPK: -27.8 -28.6 dBFS  TPK:  -3.2  -2.6 dBFS",
+   "I:         -12.3 LUFS",
+   "Threshold: -22.3 LUFS",
+   "LRA:         0.9 LU",
+   "Threshold: -32.1 LUFS",
+   "LRA low:   -12.5 LUFS",
+   "LRA high:  -11.6 LUFS",
+   "Peak:       -2.6 dBFS"
+  ],
+  "enso_angles": [
+   [
+    1.69,
+    126.43
+   ],
+   [
+    3.38,
+    162.54
+   ],
+   [
+    5.069999999999999,
+    -161.24
+   ],
+   [
+    6.76,
+    -126.04
+   ],
+   [
+    8.45,
+    -89.88
+   ],
+   [
+    10.139999999999999,
+    -53.59
+   ],
+   [
+    11.829999999999998,
+    -17.98
+   ],
+   [
+    13.52,
+    18.29
+   ],
+   [
+    15.209999999999999,
+    54.34
+   ]
+  ],
+  "angle_check": [
+   {
+    "t": 1.69,
+    "angle_mesure": 126.43,
+    "angle_attendu": 126.0,
+    "ecart_deg": 0.43
+   },
+   {
+    "t": 3.38,
+    "angle_mesure": 162.54,
+    "angle_attendu": 162.0,
+    "ecart_deg": 0.54
+   },
+   {
+    "t": 5.069999999999999,
+    "angle_mesure": -161.24,
+    "angle_attendu": 198.0,
+    "ecart_deg": 0.76
+   },
+   {
+    "t": 6.76,
+    "angle_mesure": -126.04,
+    "angle_attendu": 234.0,
+    "ecart_deg": 0.04
+   },
+   {
+    "t": 8.45,
+    "angle_mesure": -89.88,
+    "angle_attendu": 270.0,
+    "ecart_deg": 0.12
+   },
+   {
+    "t": 10.139999999999999,
+    "angle_mesure": -53.59,
+    "angle_attendu": 306.0,
+    "ecart_deg": 0.41
+   },
+   {
+    "t": 11.829999999999998,
+    "angle_mesure": -17.98,
+    "angle_attendu": 342.0,
+    "ecart_deg": 0.02
+   },
+   {
+    "t": 13.52,
+    "angle_mesure": 18.29,
+    "angle_attendu": 378.0,
+    "ecart_deg": 0.29
+   },
+   {
+    "t": 15.209999999999999,
+    "angle_mesure": 54.34,
+    "angle_attendu": 414.0,
+    "ecart_deg": 0.34
+   }
+  ],
+  "angle_check_ok": true
+ },
+ "statut": "CONFORME"
+}

@@ -1,0 +1,6 @@
+# originals bruts des scenes (les normalisees _58.png sont versionnees)
+assets/scenes/scene??.png
+# intermediates de test et controle
+build/test/
+build/_ctrl_*.png
+build/ink_log_test.json
