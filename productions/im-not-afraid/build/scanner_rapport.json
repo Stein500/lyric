@@ -1,0 +1,42 @@
+{
+ "livrables": [
+  {
+   "fichier": "cover-im-not-afraid-11x14.png",
+   "taille_octets": 1758014,
+   "occurrences": {},
+   "nom_fichier_autorise": true
+  },
+  {
+   "fichier": "cover-im-not-afraid-1x1.png",
+   "taille_octets": 1658349,
+   "occurrences": {},
+   "nom_fichier_autorise": true
+  },
+  {
+   "fichier": "teaser-im-not-afraid-9x16.mp4",
+   "taille_octets": 4527048,
+   "occurrences": {},
+   "nom_fichier_autorise": true
+  },
+  {
+   "fichier": "clip-im-not-afraid-9x16.mp4",
+   "taille_octets": 62573887,
+   "occurrences": {},
+   "nom_fichier_autorise": true
+  },
+  {
+   "fichier": "clip-im-not-afraid-5.5x7.mp4",
+   "taille_octets": 51713231,
+   "occurrences": {},
+   "nom_fichier_autorise": true
+  }
+ ],
+ "test_inverse": {
+  "fichier": "_scan_test_inverse.txt",
+  "occurrences_trouves": {
+   "techstein": 1
+  },
+  "fonctionne": true
+ },
+ "statut": "CONFORME"
+}
