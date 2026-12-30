@@ -1,0 +1,36 @@
+# I'M NOT AFRAID (DSKY WTBW) — téléchargement Termux avec reprise. Commit figé : 4b07f29fb537a07ef0308ef94e01f68d3d5dd03c
+# Coupure réseau : curl reprend là où il s'est arrêté. Les covers seront ajoutées après leur création.
+
+# 1) une seule fois
+pkg install -y curl
+termux-setup-storage
+
+# 2) réglages
+B=https://raw.githubusercontent.com/Stein500/lyric/4b07f29fb537a07ef0308ef94e01f68d3d5dd03c/productions/im-not-afraid
+D=/storage/emulated/0/Download/im-not-afraid
+mkdir -p "$D"
+
+# 3) fonction avec reprise
+dl() {
+  mkdir -p "$D/$(dirname "$1")"
+  n=0
+  until curl -fL -C - --retry 5 --retry-delay 2 --speed-time 20 --speed-limit 1024 -o "$D/$1" "$B/$1"; do
+    n=$((n+1)); [ $n -ge 20 ] && { echo "ECHEC : $1"; return 1; }
+    echo ">> coupure sur $1, reprise dans 3 s"; sleep 3
+  done
+}
+
+# 4) fichiers
+dl build/clip-im-not-afraid-9x16.mp4
+dl build/clip-im-not-afraid-5.5x7.mp4
+dl build/teaser-im-not-afraid-9x16.mp4
+dl FICHE.md
+dl INNOVATION.md
+dl production.json
+
+# 5) empreintes : chaque ligne doit finir par OK (ou « Réussi »)
+cd "$D/build" && sha256sum -c <<FIN
+5a786a885a8ae3402629a05e743b3c3d637715d9bd97285763a8849d50248652  clip-im-not-afraid-9x16.mp4
+0a80be8666408b83232fc3915cc93efaca6d89e1e7b31a677dd3925c566f5e44  clip-im-not-afraid-5.5x7.mp4
+2bc41c9ed6b71fc31a14386a10b4305892f01c5541e34f8326464418373c14c5  teaser-im-not-afraid-9x16.mp4
+FIN
