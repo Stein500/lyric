@@ -374,7 +374,7 @@ class Medaille:
         self.coeur = {s: masque_coeur(s) for s in range(40, 74, 2)}
         self.blocs = []
         for i, nom in enumerate(noms):
-            t = next(t for t in range(96, 30, -2) if police(t).getlength(nom) <= 1.36 * R)
+            t = next(t for t in range(96, 20, -2) if police(t).getlength(nom) <= 1.95 * R)
             self.blocs.append(Bloc([(nom, t, 0)], t, .9, 40 + i, 1.1))
         self.boite = (self.cx - R - 28, self.cy - R - 28, self.cx + R + 28, self.cy + R + 28)
 
