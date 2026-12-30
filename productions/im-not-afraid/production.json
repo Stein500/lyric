@@ -1,95 +1,37 @@
 {
   "titre": "I'm not afraid",
-  "artiste_ecran": "DSKY WTBW",
-  "langues": "anglais / français",
-  "audio_maitre": "source conservée, jamais générée ; fichier designe par motif \"I'm not afraid- Daïsky.mp3\" (motif : *I'm not afraid*.mp3)",
-  "paroles_source": "document fourni par l'artiste (12 scènes, minutage, paroles + traductions)",
-  "encodage_lrc": "n/a — carte verses_map.json produite à partir du document de l'artiste",
-  "credits_interdits": [
-    "techstein",
-    "wolof techstein",
-    "beat wê",
-    "prod. techstein",
-    "producteur",
-    "beatmaker"
-  ],
-  "format_scenes": "5:8 — 1375x2200 natif",
-  "mode": "PAROLES DEFILEES ANIMEES, ECRITURE CHAOTIQUE, x2",
-  "police_taille": "Caveat 700 (variable, axis 700) — base 132 px (SIZE_GAIN 2.0), 5 lignes max, largeur mesurée <= 740 px",
-  "images_scenes": {
-    "nombre": 12,
-    "salves": "salve A = 10 (scenes 1-10), salve B = 2 (scenes 11-12)"
+  "artiste": "DSKY WTBW",
+  "spec": "PROMPT UNIVERSEL v8.3",
+  "branche": "arena/dcdbaaa4-lyric",
+  "moteur": {
+    "source": "productions/wanyiyi (arena/c406c32a-lyric)",
+    "adaptation": "copie puis adaptation §15",
+    "formats": ["9x16", "5.5x7"]
   },
-  "format_livraison": "5:8 (1100x1760) UNIQUEMENT — zones sures : haut y<110, bas y>1660, quadrant haut-gauche medaille (cx=176, cy=230, r=100)",
-  "style": {
-    "choisi_par": "artiste (document fourni)",
-    "univers": "phenix stylisee aux couleurs du drapeau beninois (ailes vert / jaune-or / rouge), flammes et fumee animees sur fond noir profond, grain cinematique",
-    "arc_de_couleur": "desature sombre couplets -> chaleur pre-refrains -> explosion couleur refrains -> ralenti dore pont -> saturation maximale refrain final",
-    "typographie_artiste": "brush/graffiti kinetic type",
-    "typographie_appliquee": "Caveat 700 gestuelle (règle §7.1) — l'ecriture 'brush' est rendue par la ecriture chaotique gestuelle Caveat ; decision consignee",
-    "constant_sur_toutes_scenes": true
+  "livrables": {
+    "clip_9x16": "build/clip-im-not-afraid-9x16.mp4",
+    "clip_5.5x7": "build/clip-im-not-afraid-5.5x7.mp4",
+    "teaser_9x16": "build/teaser-im-not-afraid-9x16.mp4",
+    "covers": ["build/cover-im-not-afraid-11x14.png", "build/cover-im-not-afraid-1x1.png"]
   },
-  "innovation": {
-    "signature_teaser": "typographie curviligne : dans le teaser, les mots du refrain se gravent sur la courbe du cercle ensō du badge, qui tourne a l'envers des aiguilles d'une montre ; l'ensō se referme sur le dernier mot du refrain. Element present UNIQUEMENT dans le teaser (ni dans le clip, ni dans la cover). Annoncee avant generation (INNOVATION.md).",
-    "statut_annonce": "annoncée — avant génération"
+  "scenes": {
+    "total": 20,
+    "salves": {"A": 10, "B": 10},
+    "format_native": "5.5:7 (1540x1960, 11:14)",
+    "dossier": "scenes/salve-a + scenes/salve-b"
   },
-  "animations_paroles": "ondulation sinusoidale, derive horizontale, fondu entree 12% / sortie 10%, halo solide (dilatation + flou large + seuil dur)",
-  "badge": "alternance Daïsky <-> WTBW fondue croisee, meme police Caveat 700, encre adaptative P10/P90, halo solide",
-  "personnage_ancre": "phenix beninois (fragments filigrane debut -> plein vol refrain final) ; medaille ensō en haut a gauche",
-  "refrain": {
-    "occurrence_1": {
-      "debut": 89.9,
-      "fin": 106.8,
-      "scene": 6,
-      "contigu": true
-    },
-    "occurrence_2": {
-      "debut": 160.0,
-      "fin": 177.0,
-      "scene": 10,
-      "contigu": true
-    },
-    "choix_teaser": "bloc le plus long contigu = occurrence 1 (scene 6). L'occurrence 2 est plus courte. Choix signale."
-  },
-  "teaser": {
-    "format": "5:8 1100x1760 30i/s",
-    "bornes": [
-      89.9,
-      106.8
-    ],
-    "images": "ceil(16.9 * 30) = 507",
-    "signature": "typographie curviligne gravee sur l'ensō",
-    "statut": "livré — 507 images, controles CONFORME"
-  },
-  "cover": {
-    "une_seule": true,
-    "format": "5:8 1100x1760",
-    "lettrage": "a lettrage (texte explicite demande dans le prompt)",
-    "statut": "livré — a lettrage (verification 1:1 a confirmer par l'artiste : pas de vision)",
-    "artiste_lettrage": "DSKY WTBW"
-  },
-  "mp3": {
-    "MP3_DELIVERY": false
+  "audio_maitre": "I'm not afraid- Daïsky.mp3",
+  "duree_audio": 220.12,
+  "credits": {
+    "interdits": true,
+    "mots_interdits": ["techstein", "wolof techstein", "beat wê", "beat w", "prod. techstein", "producteur", "beatmaker", "daisky"],
+    "credit_parle_masque": true
   },
   "options": {
+    "MP3": false,
     "REFRAIN_GIF": false,
     "MAKING_OF": false,
     "ALT_GRADE": false,
     "MOTION_COVER": false
-  },
-  "dossier": "productions/im-not-afraid/",
-  "clip": {
-    "fichier": "build/clip-im-not-afraid.mp4",
-    "taile_octets": 34325795,
-    "duree": "3:40.13",
-    "frames": 6604,
-    "format": "5:8 1100x1760 30i/s h264 yuv420p BT.709 + AAC 251kb/s, faststart, aucune metadonnée",
-    "statut": "livré — controles CONFORME (gel 0 a -70dB ; 0.2s a -33dB sur scene 2 fond uni, mesure trame-a-trame non nulle)"
-  },
-  "livrables": [
-    "clip-im-not-afraid.mp4",
-    "teaser-im-not-afraid.mp4",
-    "cover-im-not-afraid.png"
-  ],
-  "artiste_correction": "Nom d'artiste a l'ecran confirme par l'artiste : « DSKY WTBW » (remplace « Daïsky » ; « daisky » ajoute a la liste des interdits du scanner)"
+  }
 }
