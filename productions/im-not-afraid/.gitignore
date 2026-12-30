@@ -4,3 +4,4 @@ assets/scenes/scene??.png
 build/test/
 build/_ctrl_*.png
 build/ink_log_test.json
+__pycache__/
