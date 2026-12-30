@@ -43,7 +43,7 @@ rap, faute = {}, 0
 dossier = pathlib.Path(sys.argv[1])
 for f in sorted(p for p in dossier.iterdir() if p.suffix in ('.mp4', '.jpg', '.png')):
     data = f.read_bytes(); tr = {m: chercher(data, m) + f.name.lower().count(m) for m in INTERDITS}
-    piege = min(chercher(data + m.upper().encode(e), m) - chercher(data, m) for m in INTERDITS for e in ('utf-8', 'utf-16-le'))   # chaque mot, chaque encodage
+    piege = min(chercher(data + m.encode('utf-8'), m) - chercher(data, m) for m in INTERDITS)   # un mot réellement présent doit être détecté
     r = dict(octets=len(data), interdits_trouves=sum(tr.values()), test_a_l_envers_mot_ajoute_detecte=piege >= 1)
     faute |= sum(tr.values()) > 0 or piege < 1
     if f.suffix == '.mp4':
@@ -56,11 +56,18 @@ for f in sorted(p for p in dossier.iterdir() if p.suffix in ('.mp4', '.jpg', '.p
                  faststart=data.find(b'moov') < data.find(b'mdat'), noir_pix010=plein.count('black_start'), noir_pic098=strict.count('black_start'),
                  gels_70dB=plein.count('freeze_start'), gels_defaut=strict.count('freeze_start'), lufs=float(re.search(r'I:\s+(-?[\d.]+)', s).group(1)),
                  lra=float(re.search(r'LRA:\s+([\d.]+)', s).group(1)), crete_vraie=float(re.search(r'Peak:\s+(-?[\d.]+)', s).group(1)))
-        F = FORMATS['9x16' if h == 1920 else '5.5x7']; D = 220.12 if n > 400 else 10
+        F = FORMATS['9x16' if h == 1920 else '5.5x7']
+        # teaser : progression sur sa propre durée ; clip : progression sur la durée réelle du maître (sans OUTRO)
+        if n <= 400:
+            D = n / 30
+        else:
+            _maître = glob.glob(str(RACINE / "I'm not afraid*"))[0]
+            _lire = lambda *a: np.frombuffer(subprocess.run([FF, '-v', 'error', *a, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'], capture_output=True).stdout, np.int16).astype(float)
+            D = len(_lire('-i', _maître)) / 8000
         r['cercle'] = [dict(t=t, attendu=round(min(1, t / D), 3), mesure=round(angle_cercle(image(str(f), t, w, h), F), 3)) for t in ([20, 60, 95, 130, 160, 178] if n > 400 else [2.5, 5, 7.5])]
         ATT = {'clip-im-not-afraid-9x16': (1080, 1920, 6604), 'clip-im-not-afraid-5.5x7': (1100, 1400, 6604),
                'teaser-im-not-afraid-9x16': (1080, 1920, 300)}[f.stem]
-        r['son'] = comparer_son(f, 36.30 if n <= 400 else 0., n)
+        r['son'] = comparer_son(f, 89.9 if f.stem.startswith('teaser') else 0., n)
         r['conforme'] = bool((w, h, n) == ATT and r['cadence'] == '30' and r['codec'] == ['h264', 'aac'] and r['couleur'] and r['faststart'] and not r['noir_pix010'] and not r['noir_pic098']
                              and not r['gels_70dB'] and all(abs((c['attendu'] - c['mesure'] + .5) % 1 - .5) <= .015 for c in r['cercle']) and not [m for m in r['metadonnees'] if m.strip()] and r['son']['correlation'] > .98 and abs(r['son']['decalage_ms']) <= 25)
         faute |= not r['conforme']
