@@ -1,0 +1,452 @@
+[
+ {
+  "id": "s2_1",
+  "debut": 13.0,
+  "fin": 20.0,
+  "texte_affiche": "Yeah... I'm not afraid anymore...",
+  "traduction": "Ouais... je n'ai plus peur...",
+  "refrain": false,
+  "masque": null,
+  "scene": 2
+ },
+ {
+  "id": "s2_2",
+  "debut": 20.0,
+  "fin": 24.0,
+  "texte_affiche": "To stand up, to break the chains",
+  "traduction": "Me relever, briser les chaînes",
+  "refrain": false,
+  "masque": null,
+  "scene": 2
+ },
+ {
+  "id": "s2_3a",
+  "debut": 24.0,
+  "fin": 27.0,
+  "texte_affiche": "(I'm not afraid, I'm not afraid",
+  "traduction": "(Je n'ai pas peur, je n'ai pas peur",
+  "refrain": false,
+  "masque": null,
+  "scene": 2
+ },
+ {
+  "id": "s2_3b",
+  "debut": 27.0,
+  "fin": 30.0,
+  "texte_affiche": "To rise again, through the pain)",
+  "traduction": "Renaître encore, malgré la douleur)",
+  "refrain": false,
+  "masque": null,
+  "scene": 2
+ },
+ {
+  "id": "s3_credit",
+  "debut": 34.0,
+  "fin": 50.0,
+  "texte_affiche": null,
+  "traduction": null,
+  "refrain": false,
+  "masque": "credit_technique",
+  "scene": 3
+ },
+ {
+  "id": "s4_1",
+  "debut": 50.0,
+  "fin": 52.0,
+  "texte_affiche": "J'ai touché le fond, j'ai vu le vide en face",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_2",
+  "debut": 52.0,
+  "fin": 54.0,
+  "texte_affiche": "Les doutes m'ont bouffé, j'ai perdu ma trace",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_3",
+  "debut": 54.0,
+  "fin": 55.5,
+  "texte_affiche": "Mais dans le noir, j'ai trouvé une flamme",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_4",
+  "debut": 55.5,
+  "fin": 58.2,
+  "texte_affiche": "Petite mais brûlante, elle a ravivé mon âme",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_5",
+  "debut": 58.2,
+  "fin": 60.0,
+  "texte_affiche": "On m'a dit « t'y arriveras pas, laisse tomber »",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_6",
+  "debut": 60.0,
+  "fin": 64.5,
+  "texte_affiche": "Mais j'ai transformé leurs mots en carburant, en vérité",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_7",
+  "debut": 64.5,
+  "fin": 68.0,
+  "texte_affiche": "Chaque chute m'a forgé, chaque larme m'a lavé",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s4_8",
+  "debut": 68.0,
+  "fin": 73.0,
+  "texte_affiche": "Maintenant je marche sur l'eau, j'ai plus peur de me noyer",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 4
+ },
+ {
+  "id": "s5_1",
+  "debut": 73.0,
+  "fin": 76.5,
+  "texte_affiche": "I've been down, I've been low",
+  "traduction": "J'ai touché le fond, j'étais si bas",
+  "refrain": false,
+  "masque": null,
+  "scene": 5
+ },
+ {
+  "id": "s5_2",
+  "debut": 76.5,
+  "fin": 80.5,
+  "texte_affiche": "But I'm ready, I'm ready to go",
+  "traduction": "Mais je suis prêt, prêt à avancer",
+  "refrain": false,
+  "masque": null,
+  "scene": 5
+ },
+ {
+  "id": "s5_3",
+  "debut": 80.5,
+  "fin": 84.5,
+  "texte_affiche": "I've been broken, I've been scarred",
+  "traduction": "J'ai été brisé, j'ai été marqué",
+  "refrain": false,
+  "masque": null,
+  "scene": 5
+ },
+ {
+  "id": "s5_4",
+  "debut": 84.5,
+  "fin": 89.9,
+  "texte_affiche": "But I'm rising, I'm reaching the stars",
+  "traduction": "Mais je m'élève, j'atteins les étoiles",
+  "refrain": false,
+  "masque": null,
+  "scene": 5
+ },
+ {
+  "id": "s6_1",
+  "debut": 89.9,
+  "fin": 94.0,
+  "texte_affiche": "I'm not afraid, I'm not afraid",
+  "traduction": "Je n'ai pas peur, je n'ai pas peur",
+  "refrain": true,
+  "masque": null,
+  "scene": 6
+ },
+ {
+  "id": "s6_2",
+  "debut": 94.0,
+  "fin": 98.0,
+  "texte_affiche": "To stand up, to break the chains",
+  "traduction": "Me relever, briser les chaînes",
+  "refrain": true,
+  "masque": null,
+  "scene": 6
+ },
+ {
+  "id": "s6_3",
+  "debut": 98.0,
+  "fin": 102.5,
+  "texte_affiche": "I'm not afraid, I'm not afraid",
+  "traduction": "Je n'ai pas peur, je n'ai pas peur",
+  "refrain": true,
+  "masque": null,
+  "scene": 6
+ },
+ {
+  "id": "s6_4",
+  "debut": 102.5,
+  "fin": 106.8,
+  "texte_affiche": "To rise again, through the pain",
+  "traduction": "Renaître encore, malgré la douleur",
+  "refrain": true,
+  "masque": null,
+  "scene": 6
+ },
+ {
+  "id": "s6_credit",
+  "debut": 106.8,
+  "fin": 108.8,
+  "texte_affiche": null,
+  "traduction": null,
+  "refrain": false,
+  "masque": "credit_technique",
+  "scene": 6
+ },
+ {
+  "id": "s7_1",
+  "debut": 108.8,
+  "fin": 110.9,
+  "texte_affiche": "Ils voulaient me voir à genoux, mendier, supplier",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_2",
+  "debut": 110.9,
+  "fin": 112.8,
+  "texte_affiche": "Mais j'ai choisi de me battre, de me réveiller",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_3",
+  "debut": 112.8,
+  "fin": 114.9,
+  "texte_affiche": "J'ai rêvé de succès, j'ai sué, j'ai pleuré",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_4",
+  "debut": 114.9,
+  "fin": 116.8,
+  "texte_affiche": "Mais chaque pas en avant est une victoire, une clé",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_5",
+  "debut": 116.8,
+  "fin": 119.0,
+  "texte_affiche": "La route est longue, les obstacles sont grands",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_6",
+  "debut": 119.0,
+  "fin": 120.0,
+  "texte_affiche": "Mais j'ai la foi, j'ai le feu, j'ai le temps",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_7",
+  "debut": 120.0,
+  "fin": 122.8,
+  "texte_affiche": "Je réussirai, quoi qu'il arrive, quoi qu'on dise",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s7_8",
+  "debut": 122.8,
+  "fin": 124.8,
+  "texte_affiche": "Ma réussite sera ma plus belle cicatrice",
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 7
+ },
+ {
+  "id": "s8_1",
+  "debut": 124.8,
+  "fin": 127.8,
+  "texte_affiche": "I've been down, I've been low",
+  "traduction": "J'ai touché le fond, j'étais si bas",
+  "refrain": false,
+  "masque": null,
+  "scene": 8
+ },
+ {
+  "id": "s8_2",
+  "debut": 127.8,
+  "fin": 131.0,
+  "texte_affiche": "But I'm ready, I'm ready to go",
+  "traduction": "Mais je suis prêt, prêt à avancer",
+  "refrain": false,
+  "masque": null,
+  "scene": 8
+ },
+ {
+  "id": "s8_3",
+  "debut": 131.0,
+  "fin": 135.0,
+  "texte_affiche": "I've been broken, I've been scarred",
+  "traduction": "J'ai été brisé, j'ai été marqué",
+  "refrain": false,
+  "masque": null,
+  "scene": 8
+ },
+ {
+  "id": "s8_4",
+  "debut": 135.0,
+  "fin": 140.0,
+  "texte_affiche": "But I'm rising, I'm reaching the stars",
+  "traduction": "Mais je m'élève, j'atteins les étoiles",
+  "refrain": false,
+  "masque": null,
+  "scene": 8
+ },
+ {
+  "id": "s9_pause",
+  "debut": 140.0,
+  "fin": 145.8,
+  "texte_affiche": null,
+  "traduction": null,
+  "refrain": false,
+  "masque": null,
+  "scene": 9
+ },
+ {
+  "id": "s9_1",
+  "debut": 145.8,
+  "fin": 149.0,
+  "texte_affiche": "I'm not afraid of the fall",
+  "traduction": "Je n'ai pas peur de tomber",
+  "refrain": false,
+  "masque": null,
+  "scene": 9
+ },
+ {
+  "id": "s9_2",
+  "debut": 149.0,
+  "fin": 152.9,
+  "texte_affiche": "I'm not afraid of it all",
+  "traduction": "Je n'ai pas peur de tout ça",
+  "refrain": false,
+  "masque": null,
+  "scene": 9
+ },
+ {
+  "id": "s9_3",
+  "debut": 152.9,
+  "fin": 160.0,
+  "texte_affiche": "I've survived the worst of me",
+  "traduction": "J'ai survécu au pire de moi-même",
+  "refrain": false,
+  "masque": null,
+  "scene": 9
+ },
+ {
+  "id": "s9_4",
+  "debut": 156.0,
+  "fin": 160.0,
+  "texte_affiche": "Now I'm finally free",
+  "traduction": "Maintenant je suis enfin libre",
+  "refrain": false,
+  "masque": null,
+  "scene": 9
+ },
+ {
+  "id": "s10_1",
+  "debut": 160.0,
+  "fin": 165.0,
+  "texte_affiche": "I'm not afraid, I'm not afraid",
+  "traduction": "Je n'ai pas peur, je n'ai pas peur",
+  "refrain": true,
+  "masque": null,
+  "scene": 10
+ },
+ {
+  "id": "s10_2",
+  "debut": 165.0,
+  "fin": 169.0,
+  "texte_affiche": "To stand up, to break the chains",
+  "traduction": "Me relever, briser les chaînes",
+  "refrain": true,
+  "masque": null,
+  "scene": 10
+ },
+ {
+  "id": "s10_3",
+  "debut": 169.0,
+  "fin": 173.0,
+  "texte_affiche": "I'm not afraid, I'm not afraid",
+  "traduction": "Je n'ai pas peur, je n'ai pas peur",
+  "refrain": true,
+  "masque": null,
+  "scene": 10
+ },
+ {
+  "id": "s10_4",
+  "debut": 173.0,
+  "fin": 177.0,
+  "texte_affiche": "To rise again, through the pain",
+  "traduction": "Renaître encore, malgré la douleur",
+  "refrain": true,
+  "masque": null,
+  "scene": 10
+ },
+ {
+  "id": "s11_credit",
+  "debut": 177.0,
+  "fin": 195.0,
+  "texte_affiche": null,
+  "traduction": null,
+  "refrain": false,
+  "masque": "credit_technique",
+  "scene": 11
+ },
+ {
+  "id": "s12_1",
+  "debut": 195.0,
+  "fin": 202.0,
+  "texte_affiche": "(I'm not afraid...)",
+  "traduction": "(Je n'ai pas peur...)",
+  "refrain": false,
+  "masque": null,
+  "scene": 12
+ }
+]
