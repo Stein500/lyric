@@ -1,6 +1,6 @@
 {
   "titre": "I'm not afraid",
-  "artiste": "Daïsky",
+  "artiste": "DSKY WTBW",
   "duree_audio": 215.12,
   "note_encodage": "carte construite à partir du document de l'artiste ; pas de LRC. Corrections listées dans 'corrections'.",
   "corrections": [
@@ -10,70 +10,569 @@
     "Tag 'Wolof TechStein beat wê!' (scenes 3, 11 et fin scene 6) = credit technique parle : masque 'credit_technique', texte_affiche null, aucun texte a l'ecran pendant ces passages (règle §3.2)."
   ],
   "verses": [
-    {"id": "s1_title", "scene": 1, "t_start": 0.0, "t_end": 13.0, "texte_affiche": "I'm not afraid", "traduction": null, "refrain": false, "masque": null, "note": "cartouche titre + artiste (credit technique retire)"},
-    {"id": "s1_cta1", "scene": 1, "t_start": 4.0, "t_end": 7.4, "texte_affiche": "ABONNE-TOI", "traduction": null, "refrain": false, "masque": null, "note": "sticker CTA, icone cloche, demande de l'artiste"},
-    {"id": "s1_cta2", "scene": 1, "t_start": 7.4, "t_end": 10.7, "texte_affiche": "LIKE", "traduction": null, "refrain": false, "masque": null, "note": "sticker CTA, icone coeur"},
-    {"id": "s1_cta3", "scene": 1, "t_start": 10.7, "t_end": 13.0, "texte_affiche": "COMMENTE", "traduction": null, "refrain": false, "masque": null, "note": "sticker CTA, icone commentaire"},
-
-    {"id": "s2_1", "scene": 2, "t_start": 13.0, "t_end": 20.0, "texte_affiche": "Yeah... I'm not afraid anymore...", "traduction": "Ouais... je n'ai plus peur...", "refrain": false, "masque": null},
-    {"id": "s2_2", "scene": 2, "t_start": 20.0, "t_end": 24.0, "texte_affiche": "To stand up, to break the chains", "traduction": "Me relever, briser les chaînes", "refrain": false, "masque": null},
-    {"id": "s2_3a", "scene": 2, "t_start": 24.0, "t_end": 27.0, "texte_affiche": "(I'm not afraid, I'm not afraid", "traduction": "(Je n'ai pas peur, je n'ai pas peur", "refrain": false, "masque": null, "note": "parenthese, taille reduite, effet pensee"},
-    {"id": "s2_3b", "scene": 2, "t_start": 27.0, "t_end": 30.0, "texte_affiche": "To rise again, through the pain)", "traduction": "Renaître encore, malgré la douleur)", "refrain": false, "masque": null, "note": "parenthese, taille reduite, effet pensee"},
-
-    {"id": "s3_credit", "scene": 3, "t_start": 34.0, "t_end": 50.0, "texte_affiche": null, "traduction": null, "refrain": false, "masque": "credit_technique", "disponible": true, "note": "tag 'Wolof TechStein beat wê!' x3 : credit parle, aucun texte a l'ecran"},
-
-    {"id": "s4_1", "scene": 4, "t_start": 50.0, "t_end": 52.0, "texte_affiche": "J'ai touché le fond, j'ai vu le vide en face", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s4_2", "scene": 4, "t_start": 52.0, "t_end": 54.0, "texte_affiche": "Les doutes m'ont bouffé, j'ai perdu ma trace", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s4_3", "scene": 4, "t_start": 54.0, "t_end": 55.5, "texte_affiche": "Mais dans le noir, j'ai trouvé une flamme", "traduction": null, "refrain": false, "masque": null, "note": "flamme qui s'allume au centre"},
-    {"id": "s4_4", "scene": 4, "t_start": 55.5, "t_end": 58.2, "texte_affiche": "Petite mais brûlante, elle a ravivé mon âme", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s4_5", "scene": 4, "t_start": 58.2, "t_end": 60.0, "texte_affiche": "On m'a dit « t'y arriveras pas, laisse tomber »", "traduction": null, "refrain": false, "masque": null, "note": "citation exterieure : italique gris clair, en retrait"},
-    {"id": "s4_6", "scene": 4, "t_start": 60.0, "t_end": 64.5, "texte_affiche": "Mais j'ai transformé leurs mots en carburant, en vérité", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s4_7", "scene": 4, "t_start": 64.5, "t_end": 68.0, "texte_affiche": "Chaque chute m'a forgé, chaque larme m'a lavé", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s4_8", "scene": 4, "t_start": 68.0, "t_end": 73.0, "texte_affiche": "Maintenant je marche sur l'eau, j'ai plus peur de me noyer", "traduction": null, "refrain": false, "masque": null},
-
-    {"id": "s5_1", "scene": 5, "t_start": 73.0, "t_end": 76.5, "texte_affiche": "I've been down, I've been low", "traduction": "J'ai touché le fond, j'étais si bas", "refrain": false, "masque": null},
-    {"id": "s5_2", "scene": 5, "t_start": 76.5, "t_end": 80.5, "texte_affiche": "But I'm ready, I'm ready to go", "traduction": "Mais je suis prêt, prêt à avancer", "refrain": false, "masque": null},
-    {"id": "s5_3", "scene": 5, "t_start": 80.5, "t_end": 84.5, "texte_affiche": "I've been broken, I've been scarred", "traduction": "J'ai été brisé, j'ai été marqué", "refrain": false, "masque": null},
-    {"id": "s5_4", "scene": 5, "t_start": 84.5, "t_end": 89.9, "texte_affiche": "But I'm rising, I'm reaching the stars", "traduction": "Mais je m'élève, j'atteins les étoiles", "refrain": false, "masque": null},
-
-    {"id": "s6_1", "scene": 6, "t_start": 89.9, "t_end": 94.0, "texte_affiche": "I'm not afraid, I'm not afraid", "traduction": "Je n'ai pas peur, je n'ai pas peur", "refrain": true, "masque": null},
-    {"id": "s6_2", "scene": 6, "t_start": 94.0, "t_end": 98.0, "texte_affiche": "To stand up, to break the chains", "traduction": "Me relever, briser les chaînes", "refrain": true, "masque": null},
-    {"id": "s6_3", "scene": 6, "t_start": 98.0, "t_end": 102.5, "texte_affiche": "I'm not afraid, I'm not afraid", "traduction": "Je n'ai pas peur, je n'ai pas peur", "refrain": true, "masque": null},
-    {"id": "s6_4", "scene": 6, "t_start": 102.5, "t_end": 106.8, "texte_affiche": "To rise again, through the pain", "traduction": "Renaître encore, malgré la douleur", "refrain": true, "masque": null},
-    {"id": "s6_credit", "scene": 6, "t_start": 106.8, "t_end": 108.8, "texte_affiche": null, "traduction": null, "refrain": false, "masque": "credit_technique", "disponible": true, "note": "tag credit parle court : aucun texte a l'ecran"},
-
-    {"id": "s7_1", "scene": 7, "t_start": 108.8, "t_end": 110.9, "texte_affiche": "Ils voulaient me voir à genoux, mendier, supplier", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s7_2", "scene": 7, "t_start": 110.9, "t_end": 112.8, "texte_affiche": "Mais j'ai choisi de me battre, de me réveiller", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s7_3", "scene": 7, "t_start": 112.8, "t_end": 114.9, "texte_affiche": "J'ai rêvé de succès, j'ai sué, j'ai pleuré", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s7_4", "scene": 7, "t_start": 114.9, "t_end": 116.8, "texte_affiche": "Mais chaque pas en avant est une victoire, une clé", "traduction": null, "refrain": false, "masque": null, "note": "icone cle doree discrete sur le mot clé"},
-    {"id": "s7_5", "scene": 7, "t_start": 116.8, "t_end": 119.0, "texte_affiche": "La route est longue, les obstacles sont grands", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s7_6", "scene": 7, "t_start": 119.0, "t_end": 120.0, "texte_affiche": "Mais j'ai la foi, j'ai le feu, j'ai le temps", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s7_7", "scene": 7, "t_start": 120.0, "t_end": 122.8, "texte_affiche": "Je réussirai, quoi qu'il arrive, quoi qu'on dise", "traduction": null, "refrain": false, "masque": null},
-    {"id": "s7_8", "scene": 7, "t_start": 122.8, "t_end": 124.8, "texte_affiche": "Ma réussite sera ma plus belle cicatrice", "traduction": null, "refrain": false, "masque": null, "note": "effet fracture lumineuse"},
-
-    {"id": "s8_1", "scene": 8, "t_start": 124.8, "t_end": 127.8, "texte_affiche": "I've been down, I've been low", "traduction": "J'ai touché le fond, j'étais si bas", "refrain": false, "masque": null},
-    {"id": "s8_2", "scene": 8, "t_start": 127.8, "t_end": 131.0, "texte_affiche": "But I'm ready, I'm ready to go", "traduction": "Mais je suis prêt, prêt à avancer", "refrain": false, "masque": null},
-    {"id": "s8_3", "scene": 8, "t_start": 131.0, "t_end": 135.0, "texte_affiche": "I've been broken, I've been scarred", "traduction": "J'ai été brisé, j'ai été marqué", "refrain": false, "masque": null},
-    {"id": "s8_4", "scene": 8, "t_start": 135.0, "t_end": 140.0, "texte_affiche": "But I'm rising, I'm reaching the stars", "traduction": "Mais je m'élève, j'atteins les étoiles", "refrain": false, "masque": null},
-
-    {"id": "s9_pause", "scene": 9, "t_start": 140.0, "t_end": 145.8, "texte_affiche": null, "traduction": null, "refrain": false, "masque": null, "note": "temps mort instrumental : flamme vacille, aucun texte"},
-    {"id": "s9_1", "scene": 9, "t_start": 145.8, "t_end": 149.0, "texte_affiche": "I'm not afraid of the fall", "traduction": "Je n'ai pas peur de tomber", "refrain": false, "masque": null, "note": "pont : halo dore chaud, texte flottant"},
-    {"id": "s9_2", "scene": 9, "t_start": 149.0, "t_end": 152.9, "texte_affiche": "I'm not afraid of it all", "traduction": "Je n'ai pas peur de tout ça", "refrain": false, "masque": null},
-    {"id": "s9_3", "scene": 9, "t_start": 152.9, "t_end": 160.0, "texte_affiche": "I've survived the worst of me", "traduction": "J'ai survécu au pire de moi-même", "refrain": false, "masque": null},
-    {"id": "s9_4", "scene": 9, "t_start": 156.0, "t_end": 160.0, "texte_affiche": "Now I'm finally free", "traduction": "Maintenant je suis enfin libre", "refrain": false, "masque": null, "note": "correction : borne [2:40-2:40] nulle dans le document -> repositionnee fin du pont"},
-
-    {"id": "s10_1", "scene": 10, "t_start": 160.0, "t_end": 165.0, "texte_affiche": "I'm not afraid, I'm not afraid", "traduction": "Je n'ai pas peur, je n'ai pas peur", "refrain": true, "masque": null},
-    {"id": "s10_2", "scene": 10, "t_start": 165.0, "t_end": 169.0, "texte_affiche": "To stand up, to break the chains", "traduction": "Me relever, briser les chaînes", "refrain": true, "masque": null},
-    {"id": "s10_3", "scene": 10, "t_start": 169.0, "t_end": 173.0, "texte_affiche": "I'm not afraid, I'm not afraid", "traduction": "Je n'ai pas peur, je n'ai pas peur", "refrain": true, "masque": null},
-    {"id": "s10_4", "scene": 10, "t_start": 173.0, "t_end": 177.0, "texte_affiche": "To rise again, through the pain", "traduction": "Renaître encore, malgré la douleur", "refrain": true, "masque": null},
-
-    {"id": "s11_credit", "scene": 11, "t_start": 177.0, "t_end": 195.0, "texte_affiche": null, "traduction": null, "refrain": false, "masque": "credit_technique", "disponible": true, "note": "tag 'Wolof TechStein beat wê!' x3 : credit parle, aucun texte a l'ecran"},
-
-    {"id": "s12_1", "scene": 12, "t_start": 195.0, "t_end": 202.0, "texte_affiche": "(I'm not afraid...)", "traduction": "(Je n'ai pas peur...)", "refrain": false, "masque": null},
-    {"id": "s12_cta1", "scene": 12, "t_start": 202.0, "t_end": 205.3, "texte_affiche": "LIKE", "traduction": null, "refrain": false, "masque": null, "note": "CTA de cloture, icone coeur"},
-    {"id": "s12_cta2", "scene": 12, "t_start": 205.3, "t_end": 208.6, "texte_affiche": "ABONNE-TOI", "traduction": null, "refrain": false, "masque": null, "note": "CTA de cloture, icone cloche"},
-    {"id": "s12_cta3", "scene": 12, "t_start": 208.6, "t_end": 211.9, "texte_affiche": "PARTAGE", "traduction": null, "refrain": false, "masque": null, "note": "CTA de cloture, icone partage"},
-    {"id": "s12_outro", "scene": 12, "t_start": 211.9, "t_end": 220.12, "texte_affiche": "MERCI · WTBW", "traduction": null, "refrain": false, "masque": null, "note": "carte finale + titre + artiste ; credit technique retire"},
-    {"id": "s12_outro_titre", "scene": 12, "t_start": 211.9, "t_end": 220.12, "texte_affiche": "I'm not afraid — Daïsky", "traduction": null, "refrain": false, "masque": null, "note": "titre + artiste sur la carte finale"}
+    {
+      "id": "s1_title",
+      "scene": 1,
+      "t_start": 0.0,
+      "t_end": 13.0,
+      "texte_affiche": "I'm not afraid",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "cartouche titre + artiste (credit technique retire)"
+    },
+    {
+      "id": "s1_cta1",
+      "scene": 1,
+      "t_start": 4.0,
+      "t_end": 7.4,
+      "texte_affiche": "ABONNE-TOI",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "sticker CTA, icone cloche, demande de l'artiste"
+    },
+    {
+      "id": "s1_cta2",
+      "scene": 1,
+      "t_start": 7.4,
+      "t_end": 10.7,
+      "texte_affiche": "LIKE",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "sticker CTA, icone coeur"
+    },
+    {
+      "id": "s1_cta3",
+      "scene": 1,
+      "t_start": 10.7,
+      "t_end": 13.0,
+      "texte_affiche": "COMMENTE",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "sticker CTA, icone commentaire"
+    },
+    {
+      "id": "s2_1",
+      "scene": 2,
+      "t_start": 13.0,
+      "t_end": 20.0,
+      "texte_affiche": "Yeah... I'm not afraid anymore...",
+      "traduction": "Ouais... je n'ai plus peur...",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s2_2",
+      "scene": 2,
+      "t_start": 20.0,
+      "t_end": 24.0,
+      "texte_affiche": "To stand up, to break the chains",
+      "traduction": "Me relever, briser les chaînes",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s2_3a",
+      "scene": 2,
+      "t_start": 24.0,
+      "t_end": 27.0,
+      "texte_affiche": "(I'm not afraid, I'm not afraid",
+      "traduction": "(Je n'ai pas peur, je n'ai pas peur",
+      "refrain": false,
+      "masque": null,
+      "note": "parenthese, taille reduite, effet pensee"
+    },
+    {
+      "id": "s2_3b",
+      "scene": 2,
+      "t_start": 27.0,
+      "t_end": 30.0,
+      "texte_affiche": "To rise again, through the pain)",
+      "traduction": "Renaître encore, malgré la douleur)",
+      "refrain": false,
+      "masque": null,
+      "note": "parenthese, taille reduite, effet pensee"
+    },
+    {
+      "id": "s3_credit",
+      "scene": 3,
+      "t_start": 34.0,
+      "t_end": 50.0,
+      "texte_affiche": null,
+      "traduction": null,
+      "refrain": false,
+      "masque": "credit_technique",
+      "disponible": true,
+      "note": "tag 'Wolof TechStein beat wê!' x3 : credit parle, aucun texte a l'ecran"
+    },
+    {
+      "id": "s4_1",
+      "scene": 4,
+      "t_start": 50.0,
+      "t_end": 52.0,
+      "texte_affiche": "J'ai touché le fond, j'ai vu le vide en face",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s4_2",
+      "scene": 4,
+      "t_start": 52.0,
+      "t_end": 54.0,
+      "texte_affiche": "Les doutes m'ont bouffé, j'ai perdu ma trace",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s4_3",
+      "scene": 4,
+      "t_start": 54.0,
+      "t_end": 55.5,
+      "texte_affiche": "Mais dans le noir, j'ai trouvé une flamme",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "flamme qui s'allume au centre"
+    },
+    {
+      "id": "s4_4",
+      "scene": 4,
+      "t_start": 55.5,
+      "t_end": 58.2,
+      "texte_affiche": "Petite mais brûlante, elle a ravivé mon âme",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s4_5",
+      "scene": 4,
+      "t_start": 58.2,
+      "t_end": 60.0,
+      "texte_affiche": "On m'a dit « t'y arriveras pas, laisse tomber »",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "citation exterieure : italique gris clair, en retrait"
+    },
+    {
+      "id": "s4_6",
+      "scene": 4,
+      "t_start": 60.0,
+      "t_end": 64.5,
+      "texte_affiche": "Mais j'ai transformé leurs mots en carburant, en vérité",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s4_7",
+      "scene": 4,
+      "t_start": 64.5,
+      "t_end": 68.0,
+      "texte_affiche": "Chaque chute m'a forgé, chaque larme m'a lavé",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s4_8",
+      "scene": 4,
+      "t_start": 68.0,
+      "t_end": 73.0,
+      "texte_affiche": "Maintenant je marche sur l'eau, j'ai plus peur de me noyer",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s5_1",
+      "scene": 5,
+      "t_start": 73.0,
+      "t_end": 76.5,
+      "texte_affiche": "I've been down, I've been low",
+      "traduction": "J'ai touché le fond, j'étais si bas",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s5_2",
+      "scene": 5,
+      "t_start": 76.5,
+      "t_end": 80.5,
+      "texte_affiche": "But I'm ready, I'm ready to go",
+      "traduction": "Mais je suis prêt, prêt à avancer",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s5_3",
+      "scene": 5,
+      "t_start": 80.5,
+      "t_end": 84.5,
+      "texte_affiche": "I've been broken, I've been scarred",
+      "traduction": "J'ai été brisé, j'ai été marqué",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s5_4",
+      "scene": 5,
+      "t_start": 84.5,
+      "t_end": 89.9,
+      "texte_affiche": "But I'm rising, I'm reaching the stars",
+      "traduction": "Mais je m'élève, j'atteins les étoiles",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s6_1",
+      "scene": 6,
+      "t_start": 89.9,
+      "t_end": 94.0,
+      "texte_affiche": "I'm not afraid, I'm not afraid",
+      "traduction": "Je n'ai pas peur, je n'ai pas peur",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s6_2",
+      "scene": 6,
+      "t_start": 94.0,
+      "t_end": 98.0,
+      "texte_affiche": "To stand up, to break the chains",
+      "traduction": "Me relever, briser les chaînes",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s6_3",
+      "scene": 6,
+      "t_start": 98.0,
+      "t_end": 102.5,
+      "texte_affiche": "I'm not afraid, I'm not afraid",
+      "traduction": "Je n'ai pas peur, je n'ai pas peur",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s6_4",
+      "scene": 6,
+      "t_start": 102.5,
+      "t_end": 106.8,
+      "texte_affiche": "To rise again, through the pain",
+      "traduction": "Renaître encore, malgré la douleur",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s6_credit",
+      "scene": 6,
+      "t_start": 106.8,
+      "t_end": 108.8,
+      "texte_affiche": null,
+      "traduction": null,
+      "refrain": false,
+      "masque": "credit_technique",
+      "disponible": true,
+      "note": "tag credit parle court : aucun texte a l'ecran"
+    },
+    {
+      "id": "s7_1",
+      "scene": 7,
+      "t_start": 108.8,
+      "t_end": 110.9,
+      "texte_affiche": "Ils voulaient me voir à genoux, mendier, supplier",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s7_2",
+      "scene": 7,
+      "t_start": 110.9,
+      "t_end": 112.8,
+      "texte_affiche": "Mais j'ai choisi de me battre, de me réveiller",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s7_3",
+      "scene": 7,
+      "t_start": 112.8,
+      "t_end": 114.9,
+      "texte_affiche": "J'ai rêvé de succès, j'ai sué, j'ai pleuré",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s7_4",
+      "scene": 7,
+      "t_start": 114.9,
+      "t_end": 116.8,
+      "texte_affiche": "Mais chaque pas en avant est une victoire, une clé",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "icone cle doree discrete sur le mot clé"
+    },
+    {
+      "id": "s7_5",
+      "scene": 7,
+      "t_start": 116.8,
+      "t_end": 119.0,
+      "texte_affiche": "La route est longue, les obstacles sont grands",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s7_6",
+      "scene": 7,
+      "t_start": 119.0,
+      "t_end": 120.0,
+      "texte_affiche": "Mais j'ai la foi, j'ai le feu, j'ai le temps",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s7_7",
+      "scene": 7,
+      "t_start": 120.0,
+      "t_end": 122.8,
+      "texte_affiche": "Je réussirai, quoi qu'il arrive, quoi qu'on dise",
+      "traduction": null,
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s7_8",
+      "scene": 7,
+      "t_start": 122.8,
+      "t_end": 124.8,
+      "texte_affiche": "Ma réussite sera ma plus belle cicatrice",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "effet fracture lumineuse"
+    },
+    {
+      "id": "s8_1",
+      "scene": 8,
+      "t_start": 124.8,
+      "t_end": 127.8,
+      "texte_affiche": "I've been down, I've been low",
+      "traduction": "J'ai touché le fond, j'étais si bas",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s8_2",
+      "scene": 8,
+      "t_start": 127.8,
+      "t_end": 131.0,
+      "texte_affiche": "But I'm ready, I'm ready to go",
+      "traduction": "Mais je suis prêt, prêt à avancer",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s8_3",
+      "scene": 8,
+      "t_start": 131.0,
+      "t_end": 135.0,
+      "texte_affiche": "I've been broken, I've been scarred",
+      "traduction": "J'ai été brisé, j'ai été marqué",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s8_4",
+      "scene": 8,
+      "t_start": 135.0,
+      "t_end": 140.0,
+      "texte_affiche": "But I'm rising, I'm reaching the stars",
+      "traduction": "Mais je m'élève, j'atteins les étoiles",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s9_pause",
+      "scene": 9,
+      "t_start": 140.0,
+      "t_end": 145.8,
+      "texte_affiche": null,
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "temps mort instrumental : flamme vacille, aucun texte"
+    },
+    {
+      "id": "s9_1",
+      "scene": 9,
+      "t_start": 145.8,
+      "t_end": 149.0,
+      "texte_affiche": "I'm not afraid of the fall",
+      "traduction": "Je n'ai pas peur de tomber",
+      "refrain": false,
+      "masque": null,
+      "note": "pont : halo dore chaud, texte flottant"
+    },
+    {
+      "id": "s9_2",
+      "scene": 9,
+      "t_start": 149.0,
+      "t_end": 152.9,
+      "texte_affiche": "I'm not afraid of it all",
+      "traduction": "Je n'ai pas peur de tout ça",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s9_3",
+      "scene": 9,
+      "t_start": 152.9,
+      "t_end": 160.0,
+      "texte_affiche": "I've survived the worst of me",
+      "traduction": "J'ai survécu au pire de moi-même",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s9_4",
+      "scene": 9,
+      "t_start": 156.0,
+      "t_end": 160.0,
+      "texte_affiche": "Now I'm finally free",
+      "traduction": "Maintenant je suis enfin libre",
+      "refrain": false,
+      "masque": null,
+      "note": "correction : borne [2:40-2:40] nulle dans le document -> repositionnee fin du pont"
+    },
+    {
+      "id": "s10_1",
+      "scene": 10,
+      "t_start": 160.0,
+      "t_end": 165.0,
+      "texte_affiche": "I'm not afraid, I'm not afraid",
+      "traduction": "Je n'ai pas peur, je n'ai pas peur",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s10_2",
+      "scene": 10,
+      "t_start": 165.0,
+      "t_end": 169.0,
+      "texte_affiche": "To stand up, to break the chains",
+      "traduction": "Me relever, briser les chaînes",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s10_3",
+      "scene": 10,
+      "t_start": 169.0,
+      "t_end": 173.0,
+      "texte_affiche": "I'm not afraid, I'm not afraid",
+      "traduction": "Je n'ai pas peur, je n'ai pas peur",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s10_4",
+      "scene": 10,
+      "t_start": 173.0,
+      "t_end": 177.0,
+      "texte_affiche": "To rise again, through the pain",
+      "traduction": "Renaître encore, malgré la douleur",
+      "refrain": true,
+      "masque": null
+    },
+    {
+      "id": "s11_credit",
+      "scene": 11,
+      "t_start": 177.0,
+      "t_end": 195.0,
+      "texte_affiche": null,
+      "traduction": null,
+      "refrain": false,
+      "masque": "credit_technique",
+      "disponible": true,
+      "note": "tag 'Wolof TechStein beat wê!' x3 : credit parle, aucun texte a l'ecran"
+    },
+    {
+      "id": "s12_1",
+      "scene": 12,
+      "t_start": 195.0,
+      "t_end": 202.0,
+      "texte_affiche": "(I'm not afraid...)",
+      "traduction": "(Je n'ai pas peur...)",
+      "refrain": false,
+      "masque": null
+    },
+    {
+      "id": "s12_cta1",
+      "scene": 12,
+      "t_start": 202.0,
+      "t_end": 205.3,
+      "texte_affiche": "LIKE",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "CTA de cloture, icone coeur"
+    },
+    {
+      "id": "s12_cta2",
+      "scene": 12,
+      "t_start": 205.3,
+      "t_end": 208.6,
+      "texte_affiche": "ABONNE-TOI",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "CTA de cloture, icone cloche"
+    },
+    {
+      "id": "s12_cta3",
+      "scene": 12,
+      "t_start": 208.6,
+      "t_end": 211.9,
+      "texte_affiche": "PARTAGE",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "CTA de cloture, icone partage"
+    },
+    {
+      "id": "s12_outro",
+      "scene": 12,
+      "t_start": 211.9,
+      "t_end": 220.1334,
+      "texte_affiche": "MERCI · WTBW",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "carte finale + titre + artiste ; credit technique retire"
+    },
+    {
+      "id": "s12_outro_titre",
+      "scene": 12,
+      "t_start": 211.9,
+      "t_end": 220.1334,
+      "texte_affiche": "I'm not afraid — DSKY WTBW",
+      "traduction": null,
+      "refrain": false,
+      "masque": null,
+      "note": "titre + artiste sur la carte finale"
+    }
   ]
 }

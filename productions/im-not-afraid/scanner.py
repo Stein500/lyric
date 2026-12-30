@@ -18,6 +18,7 @@ MOTS_INTERDITS = [
     "prod. techstein",
     "producteur",
     "beatmaker",
+    "daisky",  # nom d'artiste remplace : l'ecran porte « DSKY WTBW »
 ]
 NOMS_AUTORISES = ("clip-", "teaser-", "cover-")
 

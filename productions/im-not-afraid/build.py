@@ -16,7 +16,7 @@ SCENES_DIR = BASE / "assets" / "scenes"
 OUT_DIR = BASE / "build"
 AUDIO = BASE.parent.parent / "I'm not afraid- Daïsky.mp3"
 
-CLIP_DUR = 220.12          # audio 215.12 + 5.00 outro
+CLIP_DUR = 220.1334        # audio 215.12 + 5.00 outro ; porte a 6604 trames = ceil((215.12+5.00)*30)
 TEASER_BOUNDS = (89.9, 106.8)
 
 INK_DORÉ = (255, 197, 66)
@@ -125,12 +125,20 @@ def build_clip(ffmpeg):
                          "sep_P10", "sep_P90", "glyph_bg_P25") if k in info}})
     json.dump(ink_log, open(OUT_DIR / "ink_log_clip.json", "w"), indent=1, ensure_ascii=False)
 
-    # --- badge pre-render par scene (ink adaptative sur son fond) ---
+    # --- badge pre-render par scene (ink adaptative, largeur capee) ---
+    def fit_badge(text, seed, bg, max_w=240):
+        layer, info = None, None
+        for size in E.SCALE_LADDER:
+            layer, info = E.render_block(text, size, seed, bg=bg)
+            if layer is not None and info["width"] <= max_w:
+                return layer, info
+        return layer, info
+
     badges = {}
     for s, img in scenes.items():
         bg = img.crop((40, 60, 320, 340)).convert("RGBA")
-        layer, info = E.fit_size("WTBW", f"badge|{s}", bg=bg)
-        layer2, _ = E.fit_size("Daïsky", f"badge|{s}|d", bg=bg)
+        layer, info = fit_badge("WTBW", f"badge|{s}", bg)
+        layer2, _ = fit_badge("DSKY WTBW", f"badge|{s}|d", bg)
         badges[s] = (layer, layer2)
     # stickers CTA + cartes
     ctas = {}
@@ -140,9 +148,9 @@ def build_clip(ffmpeg):
                              "s12_cta3": ("PARTAGE", "share")}.items():
         ctas[cid] = E.cta_sticker(txt, icon, cid)
     title_layer, _ = E.fit_size("I'm not afraid", "title", bg=None)
-    artist_layer, _ = E.fit_size("Daïsky", "artist", bg=None)
+    artist_layer, _ = E.fit_size("DSKY WTBW", "artist", bg=None)
     merci_layer, _ = E.fit_size("MERCI · WTBW", "merci", bg=None)
-    fin_layer, _ = E.fit_size("I'm not afraid — Daïsky", "fin", bg=None)
+    fin_layer, _ = E.fit_size("I'm not afraid — DSKY WTBW", "fin", bg=None)
 
     # --- ffmpeg ---
     audio_cmd = ["-v", "quiet", "-i", str(AUDIO),
@@ -174,7 +182,7 @@ def build_clip(ffmpeg):
         zoom_dir = 1 if s % 2 else -1
         drift_dir = 1 if (s // 2) % 2 else -1
         zoom = 1.038 + 0.004 * math.sin(2 * math.pi * t / 3.5)  # <= 4 %, marge ±21 px
-        drift = (tri(t, 2.5, 17) + tri(t, 1.3, 3)) * drift_dir  # derive bornee dans la marge
+        drift = (tri(t, 1.4, 17) + tri(t, 0.8, 3)) * drift_dir  # derive bornee, vitesse constante
         bg = bg_frame(scenes[s], zoom, drift).convert("RGBA")
 
         # active verses
@@ -229,13 +237,13 @@ def build_clip(ffmpeg):
                 layer = b["layer"]
                 wave_y = 7 * math.sin(2 * math.pi * t / 4.5)
                 wave_x = 5 * math.sin(2 * math.pi * t / 7.0)
-                x = (E.W - layer.width) // 2 + wave_x
-                y = b["y"] + wave_y
+                x = int((E.W - layer.width) // 2 + wave_x)
+                y = int(b["y"] + wave_y)
                 alpha = active.get(vid, 1.0)
-                frame.paste(fade_alpha(layer, alpha), (int(x), int(y)), fade_alpha(layer, alpha))
+                frame.paste(fade_alpha(layer, alpha), (x, y), fade_alpha(layer, alpha))
                 if b["trad"] is not None:
                     tl = b["trad"]
-                    tx = (E.W - tl.width) // 2 + wave_x
+                    tx = int((E.W - tl.width) // 2 + wave_x)
                     ty = int(y + layer.height + 18)
                     frame.paste(fade_alpha(tl, alpha), (tx, ty), fade_alpha(tl, alpha))
         # badge animé (alternance fondu croisé)
