@@ -1,27 +1,30 @@
-# INNOVATION — "I'm not afraid" (Daïsky)
+# INNOVATION — « I'm not afraid » (DSKY WTBW)
 
-**Annoncée avant génération — v8.5, règle §0.4.**
+**Spécification :** PROMPT UNIVERSEL v8.3 · **Annoncée avant génération — §0.4.**
+**Moteur :** réutilisé de `productions/wanyiyi` (§15), copié puis adapté.
 
-## SIGNATURE UNIQUE DU TEASER
+## SIGNATURE UNIQUE : la médaille ensō à cœur battant + badge croisé artiste
 
-**Nom :** typographie curviligne gravée sur l'ensō.
-
-**Concept :** dans le teaser uniquement, les mots du refrain ne s'inscrivent pas en
-lignes droites : ils se **gravent sur la courbe du cercle ensō** du badge (haut-gauche),
-le cercle **tourne à l'envers des aiguilles d'une montre** pendant le refrain et
-**se referme exactement sur le dernier mot du refrain** (« pain / douleur »).
-L'ensō est d'abord ouvert, se referme progressivement en suivant la progression
-circulaire, les mots glissent le long de sa courbe avec l'énergie du refrain.
+**Concept :** la production porte une **médaille de progression circulaire (ensō)**
+obligatoire, tracée à la main au pinceau, qui **s'ouvre et se referme avec la
+progression du clip**. Une **tête de lecture en cœur** parcourt le cercle et **bat
+avec l'audio** (le motif du cœur gonfle au rythme du volume). Au centre, un
+**badge animé en fondu croisé** alterne l'artiste (`DSKY WTBW`) et la signature
+`WTBW` — jamais superposés, un seul nom visible à la fois.
 
 **Pourquoi c'est unique :**
-- **Clip** : les paroles sont en lignes chaotiques horizontales (moteur standard §7).
-- **Cover** : lettrage fixe, aucun cercle animé.
-- **Teaser** : seule production où les mots du refrain vivent sur la courbe du cercle.
+- **Clip (9:16 et 5.5:7) :** la médaille ensō + cœur battant + badge croisé vivent
+  en permanence, synchronisés sur la progression et l'audio.
+- **Teaser 10 s :** même médaille, mais sa progression est ramenée sur la durée
+  propre du teaser (10.00 s = 300 images) ; le cœur bat sur l'extrait du refrain.
+- **Cover :** lettrage fixe 100 % IA, aucun dispositif animé.
 
-**Vérification prévue :**
-1. frames dédiées dans le teaser montrant l'ensō qui tourne à l'envers avec les mots sur sa courbe ;
-2. vérification que **ni le clip ni la cover** ne contiennent ce dispositif (le clip :
-   cercle qui tourne dans le sens normal sans mots sur la courbe ; la cover : pas de cercle animé) ;
-3. fermeture de l'ensō coïncidant avec le dernier mot du refrain, contrôlé sur frames.
+**Cohérence des trois livrables :** le dispositif animé (ensō + cœur + badge) est
+réservé aux clips et au teaser ; la cover reste une image fixe, conformément à la
+séparation des formats.
 
-**Annonce :** 2026-12-28, avant la première génération de scènes.
+**Vérification :** `controler.py` détecte la position réelle du cœur sur le cercle
+à plusieurs instants (par recherche de forme, sans indice) et la compare à la
+progression attendue ; sortie code 0 uniquement si tous les points concordent.
+
+**Annonce :** 2026-12-28, avant la première génération de scènes (2 salves de 10).
