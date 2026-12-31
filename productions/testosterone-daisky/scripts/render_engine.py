@@ -100,7 +100,7 @@ def layout_line(text, sz, energy=0.0, max_w=724):
     return lines, round(total_w, 1)
 
 def paint_text_on_bg(bg_rgb, text, sz, energy, anchor_x, anchor_y, opacity=1.0,
-                     forced_ink=None, forced_halo=None, chaos=True):
+                     forced_ink=None, forced_halo=None, chaos=True, return_layer=False):
     """Bloc de paroles : glyphes Caveat 700, halo solide opaque, encre choisie par contraste.
 
     Ordre (§7) : masque des glyphes -> halo solide sur la boîte des glyphes ->
@@ -181,6 +181,9 @@ def paint_text_on_bg(bg_rgb, text, sz, energy, anchor_x, anchor_y, opacity=1.0,
     hb = halo_m.getbbox()
     bbox = None if hb is None else (bx0 + ex + hb[0], by0 + ey + hb[1],
                                     bx0 + ex + hb[2], by0 + ey + hb[3])
+    if return_layer:
+        layer = Image.alpha_composite(halo_layer, fill_layer)
+        return layer, (bx0, by0), bbox, {'encre': ink, 'halo': halo}
     metrics = {
         'lum_moy': round(float(np.mean(vals)), 4), 'lum_p10': round(p10, 4),
         'lum_p25': round(p25, 4), 'lum_p90': round(p90, 4),
@@ -229,7 +232,7 @@ def draw_enso(canvas, progress, t, rms=0.5):
     import math
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    cx, cy, r = ENSŌ_CENTER
+    cx, cy = ENSŌ_CENTER; r = ENSŌ_R
     start = -math.pi * 0.62
     total = 2 * math.pi * 0.94
     end = start + total * max(0.0, min(1.0, progress))
