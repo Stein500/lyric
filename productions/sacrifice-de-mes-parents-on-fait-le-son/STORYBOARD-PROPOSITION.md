@@ -2,7 +2,7 @@
 
 > **STATUT : PROPOSÉ — NON VALIDÉ.** Aucune image finale n'est générée. Aucune parole n'est inventée : les cases
 > portent `[vers exact à fournir]` jusqu'à réception du fichier de paroles horodaté. Règle v8.4 §4.4
-> (`PROMPT_UNIVERSEL_v8.4.md`), la production reste **100 % Manga / Anime** tant que l'artiste n'a pas choisi.
+> (`PROMPT_UNIVERSEL.md`), la production reste **100 % Manga / Anime** tant que l'artiste n'a pas choisi.
 >
 > **Titre exact (à confirmer) :** SACRIFICE DE MES PARENTS... ON FAIT LE SON
 > **Artiste à l'écran (à confirmer) :** DSKY · **Badge 3 temps :** `DSKY` → `WTBW` → `<TITRE EXACT>` dans la

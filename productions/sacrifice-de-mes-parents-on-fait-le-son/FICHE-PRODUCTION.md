@@ -1,7 +1,7 @@
 # FICHE DE PRODUCTION — « SACRIFICE DE MES PARENTS... ON FAIT LE SON »
 
 **Statut global : PROPOSÉ — NON VALIDÉ.** Aucun audio, aucune image, aucune mesure et aucune validation
-d'artiste ne sont déclarés ici. Cette fiche suit `PROMPT_UNIVERSEL_v8.4.md` (annexe du prompt v8.4).
+d'artiste ne sont déclarés ici. Cette fiche suit `PROMPT_UNIVERSEL.md` (annexe du prompt v8.4).
 
 ```text
 TITRE EXACT              : « SACRIFICE DE MES PARENTS... ON FAIT LE SON »  (à confirmer : ponctuation et capitales)
