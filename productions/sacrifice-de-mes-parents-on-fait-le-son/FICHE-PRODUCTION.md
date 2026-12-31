@@ -8,9 +8,9 @@ TITRE EXACT              : « HÉRITAGE DE MES PARENTS »  (à confirmer : ponct
 ARTISTE À L'ÉCRAN        : DSKY                       (à confirmer — sinon repli badge WTBW ↔ TITRE)
 LANGUES                  : à confirmer
 CRÉDITS INTERDITS        : aucun crédit technique à l'écran, ni dans les tags, ni dans les noms de fichiers (§3)
-AUDIO MAÎTRE             : À CONFIRMER PAR NOM DE FICHIER (les 45 MP3 de main ont été contrôlés via
-                           titres ID3 et paroles intégrées : aucun ne porte « Héritage de mes parents...
-                           on fait le son » ; l'artiste indique que le MP3 est déjà dans main)
+AUDIO MAÎTRE             : À CONFIRMER PAR NOM DE FICHIER (les 45 MP3 de main ont été recontrôlés le 2026-12-31 :
+                           titres ID3, USLT, COMM, TXXX ; aucun ne contient « héritage » ni « parent » ;
+                           l'artiste indique que le MP3 est déjà dans main)
 PAROLES / HORODATAGES    : À FOURNIR (fichier .txt / .lrc ; accents et horodatages conservés)
 COUPLETS (1 / 2 / 3)     : à renseigner depuis le fichier de paroles :
                            Couplet 1 : vers [ … → … ]
