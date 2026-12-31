@@ -1,10 +1,10 @@
-# STORYBOARD DE PROPOSITION — « SACRIFICE DE MES PARENTS... ON FAIT LE SON »
+# STORYBOARD DE PROPOSITION — « HÉRITAGE DE MES PARENTS »
 
 > **STATUT : PROPOSÉ — NON VALIDÉ.** Aucune image finale n'est générée. Aucune parole n'est inventée : les cases
 > portent `[vers exact à fournir]` jusqu'à réception du fichier de paroles horodaté. Règle v8.4 §4.4
 > (`PROMPT_UNIVERSEL.md`), la production reste **100 % Manga / Anime** tant que l'artiste n'a pas choisi.
 >
-> **Titre exact (à confirmer) :** SACRIFICE DE MES PARENTS... ON FAIT LE SON
+> **Titre exact (à confirmer) :** HÉRITAGE DE MES PARENTS
 > **Artiste à l'écran (à confirmer) :** DSKY · **Badge 3 temps :** `DSKY` → `WTBW` → `<TITRE EXACT>` dans la
 > médaille ensō (§10.1)
 > **Format :** 5.5:7 natif 1100 × 1400 — **9:16 banni à vie** ; clip = teaser

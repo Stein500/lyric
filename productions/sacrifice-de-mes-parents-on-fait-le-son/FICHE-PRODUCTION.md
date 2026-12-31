@@ -1,15 +1,15 @@
-# FICHE DE PRODUCTION — « SACRIFICE DE MES PARENTS... ON FAIT LE SON »
+# FICHE DE PRODUCTION — « HÉRITAGE DE MES PARENTS »
 
 **Statut global : PROPOSÉ — NON VALIDÉ.** Aucun audio, aucune image, aucune mesure et aucune validation
 d'artiste ne sont déclarés ici. Cette fiche suit `PROMPT_UNIVERSEL.md` (annexe du prompt v8.4).
 
 ```text
-TITRE EXACT              : « SACRIFICE DE MES PARENTS... ON FAIT LE SON »  (à confirmer : ponctuation et capitales)
+TITRE EXACT              : « HÉRITAGE DE MES PARENTS »  (à confirmer : ponctuation et capitales)
 ARTISTE À L'ÉCRAN        : DSKY                       (à confirmer — sinon repli badge WTBW ↔ TITRE)
 LANGUES                  : à confirmer
 CRÉDITS INTERDITS        : aucun crédit technique à l'écran, ni dans les tags, ni dans les noms de fichiers (§3)
 AUDIO MAÎTRE             : À CONFIRMER PAR NOM DE FICHIER (les 45 MP3 de main ont été contrôlés via
-                           titres ID3 et paroles intégrées : aucun ne porte « Sacrifice de mes parents...
+                           titres ID3 et paroles intégrées : aucun ne porte « Héritage de mes parents...
                            on fait le son » ; l'artiste indique que le MP3 est déjà dans main)
 PAROLES / HORODATAGES    : À FOURNIR (fichier .txt / .lrc ; accents et horodatages conservés)
 COUPLETS (1 / 2 / 3)     : à renseigner depuis le fichier de paroles :
@@ -28,7 +28,7 @@ POPS                     : créneaux A (haut), B (bas y 1150→1290), C (central
                            collision par frame avec les paroles = 0, sinon report
 MOTEUR RÉUTILISÉ         : à chercher d'abord dans Stein500/lyric (§15) avant toute création
 PROGRESSION              : circulaire obligatoire (médaille ensō, §10.2)
-BADGE 3 TEMPS            : DSKY → WTBW → SACRIFICE DE MES PARENTS... ON FAIT LE SON
+BADGE 3 TEMPS            : DSKY → WTBW → HÉRITAGE DE MES PARENTS
                            (2,4 s/terme, fondu 0,4 s, même peintre Caveat 700 + halo solide, au centre de la médaille)
 PERSONNAGE / ANCRE       : aucune ancre générée — à proposer puis valider avant toute salve
 TEASER (1 seul, 10,00 s) : 1100×1400 = exactement la résolution du clip ; extrait refrain à proposer à l'écoute
@@ -41,7 +41,7 @@ DOSSIER                  : productions/sacrifice-de-mes-parents-on-fait-le-son/
 ## Points bloquants avant la première image
 
 1. **Nom du fichier MP3** : le MP3 est dans `main` selon l'artiste, mais aucun des 45 titres ID3 / paroles
-   intégrées ne correspond à « Sacrifice de mes parents... on fait le son ». Confirmer le fichier exact.
+   intégrées ne correspond à « Héritage de mes parents ». Confirmer le fichier exact.
 2. **Paroles exactes horodatées** : sans elles, pas de `verses_map.json`, pas de découpage en 3 couplets,
    pas de calendrier des paroles (donnée maîtresse pour le test anti-chevauchement des pops), pas de calage.
 3. **Confirmation du titre exact et de `DSKY`** pour le 3ᵉ et le 1ᵉʳ terme du badge. Titre long : deux
