@@ -1,0 +1,13 @@
+{
+ "pops": 17,
+ "paires_temps_verifiees": 16,
+ "collisions": 0,
+ "bbox_paroles_min_y": 540,
+ "bbox_pop": [
+  330,
+  170,
+  650,
+  260
+ ],
+ "marge_px": 12
+}

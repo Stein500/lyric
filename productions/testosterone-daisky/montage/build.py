@@ -17,6 +17,10 @@ for raw in open('/tmp/paroles.txt',encoding='utf-8'):
     if not text: continue
     lines.append((sec(m.group(1)), text))
 lines.sort()
+# §3.2 : un crédit de beatmaker n'est jamais affiché (intro, refrains, outro)
+lines=[l for l in lines if not re.search(r'wolof|techstein|beat\s*w', l[1], re.I)]
+import json
+json.dump(lines, open(f'{B}/lines.json','w',encoding='utf-8'), ensure_ascii=False)
 print('lignes',len(lines))
 for i,(t,text) in enumerate(lines):
     tmp=f'{B}/lyr/t{i:03d}.png'; cen=f'{B}/lyr/c{i:03d}.png'; out=f'{B}/lyr/l{i:03d}.png'
