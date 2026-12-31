@@ -1,0 +1,67 @@
+{
+  "titre_exact": "Testostérone",
+  "artiste_a_lecran": "non_confirme",
+  "badge_alternance": ["WTBW", "TESTOSTÉRONE"],
+  "langues": ["fr"],
+  "audio_maitre": "par motif <Titre>*.mp3 à la racine du dépôt",
+  "paroles_source": "Testostérone.txt",
+  "credits_interdits": [
+    "Wolof TechStein beat wê",
+    "Wolof TechStein",
+    "TechStein",
+    "stein2000",
+    "beat wê"
+  ],
+  "format_scenes": "5:8 natif 1375x2200",
+  "format_livraison": "5:8 1100x1760 uniquement",
+  "style": "storyboard",
+  "style_detail": "Storyboard / planches dessinées à l'encre et à la gouache sur papier : cases cadrées, traits d'encre expressifs, hachures et trames, lavis noir mat et rouge sang, papier ivoire légèrement texturé. Style unique et constant sur toutes les scènes et sur la cover.",
+  "palette": ["noir mat #0B090C", "rouge sang #8C1420", "ivoire papier #EDE3CF", "gris encre #4A4247"],
+  "images_scenes": 24,
+  "salves": [10, 10, 4],
+  "mode": "PAROLES DEFILANTES ANIMEES, ECRITURE CHAOTIQUE BORNEE, x2",
+  "police": "Caveat 700",
+  "taille_base_px": 132,
+  "echelle_px": [176, 160, 146, 132, 116, 100, 86, 74, 64, 56, 48],
+  "largeur_max_px": 740,
+  "lignes_max": 5,
+  "halo": "solide (dilatation 15px + flou large + seuil dur >12)",
+  "progression": "cercle enso au pinceau, centre (176,230), rayon 100",
+  "zones_sures": {
+    "haut": "y < 110",
+    "bas": "y > 1660",
+    "medaille": "quadrant haut-gauche, centre (176,230), rayon 100 + halo",
+    "paroles": "x 180..920, sous le menton le plus bas + 40px, jamais sur le visage"
+  },
+  "pops": {
+    "regle": "créneau A x 330..650, y 120..480 ; zéro chevauchement avec bbox paroles + 12px ; aucun pop pendant l'intro muette ni pendant un crédit parlé masqué ; clochette vectorielle courte sans bruitage, jamais sur une syllabe ni sur un visage",
+    "collisions": 0
+  },
+  "refrain": {
+    "debut_s": 12.0,
+    "fin_s": 37.0,
+    "bloc_contigu": "refrain 1 (4 vers)",
+    "localisation": "mesurée par corrélation spectrale sur le maître (refrains à 12.0, 73.9, 160.6 s)"
+  },
+  "teaser": {
+    "format": "5:8 1100x1760",
+    "bornes_s": [12.0, 37.0],
+    "duree_s": 25.0,
+    "images": 750,
+    "signature_unique": "ENCRES VIVANTES : les cases du storyboard se dessinent à l'encre rouge sang en temps réel, trait par trait, au rythme des frappes du refrain ; le dernier trait referme l'ensō autour du mot « ROI » à la dernière seconde. Absente du clip et de la cover."
+  },
+  "cover": {
+    "format": "5:8 1100x1760",
+    "variante": "sans texte",
+    "raison": "artiste à l'écran non confirmé, fiabilité IA des accents non garantie ; protection §3",
+    "style": "storyboard"
+  },
+  "mp3_delivery": false,
+  "options": {
+    "REFRAIN_GIF": false,
+    "MAKING_OF": false,
+    "ALT_GRADE": false,
+    "MOTION_COVER": false
+  },
+  "spec": "PROMPT UNIVERSEL v8.5"
+}
